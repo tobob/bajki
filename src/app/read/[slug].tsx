@@ -19,6 +19,7 @@ import Animated, {
   FadeIn,
   interpolateColor,
   useAnimatedStyle,
+  useFrameCallback,
   useReducedMotion,
   useSharedValue,
   withSpring,
@@ -39,7 +40,7 @@ import { Button, IconButton, NavBar, TopBar } from '@/reader/controls';
 import { FactsSheet } from '@/reader/FactsSheet';
 import { fitText, LINE_HEIGHT } from '@/reader/fit';
 import { StoryPicture } from '@/reader/StoryPicture';
-import { log, usePressable, useReport } from '@/e2e/probe';
+import { E2E, log, usePressable, useReport } from '@/e2e/probe';
 import { turn as turnFeel } from '@/feel';
 import { setSettings, useSettings } from '@/state/settings';
 
@@ -122,6 +123,14 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
     canNextSv.set(screen <= N);
     widthSv.set(width);
   }, [step, screen, N, width, locked, canPrevSv, canNextSv, widthSv]);
+  // e2e only: UI-thread frames while a page moves ([frames, ms, frames over 20 ms, longest ms]), logged after each turn
+  const perf = useSharedValue([0, 0, 0, 0]);
+  useFrameCallback((f) => {
+    const dt = f.timeSincePreviousFrame ?? 0;
+    if (drag.get() === 0 || dt <= 0 || dt > 500) return;
+    const [n, ms, slow, max] = perf.get();
+    perf.set([n! + 1, ms! + dt, slow! + (dt > 20 ? 1 : 0), Math.max(max!, dt)]);
+  }, !!E2E);
   const turnBy = useRef<(dir: number) => void>(() => {});
   useEffect(() => {
     turnBy.current = (dir: number) => {
@@ -134,11 +143,17 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
       turnBy.current(dir);
       turnFeel();
       log({ turn: dir });
+      if (E2E)
+        setTimeout(() => {
+          const [n, ms, slow, max] = perf.get();
+          if (n) log({ fps: Math.round((n! * 1000) / ms!), frames: n, slow, maxMs: Math.round(max!) });
+          perf.set([0, 0, 0, 0]);
+        }, 900);
       if (reduced) return drag.set(0);
       drag.set(dir * width * 0.22);
       drag.set(withSpring(0, SETTLE));
     },
-    [drag, reduced, width],
+    [drag, perf, reduced, width],
   );
   const flip = useCallback(
     (dir: number) => {
