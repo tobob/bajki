@@ -207,34 +207,7 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   }
 
   // ── turning: swipe the picture, or tap its edges ────────────────────────────────────────────────────────────
-  const pan = usePanGesture({
-    activeOffsetX: [-14, 14],
-    failOffsetY: [-24, 24],
-    onUpdate: (e) => {
-      'worklet';
-      if (locked.value) return;
-      const x = e.translationX;
-      // no page that way: it only gives a little (rubber band)
-      const blocked = (x < 0 && !canNextSv.value) || (x > 0 && !canPrevSv.value);
-      drag.set(blocked ? x * 0.18 : x);
-    },
-    onDeactivate: (e) => {
-      'worklet';
-      if (locked.value) return;
-      const w = Math.max(1, widthSv.value);
-      const dir = e.translationX < -w * SWIPE_SHARE || e.velocityX < -FLICK ? 1 : e.translationX > w * SWIPE_SHARE || e.velocityX > FLICK ? -1 : 0;
-      const ok = dir > 0 ? canNextSv.value : dir < 0 ? canPrevSv.value : false;
-      if (!ok) {
-        drag.set(withSpring(0, SETTLE));
-        return;
-      }
-      drag.set(
-        withTiming(-dir * w * 0.45, { duration: 160 }, (done) => {
-          if (done) scheduleOnRN(arrive, dir);
-        }),
-      );
-    },
-  });
+  const pan = usePagePan({ drag, locked, canPrevSv, canNextSv, widthSv, arrive });
   const tap = useTapGesture({
     runOnJS: true,
     onActivate: (e) => {
@@ -438,3 +411,46 @@ const styles = StyleSheet.create({
   show: { position: 'absolute', backgroundColor: 'rgba(29, 25, 52, 0.55)', borderRadius: 28 },
 });
 
+/**
+ * The page's pan (UI-thread worklets). Outside the React Compiler ('use no memo'): compiled, the shared values the
+ * worklets read were touched while the reader rendered (Reanimated's "Reading from value during render" warning).
+ */
+function usePagePan(o: {
+  drag: SharedValue<number>;
+  locked: SharedValue<boolean>;
+  canPrevSv: SharedValue<boolean>;
+  canNextSv: SharedValue<boolean>;
+  widthSv: SharedValue<number>;
+  arrive: (dir: number) => void;
+}) {
+  'use no memo';
+  const { drag, locked, canPrevSv, canNextSv, widthSv, arrive } = o;
+  return usePanGesture({
+    activeOffsetX: [-14, 14],
+    failOffsetY: [-24, 24],
+    onUpdate: (e) => {
+      'worklet';
+      if (locked.value) return;
+      const x = e.translationX;
+      // no page that way: it only gives a little (rubber band)
+      const blocked = (x < 0 && !canNextSv.value) || (x > 0 && !canPrevSv.value);
+      drag.set(blocked ? x * 0.18 : x);
+    },
+    onDeactivate: (e) => {
+      'worklet';
+      if (locked.value) return;
+      const w = Math.max(1, widthSv.value);
+      const dir = e.translationX < -w * SWIPE_SHARE || e.velocityX < -FLICK ? 1 : e.translationX > w * SWIPE_SHARE || e.velocityX > FLICK ? -1 : 0;
+      const ok = dir > 0 ? canNextSv.value : dir < 0 ? canPrevSv.value : false;
+      if (!ok) {
+        drag.set(withSpring(0, SETTLE));
+        return;
+      }
+      drag.set(
+        withTiming(-dir * w * 0.45, { duration: 160 }, (done) => {
+          if (done) scheduleOnRN(arrive, dir);
+        }),
+      );
+    },
+  });
+}
