@@ -1,0 +1,29 @@
+#!/usr/bin/env node
+/**
+ * App icon, Android adaptive layers and splash image, drawn with the app's own renderer (tools/preview) from the
+ * library drawing `bazant` on the night meadow: `node tools/brand/icons.mjs`. PLACEHOLDER until Bob picks the icon.
+ */
+import { build } from 'esbuild';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import CanvasKitInit from 'canvaskit-wasm/bin/full/canvaskit.js';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+globalThis.CanvasKit = await CanvasKitInit({});
+const bundle = path.join(root, 'tools/.out/icons-bundle.mjs');
+await build({
+  entryPoints: [path.join(root, 'tools/preview/entry.ts')],
+  bundle: true, format: 'esm', platform: 'node', outfile: bundle, logLevel: 'warning',
+  tsconfig: path.join(root, 'tsconfig.json'),
+  alias: { 'react-native-skia': path.join(root, 'tools/preview/skia-shim.mjs') },
+  define: { __DEV__: 'false' },
+  external: ['canvaskit-wasm'],
+});
+const m = await import(pathToFileURL(bundle).href);
+const img = (name, bytes) => fs.writeFileSync(path.join(root, 'assets/images', name), bytes);
+img('icon.png', await m.icon(1024));
+img('android-icon-background.png', await m.icon(1024, { bobScale: 0.001 }));
+img('android-icon-foreground.png', await m.icon(1024, { layersOnly: true, bobScale: 0.62 }));
+img('splash-icon.png', await m.icon(1024, { layersOnly: true, bobScale: 0.9 }));
+console.log('assets/images: icon, android-icon-background/-foreground, splash-icon');
