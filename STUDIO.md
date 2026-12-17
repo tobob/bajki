@@ -42,4 +42,4 @@ koniec „Dobranoc” i sprawdzone fakty (źródła za bramką). Przy pierwszym 
 - **Android:** nie wydana
 
 ## Historia
-- 2026-12-17 - aplikacja założona (agent): sync 5 opublikowanych bajek × 17 języków, 34 obrazki; natywny czytnik (Skia), biblioteka, strefa dorosłych, wprowadzenie z bażantem Bobem; teksty sklepu pl/en. Repo jeszcze nie na GitHubie / EAS niepołączone (kroki dla Boba w raporcie).
+- 2026-12-17 - aplikacja założona (agent): sync 5 opublikowanych bajek × 17 języków, 34 obrazki; natywny czytnik (Skia), biblioteka, strefa dorosłych, wprowadzenie z bażantem Bobem; teksty sklepu pl/en. Repo publiczne github.com/tobob/bajki; EAS niepołączone, aplikacji nie ma jeszcze w ASC/Play.
