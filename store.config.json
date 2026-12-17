@@ -60,9 +60,9 @@
           "pastelki"
         ],
         "promoText": "Pięć bajek z bażantem Bobem i pszczółkami, z prawdziwymi faktami o przyrodzie. Za darmo, bez reklam i bez internetu.",
-        "supportUrl": "https://tobob.github.io/bajki-site/",
-        "privacyPolicyUrl": "https://tobob.github.io/bajki-site/privacy/",
-        "marketingUrl": "https://pastelki.club/pl/bajki-do-czytania?utm_source=bajki&utm_medium=appstore"
+        "supportUrl": "https://pastelki.club/pl/apps/bajki/support",
+        "privacyPolicyUrl": "https://pastelki.club/pl/apps/bajki/privacy",
+        "marketingUrl": "https://pastelki.club/pl/apps/bajki?utm_source=bajki&utm_medium=appstore"
       },
       "en-US": {
         "title": "Read-Aloud Bedtime Stories",
@@ -81,9 +81,9 @@
           "pastelki"
         ],
         "promoText": "Five stories with Bob the pheasant and the bees, with true facts about nature. Free, no ads, works offline.",
-        "supportUrl": "https://tobob.github.io/bajki-site/",
-        "privacyPolicyUrl": "https://tobob.github.io/bajki-site/privacy/",
-        "marketingUrl": "https://pastelki.club/en/bajki-do-czytania?utm_source=bajki&utm_medium=appstore"
+        "supportUrl": "https://pastelki.club/en/apps/bajki/support",
+        "privacyPolicyUrl": "https://pastelki.club/en/apps/bajki/privacy",
+        "marketingUrl": "https://pastelki.club/en/apps/bajki?utm_source=bajki&utm_medium=appstore"
       },
       "en-GB": {
         "title": "Read-Aloud Bedtime Stories",
@@ -102,9 +102,9 @@
           "pastelki"
         ],
         "promoText": "Five stories with Bob the pheasant and the bees, with true facts about nature. Free, no ads, works offline.",
-        "supportUrl": "https://tobob.github.io/bajki-site/",
-        "privacyPolicyUrl": "https://tobob.github.io/bajki-site/privacy/",
-        "marketingUrl": "https://pastelki.club/en/bajki-do-czytania?utm_source=bajki&utm_medium=appstore"
+        "supportUrl": "https://pastelki.club/en/apps/bajki/support",
+        "privacyPolicyUrl": "https://pastelki.club/en/apps/bajki/privacy",
+        "marketingUrl": "https://pastelki.club/en/apps/bajki?utm_source=bajki&utm_medium=appstore"
       }
     }
   }
