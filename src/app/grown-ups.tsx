@@ -7,8 +7,8 @@
  */
 import Constants from 'expo-constants';
 import { router } from 'expo-router';
-import { useState } from 'react';
-import { Platform, ScrollView, Settings as IOSSettings, StyleSheet, View } from 'react-native';
+import { useEffect, useRef, useState } from 'react';
+import { Platform, ScrollView, Settings as IOSSettings, StyleSheet, View, type ScrollViewInstance } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { refreshMusic } from '@/audio';
@@ -31,6 +31,11 @@ export default function GrownUps() {
   // DEV screenshots: `-bajkiScreen grown-ups` skips the gate (never in release)
   const [open, setOpen] = useState(__DEV__ && Platform.OS === 'ios' && IOSSettings.get('bajkiScreen') === 'grown-ups');
   const version = Constants.expoConfig?.version ?? '';
+  const scroll = useRef<ScrollViewInstance>(null);
+  // DEV screenshots: `-bajkiScroll end` shows the last cards (never in release)
+  useEffect(() => {
+    if (open && __DEV__ && Platform.OS === 'ios' && IOSSettings.get('bajkiScroll') === 'end') setTimeout(() => scroll.current?.scrollToEnd({ animated: false }), 600);
+  }, [open]);
   useReport('grownups', { open, lang: settings.lang, music: settings.music, haptics: settings.haptics });
 
   return (
@@ -38,7 +43,7 @@ export default function GrownUps() {
       <Tap onPress={() => router.back()} testID="grownups-close" style={styles.back} hitSlop={6}>
         <AppText style={styles.backText}>‹ {t('common.back')}</AppText>
       </Tap>
-      <ScrollView contentContainerStyle={styles.body}>
+      <ScrollView ref={scroll} contentContainerStyle={styles.body}>
         {open ? (
           <View style={styles.col}>
             <View style={styles.card}>

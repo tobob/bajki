@@ -7,6 +7,8 @@
  *   -bajkiIntroT <s>    hold the intro still at that second of every step (screenshots of Bob's big moments)
  *   -bajkiOpen <slug> -bajkiAt <screen>   open a story at a screen (0 = cover, pages + 1 = the end); the same as
  *                       the link bajki:///read/<slug>?at=<screen>
+ *   -bajkiScreen grown-ups [-bajkiScroll end] [-bajkiSite support]   the grown-ups' corner, gate skipped, at its last
+ *                       cards, with a pastelki.club link's browser notice up
  */
 import { Platform, Settings as IOSSettings } from 'react-native';
 
@@ -49,6 +51,8 @@ export function devTourStep(): number | null {
 export function devOpen(): string | null {
   if (!__DEV__ || Platform.OS !== 'ios') return null;
   try {
+    // `-bajkiScreen grown-ups`: straight to the grown-ups' corner (its gate is skipped there)
+    if (IOSSettings.get('bajkiScreen') === 'grown-ups') return '/grown-ups';
     const slug = IOSSettings.get('bajkiOpen');
     const at = IOSSettings.get('bajkiAt');
     return slug ? `/read/${String(slug)}${at != null ? `?at=${String(at)}` : ''}` : null;

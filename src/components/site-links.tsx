@@ -6,10 +6,12 @@
  *
  * Site languages: the app pages exist in Polish and English (others 301 to English), the home page in all 17.
  *
+ * DEV (iOS): `-bajkiSite <home|support|privacy|terms>` opens with that notice up (screenshots).
+ *
  * testIDs: site-home, site-support, site-privacy, site-terms, site-notice, site-open, site-cancel.
  */
 import { useState } from 'react';
-import { Linking, Modal, Platform, StyleSheet, View } from 'react-native';
+import { Linking, Modal, Platform, Settings as IOSSettings, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/app-text';
 import { Tap } from '@/components/tap';
@@ -35,7 +37,11 @@ const LINKS: { id: keyof ReturnType<typeof siteUrls>; key: Key }[] = [
 export function SiteLinks() {
   const t = useT();
   const urls = siteUrls(useLang());
-  const [pending, setPending] = useState<string | null>(null);
+  // DEV screenshots: `-bajkiSite support` opens with that link's notice up (never in release)
+  const [pending, setPending] = useState<string | null>(() => {
+    const id = __DEV__ && Platform.OS === 'ios' ? (IOSSettings.get('bajkiSite') as string | undefined) : undefined;
+    return id && id in urls ? urls[id as keyof typeof urls] : null;
+  });
   useReport('site', { notice: pending });
   const open = () => {
     const url = pending;
