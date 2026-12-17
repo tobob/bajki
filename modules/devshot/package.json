@@ -1,0 +1,9 @@
+{
+  "name": "bajki-devshot",
+  "version": "1.0.0",
+  "description": "DEBUG builds only: window snapshots and window sizes for screenshots of the iPad app on the Mac (no screen recording needed)",
+  "license": "MIT",
+  "author": "tobob",
+  "homepage": "https://github.com/tobob/bajki",
+  "private": true
+}

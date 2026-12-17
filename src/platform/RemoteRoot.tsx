@@ -13,8 +13,20 @@ import { BackHandler, TVEventControl, useTVEventHandler, type TVRemoteEvent } fr
 
 import { endTour, nextStep, tourStep, useTourStep } from '@/intro/tour';
 
+import { runDevShots } from './devshots';
 import { dispatchRemote, listenKeyboard, type RemoteKey } from './remote';
 import { TV } from './tv';
+
+/** a keyboard key: Bob's intro first (space/return/right = next, escape = skip), then the screen, else escape = back */
+export function onKeyboard(key: RemoteKey): void {
+  if (tourStep()) {
+    if (key === 'space' || key === 'select' || key === 'right') nextStep();
+    else if (key === 'back') endTour();
+    return;
+  }
+  if (dispatchRemote(key, 'keyboard')) return;
+  if (key === 'back' && router.canGoBack()) router.back();
+}
 
 const TV_KEYS: Record<string, RemoteKey> = { left: 'left', right: 'right', up: 'up', down: 'down', select: 'select', playPause: 'playPause' };
 
@@ -47,19 +59,11 @@ export function RemoteRoot() {
   }, []);
 
   // a hardware keyboard (the Mac, an iPad with a keyboard)
-  useEffect(
-    () =>
-      listenKeyboard((key) => {
-        if (tourStep()) {
-          if (key === 'space' || key === 'select' || key === 'right') nextStep();
-          else if (key === 'back') endTour();
-          return;
-        }
-        if (dispatchRemote(key, 'keyboard')) return;
-        if (key === 'back' && router.canGoBack()) router.back();
-      }),
-    [],
-  );
+  useEffect(() => listenKeyboard(onKeyboard), []);
+  // DEBUG: scripted Mac screenshots (-bajkiShots 1)
+  useEffect(() => {
+    if (__DEV__) runDevShots(onKeyboard);
+  }, []);
 
   return null;
 }
