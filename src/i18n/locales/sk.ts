@@ -1,0 +1,35 @@
+import type { Locale } from '../types';
+
+/** App strings (the reader's own words are the site's: content/ui.json). Gate lines and numbers as in Kolorowanki. */
+export default {
+  strings: {
+    "gate.title": "Pre dospelých",
+    "gate.hold": "Popros dospelého, aby podržal tlačidlo.",
+    "gate.holdButton": "Podržte 3 sekundy",
+    "gate.question": "Koľko je {a} krát {b}?",
+    "grownups.title": "Pre dospelých",
+    "grownups.language": "Jazyk",
+    "grownups.languageAuto": "Podľa tohto zariadenia",
+    "common.back": "Späť",
+    "about.promise": "Žiadne reklamy, účty ani internet. Nič neopúšťa toto zariadenie.",
+    "about.credit": "Obrázky pochádzajú z Pastelki ({pastelki}), bezplatnej knižnice jemných ilustrácií pre malé deti pod licenciou MIT.",
+    "about.version": "Verzia {v}",
+    "privacy.title": "Zásady ochrany súkromia",
+    "music.on": "Hudba zapnutá",
+    "music.off": "Hudba vypnutá",
+    "about.title": "O aplikácii",
+    "about.body": "Pohyblivé knižky na večer pre deti od 2 do 6 rokov. Obrázok sa jemne hýbe a ty dieťaťu čítaš text nahlas. Stránky otáčaš šípkou alebo potiahnutím prsta. Nič nehrá ani sa neotáča samo.",
+    "about.stories": "Sú to tie isté rozprávky ako na {site}. Nové rozprávky prichádzajú s aktualizáciami aplikácie.",
+    "about.source": "Aplikácia má otvorený zdrojový kód: {repo}",
+    "privacy.p1": "Aplikácia nezbiera, neposiela ani nezdieľa žiadne údaje. Funguje úplne offline a nikdy sa nepripája na internet.",
+    "privacy.p2": "V tomto zariadení si pamätá iba zvolený jazyk, nočný režim, hudbu a stránku, kde ste prestali čítať. Odstránením aplikácie sa to odstráni.",
+    "privacy.p3": "Žiadne účty, reklamy, analytika, sledovanie ani služby tretích strán. Aplikácia nežiada o žiadne povolenia.",
+    "facts.source": "Zdroj: {host}",
+    "facts.note": "Zdroje sa otvárajú v prehliadači, mimo aplikácie, za zámkom pre dospelých.",
+    "facts.close": "Zavrieť",
+    "gate.cancel": "Zrušiť",
+    "facts.open": "Otvoriť zdroj",
+    "grownups.reading": "Nastavenia čítania",
+  },
+  numbers: ["nula", "jeden", "dva", "tri", "štyri", "päť", "šesť", "sedem", "osem", "deväť"],
+} satisfies Locale;

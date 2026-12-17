@@ -1,0 +1,35 @@
+import type { Locale } from '../types';
+
+/** App strings (the reader's own words are the site's: content/ui.json). Gate lines and numbers as in Kolorowanki. */
+export default {
+  strings: {
+    "gate.title": "Felnőtteknek",
+    "gate.hold": "Kérj meg egy felnőttet, hogy tartsa nyomva a gombot.",
+    "gate.holdButton": "Tartsa nyomva 3 másodpercig",
+    "gate.question": "Mennyi {a} és {b} szorzata?",
+    "grownups.title": "Felnőtteknek",
+    "grownups.language": "Nyelv",
+    "grownups.languageAuto": "Mint ezen az eszközön",
+    "common.back": "Vissza",
+    "about.promise": "Nincs reklám, fiók és internet. Semmi sem hagyja el ezt az eszközt.",
+    "about.credit": "A képek a Pastelki ({pastelki}) gyűjteményből származnak, amely kisgyerekeknek készült szelíd illusztrációk ingyenes, MIT-licencű könyvtára.",
+    "about.version": "Verzió: {v}",
+    "privacy.title": "Adatvédelmi irányelvek",
+    "music.on": "Zene be",
+    "music.off": "Zene ki",
+    "about.title": "Az alkalmazásról",
+    "about.body": "Mozgó képeskönyvek estére, 2-6 éves gyerekeknek. A kép finoman mozog, te pedig felolvasod a szöveget. Lapozni nyíllal vagy húzással lehet. Semmi nem indul és nem lapoz magától.",
+    "about.stories": "Ugyanazok a mesék, mint a {site} oldalon. Az új mesék az alkalmazás frissítéseivel érkeznek.",
+    "about.source": "Az alkalmazás nyílt forráskódú: {repo}",
+    "privacy.p1": "Az alkalmazás nem gyűjt, nem küld és nem oszt meg semmilyen adatot. Teljesen offline működik, és soha nem kapcsolódik az internethez.",
+    "privacy.p2": "Ezen az eszközön csak a választott nyelvet, az éjszakai módot, a zenét és azt az oldalt jegyzi meg, ahol abbahagytátok. Az alkalmazás törlésével ez is törlődik.",
+    "privacy.p3": "Nincs fiók, reklám, elemzés, követés vagy külső szolgáltatás. Az alkalmazás nem kér semmilyen engedélyt.",
+    "facts.source": "Forrás: {host}",
+    "facts.note": "A források a böngészőben nyílnak meg, az alkalmazáson kívül, egy felnőtteknek szóló zár mögött.",
+    "facts.close": "Bezárás",
+    "gate.cancel": "Mégse",
+    "facts.open": "Forrás megnyitása",
+    "grownups.reading": "Olvasási beállítások",
+  },
+  numbers: ["nulla", "egy", "kettő", "három", "négy", "öt", "hat", "hét", "nyolc", "kilenc"],
+} satisfies Locale;

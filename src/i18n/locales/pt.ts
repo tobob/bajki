@@ -1,0 +1,35 @@
+import type { Locale } from '../types';
+
+/** App strings (the reader's own words are the site's: content/ui.json). Gate lines and numbers as in Kolorowanki. */
+export default {
+  strings: {
+    "gate.title": "Para adultos",
+    "gate.hold": "Peça a um adulto para manter o botão pressionado.",
+    "gate.holdButton": "Segure por 3 segundos",
+    "gate.question": "Quanto é {a} vezes {b}?",
+    "grownups.title": "Para adultos",
+    "grownups.language": "Idioma",
+    "grownups.languageAuto": "Igual a este aparelho",
+    "common.back": "Voltar",
+    "about.promise": "Sem anúncios, sem contas e sem internet. Nada sai deste aparelho.",
+    "about.credit": "Os desenhos vêm do Pastelki ({pastelki}), uma biblioteca gratuita de ilustrações suaves para crianças pequenas, com licença MIT.",
+    "about.version": "Versão {v}",
+    "privacy.title": "Política de privacidade",
+    "music.on": "Música ligada",
+    "music.off": "Música desligada",
+    "about.title": "Sobre a app",
+    "about.body": "Livros ilustrados animados para a noite, para crianças dos 2 aos 6 anos. A imagem mexe-se suavemente enquanto lês o texto em voz alta. Viras as páginas com uma seta ou deslizando o dedo. Nada toca nem vira sozinho.",
+    "about.stories": "São as mesmas histórias de {site}. As histórias novas chegam com as atualizações da app.",
+    "about.source": "A app é de código aberto: {repo}",
+    "privacy.p1": "A app não recolhe, não envia nem partilha quaisquer dados. Funciona totalmente offline e nunca se liga à internet.",
+    "privacy.p2": "Neste dispositivo guarda apenas o idioma escolhido, o modo noturno, a música e a página onde pararam de ler. Apagar a app apaga isso.",
+    "privacy.p3": "Sem contas, anúncios, análises, rastreamento ou serviços de terceiros. A app não pede nenhuma permissão.",
+    "facts.source": "Fonte: {host}",
+    "facts.note": "As fontes abrem no navegador, fora da app, atrás de um controlo para adultos.",
+    "facts.close": "Fechar",
+    "gate.cancel": "Cancelar",
+    "facts.open": "Abrir a fonte",
+    "grownups.reading": "Definições de leitura",
+  },
+  numbers: ["zero", "um", "dois", "três", "quatro", "cinco", "seis", "sete", "oito", "nove"],
+} satisfies Locale;

@@ -1,0 +1,35 @@
+import type { Locale } from '../types';
+
+/** App strings (the reader's own words are the site's: content/ui.json). Gate lines and numbers as in Kolorowanki. */
+export default {
+  strings: {
+    "gate.title": "För vuxna",
+    "gate.hold": "Be en vuxen att hålla in knappen.",
+    "gate.holdButton": "Håll in i 3 sekunder",
+    "gate.question": "Vad är {a} gånger {b}?",
+    "grownups.title": "För vuxna",
+    "grownups.language": "Språk",
+    "grownups.languageAuto": "Samma som enheten",
+    "common.back": "Tillbaka",
+    "about.promise": "Ingen reklam, inga konton och inget internet. Ingenting lämnar den här enheten.",
+    "about.credit": "Bilderna kommer från Pastelki ({pastelki}), ett gratis bibliotek med mjuka illustrationer för små barn, under MIT-licensen.",
+    "about.version": "Version {v}",
+    "privacy.title": "Integritetspolicy",
+    "music.on": "Musik på",
+    "music.off": "Musik av",
+    "about.title": "Om appen",
+    "about.body": "Rörliga bilderböcker för kvällen, för barn mellan 2 och 6 år. Bilden rör sig mjukt medan du läser texten högt. Bläddra med en pil eller genom att svepa. Inget spelas eller bläddras av sig självt.",
+    "about.stories": "Det är samma sagor som på {site}. Nya sagor kommer med appuppdateringar.",
+    "about.source": "Appen har öppen källkod: {repo}",
+    "privacy.p1": "Appen samlar inte in, skickar eller delar några uppgifter. Den fungerar helt offline och ansluter aldrig till internet.",
+    "privacy.p2": "På den här enheten kommer den bara ihåg valt språk, nattläge, musik och sidan där ni slutade läsa. Tar du bort appen försvinner det.",
+    "privacy.p3": "Inga konton, annonser, analys, spårning eller tredjepartstjänster. Appen ber inte om några behörigheter.",
+    "facts.source": "Källa: {host}",
+    "facts.note": "Källorna öppnas i webbläsaren, utanför appen, bakom ett lås för vuxna.",
+    "facts.close": "Stäng",
+    "gate.cancel": "Avbryt",
+    "facts.open": "Öppna källan",
+    "grownups.reading": "Läsinställningar",
+  },
+  numbers: ["noll", "ett", "två", "tre", "fyra", "fem", "sex", "sju", "åtta", "nio"],
+} satisfies Locale;

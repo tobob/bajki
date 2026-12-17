@@ -1,0 +1,35 @@
+import type { Locale } from '../types';
+
+/** App strings (the reader's own words are the site's: content/ui.json). Gate lines and numbers as in Kolorowanki. */
+export default {
+  strings: {
+    "gate.title": "Dla dorosłych",
+    "gate.hold": "Poproś dorosłego, żeby nacisnął i przytrzymał przycisk.",
+    "gate.holdButton": "Przytrzymaj 3 sekundy",
+    "gate.question": "Ile to jest {a} razy {b}?",
+    "grownups.title": "Dla dorosłych",
+    "grownups.language": "Język",
+    "grownups.languageAuto": "Taki jak w urządzeniu",
+    "common.back": "Wróć",
+    "about.promise": "Bez reklam, kont i internetu. Nic nie opuszcza tego urządzenia.",
+    "about.credit": "Obrazki pochodzą z Pastelek ({pastelki}), darmowej biblioteki łagodnych ilustracji dla małych dzieci, udostępnionej na licencji MIT.",
+    "about.version": "Wersja {v}",
+    "privacy.title": "Polityka prywatności",
+    "music.on": "Muzyka włączona",
+    "music.off": "Muzyka wyłączona",
+    "about.title": "O aplikacji",
+    "about.body": "Ruchome książeczki na wieczór dla dzieci w wieku od 2 do 6 lat. Obrazek lekko się porusza, a Ty czytasz dziecku tekst na głos. Strony przewracasz strzałką albo przesunięciem palca. Nic nie gra i nie przewraca się samo.",
+    "about.stories": "To te same bajki, które są na {site}. Nowe bajki przychodzą z aktualizacjami aplikacji.",
+    "about.source": "Aplikacja ma otwarty kod źródłowy: {repo}",
+    "privacy.p1": "Aplikacja nie zbiera, nie wysyła i nie udostępnia żadnych danych. Działa całkowicie offline i nie łączy się z internetem.",
+    "privacy.p2": "Na tym urządzeniu zapamiętuje tylko wybrany język, tryb nocny, muzykę i stronę, na której skończyliście czytać. Usunięcie aplikacji to usuwa.",
+    "privacy.p3": "Nie ma kont, reklam, analityki, śledzenia ani usług firm trzecich. Aplikacja nie prosi o żadne uprawnienia.",
+    "facts.source": "Źródło: {host}",
+    "facts.note": "Źródła otwierają się w przeglądarce, poza aplikacją, za bramką dla dorosłych.",
+    "facts.close": "Zamknij",
+    "gate.cancel": "Anuluj",
+    "facts.open": "Otwórz źródło",
+    "grownups.reading": "Ustawienia czytania",
+  },
+  numbers: ["zero", "jeden", "dwa", "trzy", "cztery", "pięć", "sześć", "siedem", "osiem", "dziewięć"],
+} satisfies Locale;

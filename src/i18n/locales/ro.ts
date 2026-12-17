@@ -1,0 +1,35 @@
+import type { Locale } from '../types';
+
+/** App strings (the reader's own words are the site's: content/ui.json). Gate lines and numbers as in Kolorowanki. */
+export default {
+  strings: {
+    "gate.title": "Pentru adulți",
+    "gate.hold": "Roagă un adult să țină apăsat butonul.",
+    "gate.holdButton": "Țineți apăsat 3 secunde",
+    "gate.question": "Cât face {a} ori {b}?",
+    "grownups.title": "Pentru adulți",
+    "grownups.language": "Limba",
+    "grownups.languageAuto": "La fel ca pe acest dispozitiv",
+    "common.back": "Înapoi",
+    "about.promise": "Fără reclame, conturi sau internet. Nimic nu părăsește acest dispozitiv.",
+    "about.credit": "Desenele vin din Pastelki ({pastelki}), o bibliotecă gratuită de ilustrații blânde pentru copii mici, sub licența MIT.",
+    "about.version": "Versiunea {v}",
+    "privacy.title": "Politica de confidențialitate",
+    "music.on": "Muzică pornită",
+    "music.off": "Muzică oprită",
+    "about.title": "Despre aplicație",
+    "about.body": "Cărți cu imagini mișcătoare pentru seară, pentru copii între 2 și 6 ani. Imaginea se mișcă ușor în timp ce tu citești textul cu voce tare. Dai paginile cu o săgeată sau glisând degetul. Nimic nu pornește și nu se întoarce singur.",
+    "about.stories": "Sunt aceleași povești ca pe {site}. Poveștile noi vin odată cu actualizările aplicației.",
+    "about.source": "Aplicația are codul sursă deschis: {repo}",
+    "privacy.p1": "Aplicația nu colectează, nu trimite și nu partajează nicio dată. Funcționează complet offline și nu se conectează niciodată la internet.",
+    "privacy.p2": "Pe acest dispozitiv ține minte doar limba aleasă, modul de noapte, muzica și pagina la care v-ați oprit. Ștergerea aplicației le șterge.",
+    "privacy.p3": "Fără conturi, reclame, analize, urmărire sau servicii terțe. Aplicația nu cere nicio permisiune.",
+    "facts.source": "Sursa: {host}",
+    "facts.note": "Sursele se deschid în browser, în afara aplicației, după o verificare pentru adulți.",
+    "facts.close": "Închide",
+    "gate.cancel": "Anulează",
+    "facts.open": "Deschide sursa",
+    "grownups.reading": "Setări de citire",
+  },
+  numbers: ["zero", "unu", "doi", "trei", "patru", "cinci", "șase", "șapte", "opt", "nouă"],
+} satisfies Locale;

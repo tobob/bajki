@@ -1,0 +1,35 @@
+import type { Locale } from '../types';
+
+/** App strings (the reader's own words are the site's: content/ui.json). Gate lines and numbers as in Kolorowanki. */
+export default {
+  strings: {
+    "gate.title": "Per i grandi",
+    "gate.hold": "Chiedi a un adulto di tenere premuto il pulsante.",
+    "gate.holdButton": "Tieni premuto 3 secondi",
+    "gate.question": "Quanto fa {a} per {b}?",
+    "grownups.title": "Per i grandi",
+    "grownups.language": "Lingua",
+    "grownups.languageAuto": "Come questo dispositivo",
+    "common.back": "Indietro",
+    "about.promise": "Niente pubblicità, account o internet. Nulla esce da questo dispositivo.",
+    "about.credit": "I disegni vengono da Pastelki ({pastelki}), una raccolta gratuita di illustrazioni delicate per bambini piccoli, con licenza MIT.",
+    "about.version": "Versione {v}",
+    "privacy.title": "Informativa sulla privacy",
+    "music.on": "Musica attiva",
+    "music.off": "Musica spenta",
+    "about.title": "Informazioni sull'app",
+    "about.body": "Libri illustrati animati per la sera, per bambini dai 2 ai 6 anni. L'immagine si muove piano mentre leggi il testo ad alta voce. Giri le pagine con una freccia o scorrendo il dito. Niente parte o gira da solo.",
+    "about.stories": "Sono le stesse storie di {site}. Le nuove storie arrivano con gli aggiornamenti dell'app.",
+    "about.source": "L'app è open source: {repo}",
+    "privacy.p1": "L'app non raccoglie, non invia e non condivide alcun dato. Funziona completamente offline e non si collega mai a internet.",
+    "privacy.p2": "Su questo dispositivo ricorda solo la lingua scelta, la modalità notte, la musica e la pagina in cui avete smesso di leggere. Eliminando l'app si elimina tutto.",
+    "privacy.p3": "Nessun account, pubblicità, analisi, tracciamento o servizio di terzi. L'app non chiede alcun permesso.",
+    "facts.source": "Fonte: {host}",
+    "facts.note": "Le fonti si aprono nel browser, fuori dall'app, dietro un controllo per adulti.",
+    "facts.close": "Chiudi",
+    "gate.cancel": "Annulla",
+    "facts.open": "Apri la fonte",
+    "grownups.reading": "Impostazioni di lettura",
+  },
+  numbers: ["zero", "uno", "due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove"],
+} satisfies Locale;

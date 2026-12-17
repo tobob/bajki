@@ -1,98 +1,156 @@
-import * as Device from 'expo-device';
-import { Platform, StyleSheet } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+/**
+ * The library: every bundled story in the site's sections (BooksSection.tsx: the series groups of stories.json,
+ * then the rest), each a card with its still cover, title, blurb, reading time and "Read". Below: how to read with
+ * a child, and Bob the pheasant's intro again. The grown-ups' corner (behind the gate) is the small button on top.
+ * Follows night mode like the reader (night by default).
+ */
+import { router, useFocusEffect } from 'expo-router';
+import { useCallback, useEffect, useRef } from 'react';
+import { Pressable, ScrollView, StyleSheet, View, useWindowDimensions, type ScrollViewInstance } from 'react-native';
 
-import { AnimatedIcon } from '@/components/animated-icon';
-import { HintRow } from '@/components/hint-row';
-import { ThemedText } from '@/components/themed-text';
-import { ThemedView } from '@/components/themed-view';
-import { WebBadge } from '@/components/web-badge';
-import { BottomTabInset, MaxContentWidth, Spacing } from '@/constants/theme';
+import { AppText } from '@/components/app-text';
+import { useAppInsets } from '@/components/insets';
+import { READER, RADIUS, type ReaderLook } from '@/constants/ui';
+import { sections, textOf, type AppBook } from '@/content';
+import { fill, useLang, useT, useUi } from '@/i18n';
+import { tourUi } from '@/intro/script';
+import { remeasure, startTour, TOUR_BOOK, useTarget, useTourStep } from '@/intro/tour';
+import { Button } from '@/reader/controls';
+import { StoryPicture } from '@/reader/StoryPicture';
+import { useSettings } from '@/state/settings';
 
-function getDevMenuHint() {
-  if (Platform.OS === 'web') {
-    return <ThemedText type="small">use browser devtools</ThemedText>;
-  }
-  if (Device.isDevice) {
-    return (
-      <ThemedText type="small">
-        shake device or press <ThemedText type="code">m</ThemedText> in terminal
-      </ThemedText>
-    );
-  }
-  const shortcut = Platform.OS === 'android' ? 'cmd+m (or ctrl+m)' : 'cmd+d';
+export default function Library() {
+  const lang = useLang();
+  const ui = useUi();
+  const t = useT();
+  const settings = useSettings();
+  const insets = useAppInsets();
+  const { width } = useWindowDimensions();
+  const look = settings.night ? READER.night : READER.day;
+  const { step } = useTourStep();
+  const focused = useRef(true);
+  const scroll = useRef<ScrollViewInstance>(null);
+
+  useFocusEffect(
+    useCallback(() => {
+      focused.current = true;
+      const id = setTimeout(remeasure, 400);
+      return () => {
+        focused.current = false;
+        clearTimeout(id);
+      };
+    }, []),
+  );
+  // the first launch: Bob introduces himself
+  useEffect(() => {
+    if (!settings.introSeen && !step) {
+      const id = setTimeout(() => startTour(), 900);
+      return () => clearTimeout(id);
+    }
+    // only on launch
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  // the intro goes into the reader when a step is there; back here, the bye step shows the replay button
+  useEffect(() => {
+    if (!step) return;
+    if (step.at !== 'library' && focused.current) router.push(`/read/${TOUR_BOOK}`);
+    if (step.id === 'bye') setTimeout(() => scroll.current?.scrollToEnd({ animated: true }), 300);
+    if (step.id === 'hello' || step.id === 'shelf') scroll.current?.scrollTo({ y: 0, animated: false });
+    const id = setTimeout(remeasure, 700);
+    return () => clearTimeout(id);
+  }, [step]);
+
+  const cols = width >= 1000 ? 3 : width >= 640 ? 2 : 1;
+  const pad = 16;
+  const inner = width - insets.left - insets.right - pad * 2;
+  const cardW = (inner - (cols - 1) * 14) / cols;
+  const groups = sections(lang);
+  const how = [ui.how[1], ui.how[3]].filter(Boolean) as string[];
+
   return (
-    <ThemedText type="small">
-      press <ThemedText type="code">{shortcut}</ThemedText>
-    </ThemedText>
+    <View style={[styles.root, { backgroundColor: look.bg }]} testID="library">
+      <ScrollView ref={scroll} contentContainerStyle={{ paddingTop: insets.top + 8, paddingBottom: insets.bottom + 28, paddingLeft: insets.left + pad, paddingRight: insets.right + pad, gap: 18 }}
+        onMomentumScrollEnd={remeasure} onScrollEndDrag={remeasure}>
+        <View style={styles.head}>
+          <View style={styles.flex}>
+            <AppText style={[styles.kicker, { color: look.soft }]}>{ui.kicker}</AppText>
+            <AppText style={[styles.h1, { color: look.text }]} accessibilityRole="header">{ui.h}</AppText>
+          </View>
+          <Pressable onPress={() => router.push('/grown-ups')} accessibilityRole="button" testID="library-grownups" hitSlop={6}
+            style={({ pressed }) => [styles.grown, { backgroundColor: look.chip }, pressed && styles.pressed]}>
+            <AppText style={[styles.grownText, { color: look.text }]}>{t('grownups.title')}</AppText>
+          </Pressable>
+        </View>
+        <AppText style={[styles.lead, { color: look.soft }]}>{ui.homeLead ?? ui.lead}</AppText>
+        {groups.map((g, gi) => {
+          const shelf = gi === 0;
+          return (
+            <Section key={g.id} title={g.title} look={look} shelf={shelf}>
+              {g.books.map((b, i) => (
+                <Card key={b.slug} book={b} width={cardW} look={look} lang={lang} ui={ui} target={shelf && i === 0} />
+              ))}
+            </Section>
+          );
+        })}
+        <View style={[styles.how, { backgroundColor: look.card, borderColor: look.ring }]}>
+          <AppText style={[styles.h2, { color: look.text }]} accessibilityRole="header">{ui.howT}</AppText>
+          {how.map((h, i) => (
+            <AppText key={i} style={[styles.lead, { color: look.soft }]}>{h}</AppText>
+          ))}
+          <Button label={tourUi(lang).replay} onPress={() => startTour()} look={look} target="replay" testID="library-intro" />
+          <AppText style={[styles.small, { color: look.soft }]}>{t('about.promise')}</AppText>
+        </View>
+      </ScrollView>
+    </View>
   );
 }
 
-export default function HomeScreen() {
+function Section({ title, look, shelf, children }: { title: string | null; look: ReaderLook; shelf: boolean; children: React.ReactNode }) {
+  const t = useTarget(shelf ? 'shelf' : undefined);
   return (
-    <ThemedView style={styles.container}>
-      <SafeAreaView style={styles.safeArea}>
-        <ThemedView style={styles.heroSection}>
-          <AnimatedIcon />
-          <ThemedText type="title" style={styles.title}>
-            Welcome to&nbsp;Expo
-          </ThemedText>
-        </ThemedView>
+    <View {...t} style={styles.section}>
+      {title ? <AppText style={[styles.h2, { color: look.text }]} accessibilityRole="header">{title}</AppText> : null}
+      <View style={styles.grid}>{children}</View>
+    </View>
+  );
+}
 
-        <ThemedText type="code" style={styles.code}>
-          get started
-        </ThemedText>
-
-        <ThemedView type="backgroundElement" style={styles.stepContainer}>
-          <HintRow
-            title="Try editing"
-            hint={<ThemedText type="code">src/app/index.tsx</ThemedText>}
-          />
-          <HintRow title="Dev tools" hint={getDevMenuHint()} />
-          <HintRow
-            title="Fresh start"
-            hint={<ThemedText type="code">npm run reset-project</ThemedText>}
-          />
-        </ThemedView>
-
-        {Platform.OS === 'web' && <WebBadge />}
-      </SafeAreaView>
-    </ThemedView>
+function Card({ book, width, look, lang, ui, target }: { book: AppBook; width: number; look: ReaderLook; lang: string; ui: ReturnType<typeof useUi>; target: boolean }) {
+  const h = Math.round(width / 1.6);
+  const open = () => router.push(`/read/${book.slug}`);
+  const meta = [book.minutes ? fill(ui.minutes, { n: book.minutes }) : null, fill(ui.pages, { n: book.pages.length })].filter(Boolean).join(' · ');
+  return (
+    <View style={[styles.card, { width, backgroundColor: look.card, borderColor: look.ring }]} testID={`card-${book.slug}`}>
+      <Pressable onPress={open} accessibilityRole="imagebutton" accessibilityLabel={textOf(book.title, lang)}>
+        <StoryPicture book={book.slug} scene={book.cover} seed={1} width={width} height={h} still />
+      </Pressable>
+      <View style={styles.cardBody}>
+        <AppText style={[styles.cardTitle, { color: look.text }]}>{textOf(book.title, lang)}</AppText>
+        <AppText style={[styles.cardBlurb, { color: look.soft }]} numberOfLines={4}>{textOf(book.blurb, lang)}</AppText>
+        <AppText style={[styles.small, { color: look.soft }]}>{meta}</AppText>
+        <Button label={ui.read} onPress={open} look={look} primary target={target ? 'read' : undefined} testID={`read-${book.slug}`} />
+      </View>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    justifyContent: 'center',
-    flexDirection: 'row',
-  },
-  safeArea: {
-    flex: 1,
-    paddingHorizontal: Spacing.four,
-    alignItems: 'center',
-    gap: Spacing.three,
-    paddingBottom: BottomTabInset + Spacing.three,
-    maxWidth: MaxContentWidth,
-  },
-  heroSection: {
-    alignItems: 'center',
-    justifyContent: 'center',
-    flex: 1,
-    paddingHorizontal: Spacing.four,
-    gap: Spacing.four,
-  },
-  title: {
-    textAlign: 'center',
-  },
-  code: {
-    textTransform: 'uppercase',
-  },
-  stepContainer: {
-    gap: Spacing.three,
-    alignSelf: 'stretch',
-    paddingHorizontal: Spacing.three,
-    paddingVertical: Spacing.four,
-    borderRadius: Spacing.four,
-  },
+  root: { flex: 1 },
+  flex: { flex: 1 },
+  head: { flexDirection: 'row', alignItems: 'flex-start', gap: 12 },
+  kicker: { fontSize: 14, fontWeight: '700', textTransform: 'uppercase', letterSpacing: 0.6 },
+  h1: { fontSize: 28, lineHeight: 34, fontWeight: '800' },
+  h2: { fontSize: 21, lineHeight: 27, fontWeight: '800' },
+  lead: { fontSize: 16, lineHeight: 23 },
+  small: { fontSize: 13, lineHeight: 18, fontWeight: '600' },
+  grown: { minHeight: 44, paddingHorizontal: 14, borderRadius: RADIUS.pill, justifyContent: 'center' },
+  grownText: { fontSize: 14, fontWeight: '700' },
+  pressed: { opacity: 0.7 },
+  section: { gap: 12 },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 14 },
+  card: { borderRadius: RADIUS.card, borderWidth: 1, overflow: 'hidden' },
+  cardBody: { padding: 16, gap: 8 },
+  cardTitle: { fontSize: 19, lineHeight: 24, fontWeight: '800' },
+  cardBlurb: { fontSize: 15, lineHeight: 21 },
+  how: { borderRadius: RADIUS.card, borderWidth: 1, padding: 18, gap: 12 },
 });

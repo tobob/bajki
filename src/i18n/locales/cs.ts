@@ -1,0 +1,35 @@
+import type { Locale } from '../types';
+
+/** App strings (the reader's own words are the site's: content/ui.json). Gate lines and numbers as in Kolorowanki. */
+export default {
+  strings: {
+    "gate.title": "Pro dospělé",
+    "gate.hold": "Popros dospělého, ať podrží tlačítko.",
+    "gate.holdButton": "Podržte 3 sekundy",
+    "gate.question": "Kolik je {a} krát {b}?",
+    "grownups.title": "Pro dospělé",
+    "grownups.language": "Jazyk",
+    "grownups.languageAuto": "Podle tohoto zařízení",
+    "common.back": "Zpět",
+    "about.promise": "Žádné reklamy, účty ani internet. Nic neopouští toto zařízení.",
+    "about.credit": "Obrázky pocházejí z Pastelki ({pastelki}), bezplatné knihovny jemných ilustrací pro malé děti pod licencí MIT.",
+    "about.version": "Verze {v}",
+    "privacy.title": "Zásady ochrany soukromí",
+    "music.on": "Hudba zapnutá",
+    "music.off": "Hudba vypnutá",
+    "about.title": "O aplikaci",
+    "about.body": "Pohyblivé knížky na večer pro děti od 2 do 6 let. Obrázek se jemně hýbe a ty dítěti čteš text nahlas. Stránky otáčíš šipkou nebo přejetím prstu. Nic nehraje ani se neotáčí samo.",
+    "about.stories": "Jsou to stejné pohádky jako na {site}. Nové pohádky přicházejí s aktualizacemi aplikace.",
+    "about.source": "Aplikace má otevřený zdrojový kód: {repo}",
+    "privacy.p1": "Aplikace nesbírá, neodesílá ani nesdílí žádná data. Funguje zcela offline a nikdy se nepřipojuje k internetu.",
+    "privacy.p2": "V tomto zařízení si pamatuje jen zvolený jazyk, noční režim, hudbu a stránku, kde jste přestali číst. Smazáním aplikace se to smaže.",
+    "privacy.p3": "Žádné účty, reklamy, analytika, sledování ani služby třetích stran. Aplikace nežádá o žádná oprávnění.",
+    "facts.source": "Zdroj: {host}",
+    "facts.note": "Zdroje se otevírají v prohlížeči, mimo aplikaci, za zámkem pro dospělé.",
+    "facts.close": "Zavřít",
+    "gate.cancel": "Zrušit",
+    "facts.open": "Otevřít zdroj",
+    "grownups.reading": "Nastavení čtení",
+  },
+  numbers: ["nula", "jedna", "dva", "tři", "čtyři", "pět", "šest", "sedm", "osm", "devět"],
+} satisfies Locale;

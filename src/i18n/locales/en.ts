@@ -1,0 +1,35 @@
+import type { Locale } from '../types';
+
+/** App strings (the reader's own words are the site's: content/ui.json). Gate lines and numbers as in Kolorowanki. */
+export default {
+  strings: {
+    "gate.title": "For grown-ups",
+    "gate.hold": "Please ask a grown-up to press and hold the button.",
+    "gate.holdButton": "Hold for 3 seconds",
+    "gate.question": "What is {a} times {b}?",
+    "grownups.title": "For grown-ups",
+    "grownups.language": "Language",
+    "grownups.languageAuto": "Same as this device",
+    "common.back": "Back",
+    "about.promise": "No ads, no accounts and no internet. Nothing leaves this device.",
+    "about.credit": "The pictures come from Pastelki ({pastelki}), a free library of gentle illustrations for small children, shared under the MIT license.",
+    "about.version": "Version {v}",
+    "privacy.title": "Privacy policy",
+    "music.on": "Music on",
+    "music.off": "Music off",
+    "about.title": "About the app",
+    "about.body": "Moving picture books for the evening, for children aged 2 to 6. The picture moves gently while you read the words aloud. Turn the pages with an arrow or a swipe. Nothing plays or turns by itself.",
+    "about.stories": "These are the same stories as on {site}. New stories arrive with app updates.",
+    "about.source": "The app is open source: {repo}",
+    "privacy.p1": "The app does not collect, send or share any data. It works completely offline and never connects to the internet.",
+    "privacy.p2": "On this device it only remembers the chosen language, night mode, music and the page where you stopped reading. Deleting the app deletes it.",
+    "privacy.p3": "No accounts, ads, analytics, tracking or third-party services. The app asks for no permissions.",
+    "facts.source": "Source: {host}",
+    "facts.note": "Sources open in the browser, outside the app, behind a grown-ups' gate.",
+    "facts.close": "Close",
+    "gate.cancel": "Cancel",
+    "facts.open": "Open the source",
+    "grownups.reading": "Reading settings",
+  },
+  numbers: ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"],
+} satisfies Locale;

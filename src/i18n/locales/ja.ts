@@ -1,0 +1,35 @@
+import type { Locale } from '../types';
+
+/** App strings (the reader's own words are the site's: content/ui.json). Gate lines and numbers as in Kolorowanki. */
+export default {
+  strings: {
+    "gate.title": "おとなのかたへ",
+    "gate.hold": "おとなのひとに、ボタンをながおししてもらってね。",
+    "gate.holdButton": "3秒間長押ししてください",
+    "gate.question": "{a}かける{b}はいくつですか？",
+    "grownups.title": "おとなのかたへ",
+    "grownups.language": "言語",
+    "grownups.languageAuto": "この端末と同じ",
+    "common.back": "もどる",
+    "about.promise": "広告、アカウント、インターネット接続はありません。データがこの端末の外に出ることはありません。",
+    "about.credit": "絵は、小さな子ども向けのやさしいイラストを集めた無料ライブラリ Pastelki（{pastelki}）のもので、MITライセンスで公開されています。",
+    "about.version": "バージョン {v}",
+    "privacy.title": "プライバシーポリシー",
+    "music.on": "音楽オン",
+    "music.off": "音楽オフ",
+    "about.title": "このアプリについて",
+    "about.body": "2〜6歳の子どものための、夜に読む動く絵本です。絵がやさしく動き、大人が文を声に出して読みます。ページは矢印かスワイプでめくります。勝手に再生したり、めくれたりすることはありません。",
+    "about.stories": "{site} と同じお話です。新しいお話はアプリのアップデートで届きます。",
+    "about.source": "このアプリはオープンソースです：{repo}",
+    "privacy.p1": "このアプリはデータを集めず、送らず、共有もしません。完全にオフラインで動き、インターネットに接続しません。",
+    "privacy.p2": "この端末に覚えるのは、選んだ言語、夜モード、音楽、読み終えたページだけです。アプリを削除すると消えます。",
+    "privacy.p3": "アカウント、広告、分析、トラッキング、第三者のサービスはありません。権限も求めません。",
+    "facts.source": "出典：{host}",
+    "facts.note": "出典は大人向けのロックの先で、アプリの外のブラウザで開きます。",
+    "facts.close": "閉じる",
+    "gate.cancel": "キャンセル",
+    "facts.open": "出典を開く",
+    "grownups.reading": "読み方の設定",
+  },
+  numbers: ["ゼロ", "いち", "に", "さん", "よん", "ご", "ろく", "なな", "はち", "きゅう"],
+} satisfies Locale;

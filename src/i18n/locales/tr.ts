@@ -1,0 +1,35 @@
+import type { Locale } from '../types';
+
+/** App strings (the reader's own words are the site's: content/ui.json). Gate lines and numbers as in Kolorowanki. */
+export default {
+  strings: {
+    "gate.title": "Büyükler için",
+    "gate.hold": "Bir büyüğünden düğmeye basılı tutmasını iste.",
+    "gate.holdButton": "3 saniye basılı tutun",
+    "gate.question": "{a} kere {b} kaç eder?",
+    "grownups.title": "Büyükler için",
+    "grownups.language": "Dil",
+    "grownups.languageAuto": "Bu cihazla aynı",
+    "common.back": "Geri",
+    "about.promise": "Reklam, hesap ve internet yok. Hiçbir şey bu cihazdan dışarı çıkmaz.",
+    "about.credit": "Resimler, küçük çocuklar için yumuşak çizimlerden oluşan ücretsiz ve MIT lisanslı Pastelki ({pastelki}) kütüphanesinden geliyor.",
+    "about.version": "Sürüm {v}",
+    "privacy.title": "Gizlilik politikası",
+    "music.on": "Müzik açık",
+    "music.off": "Müzik kapalı",
+    "about.title": "Uygulama hakkında",
+    "about.body": "2-6 yaş arası çocuklar için akşam okunacak hareketli resimli kitaplar. Sen metni sesli okurken resim yavaşça hareket eder. Sayfaları bir okla ya da kaydırarak çevirirsin. Hiçbir şey kendiliğinden çalmaz ya da dönmez.",
+    "about.stories": "Bunlar {site} sitesindeki masalların aynısı. Yeni masallar uygulama güncellemeleriyle gelir.",
+    "about.source": "Uygulama açık kaynaklıdır: {repo}",
+    "privacy.p1": "Uygulama hiçbir veri toplamaz, göndermez ya da paylaşmaz. Tamamen çevrimdışı çalışır ve internete hiç bağlanmaz.",
+    "privacy.p2": "Bu cihazda yalnızca seçilen dili, gece modunu, müziği ve okumayı bıraktığınız sayfayı hatırlar. Uygulamayı silmek bunları da siler.",
+    "privacy.p3": "Hesap, reklam, analiz, izleme ya da üçüncü taraf hizmeti yok. Uygulama hiçbir izin istemez.",
+    "facts.source": "Kaynak: {host}",
+    "facts.note": "Kaynaklar uygulamanın dışında, tarayıcıda, yetişkin kilidinin arkasında açılır.",
+    "facts.close": "Kapat",
+    "gate.cancel": "İptal",
+    "facts.open": "Kaynağı aç",
+    "grownups.reading": "Okuma ayarları",
+  },
+  numbers: ["sıfır", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"],
+} satisfies Locale;

@@ -1,0 +1,35 @@
+import type { Locale } from '../types';
+
+/** App strings (the reader's own words are the site's: content/ui.json). Gate lines and numbers as in Kolorowanki. */
+export default {
+  strings: {
+    "gate.title": "家长专区",
+    "gate.hold": "请大人按住这个按钮。",
+    "gate.holdButton": "按住 3 秒",
+    "gate.question": "{a}乘以{b}等于多少？",
+    "grownups.title": "家长专区",
+    "grownups.language": "语言",
+    "grownups.languageAuto": "跟随本设备",
+    "common.back": "返回",
+    "about.promise": "没有广告，不用账号，也不用联网。任何数据都不会离开这台设备。",
+    "about.credit": "图画来自 Pastelki（{pastelki}），一个为幼儿准备的温柔插画免费图库，采用 MIT 许可。",
+    "about.version": "版本 {v}",
+    "privacy.title": "隐私政策",
+    "music.on": "音乐已打开",
+    "music.off": "音乐已关闭",
+    "about.title": "关于应用",
+    "about.body": "给 2 到 6 岁孩子晚上读的会动的图画书。画面轻轻地动，你把文字读给孩子听。用箭头或滑动来翻页。不会自动播放，也不会自动翻页。",
+    "about.stories": "这些故事和 {site} 上的一样。新故事会随应用更新一起到来。",
+    "about.source": "本应用是开源的：{repo}",
+    "privacy.p1": "本应用不收集、不发送也不分享任何数据。完全离线运行，从不连接互联网。",
+    "privacy.p2": "它只在本设备上记住所选语言、夜间模式、音乐以及你们读到的那一页。删除应用即全部删除。",
+    "privacy.p3": "没有账号、广告、分析、追踪或第三方服务。应用不请求任何权限。",
+    "facts.source": "来源：{host}",
+    "facts.note": "来源会在应用之外的浏览器中打开，需先通过家长验证。",
+    "facts.close": "关闭",
+    "gate.cancel": "取消",
+    "facts.open": "打开来源",
+    "grownups.reading": "阅读设置",
+  },
+  numbers: ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"],
+} satisfies Locale;

@@ -1,0 +1,35 @@
+import type { Locale } from '../types';
+
+/** App strings (the reader's own words are the site's: content/ui.json). Gate lines and numbers as in Kolorowanki. */
+export default {
+  strings: {
+    "gate.title": "Para adultos",
+    "gate.hold": "Pide a un adulto que mantenga pulsado el botón.",
+    "gate.holdButton": "Mantén pulsado 3 segundos",
+    "gate.question": "¿Cuánto es {a} por {b}?",
+    "grownups.title": "Para adultos",
+    "grownups.language": "Idioma",
+    "grownups.languageAuto": "Igual que este dispositivo",
+    "common.back": "Volver",
+    "about.promise": "Sin anuncios, sin cuentas y sin internet. Nada sale de este dispositivo.",
+    "about.credit": "Los dibujos vienen de Pastelki ({pastelki}), una biblioteca gratuita de ilustraciones suaves para niños pequeños, con licencia MIT.",
+    "about.version": "Versión {v}",
+    "privacy.title": "Política de privacidad",
+    "music.on": "Música activada",
+    "music.off": "Música desactivada",
+    "about.title": "Sobre la app",
+    "about.body": "Libros de imágenes en movimiento para la noche, para niños de 2 a 6 años. La imagen se mueve suavemente mientras lees el texto en voz alta. Pasa las páginas con una flecha o deslizando el dedo. Nada suena ni pasa solo.",
+    "about.stories": "Son los mismos cuentos que en {site}. Los cuentos nuevos llegan con las actualizaciones de la app.",
+    "about.source": "La app es de código abierto: {repo}",
+    "privacy.p1": "La app no recoge, no envía ni comparte ningún dato. Funciona totalmente sin conexión y nunca se conecta a internet.",
+    "privacy.p2": "En este dispositivo solo recuerda el idioma elegido, el modo noche, la música y la página donde dejasteis de leer. Al borrar la app se borra.",
+    "privacy.p3": "Sin cuentas, anuncios, analítica, seguimiento ni servicios de terceros. La app no pide ningún permiso.",
+    "facts.source": "Fuente: {host}",
+    "facts.note": "Las fuentes se abren en el navegador, fuera de la app, tras un control para adultos.",
+    "facts.close": "Cerrar",
+    "gate.cancel": "Cancelar",
+    "facts.open": "Abrir la fuente",
+    "grownups.reading": "Ajustes de lectura",
+  },
+  numbers: ["cero", "uno", "dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho", "nueve"],
+} satisfies Locale;

@@ -1,0 +1,35 @@
+import type { Locale } from '../types';
+
+/** App strings (the reader's own words are the site's: content/ui.json). Gate lines and numbers as in Kolorowanki. */
+export default {
+  strings: {
+    "gate.title": "Pour les grands",
+    "gate.hold": "Demande à un adulte d'appuyer longuement sur le bouton.",
+    "gate.holdButton": "Maintenir 3 secondes",
+    "gate.question": "Combien font {a} fois {b} ?",
+    "grownups.title": "Pour les grands",
+    "grownups.language": "Langue",
+    "grownups.languageAuto": "Comme sur cet appareil",
+    "common.back": "Retour",
+    "about.promise": "Pas de publicité, pas de compte, pas d'internet. Rien ne quitte cet appareil.",
+    "about.credit": "Les dessins viennent de Pastelki ({pastelki}), une bibliothèque gratuite d'illustrations douces pour les petits, sous licence MIT.",
+    "about.version": "Version {v}",
+    "privacy.title": "Politique de confidentialité",
+    "music.on": "Musique activée",
+    "music.off": "Musique coupée",
+    "about.title": "À propos de l'app",
+    "about.body": "Des livres d'images animés pour le soir, pour les enfants de 2 à 6 ans. L'image bouge doucement pendant que tu lis le texte à voix haute. Tourne les pages avec une flèche ou en glissant le doigt. Rien ne se lance ni ne tourne tout seul.",
+    "about.stories": "Ce sont les mêmes histoires que sur {site}. Les nouvelles histoires arrivent avec les mises à jour de l'app.",
+    "about.source": "L'app est open source : {repo}",
+    "privacy.p1": "L'app ne collecte, n'envoie et ne partage aucune donnée. Elle fonctionne entièrement hors ligne et ne se connecte jamais à internet.",
+    "privacy.p2": "Sur cet appareil, elle ne retient que la langue choisie, le mode nuit, la musique et la page où vous vous êtes arrêtés. Supprimer l'app efface tout cela.",
+    "privacy.p3": "Pas de compte, de publicité, d'analyse, de suivi ni de services tiers. L'app ne demande aucune autorisation.",
+    "facts.source": "Source : {host}",
+    "facts.note": "Les sources s'ouvrent dans le navigateur, hors de l'app, derrière un contrôle parental.",
+    "facts.close": "Fermer",
+    "gate.cancel": "Annuler",
+    "facts.open": "Ouvrir la source",
+    "grownups.reading": "Réglages de lecture",
+  },
+  numbers: ["zéro", "un", "deux", "trois", "quatre", "cinq", "six", "sept", "huit", "neuf"],
+} satisfies Locale;

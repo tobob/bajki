@@ -1,0 +1,35 @@
+import type { Locale } from '../types';
+
+/** App strings (the reader's own words are the site's: content/ui.json). Gate lines and numbers as in Kolorowanki. */
+export default {
+  strings: {
+    "gate.title": "Voor grote mensen",
+    "gate.hold": "Vraag een volwassene om de knop ingedrukt te houden.",
+    "gate.holdButton": "3 seconden vasthouden",
+    "gate.question": "Hoeveel is {a} keer {b}?",
+    "grownups.title": "Voor grote mensen",
+    "grownups.language": "Taal",
+    "grownups.languageAuto": "Zoals dit apparaat",
+    "common.back": "Terug",
+    "about.promise": "Geen reclame, geen accounts en geen internet. Niets verlaat dit apparaat.",
+    "about.credit": "De tekeningen komen uit Pastelki ({pastelki}), een gratis verzameling zachte illustraties voor jonge kinderen, met een MIT-licentie.",
+    "about.version": "Versie {v}",
+    "privacy.title": "Privacybeleid",
+    "music.on": "Muziek aan",
+    "music.off": "Muziek uit",
+    "about.title": "Over de app",
+    "about.body": "Bewegende prentenboeken voor de avond, voor kinderen van 2 tot 6 jaar. Het plaatje beweegt zachtjes terwijl jij de tekst voorleest. Blader met een pijl of door te vegen. Niets speelt of bladert vanzelf.",
+    "about.stories": "Het zijn dezelfde verhalen als op {site}. Nieuwe verhalen komen met updates van de app.",
+    "about.source": "De app is open source: {repo}",
+    "privacy.p1": "De app verzamelt, verstuurt en deelt geen gegevens. Hij werkt volledig offline en maakt nooit verbinding met internet.",
+    "privacy.p2": "Op dit apparaat onthoudt hij alleen de gekozen taal, de nachtmodus, de muziek en de bladzijde waar jullie gebleven waren. Wie de app verwijdert, verwijdert dat ook.",
+    "privacy.p3": "Geen accounts, advertenties, analyse, tracking of diensten van derden. De app vraagt geen toestemmingen.",
+    "facts.source": "Bron: {host}",
+    "facts.note": "Bronnen openen in de browser, buiten de app, achter een slot voor volwassenen.",
+    "facts.close": "Sluiten",
+    "gate.cancel": "Annuleren",
+    "facts.open": "Bron openen",
+    "grownups.reading": "Leesinstellingen",
+  },
+  numbers: ["nul", "een", "twee", "drie", "vier", "vijf", "zes", "zeven", "acht", "negen"],
+} satisfies Locale;
