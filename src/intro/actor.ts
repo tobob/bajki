@@ -1,0 +1,97 @@
+/**
+ * Bob the pheasant for the intro: the library drawing `bazant` (personas.json `bob`), alive with the same engine as
+ * the books (breathing, blinking, his mouth when he talks), plus a little act per step: proud, a happy hop, a
+ * puzzled wobble when he mixes up left and right, a trip with a squash, a long sleepy yawn, a bow.
+ * His drawing is a profile; he turns to the control he talks about and his face (eyes, mouth) is towards the
+ * viewer's side of the screen.
+ */
+import type { SkCanvas } from 'react-native-skia';
+
+import { bookArt } from '@/content';
+import { PageRenderer } from '@/render/page';
+import type { Anim, Layer } from '@/vendor/pastelki/video/model';
+
+import type { Act } from './script';
+
+let n = 0;
+const anim = (type: string, start: number, dur: number, params: Record<string, number> = {}): Anim => ({
+  id: `intro${(n++).toString(36)}`,
+  type,
+  start,
+  dur,
+  ease: 'linear',
+  params,
+});
+const MOOD = { joy: 1, wow: 2, think: 3, sleepy: 4 } as const;
+
+/** stage box Bob stands in (stage units): the canvas maps this square onto itself */
+const BOX = { x: 560, y: 260, size: 480 };
+
+export class BobActor {
+  private page: PageRenderer;
+  private layer: Layer;
+  private base: Anim[];
+
+  constructor() {
+    this.page = new PageRenderer(
+      { background: 'meadow-day', layers: [{ picture: 'bazant', x: 0.5, y: 0.5, k: 1, anim: ['breathe', 'blink'] }] },
+      bookArt('bob-i-jajeczko'),
+      1,
+    );
+    this.layer = this.page.project.layers[0]!;
+    this.base = [...this.layer.anims];
+  }
+
+  /** face right (true) or left */
+  face(right: boolean): void {
+    // the drawing looks left: flipping it makes him look right
+    this.layer.flip = right;
+  }
+
+  /** start an act at loop time t, talking for `talk` seconds */
+  act(a: Act, t: number, talk: number): void {
+    const out: Anim[] = [...this.base];
+    if (talk > 0) out.push(anim('talk', t + 0.25, talk, { rate: 4, amount: 0.8 }));
+    switch (a) {
+      case 'proud':
+        out.push(anim('face', t, 2.6, { mood: MOOD.joy, amount: 1 }), anim('lean', t + 0.2, 2.2, { deg: 6, dir: -1 }));
+        break;
+      case 'joy':
+        out.push(anim('hop', t + 0.1, 0.8, { h: 0.07, n: 1 }), anim('face', t, 2.6, { mood: MOOD.joy, amount: 1 }));
+        break;
+      case 'oops':
+        // "the left arrow…" (sure of himself), then puzzled, then "the right one!" (a happy nod)
+        out.push(anim('face', t + 1.6, 2.2, { mood: MOOD.think, amount: 1 }), anim('wobble', t + 1.8, 0.9, { amount: 0.12 }),
+          anim('nod', t + 3.6, 1.2, { hz: 2 }), anim('face', t + 4, 2.4, { mood: MOOD.joy, amount: 1 }));
+        break;
+      case 'trip':
+        out.push(anim('squash', t, 0.5, { amount: 0.25 }), anim('wobble', t + 0.3, 0.9, { amount: 0.18 }),
+          anim('face', t, 1.8, { mood: MOOD.wow, amount: 1 }), anim('hop', t + 1.6, 0.8, { h: 0.06, n: 1 }),
+          anim('face', t + 2.4, 2.4, { mood: MOOD.joy, amount: 1 }));
+        break;
+      case 'yawn':
+        out.push(anim('face', t + 2.2, 3.6, { mood: MOOD.sleepy, amount: 1 }), anim('lean', t + 2.4, 2.6, { deg: 4, dir: 1 }));
+        break;
+      case 'bow':
+        out.push(anim('lean', t + 0.3, 2.4, { deg: 10, dir: this.layer.flip ? 1 : -1 }));
+        break;
+      case 'point':
+        out.push(anim('lean', t + 0.2, 2, { deg: 5, dir: this.layer.flip ? 1 : -1 }), anim('nod', t + 1.2, 1.2, { hz: 2 }));
+        break;
+      case 'talk':
+        out.push(anim('nod', t + 0.6, 1.2, { hz: 1.6 }));
+        break;
+    }
+    this.layer.anims = out;
+  }
+
+  /** draw into a square canvas of `px` pixels at loop time t */
+  draw(c: SkCanvas, t: number, px: number): void {
+    const k = px / BOX.size;
+    c.save();
+    c.scale(k, k);
+    c.translate(-BOX.x, -BOX.y);
+    this.page.layers(c, t);
+    c.restore();
+  }
+}
