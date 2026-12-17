@@ -53,6 +53,9 @@ export function useTourStep(): { step: Step | null; n: number; total: number } {
 }
 export const tourStep = () => (index >= 0 ? steps[index]! : null);
 
+/** a control's last measured rectangle (window coordinates), if it is on screen */
+export const rectOf = (t: Target): Rect | null => rects.get(t) ?? null;
+
 /** the current target's rectangle in window coordinates (null = not on screen yet) */
 export function useTargetRect(t: Target | undefined): Rect | null {
   // the rect is the store's snapshot (a new object on every change), so React (and its compiler) sees each move

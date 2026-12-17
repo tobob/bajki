@@ -3,6 +3,7 @@
  *   -bajkiNight 0|1     night mode off/on
  *   -bajkiIntro 0       skip Bob's intro          -bajkiBar 1   show the reader's bar
  *   -bajkiTour <n>      start the intro at step n (0-based)
+ *   -bajkiIntroT <s>    hold the intro still at that second of every step (screenshots of Bob's big moments)
  *   -bajkiOpen <slug> -bajkiAt <screen>   open a story at a screen (0 = cover, pages + 1 = the end); the same as
  *                       the link bajki:///read/<slug>?at=<screen>
  */
@@ -45,6 +46,17 @@ export function devOpen(): string | null {
     const slug = IOSSettings.get('bajkiOpen');
     const at = IOSSettings.get('bajkiAt');
     return slug ? `/read/${String(slug)}${at != null ? `?at=${String(at)}` : ''}` : null;
+  } catch {
+    return null;
+  }
+}
+
+/** DEV: the second of an intro step to hold still at (`-bajkiIntroT 2.5`), or null */
+export function devIntroT(): number | null {
+  if (!__DEV__ || Platform.OS !== 'ios') return null;
+  try {
+    const v = IOSSettings.get('bajkiIntroT');
+    return v != null && Number.isFinite(Number(v)) ? Number(v) : null;
   } catch {
     return null;
   }

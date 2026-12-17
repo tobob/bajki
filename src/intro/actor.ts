@@ -12,6 +12,7 @@ import { PageRenderer } from '@/render/page';
 import type { Anim, Layer } from '@/vendor/pastelki/video/model';
 
 import type { Act } from './script';
+import type { Box, Move } from './stage';
 
 let n = 0;
 const anim = (type: string, start: number, dur: number, params: Record<string, number> = {}): Anim => ({
@@ -83,6 +84,65 @@ export class BobActor {
         break;
     }
     this.layer.anims = out;
+  }
+
+  /**
+   * A big moment (stage.ts): his moves in step time, and his beak talking from `voice` for `talk` seconds. The
+   * moves are the engine's own (walk = the legs only: stage.ts moves him across the screen).
+   */
+  cameo(moves: Move[], voice: number, talk: number): void {
+    const out: Anim[] = [...this.base];
+    if (talk > 0) out.push(anim('talk', voice + 0.25, talk, { rate: 4, amount: 0.8 }));
+    for (const m of moves) {
+      switch (m.type) {
+        case 'walk':
+          out.push(anim('walk', m.t, m.dur, { dx: 0, steps: 1.6, bob: 10, face: 0 }));
+          break;
+        case 'face':
+          out.push(anim('face', m.t, m.dur, { mood: m.v ?? 1, amount: 1 }));
+          break;
+        case 'yawn':
+          // one long, slow, very wide opening of the beak (a single "syllable" of the talking beak), head back
+          out.push(anim('talk', m.t, m.dur, { rate: 1 / m.dur, amount: 1.6 }), anim('lean', m.t, m.dur, { deg: 5, dir: 1 }));
+          break;
+        case 'gaze':
+          out.push(anim('gaze', m.t, m.dur, { dx: m.v ?? 1, dy: 0 }));
+          break;
+        case 'wag':
+          out.push(anim('wag', m.t, m.dur, { hz: 1.2 }));
+          break;
+        case 'bow':
+          out.push(anim('lean', m.t, m.dur, { deg: m.v ?? 12, dir: -1 }));
+          break;
+        case 'hop':
+          out.push(anim('hop', m.t, m.dur, { h: 0.07, n: 1 }));
+          break;
+        case 'blink':
+          out.push(anim('blink', m.t, m.dur, { every: 10 }));
+          break;
+        case 'nod':
+          out.push(anim('nod', m.t, m.dur, { hz: 1.6 }));
+          break;
+        case 'squash':
+          out.push(anim('squash', m.t, m.dur, { amount: 0.18 }));
+          break;
+        case 'wobble':
+          out.push(anim('wobble', m.t, m.dur, { amount: 0.1 }));
+          break;
+      }
+    }
+    this.layer.anims = out;
+  }
+
+  /** draw him in a screen box (stage.ts): centre, size, tilt and which way he faces */
+  drawAt(c: SkCanvas, t: number, b: Box): void {
+    this.layer.flip = b.flip;
+    c.save();
+    c.translate(b.x, b.y);
+    if (b.r) c.rotate(b.r, 0, 0);
+    c.translate(-b.s / 2, -b.s / 2);
+    this.draw(c, t, b.s);
+    c.restore();
   }
 
   /** draw into a square canvas of `px` pixels at loop time t */
