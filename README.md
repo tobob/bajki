@@ -61,6 +61,32 @@ npx expo run:ios        # or: npx expo run:android
 
 Development builds take launch arguments for screenshots: `-bajkiLang en`, `-bajkiScreen grown-ups` (skips the gate), `-bajkiSound 1` (the simulator is silent otherwise).
 
+## Apple TV and Mac
+
+The same code runs on **Apple TV** (tvOS) and on **Apple Silicon Macs**.
+
+- **Apple TV** uses the React Native TV fork, the way Expo documents it: `react-native` is the npm alias
+  `react-native-tvos` (a superset; phone builds are unchanged) and the `@react-native-tvos/config-tv` plugin turns
+  the native project into a tvOS one only when `EXPO_TV=1`. With the Siri Remote: the library is a grid of focusable
+  story tiles (select = Read), left/right turn the pages, select reads on, up goes to the reader's top bar (back,
+  night, music), play/pause switches the music, Menu goes back (and to the Apple TV home screen from the library).
+  The focus ring is a still outline (no zoom, no flashing), text is sized for reading from the sofa, the fact
+  sources are plain text (no browser on TV).
+- **Mac**: the iPad app itself ("Designed for iPad" on Apple Silicon), in a resizable window. Keyboard: the arrows
+  turn the pages, space or return reads on, escape goes back (`modules/keys`, a tiny local Expo module, which also
+  serves iPads with a keyboard). The mouse works like taps.
+
+```bash
+# Apple TV simulator
+EXPO_TV=1 npx expo prebuild --platform ios --clean
+npx expo run:ios            # pick an Apple TV simulator
+# back to phones
+npx expo prebuild --platform ios --clean
+```
+
+TV icon layers and Top Shelf images: `node tools/brand/tv.mjs` (assets/images/tv). EAS: `preview-tv` (simulator
+build), `production-tv` (App Store, local tvOS credentials).
+
 ## Checks
 
 ```bash

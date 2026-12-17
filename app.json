@@ -175,7 +175,31 @@
           "enableBackgroundRecording": false
         }
       ],
-      "expo-asset"
+      "expo-asset",
+      [
+        "@react-native-tvos/config-tv",
+        {
+          "tvosDeploymentTarget": "16.4",
+          "appleTVImages": {
+            "iconLayers": {
+              "front": "./assets/images/tv/icon-front.png",
+              "back": "./assets/images/tv/icon-back.png"
+            },
+            "iconSmallLayers": {
+              "front": "./assets/images/tv/icon-small-front.png",
+              "back": "./assets/images/tv/icon-small-back.png"
+            },
+            "iconSmall2xLayers": {
+              "front": "./assets/images/tv/icon-small@2x-front.png",
+              "back": "./assets/images/tv/icon-small@2x-back.png"
+            },
+            "topShelf": "./assets/images/tv/top-shelf.png",
+            "topShelf2x": "./assets/images/tv/top-shelf@2x.png",
+            "topShelfWide": "./assets/images/tv/top-shelf-wide.png",
+            "topShelfWide2x": "./assets/images/tv/top-shelf-wide@2x.png"
+          }
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true,

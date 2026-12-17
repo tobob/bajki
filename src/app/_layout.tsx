@@ -7,6 +7,7 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { NIGHT, READER } from '@/constants/ui';
 import { Intro } from '@/intro/Intro';
+import { RemoteRoot } from '@/platform/RemoteRoot';
 import { applyDevArgs } from '@/state/dev';
 import { useSettings } from '@/state/settings';
 
@@ -31,6 +32,7 @@ export default function RootLayout() {
         <Stack.Screen name="grown-ups" options={{ contentStyle: { backgroundColor: NIGHT.bg } }} />
       </Stack>
       <Intro />
+      <RemoteRoot />
     </GestureHandlerRootView>
   );
 }

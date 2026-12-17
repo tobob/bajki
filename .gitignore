@@ -42,3 +42,7 @@ example
 /ios
 /android
 tools/.out/
+
+# EAS local credentials (the tvOS App Store profile; never in git)
+credentials.json
+credentials/

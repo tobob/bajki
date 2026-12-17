@@ -3,9 +3,10 @@
  * around the control of the step; Bob stands by his speech bubble on the other half of the screen, turned to the
  * control, and says the line (recorded voice in pl/en, the bubble in every language). "Next" goes on, "Skip" ends it;
  * nothing moves by itself, nothing flashes. Replay: the library's how-to card, or the grown-ups' corner.
+ * Apple TV: "Next" takes the remote's focus and the focus stays in the bubble (Menu skips, RemoteRoot.tsx).
  */
 import { useEffect, useMemo, useRef } from 'react';
-import { Pressable, StyleSheet, View, useWindowDimensions } from 'react-native';
+import { Pressable, StyleSheet, TVFocusGuideView, View, useWindowDimensions } from 'react-native';
 import Animated, { FadeIn, FadeOut, useReducedMotion } from 'react-native-reanimated';
 import { Canvas, FillType, PaintStyle, Picture, Skia } from 'react-native-skia';
 
@@ -14,6 +15,7 @@ import { AppText } from '@/components/app-text';
 import { useAppInsets } from '@/components/insets';
 import { ACCENTS, CREAM, INK, RADIUS } from '@/constants/ui';
 import { useLang, useUi } from '@/i18n';
+import { focusRing } from '@/platform/tv';
 import { useSkiaLoop } from '@/render/loop';
 
 import { BobActor } from './actor';
@@ -103,15 +105,16 @@ export function Intro() {
         <View style={styles.bubble} accessibilityLiveRegion="polite">
           <AppText style={styles.name}>{words.name}</AppText>
           <AppText style={styles.line} testID="intro-line">{text}</AppText>
-          <View style={styles.row}>
-            <Pressable onPress={endTour} accessibilityRole="button" testID="intro-skip" hitSlop={6} style={({ pressed }) => [styles.skip, pressed && styles.pressed]}>
+          <TVFocusGuideView style={styles.row} autoFocus trapFocusUp trapFocusDown trapFocusLeft trapFocusRight>
+            <Pressable onPress={endTour} accessibilityRole="button" testID="intro-skip" hitSlop={6} style={({ pressed, focused }) => [styles.skip, pressed && styles.pressed, focusRing(focused, false)]}>
               <AppText style={styles.skipText}>{words.skip}</AppText>
             </Pressable>
             <AppText style={styles.count}>{`${n + 1} / ${total}`}</AppText>
-            <Pressable onPress={last ? endTour : nextStep} accessibilityRole="button" testID="intro-next" hitSlop={6} style={({ pressed }) => [styles.next, pressed && styles.pressed]}>
+            <Pressable onPress={last ? endTour : nextStep} accessibilityRole="button" testID="intro-next" hitSlop={6} hasTVPreferredFocus
+              style={({ pressed, focused }) => [styles.next, pressed && styles.pressed, focusRing(focused, false)]}>
               <AppText style={styles.nextText}>{last ? words.done : words.next}</AppText>
             </Pressable>
-          </View>
+          </TVFocusGuideView>
         </View>
       </Animated.View>
     </View>

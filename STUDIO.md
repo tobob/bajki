@@ -43,3 +43,4 @@ koniec „Dobranoc” i sprawdzone fakty (źródła za bramką). Przy pierwszym 
 
 ## Historia
 - 2026-12-17 - aplikacja założona (agent): sync 5 opublikowanych bajek × 17 języków, 34 obrazki; natywny czytnik (Skia), biblioteka, strefa dorosłych, wprowadzenie z bażantem Bobem; teksty sklepu pl/en. Repo publiczne github.com/tobob/bajki; EAS niepołączone, aplikacji nie ma jeszcze w ASC/Play.
+- 2026-12-17 - gałąź `platforms/tv-mac` (agent): Apple TV (react-native-tvos 0.88.2-0 jako alias `react-native` + `@react-native-tvos/config-tv`, tylko przy `EXPO_TV=1`; pilot: kafelki z fokusem, lewo/prawo = strony, select = czytaj, Menu = wstecz; ikony warstwowe i Top Shelf `tools/brand/tv.mjs`; profile EAS `preview-tv`, `production-tv` z lokalnymi poświadczeniami tvOS) i Mac jako aplikacja na iPada („Designed for iPad”, okno z regulacją rozmiaru, klawiatura przez lokalny moduł `modules/keys`). Bez merge do master.

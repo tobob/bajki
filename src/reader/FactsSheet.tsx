@@ -1,7 +1,8 @@
 /**
  * „Prawdziwe fakty w tej bajce (sprawdzone)”: the checked claims behind the story, with their sources, as under the
  * site's reader. The sources are web pages: a link leaves the app only after the parental gate (Kids category),
- * and the app itself never connects to anything.
+ * and the app itself never connects to anything. Apple TV has no browser: there the source is plain text (no link,
+ * no gate).
  */
 import { useState } from 'react';
 import { Linking, Modal, Pressable, ScrollView, StyleSheet, View } from 'react-native';
@@ -12,6 +13,7 @@ import { ParentalGate } from '@/components/parental-gate';
 import { NIGHT, RADIUS } from '@/constants/ui';
 import { claimOf, type AppBook } from '@/content';
 import { useT } from '@/i18n';
+import { focusRing, TV } from '@/platform/tv';
 
 const host = (url: string) => {
   const m = /^https?:\/\/([^/]+)/.exec(url);
@@ -51,20 +53,25 @@ export function FactsSheet({ open, onClose, book, lang, title }: {
             <>
               <View style={styles.head}>
                 <AppText style={styles.title} accessibilityRole="header">{title}</AppText>
-                <Pressable onPress={close} accessibilityRole="button" accessibilityLabel={t('facts.close')} testID="facts-close" hitSlop={8} style={styles.close}>
+                <Pressable onPress={close} accessibilityRole="button" accessibilityLabel={t('facts.close')} testID="facts-close" hitSlop={8} hasTVPreferredFocus
+                  style={({ focused }) => [styles.close, focusRing(focused)]}>
                   <AppText style={styles.closeText}>✕</AppText>
                 </Pressable>
               </View>
               <ScrollView contentContainerStyle={styles.list}>
                 {(book.facts_checked ?? []).map((f, i) => (
-                  <View key={i} style={styles.fact}>
+                  <FactRow key={i}>
                     <AppText style={styles.claim}>{claimOf(f, lang)}</AppText>
-                    <Pressable onPress={() => setGateFor(f.source)} accessibilityRole="link" accessibilityHint={t('facts.note')} hitSlop={4}>
-                      <AppText style={styles.source}>{t('facts.source', { host: host(f.source) })} ↗</AppText>
-                    </Pressable>
-                  </View>
+                    {TV ? (
+                      <AppText style={styles.source}>{t('facts.source', { host: host(f.source) })}</AppText>
+                    ) : (
+                      <Pressable onPress={() => setGateFor(f.source)} accessibilityRole="link" accessibilityHint={t('facts.note')} hitSlop={4}>
+                        <AppText style={styles.source}>{t('facts.source', { host: host(f.source) })} ↗</AppText>
+                      </Pressable>
+                    )}
+                  </FactRow>
                 ))}
-                <AppText style={styles.note}>{t('facts.note')}</AppText>
+                {TV ? null : <AppText style={styles.note}>{t('facts.note')}</AppText>}
               </ScrollView>
             </>
           )}
@@ -72,6 +79,12 @@ export function FactsSheet({ open, onClose, book, lang, title }: {
       </View>
     </Modal>
   );
+}
+
+/** a fact; on Apple TV each one takes the remote's focus, so up/down move (and scroll) through the list */
+function FactRow({ children }: { children: React.ReactNode }) {
+  if (!TV) return <View style={styles.fact}>{children}</View>;
+  return <Pressable style={({ focused }) => [styles.fact, styles.factTV, focusRing(focused)]}>{children}</Pressable>;
 }
 
 const styles = StyleSheet.create({
@@ -83,6 +96,7 @@ const styles = StyleSheet.create({
   closeText: { color: NIGHT.text, fontSize: 18, fontWeight: '700' },
   list: { padding: 18, gap: 16 },
   fact: { gap: 6 },
+  factTV: { borderRadius: 16, padding: 8 },
   claim: { color: NIGHT.text, fontSize: 17, lineHeight: 24 },
   source: { color: NIGHT.faint, fontSize: 14, fontWeight: '700', paddingVertical: 4 },
   note: { color: NIGHT.faint, fontSize: 13, lineHeight: 19, marginTop: 6 },

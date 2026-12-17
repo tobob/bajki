@@ -9,11 +9,17 @@
  *  - night mode on by default (Bob 2026-12-10), the bar hidden on phones until the round button brings it back
  *    (remembered), swipe or tap the picture's edge to turn, crossfading pictures, a calm text fade;
  *  - music (story, lullaby on the last pages) starts with the first tap, off with the switch; the screen stays awake.
+ *  - Apple TV (Siri Remote): left/right turn the pages, select reads on (the next page), play/pause is the music.
+ *    On a page the focus rests on the text (no ring: it is the reading state); up moves it into the top bar (back,
+ *    night, music), down back to the text. The cover and the end have focusable buttons (select = start / read
+ *    again). Menu goes back (RemoteRoot).
+ *  - keyboard (the Mac, an iPad with a keyboard): the arrows turn the pages, space or return reads (start, the next
+ *    page), escape goes back.
  */
 import { useKeepAwake } from 'expo-keep-awake';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ScrollView, StyleSheet, View, useWindowDimensions } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, View, useWindowDimensions } from 'react-native';
 import { GestureDetector, useExclusiveGestures, usePanGesture, useTapGesture } from 'react-native-gesture-handler';
 import Animated, { FadeIn, useReducedMotion } from 'react-native-reanimated';
 
@@ -27,6 +33,8 @@ import { remeasure, tourStep, useTarget, useTourStep } from '@/intro/tour';
 import { endScene } from '@/reader/end';
 import { Button, IconButton, NavBar, TopBar } from '@/reader/controls';
 import { FactsSheet } from '@/reader/FactsSheet';
+import { useRemote, type RemoteKey, type RemoteSource } from '@/platform/remote';
+import { TV } from '@/platform/tv';
 import { fitText, LINE_HEIGHT } from '@/reader/fit';
 import { StoryPicture } from '@/reader/StoryPicture';
 import { setSettings, useSettings } from '@/state/settings';
@@ -59,6 +67,8 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   const tourAt = step && step.at !== 'library' ? (step.at === 'cover' ? 0 : step.at === 'end' ? N + 1 : (step.page ?? 1)) : null;
   const screen = tourAt ?? own;
   const [facts, setFacts] = useState(false);
+  // Apple TV: the remote's focus is in the top bar (left/right move along it), else left/right turn the pages
+  const [barFocus, setBarFocus] = useState(false);
   const started = useRef(false);
 
   const landscape = width > height;
@@ -66,7 +76,7 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   const night = settings.night;
   const look = night ? READER.night : READER.day;
   // the bar: hidden on phones by default, shown on bigger screens; always shown while Bob explains it
-  const barHidden = !step && (settings.barHidden ?? !tablet);
+  const barHidden = !TV && !step && (settings.barHidden ?? !tablet);
 
   const go = useCallback(
     (to: number) => {
@@ -156,22 +166,48 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   const textPad = 22;
   const cardW = col.w - (landscape ? 24 : 24);
   const cardH = col.h - 24;
-  const maxSize = tablet ? 30 : 22;
+  const maxSize = TV ? 48 : tablet ? 30 : 22;
+  const minSize = TV ? 26 : 14.5;
+  const isPage = screen > 0 && screen <= N;
+
+  // ── the Siri Remote and the keyboard ────────────────────────────────────────────────────────────────────────
+  useRemote((key: RemoteKey, from: RemoteSource) => {
+    if (facts) return false;
+    if (from === 'tv' && barFocus) return false;
+    const read = key === 'space' || (key === 'select' && (from === 'keyboard' || isPage));
+    if (key === 'right' || read) {
+      if (screen === 0) go(1);
+      else if (isPage) next();
+      else return false;
+      return true;
+    }
+    if (key === 'left' && screen > 0) {
+      prev();
+      return true;
+    }
+    if (key === 'playPause') {
+      toggleMusic();
+      return true;
+    }
+    return false;
+  });
+  const tvBar = TV ? { onFocusChange: setBarFocus } : {};
+  const tvFirst = TV && !step;
 
   const body = (() => {
-    if (screen === 0) return <Cover book={book} look={look} ui={ui} lang={lang} onStart={() => go(1)} />;
+    if (screen === 0) return <Cover book={book} look={look} ui={ui} lang={lang} onStart={() => go(1)} tvFirst={tvFirst} />;
     if (screen > N)
       return (
-        <End book={book} look={look} ui={ui} lang={lang} onAgain={() => go(1)} onMore={() => router.back()} onFacts={() => setFacts(true)} />
+        <End book={book} look={look} ui={ui} lang={lang} onAgain={() => go(1)} onMore={() => router.back()} onFacts={() => setFacts(true)} tvFirst={tvFirst && !facts} />
       );
     const text = textOf(book.pages[screen - 1]!.text, lang);
-    const size = fitText(text, cardW - textPad * 2, cardH - textPad * 2, 14.5, maxSize);
-    return <PageText key={screen} text={text} size={size} look={look} reduced={reduced} />;
+    const size = fitText(text, cardW - textPad * 2, cardH - textPad * 2, minSize, maxSize);
+    return <PageText key={screen} text={text} size={size} look={look} reduced={reduced} tvFirst={tvFirst} />;
   })();
 
   const top = !barHidden ? (
     <TopBar title={title} look={look} night={night} music={settings.music} onBack={() => router.back()} onNight={toggleNight}
-      onMusic={toggleMusic} onHide={() => setBar(true)} labels={labels} />
+      onMusic={toggleMusic} onHide={() => setBar(true)} labels={labels} {...tvBar} />
   ) : null;
   const nav = navH ? (
     <NavBar look={look} n={screen} total={N} canPrev={screen > 0} canNext={screen <= N} onPrev={prev} onNext={next}
@@ -217,10 +253,13 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   );
 }
 
-function PageText({ text, size, look, reduced }: { text: string; size: number; look: ReaderLook; reduced: boolean }) {
+function PageText({ text, size, look, reduced, tvFirst }: { text: string; size: number; look: ReaderLook; reduced: boolean; tvFirst: boolean }) {
   const t = useTarget('text');
+  // Apple TV: the text holds the focus while reading (select = the next page, handled with left/right in Reader)
+  const Card = TV ? Pressable : View;
+  const tv = TV ? { hasTVPreferredFocus: tvFirst, accessibilityRole: 'text' as const } : {};
   return (
-    <View {...t} style={[styles.card, { backgroundColor: look.card, borderColor: look.ring }]}>
+    <Card {...t} {...tv} style={[styles.card, { backgroundColor: look.card, borderColor: look.ring }]}>
       <ScrollView contentContainerStyle={styles.cardBody} showsVerticalScrollIndicator={false}>
         <Animated.Text
           entering={reduced ? undefined : FadeIn.duration(600)}
@@ -230,13 +269,13 @@ function PageText({ text, size, look, reduced }: { text: string; size: number; l
           {text}
         </Animated.Text>
       </ScrollView>
-    </View>
+    </Card>
   );
 }
 
 type UiT = ReturnType<typeof useUi>;
 
-function Cover({ book, look, ui, lang, onStart }: { book: AppBook; look: ReaderLook; ui: UiT; lang: string; onStart: () => void }) {
+function Cover({ book, look, ui, lang, onStart, tvFirst }: { book: AppBook; look: ReaderLook; ui: UiT; lang: string; onStart: () => void; tvFirst: boolean }) {
   const meta = [book.minutes ? fill(ui.minutes, { n: book.minutes }) : null, fill(ui.pages, { n: book.pages.length }), book.age ? fill(ui.age, { age: book.age }) : null]
     .filter(Boolean)
     .join(' · ');
@@ -246,13 +285,13 @@ function Cover({ book, look, ui, lang, onStart }: { book: AppBook; look: ReaderL
         <AppText style={[styles.h1, { color: look.text }]} accessibilityRole="header">{textOf(book.title, lang)}</AppText>
         <AppText style={[styles.lead, { color: look.soft }]}>{textOf(book.blurb, lang)}</AppText>
         <AppText style={[styles.meta, { color: look.soft }]}>{meta}</AppText>
-        <Button label={ui.start} onPress={onStart} look={look} primary target="start" testID="reader-start" />
+        <Button label={ui.start} onPress={onStart} look={look} primary target="start" testID="reader-start" preferredFocus={tvFirst} />
       </ScrollView>
     </View>
   );
 }
 
-function End({ book, look, ui, lang, onAgain, onMore, onFacts }: {
+function End({ book, look, ui, lang, onAgain, onMore, onFacts, tvFirst }: {
   book: AppBook;
   look: ReaderLook;
   ui: UiT;
@@ -260,6 +299,7 @@ function End({ book, look, ui, lang, onAgain, onMore, onFacts }: {
   onAgain: () => void;
   onMore: () => void;
   onFacts: () => void;
+  tvFirst: boolean;
 }) {
   const good = useTarget('goodnight');
   return (
@@ -269,7 +309,7 @@ function End({ book, look, ui, lang, onAgain, onMore, onFacts }: {
           <AppText style={[styles.h1, styles.center, { color: look.text }]} accessibilityRole="header">{ui.goodnight}</AppText>
           <AppText style={[styles.lead, styles.center, { color: look.soft }]}>{textOf(book.end, lang)}</AppText>
         </View>
-        <Button label={ui.again} onPress={onAgain} look={look} primary testID="reader-again" />
+        <Button label={ui.again} onPress={onAgain} look={look} primary testID="reader-again" preferredFocus={tvFirst} />
         <Button label={ui.more} onPress={onMore} look={look} testID="reader-more" />
         {book.facts_checked?.length ? <Button label={ui.facts} onPress={onFacts} look={look} target="facts" testID="reader-facts" /> : null}
       </ScrollView>

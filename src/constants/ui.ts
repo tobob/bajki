@@ -35,6 +35,9 @@ export const READER = {
 } as const;
 export type ReaderLook = { [K in keyof (typeof READER)['day']]: string };
 
+/** focus ring (tokens.ts `focus.ring` = sky-deep on light, `adminDark.focus` on dark): TV remote and keyboard focus */
+export const FOCUS = { day: ACCENTS.sky.deep, night: '#9CC8F5' } as const;
+
 export const RADIUS = { card: 28, tile: 24, pill: 999 } as const;
 
 export const FONT = Platform.select({ ios: 'ui-rounded', default: undefined });

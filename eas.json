@@ -37,6 +37,26 @@
       "android": {
         "image": "latest"
       }
+    },
+    "preview-tv": {
+      "extends": "preview",
+      "env": {
+        "EXPO_TV": "1"
+      },
+      "ios": {
+        "simulator": true,
+        "image": "latest"
+      }
+    },
+    "production-tv": {
+      "extends": "production",
+      "env": {
+        "EXPO_TV": "1"
+      },
+      "credentialsSource": "local",
+      "ios": {
+        "image": "latest"
+      }
     }
   },
   "submit": {
@@ -46,6 +66,11 @@
         "track": "alpha",
         "releaseStatus": "completed"
       },
+      "ios": {
+        "ascAppId": "6848754363"
+      }
+    },
+    "production-tv": {
       "ios": {
         "ascAppId": "6848754363"
       }

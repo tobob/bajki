@@ -18,6 +18,7 @@ import { ACCENTS, NIGHT, RADIUS } from '@/constants/ui';
 import { LANG_NAMES, LANGS, useLang, useT, useUi } from '@/i18n';
 import { tourUi } from '@/intro/script';
 import { startTour } from '@/intro/tour';
+import { focusRing, tourFilter } from '@/platform/tv';
 import { setSettings, useSettings } from '@/state/settings';
 
 export default function GrownUps() {
@@ -31,7 +32,7 @@ export default function GrownUps() {
 
   return (
     <SafeAreaView style={styles.root} testID="grownups-screen">
-      <Pressable onPress={() => router.back()} accessibilityRole="button" testID="grownups-close" style={styles.back} hitSlop={6}>
+      <Pressable onPress={() => router.back()} accessibilityRole="button" testID="grownups-close" style={({ focused }) => [styles.back, focusRing(focused)]} hitSlop={6}>
         <AppText style={styles.backText}>‹ {t('common.back')}</AppText>
       </Pressable>
       <ScrollView contentContainerStyle={styles.body}>
@@ -61,11 +62,11 @@ export default function GrownUps() {
               <Pressable
                 onPress={() => {
                   router.back();
-                  setTimeout(() => startTour(), 500);
+                  setTimeout(() => startTour(tourFilter), 500);
                 }}
                 accessibilityRole="button"
                 testID="grownups-intro"
-                style={({ pressed }) => [styles.button, pressed && styles.pressed]}
+                style={({ pressed, focused }) => [styles.button, pressed && styles.pressed, focusRing(focused)]}
               >
                 <AppText style={styles.buttonText}>{tourUi(lang).replay}</AppText>
               </Pressable>
@@ -97,7 +98,7 @@ export default function GrownUps() {
 function Chip({ label, on, onPress, testID }: { label: string; on: boolean; onPress: () => void; testID: string }) {
   return (
     <Pressable onPress={onPress} accessibilityRole="button" accessibilityState={{ selected: on }} testID={testID}
-      style={({ pressed }) => [styles.chip, on && styles.chipOn, pressed && styles.pressed]}>
+      style={({ pressed, focused }) => [styles.chip, on && styles.chipOn, pressed && styles.pressed, focusRing(focused)]}>
       <AppText style={[styles.chipText, on && styles.chipTextOn]}>{label}</AppText>
     </Pressable>
   );

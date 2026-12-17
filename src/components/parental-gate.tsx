@@ -14,6 +14,7 @@ import Animated, { cancelAnimation, Easing, ReduceMotion, useAnimatedStyle, useS
 import { AppText } from '@/components/app-text';
 import { ACCENTS, NIGHT, RADIUS } from '@/constants/ui';
 import { numberWord, useLang, useT } from '@/i18n';
+import { focusRing } from '@/platform/tv';
 
 const HOLD_MS = 3000;
 
@@ -58,7 +59,7 @@ export function ParentalGate({ onPass, onFail }: { onPass: () => void; onFail: (
   const fillStyle = useAnimatedStyle(() => ({ width: `${hold.value * 100}%` }));
 
   const cancel = (
-    <Pressable onPress={onFail} accessibilityRole="button" accessibilityLabel={t('gate.cancel')} testID="gate-cancel" style={styles.cancel}>
+    <Pressable onPress={onFail} accessibilityRole="button" accessibilityLabel={t('gate.cancel')} testID="gate-cancel" style={({ focused }) => [styles.cancel, focusRing(focused)]}>
       <AppText style={styles.cancelText}>{t('gate.cancel')}</AppText>
     </Pressable>
   );
@@ -68,7 +69,8 @@ export function ParentalGate({ onPass, onFail }: { onPass: () => void; onFail: (
       <View style={styles.box} testID="gate">
         <AppText style={styles.title}>{t('gate.title')}</AppText>
         <AppText style={styles.body}>{t('gate.hold')}</AppText>
-        <Pressable onPressIn={startHold} onPressOut={stopHold} accessibilityRole="button" accessibilityLabel={t('gate.holdButton')} testID="gate-hold">
+        <Pressable onPressIn={startHold} onPressOut={stopHold} accessibilityRole="button" accessibilityLabel={t('gate.holdButton')} testID="gate-hold"
+          hasTVPreferredFocus style={({ focused }) => [styles.holdWrap, focusRing(focused)]}>
           <View style={styles.holdButton}>
             <Animated.View style={[styles.holdFill, fillStyle]} />
             <AppText style={styles.holdText}>{t('gate.holdButton')}</AppText>
@@ -91,7 +93,7 @@ export function ParentalGate({ onPass, onFail }: { onPass: () => void; onFail: (
             onPress={() => (n === question.answer ? onPass() : onFail())}
             accessibilityRole="button"
             accessibilityLabel={String(n)}
-            style={({ pressed }) => [styles.option, pressed && styles.pressed]}
+            style={({ pressed, focused }) => [styles.option, pressed && styles.pressed, focusRing(focused)]}
           >
             <AppText style={styles.optionText}>{n}</AppText>
           </Pressable>
@@ -106,6 +108,7 @@ const styles = StyleSheet.create({
   box: { alignItems: 'center', gap: 22, paddingHorizontal: 24, width: '100%', maxWidth: 520, alignSelf: 'center' },
   title: { fontSize: 28, fontWeight: '700', textAlign: 'center', color: NIGHT.text },
   body: { fontSize: 20, textAlign: 'center', lineHeight: 28, color: NIGHT.soft },
+  holdWrap: { borderRadius: RADIUS.pill },
   holdButton: {
     minWidth: 260,
     paddingHorizontal: 24,

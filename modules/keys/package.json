@@ -1,0 +1,9 @@
+{
+  "name": "bajki-keys",
+  "version": "1.0.0",
+  "description": "Hardware keyboard keys (arrows, space, return, escape) for the reader: the iPad app on the Mac and iPads with a keyboard",
+  "license": "MIT",
+  "author": "tobob",
+  "homepage": "https://github.com/tobob/bajki",
+  "private": true
+}

@@ -3,10 +3,12 @@
  * then the rest), each a card with its still cover, title, blurb, reading time and "Read". Below: how to read with
  * a child, and Bob the pheasant's intro again. The grown-ups' corner (behind the gate) is the small button on top.
  * Follows night mode like the reader (night by default).
+ * Apple TV: every card is one focusable tile (select = Read), the first one has the focus; the grown-ups' button and
+ * Bob's replay take the focus too. The focus ring is calm and still (platform/tv.ts).
  */
 import { router, useFocusEffect, type Href } from 'expo-router';
 import { useCallback, useEffect, useRef } from 'react';
-import { Pressable, ScrollView, StyleSheet, View, useWindowDimensions, type ScrollViewInstance } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, TVFocusGuideView, View, useWindowDimensions, type ScrollViewInstance } from 'react-native';
 
 import { AppText } from '@/components/app-text';
 import { useAppInsets } from '@/components/insets';
@@ -18,6 +20,7 @@ import { devOpen, devTourStep } from '@/state/dev';
 import { remeasure, startTour, TOUR_BOOK, useTarget, useTourStep } from '@/intro/tour';
 import { Button } from '@/reader/controls';
 import { StoryPicture } from '@/reader/StoryPicture';
+import { focusRing, tourFilter, TV } from '@/platform/tv';
 import { useSettings } from '@/state/settings';
 
 export default function Library() {
@@ -51,7 +54,7 @@ export default function Library() {
     }
     const at = devTourStep();
     if ((!settings.introSeen || at != null) && !step) {
-      const id = setTimeout(() => startTour(undefined, at ?? 0), 900);
+      const id = setTimeout(() => startTour(tourFilter, at ?? 0), 900);
       return () => clearTimeout(id);
     }
     // only on launch
@@ -78,23 +81,25 @@ export default function Library() {
     <View style={[styles.root, { backgroundColor: look.bg }]} testID="library">
       <ScrollView ref={scroll} contentContainerStyle={{ paddingTop: insets.top + 8, paddingBottom: insets.bottom + 28, paddingLeft: insets.left + pad, paddingRight: insets.right + pad, gap: 18 }}
         onMomentumScrollEnd={remeasure} onScrollEndDrag={remeasure}>
-        <View style={styles.head}>
+        {/* TV: the whole header row is a focus guide, so "up" from any tile reaches the grown-ups' button */}
+        <TVFocusGuideView autoFocus style={styles.head}>
           <View style={styles.flex}>
             <AppText style={[styles.kicker, { color: look.soft }]}>{ui.kicker}</AppText>
             <AppText style={[styles.h1, { color: look.text }]} accessibilityRole="header">{ui.h}</AppText>
           </View>
           <Pressable onPress={() => router.push('/grown-ups')} accessibilityRole="button" testID="library-grownups" hitSlop={6}
-            style={({ pressed }) => [styles.grown, { backgroundColor: look.chip }, pressed && styles.pressed]}>
+            style={({ pressed, focused }) => [styles.grown, { backgroundColor: look.chip }, pressed && styles.pressed, focusRing(focused, settings.night)]}>
             <AppText style={[styles.grownText, { color: look.text }]}>{t('grownups.title')}</AppText>
           </Pressable>
-        </View>
+        </TVFocusGuideView>
         <AppText style={[styles.lead, { color: look.soft }]}>{ui.homeLead ?? ui.lead}</AppText>
         {groups.map((g, gi) => {
           const shelf = gi === 0;
           return (
             <Section key={g.id} title={g.title} look={look} shelf={shelf}>
               {g.books.map((b, i) => (
-                <Card key={b.slug} book={b} width={cardW} look={look} lang={lang} ui={ui} target={shelf && i === 0} />
+                <Card key={b.slug} book={b} width={cardW} look={look} lang={lang} ui={ui} target={shelf && i === 0}
+                  night={settings.night} first={TV && !step && shelf && i === 0} />
               ))}
             </Section>
           );
@@ -104,7 +109,7 @@ export default function Library() {
           {how.map((h, i) => (
             <AppText key={i} style={[styles.lead, { color: look.soft }]}>{h}</AppText>
           ))}
-          <Button label={tourUi(lang).replay} onPress={() => startTour()} look={look} target="replay" testID="library-intro" />
+          <Button label={tourUi(lang).replay} onPress={() => startTour(tourFilter)} look={look} target="replay" testID="library-intro" />
           <AppText style={[styles.small, { color: look.soft }]}>{t('about.promise')}</AppText>
         </View>
       </ScrollView>
@@ -122,10 +127,34 @@ function Section({ title, look, shelf, children }: { title: string | null; look:
   );
 }
 
-function Card({ book, width, look, lang, ui, target }: { book: AppBook; width: number; look: ReaderLook; lang: string; ui: ReturnType<typeof useUi>; target: boolean }) {
+function Card({ book, width, look, lang, ui, target, night, first }: {
+  book: AppBook;
+  width: number;
+  look: ReaderLook;
+  lang: string;
+  ui: ReturnType<typeof useUi>;
+  target: boolean;
+  night: boolean;
+  first: boolean;
+}) {
   const h = Math.round(width / 1.6);
   const open = () => router.push(`/read/${book.slug}`);
   const meta = [book.minutes ? fill(ui.minutes, { n: book.minutes }) : null, fill(ui.pages, { n: book.pages.length })].filter(Boolean).join(' · ');
+  if (TV) {
+    // one tile for the remote: select opens the story; "Read" is its label
+    return (
+      <Pressable onPress={open} hasTVPreferredFocus={first} accessibilityRole="button" accessibilityLabel={textOf(book.title, lang)} testID={`card-${book.slug}`}
+        style={({ focused }) => [styles.card, { width, backgroundColor: look.card, borderColor: look.ring }, focusRing(focused, night)]}>
+        <StoryPicture book={book.slug} scene={book.cover} seed={1} width={width} height={h} still />
+        <View style={styles.cardBody}>
+          <AppText style={[styles.cardTitle, { color: look.text }]}>{textOf(book.title, lang)}</AppText>
+          <AppText style={[styles.cardBlurb, { color: look.soft }]} numberOfLines={3}>{textOf(book.blurb, lang)}</AppText>
+          <AppText style={[styles.small, { color: look.soft }]}>{meta}</AppText>
+          <Button label={ui.read} onPress={open} look={look} primary target={target ? 'read' : undefined} testID={`read-${book.slug}`} focusable={false} />
+        </View>
+      </Pressable>
+    );
+  }
   return (
     <View style={[styles.card, { width, backgroundColor: look.card, borderColor: look.ring }]} testID={`card-${book.slug}`}>
       <Pressable onPress={open} accessibilityRole="imagebutton" accessibilityLabel={textOf(book.title, lang)}>
