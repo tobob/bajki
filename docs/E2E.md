@@ -25,7 +25,7 @@ when it is not up). Output: `tools/e2e/.out/<device>/<suite>.log|png`, `results.
 | `intro-skip` | the intro is skipped from the first step and stays skipped |
 | `books`, `books-en` | every story: cover, every page forward (swipe and arrow alternately), text fits its card (`over` <= 2 pt), end card with "again", "more" and facts, back to the library; Polish and English |
 | `controls` | reader bar: night on/off, music on/off, hide/show the bar, facts sheet; a fact's source link opens only after the grown-ups' gate (wrong answer: no link) |
-| `gate` | grown-ups' corner gate: cancel, wrong answer stays locked, right answer opens; language pl -> en -> pl changes the library heading |
+| `gate` | grown-ups' corner gate: cancel, wrong answer stays locked, right answer opens; a pastelki.club link shows the browser notice, Cancel opens nothing, Open opens the page; language pl -> en -> pl changes the library heading |
 | `lang-en` | `-bajkiLang en` shows the English library |
 | `persist` | two launches: night, music and the open page are set, then remembered after a relaunch |
 

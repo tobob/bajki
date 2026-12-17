@@ -34,6 +34,7 @@ async function tap(id: string, ms = 8000): Promise<void> {
 const reader = () => seen('reader') as { slug: string; screen: number; pages: number; night: boolean; music: boolean; bar: boolean; facts: boolean; over: number; landscape: boolean } | undefined;
 const library = () => seen('library') as { lang: string; night: boolean; books: string[]; h: string } | undefined;
 const intro = () => seen('intro') as { step: string | null; n: number; total: number } | undefined;
+const site = () => seen('site') as { notice: string | null } | undefined;
 const grownups = () => seen('grownups') as { open: boolean; lang: string; music: boolean } | undefined;
 
 async function atLibrary() {
@@ -160,7 +161,7 @@ export const SUITES: Record<string, () => Promise<void>> = {
     await until('the facts closed', () => !reader()!.facts);
   },
 
-  /** the grown-ups' corner: cancel, a wrong answer, the right one; the language there switches the app */
+  /** the grown-ups' corner: cancel, a wrong answer, the right one; a site link (notice, cancel, open); the language there switches the app */
   async gate() {
     await atLibrary();
     await tap('library-grownups');
@@ -176,6 +177,16 @@ export const SUITES: Record<string, () => Promise<void>> = {
     await tap('gate-hold');
     await tap('gate-right');
     await until('the grown-ups corner', () => grownups()?.open);
+    // our pages on pastelki.club: a notice first; Cancel opens nothing, Open hands the address to the browser
+    await tap('site-support');
+    await until('the browser notice', () => !!site()?.notice);
+    await tap('site-cancel');
+    await until('the notice closed', () => !site()?.notice);
+    expect(!openedUrl(), 'Cancel opened the page');
+    await tap('site-privacy');
+    await until('the browser notice', () => !!site()?.notice);
+    await tap('site-open');
+    await until('the page opens', () => /^https:\/\/pastelki\.club\/(pl|en)\/apps\/bajki\/privacy$/.test(openedUrl() ?? ''), 3000);
     await tap('lang-en');
     await until('English', () => grownups()!.lang === 'en');
     await tap('grownups-close');

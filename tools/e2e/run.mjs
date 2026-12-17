@@ -35,7 +35,7 @@ const SUITES = [
   { id: 'books', title: 'every story: cover, every page (text fits), end card, back', timeout: 600, launches: [{ args: { bajkiE2E: 'books' }, must: ['end='] }] },
   { id: 'books-en', title: 'every story in English', timeout: 600, launches: [{ args: { bajkiE2E: 'books', bajkiLang: 'en' }, must: ['end='] }] },
   { id: 'controls', title: 'reader: bar, night, music, hide, facts and their gate', timeout: 180, launches: [{ args: { bajkiE2E: 'controls' }, must: ['gateAnswer=wrong', 'openUrl='] }] },
-  { id: 'gate', title: "grown-ups' gate: cancel, wrong, right; language pl/en", timeout: 180, launches: [{ args: { bajkiE2E: 'gate' }, must: ['gateAnswer=wrong', 'gateAnswer=right'] }] },
+  { id: 'gate', title: "grown-ups' gate: cancel, wrong, right; site link notice; language pl/en", timeout: 180, launches: [{ args: { bajkiE2E: 'gate' }, must: ['gateAnswer=wrong', 'gateAnswer=right', 'openUrl='] }] },
   { id: 'lang-en', title: 'language from the launch: English', launches: [{ args: { bajkiE2E: 'lang', bajkiLang: 'en' }, must: ['lang=en'] }] },
   { id: 'persist', title: 'relaunch: night, music and the page are remembered', launches: [
     { args: { bajkiE2E: 'persist-set' }, must: ['set='] },

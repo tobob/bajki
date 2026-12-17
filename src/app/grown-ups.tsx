@@ -1,9 +1,9 @@
 /**
  * The grown-ups' corner, behind the parental gate: the app's language (the device's, or one of the 17), Bob's intro
- * again, music, about the app (where the stories come from, licences, the code) and the privacy summary. Addresses
- * are plain text: nothing here leaves the app.
+ * again, music, about the app (where the stories come from, licences, the code), the privacy summary and our pages on
+ * pastelki.club (SiteLinks: a notice first, then the system browser; the app itself never connects).
  *
- * testIDs: grownups-screen, grownups-close, lang-auto / lang-<code>, grownups-intro, grownups-music.
+ * testIDs: grownups-screen, grownups-close, lang-auto / lang-<code>, grownups-intro, grownups-music, site-* (SiteLinks).
  */
 import Constants from 'expo-constants';
 import { router } from 'expo-router';
@@ -16,6 +16,7 @@ import { AppText } from '@/components/app-text';
 import { Tap } from '@/components/tap';
 import { useReport } from '@/e2e/probe';
 import { ParentalGate } from '@/components/parental-gate';
+import { SiteLinks } from '@/components/site-links';
 import { ACCENTS, NIGHT, RADIUS } from '@/constants/ui';
 import { LANG_NAMES, LANGS, useLang, useT, useUi } from '@/i18n';
 import { tourUi } from '@/intro/script';
@@ -94,6 +95,7 @@ export default function GrownUps() {
               <AppText style={styles.p}>{t('privacy.p3')}</AppText>
               <AppText style={styles.p}>{t('about.promise')}</AppText>
             </View>
+            <SiteLinks />
           </View>
         ) : (
           <ParentalGate onPass={() => setOpen(true)} onFail={() => router.back()} />
