@@ -39,10 +39,10 @@ powiadomień. Dźwięk wycisza przełącznik wyciszenia i nie gra w tle.
 
 ## English
 
-**Privacy policy of Read-Aloud Bedtime Stories (Bajki do czytania)**
+**Privacy policy of Pastelki Bedtime Stories (Bajki do czytania)**
 Last updated: <publication date>
 
-Read-Aloud Bedtime Stories is an app of moving picture books to read aloud to children, made by tobob ("we").
+Pastelki Bedtime Stories is an app of moving picture books to read aloud to children, made by tobob ("we").
 
 **In short:** the app does not collect, send or share any data. It works completely offline.
 
