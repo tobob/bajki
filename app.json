@@ -108,8 +108,18 @@
         {
           "backgroundColor": "#141127",
           "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
-          "resizeMode": "contain"
+          "imageWidth": 260,
+          "resizeMode": "contain",
+          "dark": {
+            "backgroundColor": "#141127",
+            "image": "./assets/images/splash-icon.png"
+          },
+          "ios": {
+            "imageWidth": 260
+          },
+          "android": {
+            "imageWidth": 240
+          }
         }
       ],
       [
@@ -175,7 +185,8 @@
           "enableBackgroundRecording": false
         }
       ],
-      "expo-asset"
+      "expo-asset",
+      "expo-image"
     ],
     "experiments": {
       "typedRoutes": true,
