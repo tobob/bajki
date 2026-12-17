@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * App icon, Android adaptive layers and splash image, drawn with the app's own renderer (tools/preview) from the
- * library drawing `bazant` on the night meadow: `node tools/brand/icons.mjs`. PLACEHOLDER until Bob picks the icon.
+ * library drawings `bazant` and `gniazdo-bazanta` on the night meadow: `node tools/brand/icons.mjs`. Bob asleep in his nest (Bob 2026-12-17).
  */
 import { build } from 'esbuild';
 import fs from 'node:fs';
@@ -24,6 +24,6 @@ const m = await import(pathToFileURL(bundle).href);
 const img = (name, bytes) => fs.writeFileSync(path.join(root, 'assets/images', name), bytes);
 img('icon.png', await m.icon(1024));
 img('android-icon-background.png', await m.icon(1024, { bobScale: 0.001 }));
-img('android-icon-foreground.png', await m.icon(1024, { layersOnly: true, bobScale: 0.62 }));
+img('android-icon-foreground.png', await m.icon(1024, { layersOnly: true, bobScale: 0.82 }));
 img('splash-icon.png', await m.icon(1024, { layersOnly: true, bobScale: 0.9 }));
 console.log('assets/images: icon, android-icon-background/-foreground, splash-icon');
