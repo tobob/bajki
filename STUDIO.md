@@ -13,11 +13,28 @@ Plik studia: czytaj go zanim zaczniesz pracę nad aplikacją, a po każdej istot
 
 ## Co robi
 
-TODO: 2–3 zdania. Dla kogo, główny ekran, co jest offline / co wymaga sieci.
+Bajki do czytania z pastelki.club jako aplikacja offline dla dorosłego, który czyta dziecku 2–6 lat: biblioteka
+w grupach jak na stronie, czytnik z ruchomym obrazkiem (natywny port silnika strony), tryb nocny domyślnie, muzyka,
+koniec „Dobranoc” i sprawdzone fakty (źródła za bramką). Przy pierwszym uruchomieniu bażant Bob pokazuje, jak czytać
+(głos pl/en, dymki w 17 językach). Całość offline: zero zapytań sieciowych, zero uprawnień.
 
 ## Architektura i pułapki
 
-TODO: kluczowe pliki, uprawnienia (lokalizacja, powiadomienia…), widgety, natywne moduły.
+- **Nowe bajki = `npm run sync`** (to samo co `npm run sync-art` i `studio sync-art bajki`): `tools/sync-stories.mjs`
+  pobiera z publicznego API pastelki.club tylko OPUBLIKOWANE bajki (wersje robocze nigdy), wszystkie kompletne języki,
+  obrazki (cache po wersji, 350 ms między zapytaniami: IP Boba bywa limitowane), teksty czytnika i grupy z repo
+  Pastelek, oraz kopiuje silnik strony do `src/vendor/pastelki/` (nie edytować). Sprawdza: brak szkiców, każdy obrazek
+  jest, pl+en kompletne, brak „—” (po tej samej zamianie co strona). Na końcu wypisuje, co nowe, i gotową linijkę
+  `studio changelog bajki "New story: …" --added`. Potem `npm run check`, rzut oka w symulatorze, commit, build.
+  `--dry` pokazuje zmiany, `--check` kończy się kodem 1, gdy paczka jest nieaktualna. Bez akcji GitHuba (decyzja: build ręcznie).
+- **Renderer:** `src/render/` (SVG → Skia, sceneria, cząsteczki, pętla 30 fps na wątku JS, SkPicture na klatkę).
+  Podgląd poza urządzeniem: `node tools/preview/render.mjs <bajka> [ekran]` (CanvasKit, PNG w `tools/.out/preview`).
+- **Wprowadzenie z Bobem:** cały tekst w `src/intro/script.ts` (SZKIC do akceptacji Boba). Głos pl/en:
+  `tools/voice/build.sh` (Chatterbox na Jacku przez ssh, kolejka `gpu_lease.py`, barwa `darkman` z arkusza person).
+  Zmiana tekstu pl/en = ponowne nagranie. Brak nagrania = sam dymek.
+- **Pułapki:** CocoaPods wymaga `LANG=en_US.UTF-8` (inaczej expo „nie widzi” poda). Symulator w DEV jest wyciszony
+  (`-bajkiSound 1`). `gpu_lease.py` szuka procesów `gpu_capped.py` po linii poleceń, więc kroki GPU idą przez plik
+  skryptu (inaczej dzierżawa czeka sama na siebie).
 
 ## Sklepy
 
@@ -25,3 +42,4 @@ TODO: kluczowe pliki, uprawnienia (lokalizacja, powiadomienia…), widgety, naty
 - **Android:** nie wydana
 
 ## Historia
+- 2026-12-17 - aplikacja założona (agent): sync 5 opublikowanych bajek × 17 języków, 34 obrazki; natywny czytnik (Skia), biblioteka, strefa dorosłych, wprowadzenie z bażantem Bobem; teksty sklepu pl/en. Repo jeszcze nie na GitHubie / EAS niepołączone (kroki dla Boba w raporcie).

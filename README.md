@@ -1,56 +1,89 @@
-# Welcome to your Expo app 👋
+<h1 align="center">Bajki do czytania</h1>
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+<p align="center">
+  Read-aloud bedtime stories for children aged 2–6: moving picture books for a grown-up to read aloud. Offline, no ads, no data collected.<br/>
+  <a href="https://pastelki.club/en/bajki-do-czytania?utm_source=github&utm_medium=readme&utm_campaign=bajki">The stories and pictures come from Pastelki</a>
+</p>
 
-## Get started
+<p align="center">
+  <img src="docs/screenshots/iphone-library.png" width="200" alt="The library: stories in groups" />
+  <img src="docs/screenshots/iphone-page-night.png" width="200" alt="A page at night: the moving picture and the text" />
+  <img src="docs/screenshots/iphone-page-day.png" width="200" alt="The same page in day mode" />
+  <img src="docs/screenshots/iphone-end.png" width="200" alt="Goodnight: the characters asleep" />
+</p>
+<p align="center"><em>Simulator screenshots of the development build.</em></p>
 
-1. Install dependencies
+## What it is
 
-   ```bash
-   npm install
-   ```
+The "Bajki do czytania" (read-aloud stories) of [pastelki.club](https://pastelki.club/?utm_source=github&utm_medium=readme&utm_campaign=bajki) as an installable app that works without the internet, as close as possible to the site's mobile reader:
 
-2. Start the app
+- **A library** in the site's groups (series), each story with its cover, blurb and reading time.
+- **The reader:** a gently moving picture and the words the grown-up reads aloud. Portrait: the picture on top, the text below; landscape (phones, iPad, the iPhone Duo's outer display): the picture on the left, the text on the right. Turn pages with the arrows, a swipe or a tap on the picture's edge; nothing turns or plays by itself. Night mode is on by default. Quiet music, a lullaby on the last pages. Every story ends with "Goodnight" and the characters asleep.
+- **True facts:** the checked facts behind each story, with sources; a source opens in the browser only after the parental gate.
+- **Bob the pheasant's intro:** on the first launch he shows the grown-up the reader, one control at a time, with a light on the real control. Spoken in Polish and English (synthetic voice), speech bubbles in all 17 languages. Replay: "How to read?" in the library, or the grown-ups' area.
+- **17 languages** (the site's), the app's language follows the device or the grown-ups' choice.
+- **Made for kids:** no network requests at all, no analytics, no accounts, no permissions; the grown-ups' area and every link out sit behind a parental gate (hold for 3 seconds, then a multiplication written in words).
 
-   ```bash
-   npx expo start
-   ```
+## How the pictures move
 
-In the output, you'll find options to open the app in a
+The site animates its books with its own engine (TypeScript, SVG DOM). The app reuses the engine's pure parts **unchanged** and draws with Skia instead of the DOM:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- `src/vendor/pastelki/` is copied from the Pastelki repo by the sync script: the book format and page → project builder (`bajki/book.ts`, `bajki/stage.ts`, `bajki/film.ts`) and the animation engine (`video/anims.ts`, `model.ts`, `face.ts`, …): where every picture is at time *t*, how its parts move, blinks, talk, wings.
+- `src/render/` is the native part: an SVG parser for the library's drawings (`svg.ts`), the part rig (`parts.ts`, a port of the DOM scene's part transforms), a Skia picture renderer with frozen static subtrees (`art.ts`), the backgrounds (`scenery.ts`, the site's `scenery.tsx`), the particles (`sparkles.ts`) and the page (`page.ts`). `loop.ts` records one SkPicture per frame (30 fps) on the JS thread; reduced motion shows the still frame.
+- `tools/preview/render.mjs` renders any screen to PNG on CanvasKit (the same code, off-device): `node tools/preview/render.mjs bob-i-jajeczko 5`.
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## New stories: the sync
 
 ```bash
-npm run reset-project
+npm run sync            # = npm run sync-art (also what `studio sync-art bajki` calls)
+npm run sync -- --dry   # show what would change
+npm run sync -- --check # exit 1 when the bundle is out of date
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+`tools/sync-stories.mjs` reads the public read-only API of pastelki.club (`/api/bajki`, `/api/bajki/<slug>`, the pictures under `/files/`), politely (one request at a time, pictures cached by version), and writes:
 
-### Other setup steps
+- `content/books/<slug>.json`: **published books only** (never drafts), in every language the site has complete;
+- `content/pictures.json`: every picture the books draw (checked: no scripts, no external references, size limit);
+- `content/ui.json`, `content/groups.json`: the reader's texts and the list's groups, from the Pastelki repo data;
+- `src/vendor/pastelki/`: the engine files, so a new animation word on the site works in the app too;
+- `src/content/generated.ts`, `content/manifest.json`.
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+It fails when a book misses a picture or its Polish or English text, or still contains an em dash after the site's own normalisation, and prints what is new since the last sync (with a ready `studio changelog` line). Then: `npm run check`, a look in the simulator, commit, and the next store build. Settings: `PASTELKI_URL` (default `https://pastelki.club`), `PASTELKI_REPO` (default `~/.openclaw/workspace/pastelki`).
 
-## Learn more
+## Run it locally
 
-To learn more about developing your project with Expo, look at the following resources:
+Requirements: Node 22+, Xcode 26+ with an iOS simulator (or Android Studio), CocoaPods (`LANG=en_US.UTF-8`).
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npm install
+npx expo run:ios        # or: npx expo run:android
+```
 
-## Join the community
+Development builds take launch arguments for screenshots: `-bajkiLang en`, `-bajkiScreen grown-ups` (skips the gate), `-bajkiSound 1` (the simulator is silent otherwise).
 
-Join our community of developers creating universal apps.
+## Checks
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+npm run check   # expo lint + tsc --noEmit + jest (content, pictures, intro script, locales, text fitting)
+```
+
+## Structure
+
+```
+src/app/            screens: library (index), reader (read/[slug]), grown-ups
+src/reader/         the reader's parts: StoryPicture, controls, facts sheet, text fitting, the "Goodnight" scene
+src/render/         SVG → Skia renderer, scenery, particles, frame loop
+src/intro/          Bob the pheasant's intro: script.ts (every line, 17 languages), tour state, overlay, actor, voice
+src/vendor/pastelki generated: the site's engine (do not edit)
+src/content/        content accessors + generated imports
+content/            generated: books, pictures, texts, groups
+assets/audio/       Pastelki's music (MIT); assets/voice/bob: Bob's recorded lines (pl, en)
+tools/              sync-stories.mjs, preview (CanvasKit), brand/icons.mjs, voice/build.sh
+store/              What's New, privacy policy draft; store.config.json = App Store metadata
+```
+
+Regenerate: icons `node tools/brand/icons.mjs`; Bob's voice `tools/voice/build.sh` (Chatterbox on a GPU machine over ssh; see the script).
+
+## Licence
+
+Code: MIT (`LICENSE`). Stories, pictures and music: Pastelki, MIT. Bob's voice is synthetic: Chatterbox Multilingual (MIT, Resemble AI; the clips carry its inaudible Perth watermark) cloning a reference made from the Piper `pl_PL darkman` voice (CC0).
