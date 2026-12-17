@@ -87,7 +87,22 @@ export const SUITES: Record<string, () => Promise<void>> = {
       if (s.target !== 'none') await until(`${s.id}: its control (${s.target}) on screen`, () => rectOf(s.target), 6000);
       if (s.at === 'page') await until(`${s.id}: reader at page ${s.page}`, () => reader()?.screen === s.page);
       log({ step: s.id, lit: s.target });
-      await wait(1200);
+      // Bob is drawn and on screen (iPad 2026-12-17: the steps went on while he was nowhere to be seen)
+      await until(`${s.id}: Bob on screen`, () => {
+        // at least a quarter of Bob by his bubble (132 pt box: ≈ 6000 pt² of him), on any screen size
+        const b = seen('bob') as { step: string; area: number; canvas: string; window: string } | undefined;
+        return b?.step === s.id && b.area > 1500 && b.canvas === b.window;
+      }, 10000).catch(() => {
+        throw new Fail(`${s.id}: Bob not on screen (${JSON.stringify(seen('bob') ?? null)})`);
+      });
+      // and alive: his frames change and the UI-thread clock runs (iPad 2026-12-17: he stood frozen)
+      type Bob = { step: string; share: number; area: number; sig: number; clock: number; canvas: string };
+      const b0 = seen('bob') as Bob;
+      await wait(1600);
+      const b1 = seen('bob') as Bob;
+      log({ bob: b1.share, area: b1.area, canvas: b1.canvas, clock: b1.clock, moved: b0.sig !== b1.sig });
+      expect(b1.step === s.id && b1.clock - b0.clock > 0.8, `${s.id}: Bob's clock stands (${b0.clock} -> ${b1.clock})`);
+      expect(b0.sig !== b1.sig, `${s.id}: Bob's frame did not change in 1.6 s`);
       await tap('intro-next');
     }
     await until('the intro ends', () => !intro()?.step);

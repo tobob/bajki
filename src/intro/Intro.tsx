@@ -9,13 +9,13 @@
  */
 import { useEffect, useMemo, useState } from 'react';
 import { StyleSheet, View, useWindowDimensions } from 'react-native';
-import Animated, { FadeIn, FadeOut, useReducedMotion } from 'react-native-reanimated';
-import { Canvas, FillType, PaintStyle, Picture, Skia } from 'react-native-skia';
+import Animated, { FadeIn, FadeOut, useDerivedValue, useFrameCallback, useReducedMotion, useSharedValue } from 'react-native-reanimated';
+import { Canvas, FillType, Group, PaintStyle, Picture, Rect as SkRect, Skia, type SkPicture } from 'react-native-skia';
 
 import { say, stopVoice } from '@/audio';
 import { AppText } from '@/components/app-text';
 import { Tap } from '@/components/tap';
-import { useReport } from '@/e2e/probe';
+import { E2E, report, useReport } from '@/e2e/probe';
 import { useAppInsets } from '@/components/insets';
 import { ACCENTS, CREAM, INK, RADIUS } from '@/constants/ui';
 import { useLang, useUi } from '@/i18n';
@@ -24,12 +24,12 @@ import { devIntroT } from '@/state/dev';
 
 import { BobActor } from './actor';
 import { lineOf, tourUi } from './script';
-import { boxAt, CAMEOS, darkAt, type StageCtx } from './stage';
+import { boxAt, CAMEOS, darkAt, FEATURE, type StageCtx } from './stage';
 import { endTour, nextStep, rectOf, remeasure, useTargetRect, useTourStep, type Rect } from './tour';
 import { VOICE, VOICE_MS } from './voice';
 
 const FREEZE = devIntroT();
-const NIGHT_TINT = 'rgba(20, 17, 39, 1)';
+const NIGHT_TINT = '#141127';
 
 const BOB = 132;
 const PAD = 10;
@@ -92,26 +92,67 @@ export function Intro() {
     return () => ids.forEach(clearTimeout);
   }, [step]);
 
-  // Bob on the whole screen: by his bubble, or right in front of the camera in a big moment; t = seconds of the step
+  // Bob on the whole screen: by his bubble, or right in front of the camera in a big moment; t = seconds of the step.
+  // Two clocks: the engine's poses (beak, eyes, head, tail, walks; the vendored Pastelki engine is plain JS) are
+  // recorded into a picture 30 times a second on the JS thread; his breath and a slow sway are a transform on the
+  // UI thread (Reanimated frame clock), so he keeps breathing even while JS is busy. Reduced motion: no cameos, no
+  // sway; he still breathes, blinks and talks, softly by his bubble.
+  const box = useSharedValue([0, 0, 0]);
+  const dark = useSharedValue(0);
   const stage = useSkiaLoop(
     (c, t) => {
       const tt = FREEZE ?? (t < 0 ? 1 : t);
-      const dark = darkAt(cameo, tt);
-      if (dark > 0.001) {
-        const p = Skia.Paint();
-        p.setColor(Skia.Color(NIGHT_TINT));
-        p.setAlphaf(dark);
-        c.drawRect(Skia.XYWHRect(0, 0, ctx.W, ctx.H), p);
-      }
-      actor.drawAt(c, tt, boxAt(cameo, ctx, tt));
+      dark.set(darkAt(cameo, tt));
+      const b = boxAt(cameo, ctx, tt);
+      box.set([b.x, b.y, b.s]);
+      actor.drawAt(c, tt, b);
     },
     width,
     height,
     // a still frame is drawn again once the bubble has laid out (his spot is known then)
-    { paused: !step, still: reduced || FREEZE != null, version: step ? `${n}-${step.id}-${lang}${reduced || FREEZE != null ? `-${panelY}` : ''}` : undefined },
+    { paused: !step, still: FREEZE != null, version: step ? `${n}-${step.id}-${lang}${FREEZE != null ? `-${panelY}` : ''}` : undefined },
   );
+  const clock = useSharedValue(0);
+  const ticking = !!step && FREEZE == null;
+  // (its second argument only counts at mount: the intro mounts before any step, so start and stop it here)
+  const frames = useFrameCallback((f) => {
+    clock.set(f.timeSinceFirstFrame / 1000);
+  }, false);
+  useEffect(() => {
+    frames.setActive(ticking);
+  }, [frames, ticking]);
+  const sway = reduced ? 0 : 1;
+  const idle = useDerivedValue(() => {
+    const t = clock.get();
+    const [x, y, s] = box.get();
+    // about his feet; the breath lifts his chest (3.2 s), the sway is slow (5.3 s) and smaller when he is huge
+    const fx = x!, fy = y! + (FEATURE.feet.y - 0.5) * s!;
+    const b = Math.sin((2 * Math.PI * t) / 3.2) * 0.022;
+    const r = sway * Math.sin((2 * Math.PI * t) / 5.3) * (s! > 300 ? 0.008 : 0.03);
+    return [{ translateX: fx }, { translateY: fy }, { rotate: r }, { scaleX: 1 - b * 0.5 }, { scaleY: 1 + b }, { translateX: -fx }, { translateY: -fy }];
+  });
 
   useReport('intro', { step: step?.id ?? null, n, total, cameo: !!cameo, reduced });
+  // e2e: is Bob really on screen? Twice a second the stage's current frame is drawn small and his pixels counted
+  // (his orange and green; not the night tint), with the canvas' laid-out size (bob: share of the screen he covers)
+  const [canvasSize, setCanvasSize] = useState('');
+  useEffect(() => {
+    if (!E2E || !step) return;
+    let live = true;
+    let busy = false;
+    const id = setInterval(async () => {
+      if (busy) return;
+      busy = true;
+      const [share, sig, area] = await bobShare(stage.get(), width, height).finally(() => (busy = false));
+      // a frame measured for the step before must not land after this step's report was cleared
+      if (live) report('bob', { step: step.id, share, area, sig, clock: Math.round(clock.get() * 100) / 100, canvas: canvasSize, window: `${Math.round(width)}x${Math.round(height)}` });
+    }, 500);
+    return () => {
+      live = false;
+      clearInterval(id);
+      report('bob', null);
+    };
+  }, [step, stage, clock, width, height, canvasSize]);
   if (!step) return null;
   const last = n === total - 1;
   const hole = rect ? grow(rect, PAD) : null;
@@ -121,8 +162,15 @@ export function Intro() {
       <Animated.View key={`dim-${step.id}`} entering={reduced ? undefined : FadeIn.duration(400)} exiting={reduced ? undefined : FadeOut.duration(250)} style={StyleSheet.absoluteFill}>
         <Dim width={width} height={height} hole={hole} />
       </Animated.View>
-      <Canvas style={StyleSheet.absoluteFill} pointerEvents="none">
-        <Picture picture={stage} />
+      <Canvas
+        style={StyleSheet.absoluteFill}
+        pointerEvents="none"
+        onLayout={E2E ? (e) => setCanvasSize(`${Math.round(e.nativeEvent.layout.width)}x${Math.round(e.nativeEvent.layout.height)}`) : undefined}
+      >
+        <SkRect x={0} y={0} width={width} height={height} color={NIGHT_TINT} opacity={dark} />
+        <Group transform={idle}>
+          <Picture picture={stage} />
+        </Group>
       </Canvas>
       <Animated.View
         key={`panel-${step.id}`}
@@ -154,6 +202,30 @@ export function Intro() {
   );
 }
 
+
+/** e2e: the share of the screen Bob's colours cover in this frame (drawn at 1/8 size on the CPU), and a checksum of
+ * the frame (two frames a second apart differ when he moves) */
+async function bobShare(p: SkPicture, w: number, h: number): Promise<[number, number, number]> {
+  const k = 1 / 8;
+  const sw = Math.max(1, Math.round(w * k)), sh = Math.max(1, Math.round(h * k));
+  const surface = Skia.Surface.MakeRaster(sw, sh);
+  if (!surface) return [-1, 0, 0];
+  const c = surface.getCanvas();
+  c.scale(k, k);
+  c.drawPicture(p);
+  surface.flush();
+  const px = await surface.makeImageSnapshot().readPixels();
+  if (!px) return [-1, 0, 0];
+  let n = 0;
+  let sig = 0;
+  for (let i = 0; i < px.length; i += 4) {
+    // something bright and coloured: not empty
+    if (px[i + 3]! > 120 && Math.max(px[i]!, px[i + 1]!, px[i + 2]!) > 90) n++;
+    sig = (sig * 31 + px[i]! + px[i + 1]! * 3 + px[i + 3]! * 7) % 1000003;
+  }
+  // share of the screen, checksum, and his area in pt² (each sample pixel is 8 × 8 pt)
+  return [Math.round((n / (sw * sh)) * 1000) / 1000, sig, n * 64];
+}
 
 /** seconds Bob's beak moves for a line (≈ the recorded voice: 13 letters a second; CJK 6 glyphs) */
 function estimate(text: string, lang: string): number {

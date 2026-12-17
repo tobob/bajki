@@ -48,22 +48,25 @@ export function useSkiaLoop(draw: Draw, w: number, h: number, opts: { still?: bo
     let raf = 0;
     let last = 0;
     let t0 = performance.now();
-    let active = AppState.currentState === 'active';
+    // Only the background stops the clock. At launch iOS often says "inactive" (and an iPad longer: its window scene
+    // becomes active later); a loop that started then used to wait for "active" with pausedAt = 0, and the catch-up
+    // added the whole time since boot to t0: t stayed negative, every frame drew the still pose (Bob on iPad, 2026-12-17)
+    let active = AppState.currentState !== 'background';
+    let pausedAt = active ? 0 : performance.now();
     const tick = (now: number) => {
       raf = requestAnimationFrame(tick);
       if (!active || now - last < FRAME_MS - 2) return;
       last = now;
-      frame((now - t0) / 1000);
+      frame(Math.max(0, (now - t0) / 1000));
     };
     frame(0);
     raf = requestAnimationFrame(tick);
-    let pausedAt = 0;
     const sub = AppState.addEventListener('change', (s) => {
-      const on = s === 'active';
+      const on = s !== 'background';
       if (on === active) return;
       // the page's clock does not run while the app is away
       if (!on) pausedAt = performance.now();
-      else t0 += performance.now() - pausedAt;
+      else if (pausedAt > 0) t0 += performance.now() - pausedAt;
       active = on;
     });
     return () => {

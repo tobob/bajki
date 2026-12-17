@@ -51,11 +51,12 @@ export class BobActor {
 
   /**
    * His idle life between the acts, so he never stands like a still picture (Bob, 2026-12-17: "nie widzę, żeby się
-   * ruszał"): a deeper breath than the books' background characters, and every 2–3 s something small, in turn: a
+   * ruszał"): every 2–3 s something small, in turn: a
    * tail flick, a head tilt, a glance, a little hop, a blink. All slow and soft.
    */
   private idle(from: number, right: boolean): Anim[] {
-    const out: Anim[] = [anim('breathe', 0, 600, { period: 3.2, amount: 0.03 })];
+    // (his breath and a slow sway run on the UI thread: Intro.tsx)
+    const out: Anim[] = [];
     const beat = [
       (t: number) => anim('wag', t, 1.1, { hz: 1.4 }),
       (t: number) => anim('nod', t, 1.4, { hz: 0.9 }),

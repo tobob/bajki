@@ -21,7 +21,7 @@ when it is not up). Output: `tools/e2e/.out/<device>/<suite>.log|png`, `results.
 | id | What it checks |
 |---|---|
 | `launch` | the library lists every bundled story, no console errors |
-| `intro-play` | Bob's intro from a fresh install, every step with Next until the bow (each step lit, his cameo running) |
+| `intro-play` | Bob's intro from a fresh install, every step with Next until the bow: each step's control lit; Bob really drawn on screen (his frame rasterised: share of the screen in his colours, canvas = window size) and alive (the frame changes and the UI-thread clock runs over 1.6 s) |
 | `intro-skip` | the intro is skipped from the first step and stays skipped |
 | `books`, `books-en` | every story: cover, every page forward (swipe and arrow alternately), text fits its card (`over` <= 2 pt), end card with "again", "more" and facts, back to the library; Polish and English |
 | `controls` | reader bar: night on/off, music on/off, hide/show the bar, facts sheet; a fact's source link opens only after the grown-ups' gate (wrong answer: no link) |
