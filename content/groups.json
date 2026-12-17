@@ -1,0 +1,172 @@
+{
+ "order": [
+  "bob-i-jajeczko",
+  "pszczolki-zima",
+  "skad-sie-bierze-miod",
+  "skad-sie-biora-jablka",
+  "taniec-pszczolek"
+ ],
+ "groups": [
+  {
+   "id": "bees",
+   "episodes": [
+    "bob-pszczoly",
+    "bob-pszczoly-taniec",
+    "bob-pszczoly-jajeczko",
+    "bob-pszczoly-kolory",
+    "bob-pszczoly-zima",
+    "bob-pszczoly-domek",
+    "bob-pszczoly-miod",
+    "bob-pszczoly-jablka"
+   ]
+  },
+  {
+   "id": "bob",
+   "episodes": [
+    "bob-pszczoly-motyle",
+    "bob-pszczoly-sen-zimowy",
+    "bob-pszczoly-dokarmianie",
+    "bob-pszczoly-slady",
+    "bob-pszczoly-odloty",
+    "bob-pszczoly-wiewiorka",
+    "bob-pszczoly-gile",
+    "bob-pszczoly-owady-zima"
+   ]
+  },
+  {
+   "id": "weather",
+   "episodes": [
+    "edyta-pogoda-deszcz",
+    "edyta-pogoda-kaluza",
+    "edyta-pogoda-mgla",
+    "edyta-pogoda-snieg",
+    "edyta-pogoda-balwan",
+    "edyta-pogoda-wiatr-skad",
+    "edyta-pogoda-wiatr-wieje",
+    "edyta-pogoda-wiatr-halny",
+    "edyta-pogoda-pory-roku",
+    "edyta-pogoda-szron",
+    "edyta-pogoda-para",
+    "edyta-pogoda-lod",
+    "edyta-pogoda-slisko",
+    "edyta-pogoda-sople",
+    "edyta-pogoda-gololedz",
+    "edyta-pogoda-mroz-metal"
+   ]
+  },
+  {
+   "id": "edyta",
+   "episodes": [
+    "edyta-parasol",
+    "edyta-kwiatki",
+    "edyta-wiatr",
+    "edyta-owieczki",
+    "edyta-pajeczyna"
+   ]
+  }
+ ],
+ "names": {
+  "pl": {
+   "bees": "Pszczoły z bażantem Bobem",
+   "bob": "Bażant Bob w ogrodzie",
+   "weather": "Bajki o pogodzie z owcą Edytą",
+   "edyta": "Owca Edyta i jeżyk"
+  },
+  "en": {
+   "bees": "Bees with Bob the pheasant",
+   "bob": "Bob the pheasant in the garden",
+   "weather": "Weather stories with Edyta the sheep",
+   "edyta": "Edyta the sheep and the hedgehog"
+  },
+  "de": {
+   "bees": "Bienen mit Fasan Bob",
+   "bob": "Fasan Bob im Garten",
+   "weather": "Wettergeschichten mit Schaf Edyta",
+   "edyta": "Schaf Edyta und der Igel"
+  },
+  "es": {
+   "bees": "Abejas con el faisán Bob",
+   "bob": "El faisán Bob en el jardín",
+   "weather": "Cuentos del tiempo con la oveja Edyta",
+   "edyta": "La oveja Edyta y el erizo"
+  },
+  "fr": {
+   "bees": "Les abeilles avec Bob le faisan",
+   "bob": "Bob le faisan au jardin",
+   "weather": "Histoires de météo avec Edyta la brebis",
+   "edyta": "Edyta la brebis et le hérisson"
+  },
+  "it": {
+   "bees": "Le api con il fagiano Bob",
+   "bob": "Il fagiano Bob in giardino",
+   "weather": "Storie del tempo con la pecora Edyta",
+   "edyta": "La pecora Edyta e il riccio"
+  },
+  "pt": {
+   "bees": "Abelhas com o faisão Bob",
+   "bob": "O faisão Bob no jardim",
+   "weather": "Histórias do tempo com a ovelha Edyta",
+   "edyta": "A ovelha Edyta e o ouriço"
+  },
+  "nl": {
+   "bees": "Bijen met fazant Bob",
+   "bob": "Fazant Bob in de tuin",
+   "weather": "Weerverhalen met schaap Edyta",
+   "edyta": "Schaap Edyta en de egel"
+  },
+  "sv": {
+   "bees": "Bin med fasanen Bob",
+   "bob": "Fasanen Bob i trädgården",
+   "weather": "Vädersagor med fåret Edyta",
+   "edyta": "Fåret Edyta och igelkotten"
+  },
+  "tr": {
+   "bees": "Sülün Bob ile arılar",
+   "bob": "Sülün Bob bahçede",
+   "weather": "Koyun Edyta ile hava durumu masalları",
+   "edyta": "Koyun Edyta ve kirpi"
+  },
+  "ja": {
+   "bees": "キジのボブとミツバチ",
+   "bob": "にわのキジのボブ",
+   "weather": "ひつじのエディタのお天気のおはなし",
+   "edyta": "ひつじのエディタとハリネズミ"
+  },
+  "zh": {
+   "bees": "雉鸡鲍勃和蜜蜂",
+   "bob": "花园里的雉鸡鲍勃",
+   "weather": "绵羊伊迪塔的天气故事",
+   "edyta": "绵羊伊迪塔和小刺猬"
+  },
+  "uk": {
+   "bees": "Бджоли з фазаном Бобом",
+   "bob": "Фазан Боб у саду",
+   "weather": "Казки про погоду з вівцею Едитою",
+   "edyta": "Вівця Едита та їжачок"
+  },
+  "cs": {
+   "bees": "Včely s bažantem Bobem",
+   "bob": "Bažant Bob na zahradě",
+   "weather": "Pohádky o počasí s ovcí Edytou",
+   "edyta": "Ovce Edyta a ježek"
+  },
+  "sk": {
+   "bees": "Včely s bažantom Bobom",
+   "bob": "Bažant Bob v záhrade",
+   "weather": "Rozprávky o počasí s ovcou Edytou",
+   "edyta": "Ovca Edyta a ježko"
+  },
+  "ro": {
+   "bees": "Albinele cu fazanul Bob",
+   "bob": "Fazanul Bob în grădină",
+   "weather": "Povești despre vreme cu oaia Edyta",
+   "edyta": "Oaia Edyta și ariciul"
+  },
+  "hu": {
+   "bees": "Méhek Bob fácánnal",
+   "bob": "Bob, a fácán a kertben",
+   "weather": "Időjárás-mesék Edyta báránnyal",
+   "edyta": "Edyta, a bárány és a sün"
+  }
+ }
+}

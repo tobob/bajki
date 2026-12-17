@@ -1,0 +1,68 @@
+{
+ "_doc": "Written by tools/sync-stories.mjs: what the app bundles and from where. Compare with the next sync to see what is new.",
+ "source": "https://pastelki.club",
+ "books": {
+  "bob-i-jajeczko": {
+   "pages": 28,
+   "langs": 17,
+   "hash": "41d149e64a1f"
+  },
+  "pszczolki-zima": {
+   "pages": 28,
+   "langs": 17,
+   "hash": "7d2b5c0322f8"
+  },
+  "skad-sie-bierze-miod": {
+   "pages": 29,
+   "langs": 17,
+   "hash": "6e9143b0417b"
+  },
+  "skad-sie-biora-jablka": {
+   "pages": 29,
+   "langs": 17,
+   "hash": "0f54e8b60526"
+  },
+  "taniec-pszczolek": {
+   "pages": 29,
+   "langs": 17,
+   "hash": "5bdbe874354b"
+  }
+ },
+ "pictures": {
+  "apple": 3,
+  "bazant": 4,
+  "bee": 4,
+  "beehive": 1,
+  "flower": 1,
+  "gniazdo-bazanta": 1,
+  "hedgehog": 4,
+  "jablon-jesien-jablka": 2,
+  "jablon-latem": 1,
+  "jablon-wiosna": 1,
+  "jablon-zima": 1,
+  "kepka-trawy": 1,
+  "komorka-dziurka": 1,
+  "komorka-jajeczko": 1,
+  "komorka-larwa": 1,
+  "komorka-poczwarka": 1,
+  "komorka-pokrywka": 1,
+  "komorka-pusta": 1,
+  "krolowa-pszczol": 1,
+  "kropla-miodu-na-lyzeczce": 1,
+  "kropla-nektaru": 1,
+  "kupka-lisci": 1,
+  "kwiat-jabloni": 1,
+  "kwiat-jabloni-z-jabluszkiem": 1,
+  "lisc-jesienny": 2,
+  "owl": 6,
+  "plaster": 1,
+  "pszczolka-na-kwiatku": 2,
+  "slady-ptaszka": 1,
+  "slonecznik": 3,
+  "stokrotka": 3,
+  "tree": 3,
+  "trzmiel": 4,
+  "ul-w-sniegu": 1
+ },
+ "films": []
+}

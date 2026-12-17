@@ -1,0 +1,1758 @@
+{
+ "slug": "skad-sie-biora-jablka",
+ "episode": "bob-pszczoly-jablka",
+ "status": "published",
+ "langs": [
+  "pl",
+  "en",
+  "de",
+  "es",
+  "fr",
+  "it",
+  "pt",
+  "nl",
+  "sv",
+  "tr",
+  "ja",
+  "zh",
+  "uk",
+  "cs",
+  "sk",
+  "ro",
+  "hu"
+ ],
+ "title": {
+  "pl": "Skąd się biorą jabłka?",
+  "en": "Where do apples come from?",
+  "de": "Woher kommen die Äpfel?",
+  "es": "¿De dónde vienen las manzanas?",
+  "fr": "D'où viennent les pommes ?",
+  "it": "Da dove vengono le mele?",
+  "pt": "De onde vêm as maçãs?",
+  "nl": "Waar komen appels vandaan?",
+  "sv": "Var kommer äpplen ifrån?",
+  "tr": "Elmalar nereden gelir?",
+  "ja": "りんごは、どうやってできるの？",
+  "zh": "苹果是从哪里来的？",
+  "uk": "Звідки беруться яблука?",
+  "cs": "Odkud se berou jablka?",
+  "sk": "Odkiaľ sa berú jablká?",
+  "ro": "De unde vin merele?",
+  "hu": "Honnan lesz az alma?"
+ },
+ "blurb": {
+  "pl": "Wiosną Bob podgląda pszczółki w kwitnącej jabłoni. Jesienią odkrywa, skąd się wzięły jabłka.",
+  "en": "In spring, Bob watches the bees in the blossoming apple tree. In autumn, he finds out where the apples came from.",
+  "de": "Im Frühling beobachtet Fasan Bob die Bienchen im blühenden Apfelbaum. Im Herbst entdeckt er, woher die Äpfel gekommen sind.",
+  "es": "En primavera, el faisán Bob mira a las abejitas en el manzano en flor. En otoño, descubre de dónde salieron las manzanas.",
+  "fr": "Au printemps, Bob le faisan observe les petites abeilles dans le pommier en fleurs. À l'automne, il découvre d'où viennent les pommes.",
+  "it": "In primavera il fagiano Bob osserva le apine nel melo in fiore. In autunno scopre da dove sono arrivate le mele.",
+  "pt": "Na primavera, o faisão Bob observa as abelhinhas na macieira em flor. No outono, descobre de onde vieram as maçãs.",
+  "nl": "In de lente kijkt fazant Bob naar de bijtjes in de bloeiende appelboom. In de herfst ontdekt hij waar de appels vandaan kwamen.",
+  "sv": "På våren tittar fasanen Bob på bina i det blommande äppelträdet. På hösten får han veta var äpplena kom ifrån.",
+  "tr": "İlkbaharda Sülün Bob, çiçek açan elma ağacındaki minik arıları izler. Sonbaharda da elmaların nereden geldiğini keşfeder.",
+  "ja": "春、キジのボブは、花がいっぱいさいたりんごの木で、みつばちさんを見つめます。秋になると、りんごがどうやってできたのか、ボブにもわかります。",
+  "zh": "春天，野鸡鲍勃在开满花的苹果树下看小蜜蜂。秋天，他发现了苹果是从哪里来的。",
+  "uk": "Навесні Боб спостерігає за бджілками на квітучій яблуні. А восени дізнається, звідки взялися яблука.",
+  "cs": "Na jaře bažant Bob pozoruje včelky v rozkvetlé jabloni. Na podzim zjistí, odkud se vzala jablka.",
+  "sk": "Na jar bažant Bob pozoruje včielky v rozkvitnutej jabloni. Na jeseň zistí, odkiaľ sa vzali jablká.",
+  "ro": "Primăvara, Bob privește albinuțele din mărul înflorit. Toamna, află de unde au apărut merele.",
+  "hu": "Tavasszal Bob, a fácán a virágzó almafán a méhecskéket figyeli. Ősszel rájön, honnan lettek az almák."
+ },
+ "age": "2–6",
+ "minutes": 7,
+ "cover": {
+  "background": "meadow-dusk",
+  "layers": [
+   {
+    "picture": "jablon-wiosna",
+    "x": 0.64,
+    "y": 0.5,
+    "k": 1.15,
+    "anim": [
+     "sway"
+    ]
+   },
+   {
+    "picture": "bazant",
+    "x": 0.28,
+    "y": 0.68,
+    "k": 1,
+    "anim": [
+     "breathe",
+     "blink"
+    ]
+   },
+   {
+    "picture": "bee",
+    "x": 0.62,
+    "y": 0.3,
+    "k": 0.3,
+    "anim": [
+     "fly:loop"
+    ]
+   }
+  ]
+ },
+ "pages": [
+  {
+   "text": {
+    "pl": "Przyszła wiosna. W sadzie zakwitła jabłoń, cała w białych i różowych kwiatkach.",
+    "en": "Spring came. In the orchard, the apple tree bloomed, all covered in white and pink flowers.",
+    "de": "Der Frühling war da. Im Obstgarten blühte der Apfelbaum, ganz voller weißer und rosa Blüten.",
+    "es": "Llegó la primavera. En el huerto floreció el manzano, todo cubierto de flores blancas y rosadas.",
+    "fr": "Le printemps est arrivé. Dans le verger, le pommier a fleuri, tout couvert de petites fleurs blanches et roses.",
+    "it": "È arrivata la primavera. Nel frutteto il melo è fiorito, tutto coperto di fiorellini bianchi e rosa.",
+    "pt": "Chegou a primavera. No pomar, a macieira floriu, toda coberta de florzinhas brancas e cor-de-rosa.",
+    "nl": "Het werd lente. In de boomgaard bloeide de appelboom, helemaal vol witte en roze bloempjes.",
+    "sv": "Våren kom. I fruktträdgården blommade äppelträdet, alldeles täckt av vita och rosa blommor.",
+    "tr": "İlkbahar geldi. Meyve bahçesinde elma ağacı çiçek açtı; her yanı beyaz ve pembe çiçeklerle kaplandı.",
+    "ja": "春が来ました。りんごばたけのりんごの木に、白とピンクの花がいっぱいさきました。",
+    "zh": "春天来了。果园里的苹果树开花了，开满了白色和粉色的小花。",
+    "uk": "Прийшла весна. У саду розквітла яблуня, уся в білих і рожевих квіточках.",
+    "cs": "Přišlo jaro. V sadu rozkvetla jabloň, celá v bílých a růžových kvítcích.",
+    "sk": "Prišla jar. V sade rozkvitla jabloň, celá v bielych a ružových kvietkoch.",
+    "ro": "A venit primăvara. În livadă, mărul a înflorit, plin de flori albe și roz.",
+    "hu": "Megjött a tavasz. A gyümölcsösben kivirágzott az almafa, csupa fehér és rózsaszín virággal."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "jablon-wiosna",
+     "x": 0.5,
+     "y": 0.52,
+     "k": 1.3,
+     "anim": [
+      "sway"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Pod jabłoń przydreptał bażant Bob. Podniósł głowę i westchnął: - Ach, jak tu pięknie!",
+    "en": "Bob the pheasant pattered over to the apple tree. He looked up and sighed, “Oh, how lovely it is here!”",
+    "de": "Fasan Bob trippelte zum Apfelbaum. Er hob den Kopf und seufzte: „Ach, wie schön es hier ist!“",
+    "es": "El faisán Bob llegó dando pasitos hasta el manzano. Levantó la cabeza y suspiró: -¡Ay, qué bonito es esto!",
+    "fr": "Bob le faisan s'est approché du pommier à petits pas. Il a levé la tête et a soupiré : « Ah, comme c'est beau ici ! »",
+    "it": "Il fagiano Bob è arrivato zampettando sotto il melo. Ha alzato la testa e ha sospirato: - Ah, com'è bello qui!",
+    "pt": "O faisão Bob aproximou-se da macieira, passinho a passinho. Levantou a cabeça e suspirou: - Ah, que bonito que é aqui!",
+    "nl": "Fazant Bob trippelde naar de appelboom. Hij keek omhoog en zuchtte: ‘Ach, wat is het hier mooi!’",
+    "sv": "Fasanen Bob tassade fram till äppelträdet. Han tittade upp och suckade: – Åh, vad vackert det är här!",
+    "tr": "Sülün Bob tıpış tıpış elma ağacının altına geldi. Başını kaldırdı ve iç çekti: - Ah, burası ne kadar güzel!",
+    "ja": "りんごの木の下に、キジのボブがとことこやってきました。ボブは上を見あげて、ためいきをつきました。「わあ、ここはなんてきれいなんだろう！」",
+    "zh": "野鸡鲍勃迈着小步走到苹果树下。他抬起头，轻轻叹了口气：“啊，这里真美呀！”",
+    "uk": "До яблуні притупцяв фазан Боб. Він підняв голову і зітхнув: - Ах, як тут гарно!",
+    "cs": "K jabloni přicupital bažant Bob. Zvedl hlavu a povzdechl si: „Ach, tady je krásně!“",
+    "sk": "K jabloni pricupkal bažant Bob. Zdvihol hlavu a vzdychol: – Ach, aká je tu krása!",
+    "ro": "Fazanul Bob a venit cu pași mărunți până sub măr. A ridicat capul și a oftat: - Ah, ce frumos e aici!",
+    "hu": "Az almafához odatipegett Bob, a fácán. Felemelte a fejét, és sóhajtott: – Ó, de szép itt!"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "jablon-wiosna",
+     "x": 0.66,
+     "y": 0.5,
+     "k": 1.15,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.24,
+     "y": 0.7,
+     "k": 1,
+     "anim": [
+      "walk:from-left",
+      "blink",
+      "look:up"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Nagle coś cichutko zabrzęczało. Bzz, bzz… To pszczółka przyleciała do kwiatka.",
+    "en": "Then something hummed softly. Bzz, bzz… A little bee had come to visit a flower.",
+    "de": "Plötzlich summte etwas ganz leise. Bzz, bzz … Ein Bienchen war zu einer Blüte geflogen.",
+    "es": "De pronto, algo zumbó muy bajito. Bzz, bzz… Era una abejita que había llegado a una flor.",
+    "fr": "Soudain, quelque chose a bourdonné tout doucement. Bzz, bzz… C'était une petite abeille venue voir une fleur.",
+    "it": "All'improvviso qualcosa ha ronzato pianissimo. Bzz, bzz… Era un'apina, arrivata a trovare un fiore.",
+    "pt": "De repente, algo zumbiu baixinho. Bzz, bzz… Era uma abelhinha que tinha vindo visitar uma flor.",
+    "nl": "Opeens zoemde er heel zachtjes iets. Bzz, bzz… Een bijtje kwam bij een bloempje op bezoek.",
+    "sv": "Plötsligt surrade något alldeles tyst. Bzz, bzz … Det var ett litet bi som hade kommit till en blomma.",
+    "tr": "Birden bir şey usulca vızıldadı. Bzz, bzz… Minik bir arı bir çiçeğe konmuştu.",
+    "ja": "すると、なにかがちいさく鳴りました。ぶん、ぶん……。みつばちさんが、花にやってきたのです。",
+    "zh": "忽然，有什么东西轻轻地嗡嗡响。嗡嗡，嗡嗡……原来是一只小蜜蜂飞到了花朵上。",
+    "uk": "Раптом щось тихенько задзижчало. Бзз, бзз… Це бджілка прилетіла до квіточки.",
+    "cs": "Najednou něco potichoučku zabzučelo. Bzz, bzz… To ke kvítku přiletěla včelka.",
+    "sk": "Zrazu niečo potichučky zabzučalo. Bzz, bzz… To včielka priletela ku kvietku.",
+    "ro": "Deodată, ceva a bâzâit încetișor. Bzz, bzz… O albinuță venise la o floare.",
+    "hu": "Egyszer csak valami halkan zümmögni kezdett. Bzz, bzz… Egy méhecske repült a virághoz."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "jablon-wiosna",
+     "x": 0.62,
+     "y": 0.5,
+     "k": 1.15,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.22,
+     "y": 0.7,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.62,
+     "y": 0.3,
+     "k": 0.32,
+     "anim": [
+      "fly:path"
+     ],
+     "pollen": 1
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Pszczółka zajrzała do jednego kwiatka, potem do drugiego i do trzeciego. Bzz, bzz, z kwiatka na kwiatek.",
+    "en": "The bee peeked into one flower, then a second, then a third. Bzz, bzz, from flower to flower.",
+    "de": "Das Bienchen schaute in eine Blüte, dann in eine zweite und in eine dritte. Bzz, bzz, von Blüte zu Blüte.",
+    "es": "La abejita se asomó a una flor, luego a otra y después a una tercera. Bzz, bzz, de flor en flor.",
+    "fr": "La petite abeille a regardé dans une fleur, puis dans une deuxième, puis dans une troisième. Bzz, bzz, de fleur en fleur.",
+    "it": "L'apina ha guardato dentro un fiore, poi dentro un secondo e dentro un terzo. Bzz, bzz, di fiore in fiore.",
+    "pt": "A abelhinha espreitou para dentro de uma flor, depois de outra e depois de uma terceira. Bzz, bzz, de flor em flor.",
+    "nl": "Het bijtje keek in één bloempje, toen in een tweede en toen in een derde. Bzz, bzz, van bloem naar bloem.",
+    "sv": "Det lilla biet tittade in i en blomma, sedan i en till och sedan i en tredje. Bzz, bzz, från blomma till blomma.",
+    "tr": "Minik arı bir çiçeğe baktı, sonra ikincisine, sonra üçüncüsüne. Bzz, bzz, çiçekten çiçeğe.",
+    "ja": "みつばちさんは、ひとつめの花をのぞいて、それからふたつめ、みっつめ。ぶん、ぶん、花から花へ。",
+    "zh": "小蜜蜂看看这朵花，又看看第二朵，再看看第三朵。嗡嗡，嗡嗡，从一朵花飞到另一朵花。",
+    "uk": "Бджілка зазирнула в одну квіточку, потім у другу і в третю. Бзз, бзз, з квіточки на квіточку.",
+    "cs": "Včelka nakoukla do jednoho kvítku, pak do druhého a do třetího. Bzz, bzz, z kvítku na kvítek.",
+    "sk": "Včielka nazrela do jedného kvietka, potom do druhého a do tretieho. Bzz, bzz, z kvietka na kvietok.",
+    "ro": "Albinuța s-a uitat într-o floare, apoi în a doua și în a treia. Bzz, bzz, din floare în floare.",
+    "hu": "A méhecske belenézett az egyik virágba, aztán a másodikba, aztán a harmadikba. Bzz, bzz, virágról virágra."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "kwiat-jabloni",
+     "x": 0.5,
+     "y": 0.55,
+     "k": 1.1,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.72,
+     "y": 0.35,
+     "k": 0.4,
+     "anim": [
+      "fly:loop"
+     ],
+     "pollen": 3
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Uwaga, uwaga - szepnął Bob. - Pszczółka czegoś szuka. Ciekawe, czego?",
+    "en": "“Attention, everyone,” Bob whispered. “The little bee is looking for something. I wonder what?”",
+    "de": "„Achtung, Achtung“, flüsterte Bob. „Das Bienchen sucht etwas. Was es wohl sucht?“",
+    "es": "-Atención, atención -susurró Bob-. La abejita está buscando algo. ¿Qué será?",
+    "fr": "« Attention, attention, a chuchoté Bob. La petite abeille cherche quelque chose. Mais quoi donc ? »",
+    "it": "- Attenzione, attenzione - ha sussurrato Bob. - L'apina sta cercando qualcosa. Chissà che cosa?",
+    "pt": "- Atenção, atenção - sussurrou Bob. - A abelhinha anda à procura de alguma coisa. O que será?",
+    "nl": "‘Let op, let op,’ fluisterde Bob. ‘Het bijtje zoekt iets. Wat zou het zijn?’",
+    "sv": "– Hör upp, hör upp, viskade Bob. – Det lilla biet letar efter något. Undrar vad det kan vara?",
+    "tr": "- Dikkat, dikkat - diye fısıldadı Bob. - Minik arı bir şey arıyor. Acaba ne arıyor?",
+    "ja": "「ちゅうもく、ちゅうもく」とボブはささやきました。「みつばちさんが、なにかをさがしているよ。なにをさがしているのかな？」",
+    "zh": "“注意，注意，”鲍勃小声说，“小蜜蜂在找东西呢。她在找什么呢？”",
+    "uk": "- Увага, увага, - прошепотів Боб. - Бджілка щось шукає. Цікаво, що?",
+    "cs": "„Pozor, pozor,“ zašeptal Bob. „Včelka něco hledá. Copak asi?“",
+    "sk": "– Pozor, pozor – zašepkal Bob. – Včielka niečo hľadá. Ktovie čo?",
+    "ro": "- Atenție, atenție - a șoptit Bob. - Albinuța caută ceva. Oare ce caută?",
+    "hu": "– Figyelem, figyelem – suttogta Bob. – A méhecske keres valamit. Vajon mit?"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "jablon-wiosna",
+     "x": 0.66,
+     "y": 0.5,
+     "k": 1.15,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.24,
+     "y": 0.7,
+     "k": 1,
+     "anim": [
+      "talk",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.66,
+     "y": 0.3,
+     "k": 0.3,
+     "anim": [
+      "fly:loop"
+     ],
+     "pollen": 5
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Spod trawy wyjrzał jeżyk. - Szuka nektaru, Bobie. To słodki sok, schowany w środku kwiatka.",
+    "en": "A little hedgehog peeked out from the grass. “She's looking for nectar, Bob. It's a sweet juice, hidden inside the flower.”",
+    "de": "Unter dem Gras schaute ein kleiner Igel hervor. „Es sucht Nektar, Bob. Das ist ein süßer Saft, versteckt tief in der Blüte.“",
+    "es": "Un erizo se asomó entre la hierba. -Busca néctar, Bob. Es un jugo dulce, escondido dentro de la flor.",
+    "fr": "Un petit hérisson a pointé son nez hors de l'herbe. « Elle cherche du nectar, Bob. C'est un jus sucré, caché au cœur de la fleur. »",
+    "it": "Da sotto l'erba è spuntato un riccetto. - Cerca il nettare, Bob. È un succo dolce, nascosto dentro il fiore.",
+    "pt": "Um ouriço espreitou do meio da erva. - Anda à procura de néctar, Bob. É um sumo doce, escondido dentro da flor.",
+    "nl": "Uit het gras piepte een egeltje. ‘Ze zoekt nectar, Bob. Dat is zoet sap, verstopt in het hartje van de bloem.’",
+    "sv": "Den lilla igelkotten kikade fram ur gräset. – Det letar efter nektar, Bob. Det är en söt saft som finns gömd inne i blomman.",
+    "tr": "Otların arasından bir kirpicik başını uzattı. - Nektar arıyor, Bob. Nektar, çiçeğin içine saklanmış tatlı bir özsu.",
+    "ja": "草のかげから、ハリネズミくんが顔を出しました。「花のみつをさがしているんだよ、ボブ。花のおくにかくれている、あまいしるなんだ」",
+    "zh": "一只小刺猬从草丛里探出头来。“她在找花蜜呀，鲍勃。花蜜是甜甜的汁水，藏在花朵的中间。”",
+    "uk": "З-під трави виглянув їжачок. - Вона шукає нектар, Бобе. Це солодкий сік, захований усередині квіточки.",
+    "cs": "Z trávy vykoukl ježeček. „Hledá nektar, Bobe. To je sladká šťáva, schovaná uvnitř kvítku.“",
+    "sk": "Spod trávy vykukol ježko. – Hľadá nektár, Bob. To je sladká šťava, schovaná vnútri kvietka.",
+    "ro": "Din iarbă a ieșit un ariciul mic. - Caută nectar, Bobe. E un suc dulce, ascuns în mijlocul florii.",
+    "hu": "A fű alól kikukucskált a sünike. – Nektárt keres, Bob. Az egy édes lé, ami a virág belsejében rejtőzik."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "jablon-wiosna",
+     "x": 0.5,
+     "y": 0.48,
+     "k": 1,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.2,
+     "y": 0.7,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.8,
+     "y": 0.75,
+     "k": 0.6,
+     "anim": [
+      "walk:from-right",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Bob przyjrzał się pszczółce. Całe jej puchate ciałko było w żółtych okruszkach.",
+    "en": "Bob took a closer look at the bee. Her fuzzy little body was dotted with yellow crumbs.",
+    "de": "Bob sah sich das Bienchen genauer an. Sein ganzer flauschiger kleiner Körper war voller gelber Krümel.",
+    "es": "Bob miró a la abejita con atención. Todo su cuerpecito peludo estaba lleno de miguitas amarillas.",
+    "fr": "Bob a regardé la petite abeille de plus près. Son petit corps tout duveteux était couvert de miettes jaunes.",
+    "it": "Bob ha guardato bene l'apina. Tutto il suo corpicino peloso era pieno di briciole gialle.",
+    "pt": "Bob olhou bem para a abelhinha. Todo o seu corpinho fofo estava coberto de migalhinhas amarelas.",
+    "nl": "Bob keek eens goed naar het bijtje. Haar hele pluizige lijfje zat vol gele kruimeltjes.",
+    "sv": "Bob tittade noga på det lilla biet. Hela den luddiga lilla kroppen var full av gula smulor.",
+    "tr": "Bob minik arıya yakından baktı. Arının tüylü küçük bedeni sarı kırıntılarla doluydu.",
+    "ja": "ボブは、みつばちさんをじっと見ました。ふわふわのちいさなからだが、黄色いつぶつぶでいっぱいです。",
+    "zh": "鲍勃仔细看了看小蜜蜂。她毛茸茸的小身子上，沾满了黄黄的小碎屑。",
+    "uk": "Боб придивився до бджілки. Усе її пухнасте тільце було в жовтих крихтах.",
+    "cs": "Bob si včelku pozorně prohlédl. Celé její chlupaté tělíčko bylo poseté žlutými drobečky.",
+    "sk": "Bob si včielku poriadne prezrel. Celé jej chlpaté telíčko bolo plné žltých omrviniek.",
+    "ro": "Bob s-a uitat mai de aproape la albinuță. Tot corpul ei pufos era plin de firimituri galbene.",
+    "hu": "Bob jól megnézte a méhecskét. Az egész pihés kis teste tele volt sárga morzsákkal."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.6,
+     "y": 0.42,
+     "k": 0.9,
+     "anim": [
+      "flap"
+     ],
+     "pollen": 9
+    },
+    {
+     "picture": "bazant",
+     "x": 0.2,
+     "y": 0.72,
+     "k": 0.8,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Ha! Wiedziałem! - ucieszył się Bob. - Pszczółka maluje kwiatki na żółto!",
+    "en": "“Ha! I knew it!” said Bob happily. “The little bee is painting the flowers yellow!”",
+    "de": "„Ha! Ich wusste es!“, freute sich Bob. „Das Bienchen malt die Blüten gelb an!“",
+    "es": "-¡Ja! ¡Lo sabía! -dijo Bob muy contento-. ¡La abejita está pintando las flores de amarillo!",
+    "fr": "« Ha ! Je le savais ! s'est réjoui Bob. La petite abeille peint les fleurs en jaune ! »",
+    "it": "- Ah! Lo sapevo! - ha esclamato Bob tutto contento. - L'apina dipinge i fiori di giallo!",
+    "pt": "- Ah! Eu sabia! - alegrou-se Bob. - A abelhinha está a pintar as flores de amarelo!",
+    "nl": "‘Ha! Wist ik het toch!’ riep Bob blij. ‘Het bijtje schildert de bloemen geel!’",
+    "sv": "– Ha! Jag visste det! sa Bob glatt. – Det lilla biet målar blommorna gula!",
+    "tr": "- Ha! Biliyordum! - diye sevindi Bob. - Minik arı çiçekleri sarıya boyuyor!",
+    "ja": "「はっ！ わかったぞ！」とボブはよろこびました。「みつばちさんは、花を黄色くぬっているんだ！」",
+    "zh": "“哈！我就知道！”鲍勃高兴地说，“小蜜蜂在把花朵涂成黄色！”",
+    "uk": "- Ха! Я так і знав! - зрадів Боб. - Бджілка фарбує квіточки в жовтий колір!",
+    "cs": "„Ha! Já to věděl!“ zaradoval se Bob. „Včelka maluje kvítky nažluto!“",
+    "sk": "– Ha! Ja som to vedel! – potešil sa Bob. – Včielka maľuje kvietky nažlto!",
+    "ro": "- Ha! Știam eu! - s-a bucurat Bob. - Albinuța vopsește florile în galben!",
+    "hu": "– Ha! Tudtam! – örült meg Bob. – A méhecske sárgára festi a virágokat!"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "jablon-wiosna",
+     "x": 0.62,
+     "y": 0.5,
+     "k": 1.1,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.24,
+     "y": 0.7,
+     "k": 1,
+     "anim": [
+      "joy",
+      "talk"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.62,
+     "y": 0.3,
+     "k": 0.3,
+     "anim": [
+      "fly:loop"
+     ],
+     "pollen": 10
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- To pyłek, Bobie - uśmiechnął się jeżyk.",
+    "en": "“That's pollen, Bob,” smiled the hedgehog.",
+    "de": "„Das ist Blütenstaub, Bob“, lächelte der kleine Igel.",
+    "es": "-Es polen, Bob -sonrió el erizo-.",
+    "fr": "« C'est du pollen, Bob », a souri le hérisson.",
+    "it": "- È polline, Bob - ha sorriso il riccetto.",
+    "pt": "- Isso é pólen, Bob - sorriu o ouriço.",
+    "nl": "‘Dat is stuifmeel, Bob,’ glimlachte het egeltje.",
+    "sv": "– Det är pollen, Bob, sa igelkotten och log.",
+    "tr": "- O polen, Bob - dedi kirpicik gülümseyerek.",
+    "ja": "「それはかふんだよ、ボブ」とハリネズミくんはにっこりしました。",
+    "zh": "“那是花粉，鲍勃，”小刺猬笑着说，",
+    "uk": "- Це пилок, Бобе, - усміхнувся їжачок.",
+    "cs": "„To je pyl, Bobe,“ usmál se ježeček.",
+    "sk": "– To je peľ, Bob – usmial sa ježko.",
+    "ro": "- E polen, Bobe - a zâmbit ariciul.",
+    "hu": "– Ez virágpor, Bob – mosolygott a sünike."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.2,
+     "y": 0.7,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.8,
+     "y": 0.75,
+     "k": 0.6,
+     "anim": [
+      "talk",
+      "blink"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.32,
+     "k": 0.35,
+     "anim": [
+      "fly:path"
+     ],
+     "pollen": 11
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Przykleja się do włosków pszczółki, a ona zanosi go do następnego kwiatka.",
+    "en": "“It sticks to the bee's fuzzy hairs, and she carries it to the next flower.”",
+    "de": "„Er bleibt an den Härchen des Bienchens kleben, und es trägt ihn zur nächsten Blüte.“",
+    "es": "Se pega a los pelitos de la abejita, y ella lo lleva a la siguiente flor.",
+    "fr": "« Il se colle aux petits poils de l'abeille, et elle l'emporte jusqu'à la fleur suivante. »",
+    "it": "- Si attacca ai peletti dell'apina, e lei lo porta al fiore successivo.",
+    "pt": "- Fica colado aos pelinhos da abelhinha, e ela leva-o até à flor seguinte.",
+    "nl": "‘Het plakt aan de haartjes van het bijtje, en zij brengt het naar de volgende bloem.’",
+    "sv": "– Det fastnar i biets små hår, och biet bär det vidare till nästa blomma.",
+    "tr": "- Arının tüylerine yapışır, arı da onu bir sonraki çiçeğe taşır.",
+    "ja": "「みつばちさんの毛にくっついて、みつばちさんがつぎの花へはこんでいくんだ」",
+    "zh": "“花粉粘在小蜜蜂的细毛上，她再把花粉带到下一朵花里。”",
+    "uk": "- Він прилипає до волосинок бджілки, і вона несе його до наступної квіточки.",
+    "cs": "„Přilepí se na včelčiny chloupky a ona ho odnese do dalšího kvítku.“",
+    "sk": "– Prilepí sa na chĺpky včielky a ona ho odnesie k ďalšiemu kvietku.",
+    "ro": "- Se lipește de perișorii albinuței, iar ea îl duce la floarea următoare.",
+    "hu": "– Ráragad a méhecske szőrszálaira, ő pedig elviszi a következő virághoz."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.2,
+     "y": 0.7,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.8,
+     "y": 0.75,
+     "k": 0.6,
+     "anim": [
+      "talk",
+      "blink"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.32,
+     "k": 0.35,
+     "anim": [
+      "flap"
+     ],
+     "pollen": 11
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Właśnie to miałem powiedzieć! - Bob dumnie potrząsnął ogonem. - Pszczółka roznosi kwiatkom pyłek, jak małe prezenty.",
+    "en": "“That's exactly what I was going to say!” Bob gave his tail a proud little shake. “The bee brings the flowers pollen, like tiny presents.”",
+    "de": "„Genau das wollte ich gerade sagen!“ Bob schüttelte stolz seinen Schwanz. „Das Bienchen bringt den Blüten Blütenstaub, wie kleine Geschenke.“",
+    "es": "-¡Justo eso iba a decir yo! -Bob sacudió la cola con orgullo-. La abejita les lleva polen a las flores, como pequeños regalos.",
+    "fr": "« C'est exactement ce que j'allais dire ! » Bob a fièrement secoué sa queue. « La petite abeille apporte du pollen aux fleurs, comme de petits cadeaux. »",
+    "it": "- Proprio quello che stavo per dire! - Bob ha scosso fiero la coda. - L'apina porta il polline ai fiori, come piccoli regali.",
+    "pt": "- Era mesmo isso que eu ia dizer! - Bob abanou a cauda, todo orgulhoso. - A abelhinha leva pólen às flores, como pequenos presentes.",
+    "nl": "‘Dat wilde ik nou net zeggen!’ Bob schudde trots met zijn staart. ‘Het bijtje brengt de bloemen stuifmeel, als kleine cadeautjes.’",
+    "sv": "– Det var precis det jag skulle säga! Bob skakade stolt på stjärten. – Biet ger blommorna pollen, som små presenter.",
+    "tr": "- Ben de tam bunu söyleyecektim! - Bob gururla kuyruğunu salladı. - Minik arı çiçeklere polen taşıyor, küçük hediyeler gibi.",
+    "ja": "「ちょうど、それを言おうとしていたんだ！」ボブはとくいげに、しっぽをふりました。「みつばちさんは、花たちにかふんをくばっているんだね。ちいさなプレゼントみたいに」",
+    "zh": "“我正要这么说呢！”鲍勃得意地抖了抖尾巴，“小蜜蜂给花朵送花粉，就像送小礼物一样。”",
+    "uk": "- Саме це я й хотів сказати! - Боб гордо струснув хвостом. - Бджілка розносить квіточкам пилок, як маленькі подарунки.",
+    "cs": "„Přesně to jsem chtěl říct!“ Bob hrdě zatřásl ocasem. „Včelka roznáší kvítkům pyl jako malé dárečky.“",
+    "sk": "– Presne to som chcel povedať! – Bob hrdo potriasol chvostom. – Včielka nosí kvietkom peľ ako malé darčeky.",
+    "ro": "- Exact asta voiam să spun! - Bob și-a scuturat mândru coada. - Albinuța le duce florilor polen, ca pe niște daruri mici.",
+    "hu": "– Pont ezt akartam mondani! – Bob büszkén megrázta a farkát. – A méhecske virágport visz a virágoknak, mint apró ajándékokat."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.68,
+     "k": 1.05,
+     "anim": [
+      "talk",
+      "blink",
+      "breathe"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.8,
+     "y": 0.75,
+     "k": 0.6,
+     "anim": [
+      "breathe",
+      "blink"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Przyleciały też inne pszczółki i puchaty trzmiel. Bzz, bzz, z kwiatka na kwiatek, z jabłoni na jabłoń.",
+    "en": "More bees came, and a fluffy bumblebee too. Bzz, bzz, from flower to flower, from tree to tree.",
+    "de": "Auch andere Bienchen kamen geflogen und eine flauschige Hummel. Bzz, bzz, von Blüte zu Blüte, von Apfelbaum zu Apfelbaum.",
+    "es": "Llegaron también otras abejitas y un abejorro peludito. Bzz, bzz, de flor en flor, de manzano en manzano.",
+    "fr": "D'autres petites abeilles sont venues aussi, et un bourdon tout duveteux. Bzz, bzz, de fleur en fleur, de pommier en pommier.",
+    "it": "Sono arrivate anche altre apine e un bombo tutto peloso. Bzz, bzz, di fiore in fiore, di melo in melo.",
+    "pt": "Chegaram também outras abelhinhas e um abelhão fofinho. Bzz, bzz, de flor em flor, de macieira em macieira.",
+    "nl": "Er kwamen nog meer bijtjes, en ook een pluizige hommel. Bzz, bzz, van bloem naar bloem, van appelboom naar appelboom.",
+    "sv": "Fler bin kom, och en luddig humla också. Bzz, bzz, från blomma till blomma, från äppelträd till äppelträd.",
+    "tr": "Başka arılar da geldi, bir de pofuduk bir bombus arısı. Bzz, bzz, çiçekten çiçeğe, ağaçtan ağaca.",
+    "ja": "ほかのみつばちさんや、ふわふわのマルハナバチもやってきました。ぶん、ぶん、花から花へ、りんごの木からりんごの木へ。",
+    "zh": "别的小蜜蜂也飞来了，还有一只毛茸茸的熊蜂。嗡嗡，嗡嗡，从一朵花飞到另一朵花，从一棵苹果树飞到另一棵苹果树。",
+    "uk": "Прилетіли й інші бджілки, і пухнастий джміль. Бзз, бзз, з квіточки на квіточку, з яблуні на яблуню.",
+    "cs": "Přiletěly i další včelky a chlupatý čmelák. Bzz, bzz, z kvítku na kvítek, z jabloně na jabloň.",
+    "sk": "Prileteli aj ďalšie včielky a chlpatý čmeliak. Bzz, bzz, z kvietka na kvietok, z jablone na jabloň.",
+    "ro": "Au mai venit și alte albinuțe, și un bondar pufos. Bzz, bzz, din floare în floare, din măr în măr.",
+    "hu": "Jöttek más méhecskék is, meg egy pihés poszméh. Bzz, bzz, virágról virágra, almafáról almafára."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "jablon-wiosna",
+     "x": 0.3,
+     "y": 0.5,
+     "k": 0.9,
+     "anim": []
+    },
+    {
+     "picture": "jablon-wiosna",
+     "x": 0.75,
+     "y": 0.52,
+     "k": 0.85,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.45,
+     "y": 0.3,
+     "k": 0.3,
+     "anim": [
+      "fly:path"
+     ],
+     "pollen": 7
+    },
+    {
+     "picture": "bee",
+     "x": 0.6,
+     "y": 0.38,
+     "k": 0.28,
+     "anim": [
+      "fly:loop"
+     ],
+     "pollen": 9
+    },
+    {
+     "picture": "trzmiel",
+     "x": 0.25,
+     "y": 0.32,
+     "k": 0.35,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Kilka dni później płatki zaczęły opadać, cichutko jak różowy śnieg.",
+    "en": "A few days later, the petals began to fall, softly, like pink snow.",
+    "de": "Ein paar Tage später fielen die Blütenblätter herab, ganz leise, wie rosa Schnee.",
+    "es": "Unos días después, los pétalos empezaron a caer, muy despacito, como nieve rosada.",
+    "fr": "Quelques jours plus tard, les pétales ont commencé à tomber, tout doucement, comme de la neige rose.",
+    "it": "Qualche giorno dopo i petali hanno cominciato a cadere, piano piano, come neve rosa.",
+    "pt": "Alguns dias depois, as pétalas começaram a cair, devagarinho, como neve cor-de-rosa.",
+    "nl": "Een paar dagen later begonnen de bloemblaadjes te vallen, zachtjes, als roze sneeuw.",
+    "sv": "Några dagar senare började kronbladen falla, alldeles tyst, som rosa snö.",
+    "tr": "Birkaç gün sonra taç yapraklar dökülmeye başladı, pembe kar gibi usulca.",
+    "ja": "何日かたつと、花びらがちりはじめました。ピンクの雪みたいに、そっと。",
+    "zh": "过了几天，花瓣开始飘落，轻轻的，像粉红色的雪。",
+    "uk": "Через кілька днів пелюстки почали опадати, тихенько, як рожевий сніг.",
+    "cs": "O pár dní později začaly opadávat okvětní lístky, potichoučku jako růžový sníh.",
+    "sk": "O niekoľko dní začali lupienky padať, potichučky ako ružový sneh.",
+    "ro": "Câteva zile mai târziu, petalele au început să cadă, încetișor, ca o zăpadă roz.",
+    "hu": "Néhány nappal később a szirmok hullani kezdtek, halkan, mint a rózsaszín hó."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "jablon-wiosna",
+     "x": 0.64,
+     "y": 0.5,
+     "k": 1.15,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.22,
+     "y": 0.7,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:up"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- Och - zmartwił się Bob. - Moje kwiatki odlatują.",
+    "en": "“Oh,” Bob worried. “My flowers are flying away.”",
+    "de": "„Oh“, sagte Bob traurig. „Meine Blüten fliegen davon.“",
+    "es": "-Oh -se preocupó Bob-. Mis flores se van volando.",
+    "fr": "« Oh, s'est inquiété Bob. Mes fleurs s'envolent. »",
+    "it": "- Oh - si è preoccupato Bob. - I miei fiori volano via.",
+    "pt": "- Oh - disse Bob, preocupado. - As minhas flores estão a voar para longe.",
+    "nl": "‘O,’ zei Bob bezorgd. ‘Mijn bloempjes vliegen weg.’",
+    "sv": "– Åh, sa Bob bekymrat. – Mina blommor flyger iväg.",
+    "tr": "- Ah - diye üzüldü Bob. - Çiçeklerim uçup gidiyor.",
+    "ja": "「ああ」とボブはしんぱいしました。「ぼくの花が、とんでいっちゃう」",
+    "zh": "“哎呀，”鲍勃有点难过，“我的小花飞走了。”",
+    "uk": "- Ох, - засмутився Боб. - Мої квіточки відлітають.",
+    "cs": "„Ach jo,“ posmutněl Bob. „Moje kvítky odlétají.“",
+    "sk": "– Och – zarmútil sa Bob. – Moje kvietky odlietajú.",
+    "ro": "- Oh - s-a întristat Bob. - Florile mele zboară.",
+    "hu": "– Ó – szomorodott el Bob. – Elrepülnek a virágaim."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "jablon-wiosna",
+     "x": 0.64,
+     "y": 0.5,
+     "k": 1.15,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.22,
+     "y": 0.7,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:up",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- Zajrzyj do środka kwiatka - powiedział jeżyk. Tam, gdzie pszczółka zostawiła pyłek, rosło maleńkie zielone jabłuszko.",
+    "en": "“Look inside the flower,” said the hedgehog. Where the bee had left her pollen, a tiny green apple was growing.",
+    "de": "„Schau in die Blüte hinein“, sagte der kleine Igel. Dort, wo das Bienchen den Blütenstaub gelassen hatte, wuchs ein winziges grünes Äpfelchen.",
+    "es": "-Mira dentro de la flor -dijo el erizo. Allí donde la abejita había dejado el polen, crecía una manzanita verde, muy chiquita.",
+    "fr": "« Regarde au cœur de la fleur », a dit le hérisson. Là où la petite abeille avait laissé son pollen, une toute petite pomme verte poussait.",
+    "it": "- Guarda dentro il fiore - ha detto il riccetto. Lì dove l'apina aveva lasciato il polline, cresceva una minuscola mela verde.",
+    "pt": "- Espreita dentro da flor - disse o ouriço. Ali, onde a abelhinha tinha deixado o pólen, estava a crescer uma maçãzinha verde, pequenina.",
+    "nl": "‘Kijk eens in de bloem,’ zei het egeltje. Daar waar het bijtje haar stuifmeel had achtergelaten, groeide een piepklein groen appeltje.",
+    "sv": "– Titta inuti blomman, sa igelkotten. Där biet hade lämnat sitt pollen växte ett pyttelitet grönt äpple.",
+    "tr": "- Çiçeğin içine bak - dedi kirpicik. Minik arının polen bıraktığı yerde minicik yeşil bir elma büyüyordu.",
+    "ja": "「花のまんなかを見てごらん」とハリネズミくんが言いました。みつばちさんがかふんをおいていったところに、ちいさなみどりのりんごがそだっていました。",
+    "zh": "“看看花朵里面吧，”小刺猬说。在小蜜蜂留下花粉的地方，一个小小的绿苹果正在长大。",
+    "uk": "- Зазирни всередину квіточки, - сказав їжачок. Там, де бджілка залишила пилок, росло крихітне зелене яблучко.",
+    "cs": "„Podívej se dovnitř kvítku,“ řekl ježeček. Tam, kde včelka nechala pyl, rostlo maličké zelené jablíčko.",
+    "sk": "– Nazri do kvietka – povedal ježko. Tam, kde včielka nechala peľ, rástlo maličké zelené jabĺčko.",
+    "ro": "- Uită-te în mijlocul florii - a spus ariciul. Acolo unde albinuța lăsase polen, creștea un măr mititel și verde.",
+    "hu": "– Nézz bele a virágba – mondta a sünike. Ott, ahol a méhecske a virágport hagyta, egy picike zöld almácska nőtt."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "kwiat-jabloni-z-jabluszkiem",
+     "x": 0.55,
+     "y": 0.45,
+     "k": 1,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.18,
+     "y": 0.72,
+     "k": 0.75,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.86,
+     "y": 0.78,
+     "k": 0.5,
+     "anim": [
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Przyszło lato. Jabłuszka rosły i rosły, a Bob co rano sprawdzał: - Urosłyście? Ha! Urosłyście!",
+    "en": "Summer came. The little apples grew and grew, and every morning Bob checked, “Have you grown? Ha! You have!”",
+    "de": "Der Sommer kam. Die Äpfelchen wuchsen und wuchsen, und jeden Morgen schaute Bob nach: „Seid ihr gewachsen? Ha! Ihr seid gewachsen!“",
+    "es": "Llegó el verano. Las manzanitas crecían y crecían, y cada mañana Bob las revisaba: -¿Ya crecieron? ¡Ja! ¡Sí, crecieron!",
+    "fr": "L'été est arrivé. Les petites pommes grossissaient, grossissaient, et chaque matin Bob vérifiait : « Vous avez grandi ? Ha ! Vous avez grandi ! »",
+    "it": "È arrivata l'estate. Le meline crescevano e crescevano, e ogni mattina Bob controllava: - Siete cresciute? Ah! Siete cresciute!",
+    "pt": "Chegou o verão. As maçãzinhas cresciam e cresciam, e todas as manhãs Bob verificava: - Já cresceram? Ah! Cresceram!",
+    "nl": "Het werd zomer. De appeltjes groeiden en groeiden, en elke ochtend keek Bob: ‘Zijn jullie gegroeid? Ha! Jullie zijn gegroeid!’",
+    "sv": "Sommaren kom. De små äpplena växte och växte, och varje morgon tittade Bob efter: – Har ni vuxit? Ha! Det har ni!",
+    "tr": "Yaz geldi. Minik elmalar büyüdü de büyüdü. Bob her sabah kontrol etti: - Büyüdünüz mü? Ha! Büyümüşsünüz!",
+    "ja": "夏が来ました。ちいさなりんごは、どんどん大きくなりました。ボブはまいあさ、たしかめました。「大きくなった？ はっ！ 大きくなったね！」",
+    "zh": "夏天来了。小苹果长啊长，鲍勃每天早上都来看看：“你们长大了吗？哈！长大了！”",
+    "uk": "Прийшло літо. Яблучка росли й росли, а Боб щоранку перевіряв: - Ви підросли? Ха! Підросли!",
+    "cs": "Přišlo léto. Jablíčka rostla a rostla a Bob každé ráno kontroloval: „Vyrostla jste? Ha! Vyrostla!“",
+    "sk": "Prišlo leto. Jabĺčka rástli a rástli a Bob každé ráno kontroloval: – Narástli ste? Ha! Narástli ste!",
+    "ro": "A venit vara. Merișoarele creșteau și creșteau, iar Bob verifica în fiecare dimineață: - Ați crescut? Ha! Ați crescut!",
+    "hu": "Megjött a nyár. Az almácskák nőttek és nőttek, Bob pedig minden reggel megnézte őket: – Nőttetek? Ha! Nőttetek!"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "jablon-latem",
+     "x": 0.64,
+     "y": 0.5,
+     "k": 1.15,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.24,
+     "y": 0.7,
+     "k": 1,
+     "anim": [
+      "look:up",
+      "blink",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Przyszła jesień. Liście zrobiły się złote, a na jabłoni zawisły duże, czerwone jabłka.",
+    "en": "Autumn came. The leaves turned golden, and big red apples hung on the tree.",
+    "de": "Der Herbst kam. Die Blätter wurden golden, und am Apfelbaum hingen große, rote Äpfel.",
+    "es": "Llegó el otoño. Las hojas se volvieron doradas, y del manzano colgaban manzanas grandes y rojas.",
+    "fr": "L'automne est arrivé. Les feuilles sont devenues dorées, et de grosses pommes rouges pendaient au pommier.",
+    "it": "È arrivato l'autunno. Le foglie sono diventate dorate, e sul melo pendevano grandi mele rosse.",
+    "pt": "Chegou o outono. As folhas ficaram douradas, e na macieira penduravam-se grandes maçãs vermelhas.",
+    "nl": "Het werd herfst. De bladeren werden goudgeel, en aan de appelboom hingen grote, rode appels.",
+    "sv": "Hösten kom. Löven blev gyllene, och i äppelträdet hängde stora röda äpplen.",
+    "tr": "Sonbahar geldi. Yapraklar altın sarısına döndü, elma ağacında kocaman, kırmızı elmalar sallanıyordu.",
+    "ja": "秋が来ました。葉っぱは金色になり、りんごの木には、大きな赤いりんごがなりました。",
+    "zh": "秋天来了。树叶变成了金黄色，苹果树上挂满了又大又红的苹果。",
+    "uk": "Прийшла осінь. Листя стало золотим, а на яблуні повисли великі червоні яблука.",
+    "cs": "Přišel podzim. Listí zezlátlo a na jabloni visela velká červená jablka.",
+    "sk": "Prišla jeseň. Listy zozlateli a na jabloni viseli veľké červené jablká.",
+    "ro": "A venit toamna. Frunzele s-au făcut aurii, iar în măr atârnau mere mari și roșii.",
+    "hu": "Megjött az ősz. A levelek aranyszínűek lettek, az almafán pedig nagy, piros almák lógtak."
+   },
+   "background": "orchard",
+   "layers": [
+    {
+     "picture": "jablon-jesien-jablka",
+     "x": 0.5,
+     "y": 0.5,
+     "k": 1.3,
+     "anim": []
+    },
+    {
+     "picture": "lisc-jesienny",
+     "x": 0.28,
+     "y": 0.3,
+     "k": 0.25,
+     "anim": [
+      "fly:path"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Bob patrzył i patrzył, aż nagle zrozumiał. - Ha! Każde jabłko było kiedyś kwiatkiem!",
+    "en": "Bob looked and looked, and then all at once he understood. “Ha! Every apple was once a flower!”",
+    "de": "Bob schaute und schaute, und auf einmal verstand er. „Ha! Jeder Apfel war einmal eine Blüte!“",
+    "es": "Bob miró y miró, hasta que de pronto lo entendió. -¡Ja! ¡Cada manzana fue antes una flor!",
+    "fr": "Bob regardait et regardait, et tout à coup, il a compris. « Ha ! Chaque pomme était d'abord une fleur ! »",
+    "it": "Bob guardava e guardava, finché all'improvviso ha capito. - Ah! Ogni mela una volta era un fiore!",
+    "pt": "Bob olhou e olhou, até que, de repente, percebeu. - Ah! Cada maçã já foi uma flor!",
+    "nl": "Bob keek en keek, en opeens begreep hij het. ‘Ha! Elke appel was ooit een bloempje!’",
+    "sv": "Bob tittade och tittade, och plötsligt förstod han. – Ha! Varje äpple var en gång en blomma!",
+    "tr": "Bob baktı da baktı, sonra birden anladı. - Ha! Her elma bir zamanlar bir çiçekmiş!",
+    "ja": "ボブはじっと見て、見て、そしてとつぜん、わかりました。「はっ！ りんごはみんな、むかしは花だったんだ！」",
+    "zh": "鲍勃看啊看，忽然明白了：“哈！每个苹果以前都是一朵花！”",
+    "uk": "Боб дивився й дивився, аж раптом зрозумів. - Ха! Кожне яблуко колись було квіточкою!",
+    "cs": "Bob se díval a díval, až najednou pochopil. „Ha! Každé jablko bylo kdysi kvítkem!“",
+    "sk": "Bob sa díval a díval, až zrazu pochopil. – Ha! Každé jablko bolo kedysi kvietkom!",
+    "ro": "Bob s-a uitat și s-a tot uitat, până când deodată a înțeles. - Ha! Fiecare măr a fost cândva o floare!",
+    "hu": "Bob csak nézte és nézte, aztán egyszer csak megértette. – Ha! Minden alma valaha virág volt!"
+   },
+   "background": "orchard",
+   "layers": [
+    {
+     "picture": "jablon-jesien-jablka",
+     "x": 0.64,
+     "y": 0.5,
+     "k": 1.15,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.24,
+     "y": 0.7,
+     "k": 1,
+     "anim": [
+      "look:up",
+      "blink",
+      "joy"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- A kwiatkom pomogły pszczółki i trzmiele - dodał jeżyk. - Przyniosły im pyłek, żeby mogły wyrosnąć jabłka.",
+    "en": "“And the bees and bumblebees helped the flowers,” added the hedgehog. “They brought them pollen, so the apples could grow.”",
+    "de": "„Und den Blüten haben die Bienchen und Hummeln geholfen“, fügte der kleine Igel hinzu. „Sie haben ihnen Blütenstaub gebracht, damit Äpfel wachsen konnten.“",
+    "es": "-Y a las flores las ayudaron las abejas y los abejorros -añadió el erizo-. Les llevaron polen para que pudieran crecer las manzanas.",
+    "fr": "« Et les petites abeilles et les bourdons ont aidé les fleurs, a ajouté le hérisson. Ils leur ont apporté du pollen, pour que les pommes puissent pousser. »",
+    "it": "- E ad aiutare i fiori sono state le apine e i bombi - ha aggiunto il riccetto. - Hanno portato loro il polline, perché potessero crescere le mele.",
+    "pt": "- E as flores foram ajudadas pelas abelhinhas e pelos abelhões - acrescentou o ouriço. - Trouxeram-lhes pólen, para que pudessem crescer maçãs.",
+    "nl": "‘En de bijtjes en hommels hebben de bloemen geholpen,’ zei het egeltje. ‘Ze brachten stuifmeel, zodat er appels konden groeien.’",
+    "sv": "– Och bina och humlorna hjälpte blommorna, sa igelkotten. – De kom med pollen till dem, så att äpplena kunde växa.",
+    "tr": "- Çiçeklere de arılar ve bombus arıları yardım etti - diye ekledi kirpicik. - Onlara polen getirdiler ki elmalar büyüyebilsin.",
+    "ja": "「その花たちを、みつばちさんやマルハナバチがてつだったんだよ」とハリネズミくんが言いました。「かふんをはこんだから、りんごがそだつことができたんだ」",
+    "zh": "“是小蜜蜂和熊蜂帮了花朵，”小刺猬接着说，“它们给花朵送来花粉，苹果才能长出来。”",
+    "uk": "- А квіточкам допомогли бджілки та джмелі, - додав їжачок. - Вони принесли їм пилок, щоб могли вирости яблука.",
+    "cs": "„A kvítkům pomohly včelky a čmeláci,“ dodal ježeček. „Přinesli jim pyl, aby mohla vyrůst jablka.“",
+    "sk": "– A kvietkom pomohli včielky a čmeliaky – dodal ježko. – Priniesli im peľ, aby mohli vyrásť jablká.",
+    "ro": "- Iar florile au fost ajutate de albinuțe și de bondari - a adăugat ariciul. - Le-au adus polen, ca să poată crește merele.",
+    "hu": "– A virágoknak pedig a méhecskék és a poszméhek segítettek – tette hozzá a sünike. – Virágport hoztak nekik, hogy almák nőhessenek."
+   },
+   "background": "orchard",
+   "layers": [
+    {
+     "picture": "jablon-jesien-jablka",
+     "x": 0.5,
+     "y": 0.48,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.2,
+     "y": 0.7,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.8,
+     "y": 0.75,
+     "k": 0.6,
+     "anim": [
+      "talk",
+      "blink"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Bob ukłonił się nisko w stronę ula. - Dziękuję, pszczółki! To wy pomogłyście jabłkom wyrosnąć.",
+    "en": "Bob bowed low towards the beehive. “Thank you, little bees! You helped the apples grow.”",
+    "de": "Bob verbeugte sich tief vor dem Bienenstock. „Danke, liebe Bienchen! Ihr habt den Äpfeln beim Wachsen geholfen.“",
+    "es": "Bob hizo una reverencia hacia la colmena. -¡Gracias, abejitas! Ustedes ayudaron a crecer a las manzanas.",
+    "fr": "Bob s'est incliné bien bas vers la ruche. « Merci, petites abeilles ! C'est vous qui avez aidé les pommes à pousser. »",
+    "it": "Bob ha fatto un inchino profondo verso l'alveare. - Grazie, apine! Siete state voi ad aiutare le mele a crescere.",
+    "pt": "Bob fez uma vénia bem baixinha em direção à colmeia. - Obrigado, abelhinhas! Foram vocês que ajudaram as maçãs a crescer.",
+    "nl": "Bob boog diep naar de bijenkorf. ‘Dank je wel, bijtjes! Jullie hebben de appels helpen groeien.’",
+    "sv": "Bob bugade djupt mot bikupan. – Tack, små bin! Det var ni som hjälpte äpplena att växa.",
+    "tr": "Bob kovana doğru yerlere kadar eğildi. - Teşekkürler, minik arılar! Elmaların büyümesine siz yardım ettiniz.",
+    "ja": "ボブは、みつばちさんのすばこにむかって、ふかくおじぎをしました。「ありがとう、みつばちさん！ みんなのおかげで、りんごがそだったよ」",
+    "zh": "鲍勃朝着蜂箱深深鞠了一躬：“谢谢你们，小蜜蜂！是你们帮苹果长大的。”",
+    "uk": "Боб низько вклонився в бік вулика. - Дякую, бджілки! Це ви допомогли яблукам вирости.",
+    "cs": "Bob se hluboce uklonil směrem k úlu. „Děkuju, včelky! To vy jste pomohly jablkům vyrůst.“",
+    "sk": "Bob sa hlboko uklonil smerom k úľu. – Ďakujem, včielky! Vy ste pomohli jablkám vyrásť.",
+    "ro": "Bob s-a înclinat adânc spre stup. - Mulțumesc, albinuțelor! Voi ați ajutat merele să crească.",
+    "hu": "Bob mélyen meghajolt a kaptár felé. – Köszönöm, méhecskék! Ti segítettetek, hogy megnőjenek az almák."
+   },
+   "background": "orchard",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.74,
+     "y": 0.62,
+     "k": 0.85,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.28,
+     "y": 0.7,
+     "k": 1,
+     "anim": [
+      "talk",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.76,
+     "y": 0.36,
+     "k": 0.3,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Jedno jabłko spadło cichutko w trawę.",
+    "en": "One apple dropped softly into the grass.",
+    "de": "Ein Apfel fiel leise ins Gras.",
+    "es": "Una manzana cayó despacito en la hierba.",
+    "fr": "Une pomme est tombée tout doucement dans l'herbe.",
+    "it": "Una mela è caduta piano piano nell'erba.",
+    "pt": "Uma maçã caiu devagarinho na erva.",
+    "nl": "Eén appel viel zachtjes in het gras.",
+    "sv": "Ett äpple föll tyst ner i gräset.",
+    "tr": "Bir elma usulca çimenlere düştü.",
+    "ja": "りんごがひとつ、そっと草の上におちました。",
+    "zh": "一个苹果轻轻地掉进了草丛里。",
+    "uk": "Одне яблуко тихенько впало в траву.",
+    "cs": "Jedno jablko potichoučku spadlo do trávy.",
+    "sk": "Jedno jablko potichučky spadlo do trávy.",
+    "ro": "Un măr a căzut încetișor în iarbă.",
+    "hu": "Egy alma halkan lepottyant a fűbe."
+   },
+   "background": "orchard",
+   "layers": [
+    {
+     "picture": "apple",
+     "x": 0.5,
+     "y": 0.8,
+     "k": 0.35,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.2,
+     "y": 0.7,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.8,
+     "y": 0.75,
+     "k": 0.6,
+     "anim": []
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- Wiesz, Bobie? - szepnął jeżyk. - W każdym jabłku schowana jest gwiazdka.",
+    "en": "“You know, Bob?” whispered the hedgehog. “There's a star hidden in every apple.”",
+    "de": "„Weißt du was, Bob?“, flüsterte der kleine Igel. „In jedem Apfel ist ein Sternchen versteckt.“",
+    "es": "-¿Sabes, Bob? -susurró el erizo-. En cada manzana hay una estrellita escondida.",
+    "fr": "« Tu sais, Bob ? a chuchoté le hérisson. Dans chaque pomme, il y a une petite étoile cachée. »",
+    "it": "- Sai, Bob? - ha sussurrato il riccetto. - In ogni mela è nascosta una stellina.",
+    "pt": "- Sabes uma coisa, Bob? - sussurrou o ouriço. - Dentro de cada maçã há uma estrelinha escondida.",
+    "nl": "‘Weet je wat, Bob?’ fluisterde het egeltje. ‘In elke appel zit een sterretje verstopt.’",
+    "sv": "– Vet du vad, Bob? viskade igelkotten. – I varje äpple finns en stjärna gömd.",
+    "tr": "- Biliyor musun, Bob? - diye fısıldadı kirpicik. - Her elmanın içinde bir yıldız saklıdır.",
+    "ja": "「ねえ、ボブ、知ってる？」とハリネズミくんがささやきました。「どのりんごの中にも、星がかくれているんだよ」",
+    "zh": "“你知道吗，鲍勃？”小刺猬小声说，“每个苹果里都藏着一颗小星星。”",
+    "uk": "- Знаєш, Бобе? - прошепотів їжачок. - У кожному яблуці захована зірочка.",
+    "cs": "„Víš co, Bobe?“ zašeptal ježeček. „V každém jablku je schovaná hvězdička.“",
+    "sk": "– Vieš, Bob? – zašepkal ježko. – V každom jablku je schovaná hviezdička.",
+    "ro": "- Știi ceva, Bobe? - a șoptit ariciul. - În fiecare măr e ascunsă o steluță.",
+    "hu": "– Tudod, Bob? – suttogta a sünike. – Minden almában egy csillag rejtőzik."
+   },
+   "background": "orchard",
+   "layers": [
+    {
+     "picture": "apple",
+     "x": 0.5,
+     "y": 0.8,
+     "k": 0.35,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.2,
+     "y": 0.7,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.8,
+     "y": 0.75,
+     "k": 0.6,
+     "anim": [
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- Gwiazdka? - Bob zajrzał pod jabłko, potem za jabłko. - Nie widzę żadnej gwiazdki.",
+    "en": "“A star?” Bob looked under the apple, then behind it. “I can't see any star.”",
+    "de": "„Ein Sternchen?“ Bob schaute unter den Apfel, dann hinter den Apfel. „Ich sehe kein Sternchen.“",
+    "es": "-¿Una estrellita? -Bob miró debajo de la manzana y luego detrás-. No veo ninguna estrellita.",
+    "fr": "« Une étoile ? » Bob a regardé sous la pomme, puis derrière la pomme. « Je ne vois pas d'étoile. »",
+    "it": "- Una stellina? - Bob ha guardato sotto la mela, poi dietro la mela. - Non vedo nessuna stellina.",
+    "pt": "- Uma estrelinha? - Bob espreitou por baixo da maçã e depois por trás dela. - Não vejo estrelinha nenhuma.",
+    "nl": "‘Een sterretje?’ Bob keek onder de appel, en toen achter de appel. ‘Ik zie nergens een sterretje.’",
+    "sv": "– En stjärna? Bob tittade under äpplet och sedan bakom äpplet. – Jag ser ingen stjärna.",
+    "tr": "- Yıldız mı? - Bob elmanın altına baktı, sonra arkasına. - Hiç yıldız göremiyorum.",
+    "ja": "「星？」ボブはりんごの下をのぞいて、それからうしろものぞきました。「星なんて、どこにも見えないよ」",
+    "zh": "“小星星？”鲍勃往苹果下面看看，又往苹果后面看看，“我一颗星星也没看见呀。”",
+    "uk": "- Зірочка? - Боб зазирнув під яблуко, потім за яблуко. - Я не бачу жодної зірочки.",
+    "cs": "„Hvězdička?“ Bob se podíval pod jablko, pak za jablko. „Žádnou hvězdičku nevidím.“",
+    "sk": "– Hviezdička? – Bob nazrel pod jablko, potom za jablko. – Nevidím žiadnu hviezdičku.",
+    "ro": "- O steluță? - Bob s-a uitat sub măr, apoi în spatele mărului. - Nu văd nicio steluță.",
+    "hu": "– Csillag? – Bob benézett az alma alá, aztán az alma mögé. – Nem látok semmilyen csillagot."
+   },
+   "background": "orchard",
+   "layers": [
+    {
+     "picture": "apple",
+     "x": 0.55,
+     "y": 0.8,
+     "k": 0.35,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.7,
+     "k": 1,
+     "anim": [
+      "look:right",
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.84,
+     "y": 0.76,
+     "k": 0.6,
+     "anim": [
+      "breathe",
+      "blink"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- Jest w samym środku - zaśmiał się cicho jeżyk. - Gdy przekroisz jabłko w poprzek, zobaczysz gwiazdkę z pestek.",
+    "en": "“It's right in the middle,” the hedgehog laughed softly. “When you cut an apple across, you'll see a little star of seeds.”",
+    "de": "„Es ist ganz in der Mitte“, lachte der kleine Igel leise. „Wenn du einen Apfel quer durchschneidest, siehst du ein Sternchen aus Kernen.“",
+    "es": "-Está justo en el centro -rio bajito el erizo-. Si cortas una manzana a lo ancho, verás una estrellita hecha de semillas.",
+    "fr": "« Elle est tout au milieu, a ri doucement le hérisson. Si tu coupes une pomme en travers, tu verras une petite étoile de pépins. »",
+    "it": "- È proprio nel mezzo - ha riso piano il riccetto. - Quando tagli una mela per traverso, vedi una stellina fatta di semi.",
+    "pt": "- Está mesmo no meio - riu-se baixinho o ouriço. - Quando cortares uma maçã ao meio, na horizontal, vais ver uma estrelinha de pevides.",
+    "nl": "‘Het zit precies in het midden,’ lachte het egeltje zachtjes. ‘Als je een appel dwars doorsnijdt, zie je een sterretje van pitjes.’",
+    "sv": "– Den sitter mitt i, skrattade igelkotten tyst. – När du skär ett äpple på tvären ser du en liten stjärna av kärnor.",
+    "tr": "- Tam ortasında - diye usulca güldü kirpicik. - Bir elmayı enine kestiğinde çekirdeklerden yapılmış bir yıldız görürsün.",
+    "ja": "「まんなかにあるんだよ」とハリネズミくんは、ちいさくわらいました。「りんごを横に切ると、たねでできた星が見えるよ」",
+    "zh": "“就在苹果的正中间，”小刺猬轻轻地笑了，“把苹果横着切开，你就能看到籽儿排成的小星星。”",
+    "uk": "- Вона в самій серединці, - тихо засміявся їжачок. - Коли розріжеш яблуко впоперек, побачиш зірочку з насінинок.",
+    "cs": "„Je úplně uprostřed,“ tiše se zasmál ježeček. „Když jablko rozkrojíš napříč, uvidíš hvězdičku z jadérek.“",
+    "sk": "– Je úplne v strede – potichu sa zasmial ježko. – Keď jablko rozkrojíš naprieč, uvidíš hviezdičku z jadierok.",
+    "ro": "- E chiar în mijloc - a râs încet ariciul. - Când tai un măr de-a curmezișul, vezi o steluță din semințe.",
+    "hu": "– Egészen középen van – nevetett halkan a sünike. – Ha keresztben kettévágod az almát, egy kis csillagot látsz a magokból."
+   },
+   "background": "orchard",
+   "layers": [
+    {
+     "picture": "apple",
+     "x": 0.5,
+     "y": 0.5,
+     "k": 0.7,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.82,
+     "y": 0.75,
+     "k": 0.6,
+     "anim": [
+      "talk",
+      "blink"
+     ]
+    }
+   ],
+   "sparkles": "stars"
+  },
+  {
+   "text": {
+    "pl": "Przyszedł wieczór. Słońce schowało się za sadem, a pszczółki wróciły do ula. Bzz, bzz… coraz ciszej.",
+    "en": "Evening came. The sun slipped behind the orchard, and the bees flew home to their hive. Bzz, bzz… softer and softer.",
+    "de": "Es wurde Abend. Die Sonne versteckte sich hinter dem Obstgarten, und die Bienchen flogen heim in ihren Bienenstock. Bzz, bzz … immer leiser.",
+    "es": "Llegó el atardecer. El sol se escondió detrás del huerto, y las abejitas volvieron a la colmena. Bzz, bzz… cada vez más bajito.",
+    "fr": "Le soir est venu. Le soleil s'est caché derrière le verger, et les petites abeilles sont rentrées à la ruche. Bzz, bzz… de plus en plus doucement.",
+    "it": "È arrivata la sera. Il sole si è nascosto dietro il frutteto, e le apine sono tornate nell'alveare. Bzz, bzz… sempre più piano.",
+    "pt": "Chegou a noitinha. O sol escondeu-se atrás do pomar, e as abelhinhas voltaram para a colmeia. Bzz, bzz… cada vez mais baixinho.",
+    "nl": "Het werd avond. De zon verstopte zich achter de boomgaard, en de bijtjes vlogen terug naar hun bijenkorf. Bzz, bzz… steeds zachter.",
+    "sv": "Kvällen kom. Solen gömde sig bakom fruktträdgården, och bina flög hem till kupan. Bzz, bzz … tystare och tystare.",
+    "tr": "Akşam oldu. Güneş meyve bahçesinin ardına saklandı, minik arılar kovanlarına döndü. Bzz, bzz… gittikçe daha sessiz.",
+    "ja": "夕方になりました。お日さまはりんごばたけのむこうにしずみ、みつばちさんたちはすばこへかえりました。ぶん、ぶん……だんだん、しずかに。",
+    "zh": "傍晚到了。太阳躲到了果园后面，小蜜蜂们飞回了蜂箱。嗡嗡，嗡嗡……越来越轻。",
+    "uk": "Настав вечір. Сонце сховалося за садом, а бджілки повернулися до вулика. Бзз, бзз… дедалі тихіше.",
+    "cs": "Přišel večer. Slunce se schovalo za sad a včelky se vrátily do úlu. Bzz, bzz… čím dál tišeji.",
+    "sk": "Prišiel večer. Slnko sa schovalo za sad a včielky sa vrátili do úľa. Bzz, bzz… stále tichšie.",
+    "ro": "S-a făcut seară. Soarele s-a ascuns după livadă, iar albinuțele s-au întors în stup. Bzz, bzz… tot mai încet.",
+    "hu": "Eljött az este. A nap elbújt a gyümölcsös mögött, a méhecskék pedig hazarepültek a kaptárba. Bzz, bzz… egyre halkabban."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "jablon-jesien-jablka",
+     "x": 0.3,
+     "y": 0.5,
+     "k": 0.95,
+     "anim": []
+    },
+    {
+     "picture": "beehive",
+     "x": 0.74,
+     "y": 0.64,
+     "k": 0.8,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.6,
+     "y": 0.45,
+     "k": 0.28,
+     "anim": [
+      "fly:path"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "W ulu było ciepło i cicho. Pszczółki opuściły czułki i zasnęły aż do rana.",
+    "en": "Inside the hive it was warm and quiet. The bees lowered their antennae and slept until morning.",
+    "de": "Im Bienenstock war es warm und still. Die Bienchen ließen ihre Fühler sinken und schliefen bis zum Morgen.",
+    "es": "Dentro de la colmena hacía calorcito y todo estaba en silencio. Las abejitas bajaron las antenas y se durmieron hasta la mañana.",
+    "fr": "Dans la ruche, il faisait chaud et calme. Les petites abeilles ont baissé leurs antennes et se sont endormies jusqu'au matin.",
+    "it": "Nell'alveare c'erano tepore e silenzio. Le apine hanno abbassato le antenne e hanno dormito fino al mattino.",
+    "pt": "Dentro da colmeia estava quentinho e sossegado. As abelhinhas baixaram as antenas e dormiram até de manhã.",
+    "nl": "In de bijenkorf was het warm en stil. De bijtjes lieten hun voelsprieten zakken en sliepen tot de ochtend.",
+    "sv": "Inne i kupan var det varmt och tyst. Bina sänkte sina antenner och sov ända till morgonen.",
+    "tr": "Kovanın içi sıcacık ve sessizdi. Minik arılar antenlerini indirdi ve sabaha kadar uyudu.",
+    "ja": "すばこの中は、あたたかくてしずかです。みつばちさんたちはしょっかくをさげて、朝までぐっすりねむりました。",
+    "zh": "蜂箱里暖暖的，静悄悄的。小蜜蜂们垂下触角，一直睡到天亮。",
+    "uk": "У вулику було тепло й тихо. Бджілки опустили вусики і заснули аж до ранку.",
+    "cs": "V úlu bylo teplo a ticho. Včelky sklopily tykadla a spaly až do rána.",
+    "sk": "V úli bolo teplo a ticho. Včielky sklopili tykadlá a spali až do rána.",
+    "ro": "În stup era cald și liniște. Albinuțele și-au lăsat antenele în jos și au adormit până dimineață.",
+    "hu": "A kaptárban meleg volt és csend. A méhecskék leengedték a csápjukat, és reggelig aludtak."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "plaster",
+     "x": 0.5,
+     "y": 0.58,
+     "k": 1.3,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.3,
+     "y": 0.5,
+     "k": 0.42,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.52,
+     "y": 0.6,
+     "k": 0.5,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.72,
+     "y": 0.48,
+     "k": 0.42,
+     "anim": [
+      "breathe"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Na niebie zapaliły się gwiazdy. - Popatrz - szepnął Bob. - Gwiazdki na niebie i gwiazdki w jabłkach.",
+    "en": "Stars came out in the sky. “Look,” whispered Bob. “Stars in the sky, and stars in the apples.”",
+    "de": "Am Himmel gingen die Sterne an. „Schau mal“, flüsterte Bob. „Sternchen am Himmel und Sternchen in den Äpfeln.“",
+    "es": "En el cielo se encendieron las estrellas. -Mira -susurró Bob-. Estrellitas en el cielo y estrellitas en las manzanas.",
+    "fr": "Dans le ciel, les étoiles se sont allumées. « Regarde, a chuchoté Bob. Des étoiles dans le ciel, et des étoiles dans les pommes. »",
+    "it": "In cielo si sono accese le stelle. - Guarda - ha sussurrato Bob. - Stelline in cielo e stelline nelle mele.",
+    "pt": "No céu acenderam-se as estrelas. - Olha - sussurrou Bob. - Estrelinhas no céu e estrelinhas nas maçãs.",
+    "nl": "Aan de hemel gingen de sterren aan. ‘Kijk,’ fluisterde Bob. ‘Sterretjes aan de hemel en sterretjes in de appels.’",
+    "sv": "Stjärnorna tändes på himlen. – Titta, viskade Bob. – Stjärnor på himlen och stjärnor i äpplena.",
+    "tr": "Gökyüzünde yıldızlar yandı. - Bak - diye fısıldadı Bob. - Gökyüzünde yıldızlar, elmalarda da yıldızlar.",
+    "ja": "空に星がひかりはじめました。「見てごらん」とボブがささやきました。「空にも星、りんごにも星」",
+    "zh": "天上亮起了星星。“你看，”鲍勃小声说，“天上有星星，苹果里也有星星。”",
+    "uk": "На небі засвітилися зорі. - Подивись, - прошепотів Боб. - Зірочки на небі і зірочки в яблуках.",
+    "cs": "Na nebi se rozsvítily hvězdy. „Podívej,“ zašeptal Bob. „Hvězdičky na nebi a hvězdičky v jablkách.“",
+    "sk": "Na oblohe sa rozsvietili hviezdy. – Pozri – zašepkal Bob. – Hviezdičky na nebi a hviezdičky v jablkách.",
+    "ro": "Pe cer s-au aprins stelele. - Uite - a șoptit Bob. - Steluțe pe cer și steluțe în mere.",
+    "hu": "Az égen kigyúltak a csillagok. – Nézd – suttogta Bob. – Csillagok az égen, és csillagok az almákban."
+   },
+   "background": "sky-stars",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.26,
+     "y": 0.72,
+     "k": 1,
+     "anim": [
+      "look:up",
+      "sleepy"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.74,
+     "y": 0.76,
+     "k": 0.6,
+     "anim": [
+      "sleepy"
+     ]
+    }
+   ],
+   "sparkles": "stars"
+  },
+  {
+   "text": {
+    "pl": "Tylko pan Sowa nie spał, bo sowy czuwają nocą. - Hu-hu - powiedział cichutko. - Śpijcie spokojnie.",
+    "en": "Only Mr Owl stayed awake, because owls keep watch at night. “Hoo-hoo,” he said softly. “Sleep well.”",
+    "de": "Nur Herr Eule schlief nicht, denn Eulen wachen in der Nacht. „Hu-hu“, sagte er ganz leise. „Schlaft gut.“",
+    "es": "Solo el señor Búho no dormía, porque los búhos vigilan de noche. -Uuh, uuh -dijo muy bajito-. Que duerman tranquilos.",
+    "fr": "Seul Monsieur Hibou ne dormait pas, car les hiboux veillent la nuit. « Hou-hou, a-t-il dit tout doucement. Dormez bien. »",
+    "it": "Solo il signor Gufo non dormiva, perché i gufi vegliano di notte. - Uh-uh - ha detto pianissimo. - Dormite tranquilli.",
+    "pt": "Só o senhor Mocho não dormia, porque os mochos ficam de vigia à noite. - Uu-uu - disse ele baixinho. - Dormam descansados.",
+    "nl": "Alleen meneer Uil sliep niet, want uilen waken 's nachts. ‘Oehoe,’ zei hij zachtjes. ‘Slaap lekker.’",
+    "sv": "Bara herr Uggla var vaken, för ugglor vakar på natten. – Ho-ho, sa han stilla. – Sov gott.",
+    "tr": "Bir tek Baykuş Bey uyumadı, çünkü baykuşlar gece nöbet tutar. - Hu-hu - dedi usulca. - Rahat uyuyun.",
+    "ja": "フクロウさんだけは、おきていました。フクロウは、夜にみはりをするからです。「ホー、ホー」とフクロウさんはそっと言いました。「ぐっすりおやすみ」",
+    "zh": "只有猫头鹰先生没有睡觉，因为猫头鹰夜里要守夜。“呜呼，”他轻轻地说，“安心睡吧。”",
+    "uk": "Тільки пан Сова не спав, бо сови вартують уночі. - Угу-угу, - тихенько сказав він. - Спіть спокійно.",
+    "cs": "Jen pan Sova nespal, protože sovy v noci bdí. „Hú-hú,“ řekl potichoučku. „Spěte sladce.“",
+    "sk": "Iba pán Sova nespal, lebo sovy v noci bdejú. – Hú-hú – povedal potichučky. – Spite pokojne.",
+    "ro": "Doar Domnul Bufniță nu dormea, pentru că bufnițele veghează noaptea. - Hu-hu - a spus el încetișor. - Somn ușor.",
+    "hu": "Csak Bagoly úr nem aludt, mert a baglyok éjjel virrasztanak. – Hu-hu – mondta halkan. – Aludjatok nyugodtan."
+   },
+   "background": "meadow-night",
+   "layers": [
+    {
+     "picture": "jablon-jesien-jablka",
+     "x": 0.5,
+     "y": 0.5,
+     "k": 1.25,
+     "anim": []
+    },
+    {
+     "picture": "owl",
+     "x": 0.58,
+     "y": 0.32,
+     "k": 0.4,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "stars"
+  },
+  {
+   "text": {
+    "pl": "Bob usiadł pod jabłonią i przymknął oczy. Obok jeżyk zwinął się w ciepły kłębek. Bzz, bzz… cichutko, dobranoc.",
+    "en": "Bob settled under the apple tree and closed his eyes. Beside him, the hedgehog curled up into a warm little ball. Bzz, bzz… softly now, goodnight.",
+    "de": "Bob setzte sich unter den Apfelbaum und schloss die Augen. Neben ihm rollte sich der kleine Igel zu einer warmen Kugel zusammen. Bzz, bzz … ganz leise, gute Nacht.",
+    "es": "Bob se acomodó bajo el manzano y cerró los ojos. A su lado, el erizo se hizo una bolita calentita. Bzz, bzz… bajito, buenas noches.",
+    "fr": "Bob s'est installé sous le pommier et a fermé les yeux. À côté de lui, le hérisson s'est roulé en une petite boule bien chaude. Bzz, bzz… tout doucement, bonne nuit.",
+    "it": "Bob si è seduto sotto il melo e ha chiuso gli occhi. Accanto a lui il riccetto si è arrotolato in una calda pallina. Bzz, bzz… piano piano, buonanotte.",
+    "pt": "Bob aninhou-se debaixo da macieira e fechou os olhos. Ao lado dele, o ouriço enrolou-se numa bolinha quentinha. Bzz, bzz… baixinho, boa noite.",
+    "nl": "Bob ging onder de appelboom zitten en deed zijn ogen dicht. Naast hem rolde het egeltje zich op tot een warm bolletje. Bzz, bzz… zachtjes, welterusten.",
+    "sv": "Bob satte sig under äppelträdet och slöt ögonen. Bredvid honom rullade igelkotten ihop sig till en varm liten boll. Bzz, bzz … tyst, tyst, godnatt.",
+    "tr": "Bob elma ağacının altına oturdu ve gözlerini yumdu. Yanında kirpicik sıcacık bir yumak olup kıvrıldı. Bzz, bzz… usulca, iyi geceler.",
+    "ja": "ボブはりんごの木の下にすわって、目をとじました。そばでハリネズミくんが、あたたかくまるくなりました。ぶん、ぶん……そっと、おやすみなさい。",
+    "zh": "鲍勃在苹果树下坐好，闭上了眼睛。小刺猬在他身边蜷成一个暖暖的小球。嗡嗡，嗡嗡……轻轻地，晚安。",
+    "uk": "Боб сів під яблунею і заплющив очі. Поруч їжачок згорнувся теплим клубочком. Бзз, бзз… тихенько, на добраніч.",
+    "cs": "Bob se usadil pod jabloní a zavřel oči. Vedle něj se ježeček stočil do teplého klubíčka. Bzz, bzz… potichoučku, dobrou noc.",
+    "sk": "Bob si sadol pod jabloň a privrel oči. Vedľa neho sa ježko stočil do teplého klbka. Bzz, bzz… potichučky, dobrú noc.",
+    "ro": "Bob s-a așezat sub măr și a închis ochii. Lângă el, ariciul s-a făcut un ghem cald. Bzz, bzz… încetișor, noapte bună.",
+    "hu": "Bob leült az almafa alá, és lehunyta a szemét. Mellette a sünike meleg gombóccá gömbölyödött. Bzz, bzz… halkan, jó éjszakát."
+   },
+   "background": "meadow-night",
+   "layers": [
+    {
+     "picture": "jablon-jesien-jablka",
+     "x": 0.56,
+     "y": 0.47,
+     "k": 1.15
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.3,
+     "y": 0.75,
+     "k": 1
+    },
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.7,
+     "k": 0.85,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.3,
+     "y": 0.75,
+     "k": 1,
+     "front": 60
+    },
+    {
+     "picture": "kupka-lisci",
+     "x": 0.76,
+     "y": 0.79,
+     "k": 0.62
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.76,
+     "y": 0.77,
+     "k": 0.42,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "kupka-lisci",
+     "x": 0.76,
+     "y": 0.79,
+     "k": 0.62,
+     "front": 58
+    }
+   ],
+   "sparkles": "fireflies"
+  }
+ ],
+ "end": {
+  "pl": "Dobranoc, pszczółki. Dobranoc, jabłonko. Dobranoc, Bobie.",
+  "en": "Goodnight, little bees. Goodnight, apple tree. Goodnight, Bob.",
+  "de": "Gute Nacht, ihr Bienchen. Gute Nacht, Apfelbäumchen. Gute Nacht, Bob.",
+  "es": "Buenas noches, abejitas. Buenas noches, manzano. Buenas noches, Bob.",
+  "fr": "Bonne nuit, petites abeilles. Bonne nuit, petit pommier. Bonne nuit, Bob.",
+  "it": "Buonanotte, apine. Buonanotte, melo. Buonanotte, Bob.",
+  "pt": "Boa noite, abelhinhas. Boa noite, macieira. Boa noite, Bob.",
+  "nl": "Welterusten, bijtjes. Welterusten, appelboom. Welterusten, Bob.",
+  "sv": "Godnatt, små bin. Godnatt, äppelträd. Godnatt, Bob.",
+  "tr": "İyi geceler, minik arılar. İyi geceler, elma ağacı. İyi geceler, Bob.",
+  "ja": "おやすみ、みつばちさん。おやすみ、りんごの木。おやすみ、ボブ。",
+  "zh": "晚安，小蜜蜂。晚安，苹果树。晚安，鲍勃。",
+  "uk": "На добраніч, бджілки. На добраніч, яблунько. На добраніч, Бобе.",
+  "cs": "Dobrou noc, včelky. Dobrou noc, jabloňko. Dobrou noc, Bobe.",
+  "sk": "Dobrú noc, včielky. Dobrú noc, jabloňka. Dobrú noc, Bob.",
+  "ro": "Noapte bună, albinuțelor. Noapte bună, mărule. Noapte bună, Bob.",
+  "hu": "Jó éjszakát, méhecskék. Jó éjszakát, almafa. Jó éjszakát, Bob."
+ },
+ "facts_checked": [
+  {
+   "claim": "Jabłoń kwitnie wiosną (w Polsce zwykle koniec kwietnia–maj); kwiaty białe z różowym nalotem.",
+   "claims": {
+    "de": "Der Apfelbaum blüht im Frühling (in Polen meist Ende April bis Mai); die Blüten sind weiß mit einem rosa Hauch.",
+    "es": "El manzano florece en primavera (en Polonia, normalmente de finales de abril a mayo); sus flores son blancas con un tono rosado.",
+    "fr": "Le pommier fleurit au printemps (en Pologne, généralement de fin avril à mai) ; ses fleurs sont blanches teintées de rose.",
+    "it": "Il melo fiorisce in primavera (in Polonia di solito tra fine aprile e maggio); i fiori sono bianchi con sfumature rosa.",
+    "pt": "A macieira floresce na primavera (na Polónia, geralmente entre o fim de abril e maio); as flores são brancas com um tom rosado.",
+    "nl": "De appelboom bloeit in de lente (in Polen meestal eind april tot mei); de bloemen zijn wit met een roze waas.",
+    "sv": "Äppelträdet blommar på våren (i Polen vanligtvis från slutet av april till maj); blommorna är vita med en rosa ton.",
+    "tr": "Elma ağacı ilkbaharda çiçek açar (Polonya'da genellikle nisan sonu–mayıs); çiçekleri beyazdır ve hafif pembe tonludur.",
+    "ja": "りんごの木は春に開花します（ポーランドでは通常4月下旬〜5月）。花は白く、ほんのりピンク色を帯びています。",
+    "zh": "苹果树在春天开花（在波兰通常是4月底到5月）；花是白色的，带一点粉红色。",
+    "uk": "Яблуня цвіте навесні (у Польщі зазвичай наприкінці квітня - у травні); квіти білі з рожевим відтінком.",
+    "cs": "Jabloň kvete na jaře (ve střední Evropě obvykle od konce dubna do května); květy jsou bílé s růžovým nádechem.",
+    "sk": "Jabloň kvitne na jar (v strednej Európe zvyčajne koncom apríla až v máji); kvety sú biele s ružovým nádychom.",
+    "ro": "Mărul înflorește primăvara (în Polonia, de obicei la sfârșitul lui aprilie și în mai); florile sunt albe, cu o nuanță roz.",
+    "hu": "Az almafa tavasszal virágzik (Lengyelországban általában április végétől májusig); virágai fehérek, rózsaszínes árnyalattal."
+   },
+   "source": "https://canr.msu.edu/apples/horticulture/pollination"
+  },
+  {
+   "claim": "Pszczoły odwiedzają kwiaty po nektar (słodki sok) i pyłek; przy okazji przenoszą pyłek między kwiatami. Kwiaty jabłoni zapylają pszczoły miodne, trzmiele i dzikie pszczoły.",
+   "claims": {
+    "de": "Bienen besuchen Blüten, um Nektar (süßen Saft) und Pollen zu sammeln; dabei tragen sie Pollen von Blüte zu Blüte. Apfelblüten werden von Honigbienen, Hummeln und Wildbienen bestäubt.",
+    "es": "Las abejas visitan las flores para buscar néctar (un jugo dulce) y polen; al hacerlo, llevan polen de una flor a otra. Las flores del manzano las polinizan las abejas melíferas, los abejorros y las abejas silvestres.",
+    "fr": "Les abeilles visitent les fleurs pour le nectar (un jus sucré) et le pollen ; ce faisant, elles transportent le pollen d'une fleur à l'autre. Les fleurs de pommier sont pollinisées par les abeilles domestiques, les bourdons et les abeilles sauvages.",
+    "it": "Le api visitano i fiori per il nettare (un succo dolce) e il polline; intanto trasportano il polline da un fiore all'altro. I fiori del melo sono impollinati da api mellifere, bombi e api selvatiche.",
+    "pt": "As abelhas visitam as flores para recolher néctar (um sumo doce) e pólen; ao fazê-lo, transportam pólen de flor em flor. As flores da macieira são polinizadas por abelhas-melíferas, abelhões e abelhas selvagens.",
+    "nl": "Bijen bezoeken bloemen voor nectar (zoet sap) en stuifmeel; onderweg brengen ze stuifmeel van bloem naar bloem. Appelbloesem wordt bestoven door honingbijen, hommels en wilde bijen.",
+    "sv": "Bin besöker blommor för att hämta nektar (en söt saft) och pollen, och samtidigt för de pollen mellan blommorna. Äppelblommor pollineras av honungsbin, humlor och vildbin.",
+    "tr": "Arılar çiçekleri nektar (tatlı özsu) ve polen için ziyaret eder; bu sırada poleni çiçekten çiçeğe taşırlar. Elma çiçeklerini bal arıları, bombus arıları ve yabani arılar tozlar.",
+    "ja": "ハチは蜜（甘い汁）と花粉を求めて花を訪れ、そのときに花から花へ花粉を運びます。りんごの花は、ミツバチ、マルハナバチ、野生のハチによって受粉します。",
+    "zh": "蜜蜂到花朵上采花蜜（甜甜的汁液）和花粉，顺便把花粉从一朵花带到另一朵花。给苹果花传粉的有蜜蜂、熊蜂和野生蜂。",
+    "uk": "Бджоли відвідують квіти заради нектару (солодкого соку) та пилку; при цьому вони переносять пилок між квітами. Квіти яблуні запилюють медоносні бджоли, джмелі та дикі бджоли.",
+    "cs": "Včely navštěvují květy kvůli nektaru (sladké šťávě) a pylu; přitom přenášejí pyl z květu na květ. Květy jabloní opylují včely medonosné, čmeláci a volně žijící včely.",
+    "sk": "Včely navštevujú kvety kvôli nektáru (sladkej šťave) a peľu; popritom prenášajú peľ medzi kvetmi. Kvety jabloní opeľujú včely medonosné, čmele a voľne žijúce včely.",
+    "ro": "Albinele vizitează florile pentru nectar (un suc dulce) și pentru polen; tot atunci duc polenul de la o floare la alta. Florile de măr sunt polenizate de albinele melifere, de bondari și de albinele sălbatice.",
+    "hu": "A méhek nektárért (édes lé) és virágporért keresik fel a virágokat; közben virágport visznek át egyik virágról a másikra. Az almavirágokat házi méhek, poszméhek és vadméhek porozzák be."
+   },
+   "source": "https://www.ontario.ca/page/wild-bees-apple-orchards"
+  },
+  {
+   "claim": "Pyłek przykleja się do gęstych, rozgałęzionych włosków na ciele pszczoły (pomaga ładunek elektrostatyczny).",
+   "claims": {
+    "de": "Pollen bleibt an den dichten, verzweigten Haaren am Körper der Biene haften (elektrostatische Ladung hilft dabei).",
+    "es": "El polen se pega a los pelos densos y ramificados del cuerpo de la abeja (ayuda la carga electrostática).",
+    "fr": "Le pollen se colle aux poils denses et ramifiés du corps de l'abeille (une charge électrostatique y contribue).",
+    "it": "Il polline si attacca ai fitti peli ramificati sul corpo dell'ape (aiuta anche la carica elettrostatica).",
+    "pt": "O pólen fica preso aos pelos densos e ramificados do corpo da abelha (a carga eletrostática ajuda).",
+    "nl": "Stuifmeel blijft plakken aan de dichte, vertakte haartjes op het lijf van de bij (statische elektriciteit helpt daarbij).",
+    "sv": "Pollen fastnar i de täta, grenade håren på biets kropp (statisk elektricitet hjälper till).",
+    "tr": "Polen, arının vücudundaki sık ve dallı tüylere yapışır (elektrostatik yük buna yardımcı olur).",
+    "ja": "花粉は、ハチの体に密に生えた枝分かれした毛にくっつきます（静電気も役立っています）。",
+    "zh": "花粉会粘在蜜蜂身上浓密、分叉的细毛上（静电也有帮助）。",
+    "uk": "Пилок прилипає до густих, розгалужених волосків на тілі бджоли (цьому допомагає електростатичний заряд).",
+    "cs": "Pyl se zachytí na hustých, rozvětvených chloupcích na těle včely (pomáhá tomu elektrostatický náboj).",
+    "sk": "Peľ sa prichytáva na husté, rozvetvené chĺpky na tele včely (pomáha pri tom elektrostatický náboj).",
+    "ro": "Polenul se lipește de perișorii deși și ramificați de pe corpul albinei (o ajută sarcina electrostatică).",
+    "hu": "A virágpor a méh testét borító sűrű, elágazó szőrszálakra tapad (ebben az elektrosztatikus töltés is segít)."
+   },
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5599473"
+  },
+  {
+   "claim": "Jabłonie potrzebują pyłku z innej jabłoni (innej odmiany), dlatego owady latające „z jabłoni na jabłoń” są tak ważne.",
+   "claims": {
+    "de": "Apfelbäume brauchen Pollen von einem anderen Apfelbaum (einer anderen Sorte), deshalb sind Insekten, die „von Apfelbaum zu Apfelbaum“ fliegen, so wichtig.",
+    "es": "Los manzanos necesitan polen de otro manzano (de otra variedad), por eso son tan importantes los insectos que vuelan «de manzano en manzano».",
+    "fr": "Les pommiers ont besoin du pollen d'un autre pommier (d'une autre variété) ; c'est pourquoi les insectes qui volent « de pommier en pommier » sont si importants.",
+    "it": "I meli hanno bisogno del polline di un altro melo (di un'altra varietà), per questo gli insetti che volano «di melo in melo» sono così importanti.",
+    "pt": "As macieiras precisam de pólen de outra macieira (de outra variedade), por isso os insetos que voam «de macieira em macieira» são tão importantes.",
+    "nl": "Appelbomen hebben stuifmeel van een andere appelboom (een ander ras) nodig; daarom zijn insecten die van appelboom naar appelboom vliegen zo belangrijk.",
+    "sv": "Äppelträd behöver pollen från ett annat äppelträd (av en annan sort), därför är insekter som flyger ”från äppelträd till äppelträd” så viktiga.",
+    "tr": "Elma ağaçları başka bir elma ağacının (başka bir çeşidin) polenine ihtiyaç duyar; bu yüzden “ağaçtan ağaca” uçan böcekler çok önemlidir.",
+    "ja": "りんごの木は別の木（別の品種）の花粉を必要とするため、「木から木へ」飛びまわる昆虫がとても大切です。",
+    "zh": "苹果树需要另一棵苹果树（另一个品种）的花粉，所以在苹果树之间来回飞的昆虫非常重要。",
+    "uk": "Яблуням потрібен пилок з іншої яблуні (іншого сорту), тому комахи, що літають «з яблуні на яблуню», такі важливі.",
+    "cs": "Jabloně potřebují pyl z jiné jabloně (jiné odrůdy), proto je tak důležitý hmyz, který létá „z jabloně na jabloň“.",
+    "sk": "Jablone potrebujú peľ z inej jablone (inej odrody), preto je hmyz, ktorý lieta „z jablone na jabloň“, taký dôležitý.",
+    "ro": "Merii au nevoie de polen de la alt măr (de alt soi), de aceea insectele care zboară „din măr în măr” sunt atât de importante.",
+    "hu": "Az almafáknak egy másik almafa (másik fajta) virágporára van szükségük, ezért olyan fontosak a „fáról fára” repülő rovarok."
+   },
+   "source": "https://extension.psu.edu/orchard-pollination-pollinizers-pollinators-and-weather"
+  },
+  {
+   "claim": "Po zapyleniu płatki opadają, a z kwiatu zaczyna rosnąć małe jabłuszko; rośnie przez lato i dojrzewa jesienią (większość odmian sierpień–październik).",
+   "claims": {
+    "de": "Nach der Bestäubung fallen die Blütenblätter ab, und aus der Blüte beginnt ein kleiner Apfel zu wachsen; er wächst den Sommer über und reift im Herbst (die meisten Sorten August bis Oktober).",
+    "es": "Después de la polinización, los pétalos caen y de la flor empieza a crecer una manzanita; crece durante el verano y madura en otoño (la mayoría de las variedades, de agosto a octubre).",
+    "fr": "Après la pollinisation, les pétales tombent et une petite pomme commence à se former à partir de la fleur ; elle grossit pendant l'été et mûrit à l'automne (d'août à octobre pour la plupart des variétés).",
+    "it": "Dopo l'impollinazione i petali cadono e dal fiore comincia a crescere una piccola mela; cresce durante l'estate e matura in autunno (la maggior parte delle varietà tra agosto e ottobre).",
+    "pt": "Depois da polinização, as pétalas caem e da flor começa a crescer uma pequena maçã; cresce durante o verão e amadurece no outono (na maioria das variedades, entre agosto e outubro).",
+    "nl": "Na de bestuiving vallen de bloemblaadjes af en begint er uit de bloem een klein appeltje te groeien; het groeit de hele zomer en rijpt in de herfst (bij de meeste rassen van augustus tot oktober).",
+    "sv": "Efter pollineringen faller kronbladen av och ur blomman börjar ett litet äpple växa; det växer under sommaren och mognar på hösten (de flesta sorter i augusti–oktober).",
+    "tr": "Tozlaşmadan sonra taç yapraklar dökülür ve çiçekten küçük bir elma büyümeye başlar; elma yaz boyunca büyür ve sonbaharda olgunlaşır (çoğu çeşitte ağustos–ekim).",
+    "ja": "受粉すると花びらが落ち、花から小さなりんごが育ち始めます。実は夏のあいだに大きくなり、秋に熟します（多くの品種で8月〜10月）。",
+    "zh": "传粉之后花瓣会落下，花朵里开始长出小苹果；小苹果整个夏天都在长大，秋天成熟（大多数品种在8月到10月）。",
+    "uk": "Після запилення пелюстки опадають, а з квітки починає рости маленьке яблучко; воно росте все літо й достигає восени (більшість сортів - у серпні–жовтні).",
+    "cs": "Po opylení opadají okvětní lístky a z květu začne růst malé jablíčko; roste přes léto a dozrává na podzim (většina odrůd od srpna do října).",
+    "sk": "Po opelení lupienky opadnú a z kvetu začne rásť malé jabĺčko; rastie celé leto a dozrieva na jeseň (väčšina odrôd august až október).",
+    "ro": "După polenizare, petalele cad, iar din floare începe să crească un măr mic; acesta crește peste vară și se coace toamna (la majoritatea soiurilor, din august până în octombrie).",
+    "hu": "Beporzás után a szirmok lehullanak, a virágból pedig kis alma kezd nőni; nyáron át növekszik, és ősszel érik be (a legtöbb fajta augusztus és október között)."
+   },
+   "source": "https://www.uvm.edu/d10-files/documents/2024-08/apple-pollination-web2.pdf"
+  },
+  {
+   "claim": "Jabłko przekrojone w poprzek pokazuje gwiazdkę: zwykle pięć komór nasiennych z pestkami (w pełni zapylone jabłko ma do 10 pestek).",
+   "claims": {
+    "de": "Ein quer durchgeschnittener Apfel zeigt einen Stern: meist fünf Samenkammern mit Kernen (ein vollständig bestäubter Apfel hat bis zu 10 Kerne).",
+    "es": "Una manzana cortada a lo ancho muestra una estrella: normalmente cinco cavidades con semillas (una manzana bien polinizada tiene hasta 10 semillas).",
+    "fr": "Une pomme coupée en travers montre une étoile : en général cinq loges contenant les pépins (une pomme entièrement pollinisée a jusqu'à 10 pépins).",
+    "it": "Una mela tagliata per traverso mostra una stella: di solito cinque logge con i semi (una mela completamente impollinata ha fino a 10 semi).",
+    "pt": "Uma maçã cortada na horizontal mostra uma estrela: normalmente cinco cavidades com sementes (uma maçã totalmente polinizada tem até 10 sementes).",
+    "nl": "Een appel die je dwars doorsnijdt, laat een ster zien: meestal vijf zaadhokjes met pitten (een volledig bestoven appel heeft tot 10 pitten).",
+    "sv": "Ett äpple som skärs på tvären visar en stjärna: oftast fem kärnhus med kärnor (ett helt pollinerat äpple har upp till 10 kärnor).",
+    "tr": "Enine kesilen elmada bir yıldız görünür: genellikle çekirdeklerin bulunduğu beş bölme (tam tozlaşmış bir elmada 10'a kadar çekirdek olur).",
+    "ja": "りんごを横に切ると星の形が見えます。ふつうは種の入った部屋が5つあります（十分に受粉したりんごには種が最大10個あります）。",
+    "zh": "把苹果横着切开，可以看到一颗“星星”：通常是五个种子室，里面有籽（充分授粉的苹果最多有10颗籽）。",
+    "uk": "Яблуко, розрізане впоперек, показує зірочку: зазвичай п’ять насінних камер із насінинками (у повністю запиленому яблуці буває до 10 насінин).",
+    "cs": "Jablko rozkrojené napříč ukáže hvězdičku: obvykle pět semenných pouzder s jadérky (plně opylené jablko má až 10 jadérek).",
+    "sk": "Jablko rozkrojené naprieč ukáže hviezdičku: zvyčajne päť semenných komôrok s jadierkami (úplne opelené jablko má až 10 jadierok).",
+    "ro": "Un măr tăiat de-a curmezișul arată o steluță: de obicei cinci loje cu semințe (un măr polenizat complet are până la 10 semințe).",
+    "hu": "Ha az almát keresztben vágjuk ketté, csillag látszik: általában öt magház, bennük a magokkal (a teljesen beporzott almában legfeljebb 10 mag van)."
+   },
+   "source": "https://classroomscience.org/articles/fyi/check-apple-pollination"
+  },
+  {
+   "claim": "Pszczoły miodne zbierają pokarm za dnia, na noc zostają w ulu i śpią; podczas snu opuszczają czułki (badania W. Kaisera).",
+   "claims": {
+    "de": "Honigbienen sammeln tagsüber Nahrung, nachts bleiben sie im Bienenstock und schlafen; im Schlaf senken sie ihre Fühler (Forschung von W. Kaiser).",
+    "es": "Las abejas melíferas recolectan alimento de día; por la noche se quedan en la colmena y duermen; mientras duermen, bajan las antenas (estudios de W. Kaiser).",
+    "fr": "Les abeilles domestiques récoltent leur nourriture le jour ; la nuit, elles restent dans la ruche et dorment ; pendant leur sommeil, elles baissent leurs antennes (travaux de W. Kaiser).",
+    "it": "Le api mellifere raccolgono il cibo di giorno, di notte restano nell'alveare e dormono; durante il sonno abbassano le antenne (studi di W. Kaiser).",
+    "pt": "As abelhas-melíferas recolhem alimento durante o dia; à noite ficam na colmeia e dormem, e enquanto dormem baixam as antenas (estudos de W. Kaiser).",
+    "nl": "Honingbijen verzamelen overdag voedsel, blijven 's nachts in de bijenkorf en slapen; tijdens het slapen laten ze hun voelsprieten zakken (onderzoek van W. Kaiser).",
+    "sv": "Honungsbin samlar föda på dagen, stannar i kupan på natten och sover; när de sover sänker de antennerna (forskning av W. Kaiser).",
+    "tr": "Bal arıları gündüz yiyecek toplar, geceyi kovanda uyuyarak geçirir; uyurken antenlerini indirirler (W. Kaiser'in araştırmaları).",
+    "ja": "ミツバチは昼間に食べ物を集め、夜は巣箱にとどまって眠ります。眠っているあいだは触角を下げています（W・カイザーの研究）。",
+    "zh": "蜜蜂白天采集食物，夜里留在蜂箱里睡觉；睡觉时会垂下触角（W. Kaiser的研究）。",
+    "uk": "Медоносні бджоли збирають їжу вдень, на ніч залишаються у вулику й сплять; під час сну вони опускають вусики (дослідження В. Кайзера).",
+    "cs": "Včely medonosné sbírají potravu ve dne, na noc zůstávají v úlu a spí; ve spánku sklopí tykadla (výzkumy W. Kaisera).",
+    "sk": "Včely medonosné zbierajú potravu cez deň, na noc zostávajú v úli a spia; počas spánku sklápajú tykadlá (výskumy W. Kaisera).",
+    "ro": "Albinele melifere adună hrană ziua, iar noaptea rămân în stup și dorm; în timpul somnului își lasă antenele în jos (cercetările lui W. Kaiser).",
+    "hu": "A házi méhek nappal gyűjtenek táplálékot, éjszakára a kaptárban maradnak és alszanak; alvás közben leengedik a csápjukat (W. Kaiser kutatásai)."
+   },
+   "source": "https://www.bbka.org.uk/do-honeybees-sleep"
+  },
+  {
+   "claim": "Sowy (np. puszczyk) są aktywne nocą, więc „czuwają nocą”.",
+   "claims": {
+    "de": "Eulen (z. B. der Waldkauz) sind nachts aktiv, deshalb „wachen sie in der Nacht“.",
+    "es": "Los búhos y otras aves rapaces nocturnas (por ejemplo, el cárabo) están activos de noche, por eso «vigilan de noche».",
+    "fr": "Les chouettes et les hiboux (par exemple la chouette hulotte) sont actifs la nuit, c'est pourquoi ils « veillent la nuit ».",
+    "it": "I gufi e le civette (per esempio l'allocco) sono attivi di notte, quindi «vegliano di notte».",
+    "pt": "Os mochos e as corujas (por exemplo, a coruja-do-mato) são ativos à noite, por isso «ficam de vigia à noite».",
+    "nl": "Uilen (bijvoorbeeld de bosuil) zijn 's nachts actief, dus ze 'waken 's nachts'.",
+    "sv": "Ugglor (till exempel kattugglan) är aktiva på natten, så de ”vakar på natten”.",
+    "tr": "Baykuşlar (örneğin alaca baykuş) gece etkindir, bu yüzden “gece nöbet tutarlar”.",
+    "ja": "フクロウ（モリフクロウなど）は夜に活動するので、「夜に見張りをしている」と言えます。",
+    "zh": "猫头鹰（比如灰林鸮）在夜里活动，所以说它们“夜里守夜”。",
+    "uk": "Сови (наприклад, сірі сови) активні вночі, тому вони «вартують уночі».",
+    "cs": "Sovy (např. puštík obecný) jsou aktivní v noci, proto „v noci bdí“.",
+    "sk": "Sovy (napr. sova obyčajná) sú aktívne v noci, preto „v noci bdejú“.",
+    "ro": "Bufnițele (de exemplu huhurezul mic) sunt active noaptea, așa că „veghează noaptea”.",
+    "hu": "A baglyok (például a macskabagoly) éjjel aktívak, ezért „éjjel virrasztanak”."
+   },
+   "source": "https://www.rspb.org.uk/birds-and-wildlife/tawny-owl"
+  }
+ ]
+}

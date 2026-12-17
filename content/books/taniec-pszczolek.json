@@ -1,0 +1,1671 @@
+{
+ "slug": "taniec-pszczolek",
+ "episode": "bob-pszczoly-taniec",
+ "status": "published",
+ "langs": [
+  "pl",
+  "en",
+  "de",
+  "es",
+  "fr",
+  "it",
+  "pt",
+  "nl",
+  "sv",
+  "tr",
+  "ja",
+  "zh",
+  "uk",
+  "cs",
+  "sk",
+  "ro",
+  "hu"
+ ],
+ "title": {
+  "pl": "Bob i taniec pszczółki",
+  "en": "Bob and the little bee's dance",
+  "de": "Bob und der Tanz der kleinen Biene",
+  "es": "Bob y el baile de la abejita",
+  "fr": "Bob et la danse de la petite abeille",
+  "it": "Bob e la danza dell'apina",
+  "pt": "O Bob e a dança da abelhinha",
+  "nl": "Bob en de dans van het bijtje",
+  "sv": "Bob och det lilla biets dans",
+  "tr": "Sülün Bob ve küçük arının dansı",
+  "ja": "ボブとミツバチさんのダンス",
+  "zh": "鲍勃和小蜜蜂的舞蹈",
+  "uk": "Боб і танець бджілки",
+  "cs": "Bob a tanec včelky",
+  "sk": "Bob a tanec včielky",
+  "ro": "Bob și dansul albinuței",
+  "hu": "Bob és a méhecske tánca"
+ },
+ "blurb": {
+  "pl": "Pszczółka kręci się po plastrze. Czy zgubiła drogę? Bob i jeżyk odkrywają, co mówi jej taniec.",
+  "en": "A little bee is going round and round on the honeycomb. Has she lost her way? Bob and the hedgehog find out what her dance says.",
+  "de": "Eine kleine Biene dreht sich auf der Wabe im Kreis. Hat sie sich verirrt? Bob und der kleine Igel finden heraus, was ihr Tanz bedeutet.",
+  "es": "Una abejita da vueltas y vueltas sobre el panal. ¿Se habrá perdido? Bob y el erizo descubren lo que dice su baile.",
+  "fr": "Une petite abeille tourne et tourne sur le rayon de miel. S'est-elle perdue ? Bob et le petit hérisson découvrent ce que dit sa danse.",
+  "it": "Un'apina gira e gira sul favo. Si sarà persa? Bob e il riccetto scoprono che cosa dice la sua danza.",
+  "pt": "Uma abelhinha anda às voltas no favo. Ter-se-á perdido? O Bob e o ouriço descobrem o que diz a sua dança.",
+  "nl": "Een bijtje draait rondjes op de honingraat. Is ze de weg kwijt? Bob en het egeltje ontdekken wat haar dans vertelt.",
+  "sv": "Ett litet bi snurrar runt, runt på vaxkakan. Har hon gått vilse? Bob och lilla igelkotten tar reda på vad hennes dans säger.",
+  "tr": "Küçük bir arı peteğin üstünde dönüp duruyor. Yolunu mu kaybetti? Sülün Bob ve kirpicik, dansının ne anlattığını keşfediyor.",
+  "ja": "ちいさなミツバチさんが、はちのすの上でくるくるまわっています。みちにまよったのかな？ キジのボブとハリネズミくんが、そのダンスがなにを言っているのか、見つけます。",
+  "zh": "小蜜蜂在蜂巢上转呀转。她迷路了吗？野鸡鲍勃和小刺猬发现了她的舞蹈在说什么。",
+  "uk": "Бджілка кружляє по стільнику. Невже вона загубилася? Боб і їжачок дізнаються, що каже її танець.",
+  "cs": "Včelka se točí dokola po plástvi. Že by zabloudila? Bob a ježeček zjistí, co říká její tanec.",
+  "sk": "Včielka sa krúti po plástoch. Žeby zablúdila? Bob a ježko zisťujú, čo hovorí jej tanec.",
+  "ro": "O albinuță se tot învârte pe fagure. S-a rătăcit oare? Bob și ariciul descoperă ce spune dansul ei.",
+  "hu": "A méhecske körbe-körbe jár a lépen. Talán eltévedt? Bob és a sünike kiderítik, mit mond a tánca."
+ },
+ "age": "2–6",
+ "minutes": 7,
+ "cover": {
+  "background": "meadow-dusk",
+  "layers": [
+   {
+    "picture": "beehive",
+    "x": 0.68,
+    "y": 0.58,
+    "k": 0.85,
+    "anim": [
+     "breathe"
+    ]
+   },
+   {
+    "picture": "bazant",
+    "x": 0.32,
+    "y": 0.64,
+    "k": 1,
+    "anim": [
+     "breathe",
+     "blink",
+     "look:right"
+    ]
+   },
+   {
+    "picture": "bee",
+    "x": 0.56,
+    "y": 0.34,
+    "k": 0.32,
+    "anim": [
+     "fly:loop"
+    ]
+   }
+  ]
+ },
+ "pages": [
+  {
+   "text": {
+    "pl": "Słońce grzało łąkę, a kwiatki kiwały główkami. Bażant Bob spacerował dumnie i co chwilę oglądał się na swój piękny ogon.",
+    "en": "The sun warmed the meadow, and the flowers nodded their heads. Bob the pheasant strolled along proudly, looking back at his beautiful tail every now and then.",
+    "de": "Die Sonne wärmte die Wiese, und die Blumen nickten mit den Köpfchen. Fasan Bob spazierte stolz umher und schaute sich immer wieder nach seinem schönen Schwanz um.",
+    "es": "El sol calentaba la pradera y las florecitas movían la cabecita. El faisán Bob paseaba muy orgulloso y, a cada rato, se volvía para mirar su hermosa cola.",
+    "fr": "Le soleil réchauffait la prairie, et les fleurs hochaient la tête. Bob le faisan se promenait fièrement et se retournait de temps en temps pour admirer sa belle queue.",
+    "it": "Il sole scaldava il prato e i fiorellini dondolavano la testolina. Il fagiano Bob passeggiava tutto fiero e ogni tanto si voltava a guardare la sua bella coda.",
+    "pt": "O sol aquecia o prado e as flores abanavam as cabecinhas. O faisão Bob passeava todo vaidoso e, de vez em quando, olhava para trás para ver a sua bela cauda.",
+    "nl": "De zon verwarmde de wei en de bloemetjes knikten met hun kopjes. Fazant Bob wandelde trots rond en keek steeds even om naar zijn prachtige staart.",
+    "sv": "Solen värmde ängen, och blommorna nickade med huvudet. Fasanen Bob promenerade stolt omkring och tittade då och då bakåt på sin vackra stjärt.",
+    "tr": "Güneş çayırı ısıtıyordu, çiçekler de başlarını sallıyordu. Sülün Bob gururla geziniyor, arada bir dönüp güzel kuyruğuna bakıyordu.",
+    "ja": "おひさまが、のはらをぽかぽかあたためていました。お花たちは、こっくりこっくりうなずいています。キジのボブはむねをはってさんぽしながら、ときどき、じぶんのきれいなしっぽをふりかえって見ました。",
+    "zh": "太阳晒暖了草地，花儿点着小脑袋。野鸡鲍勃神气地散着步，时不时回头看看自己漂亮的尾巴。",
+    "uk": "Сонце гріло лужок, а квіточки кивали голівками. Фазан Боб гордо походжав і раз у раз озирався на свій гарний хвіст.",
+    "cs": "Sluníčko hřálo louku a kytičky kývaly hlavičkami. Bažant Bob se pyšně procházel a každou chvíli se ohlížel na svůj krásný ocas.",
+    "sk": "Slnko hrialo lúku a kvietky kývali hlavičkami. Bažant Bob sa hrdo prechádzal a každú chvíľu sa obzeral na svoj krásny chvost.",
+    "ro": "Soarele încălzea pajiștea, iar florile dădeau din căpșoare. Fazanul Bob se plimba mândru și, din când în când, se uita înapoi la coada lui frumoasă.",
+    "hu": "A nap melegítette a rétet, a virágok bólogattak. Bob, a fácán büszkén sétált, és újra meg újra hátranézett a gyönyörű farkára."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "stokrotka",
+     "x": 0.78,
+     "y": 0.8,
+     "k": 0.45,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.36,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "walk:from-left",
+      "blink"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Bzz, bzz… Tuż obok przeleciała mała pszczółka. Była na kwiatkach, a teraz wracała do domu.",
+    "en": "Bzz, bzz… A little bee flew right past him. She had been visiting the flowers, and now she was flying home.",
+    "de": "Bzz, bzz… Ganz nah flog eine kleine Biene vorbei. Sie war bei den Blumen gewesen, und jetzt flog sie nach Hause.",
+    "es": "Bzz, bzz… Muy cerca pasó volando una abejita. Había estado en las flores y ahora volvía a casa.",
+    "fr": "Bzz, bzz… Une petite abeille passa tout près de lui. Elle avait rendu visite aux fleurs, et maintenant elle rentrait à la maison.",
+    "it": "Bzz, bzz… Proprio lì accanto passò in volo una piccola ape. Era stata sui fiori e ora tornava a casa.",
+    "pt": "Bzz, bzz… Mesmo ao lado passou a voar uma abelhinha. Tinha andado pelas flores e agora voltava para casa.",
+    "nl": "Bzz, bzz… Vlak langs hem vloog een klein bijtje. Ze was bij de bloemetjes geweest en vloog nu naar huis.",
+    "sv": "Bzz, bzz… Ett litet bi flög förbi alldeles intill. Hon hade varit hos blommorna, och nu var hon på väg hem.",
+    "tr": "Bzz, bzz… Hemen yanından küçük bir arı uçup geçti. Çiçekleri dolaşmıştı, şimdi de evine dönüyordu.",
+    "ja": "ぶん、ぶん……すぐそばを、ちいさなミツバチさんがとんでいきました。お花をまわって、いま、おうちにかえるところです。",
+    "zh": "嗡嗡，嗡嗡……一只小蜜蜂从他身边飞过。她刚去过花丛，现在正飞回家。",
+    "uk": "Дзз, дзз… Зовсім поруч пролетіла маленька бджілка. Вона була на квіточках, а тепер поверталася додому.",
+    "cs": "Bzz, bzz… Kousek vedle proletěla malá včelka. Byla na kytičkách a teď se vracela domů.",
+    "sk": "Bzz, bzz… Tesne vedľa preletela malá včielka. Bola na kvietkoch a teraz sa vracala domov.",
+    "ro": "Bzz, bzz… Chiar pe lângă el a zburat o albinuță mică. Fusese pe la flori, iar acum se întorcea acasă.",
+    "hu": "Bzz, bzz… Épp mellette repült el egy kis méhecske. A virágoknál járt, és most hazafelé tartott."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.55,
+     "y": 0.36,
+     "k": 0.32,
+     "anim": [
+      "fly:path"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Uwaga, uwaga! - ogłosił Bob. - Ja, bażant Bob, sprawdzę, dokąd leci ta pszczółka.",
+    "en": "“Attention, everyone!” Bob announced. “I, Bob the pheasant, shall find out where this little bee is going.”",
+    "de": "„Achtung, Achtung!“, verkündete Bob. „Ich, Fasan Bob, werde herausfinden, wohin diese kleine Biene fliegt.“",
+    "es": "-¡Atención, atención! -anunció Bob-. Yo, el faisán Bob, averiguaré adónde va esta abejita.",
+    "fr": "- Attention, attention ! annonça Bob. Moi, Bob le faisan, je vais découvrir où va cette petite abeille.",
+    "it": "- Attenzione, attenzione! - annunciò Bob. - Io, il fagiano Bob, scoprirò dove va questa apina.",
+    "pt": "- Atenção, atenção! - anunciou o Bob. - Eu, o faisão Bob, vou descobrir para onde vai esta abelhinha.",
+    "nl": "“Let op, let op!” riep Bob. “Ik, fazant Bob, ga uitzoeken waar dit bijtje heen vliegt.”",
+    "sv": "– Hör upp, hör upp! utropade Bob. – Jag, fasanen Bob, ska ta reda på vart det lilla biet flyger.",
+    "tr": "- Dikkat, dikkat! - diye duyurdu Bob. - Ben, Sülün Bob, bu küçük arının nereye uçtuğunu öğreneceğim.",
+    "ja": "「みなさん、ちゅうもく！」とボブは言いました。「このわたし、キジのボブが、ミツバチさんがどこへいくのか、しらべてみましょう」",
+    "zh": "“注意，注意！”鲍勃宣布，“我，野鸡鲍勃，要去看看这只小蜜蜂飞到哪里去。”",
+    "uk": "- Увага, увага! - оголосив Боб. - Я, фазан Боб, дізнаюся, куди летить ця бджілка.",
+    "cs": "„Pozor, pozor!“ oznámil Bob. „Já, bažant Bob, zjistím, kam ta včelka letí.“",
+    "sk": "- Pozor, pozor! - oznámil Bob. - Ja, bažant Bob, zistím, kam letí táto včielka.",
+    "ro": "- Atenție, atenție! a anunțat Bob. Eu, fazanul Bob, o să aflu unde zboară albinuța asta.",
+    "hu": "– Figyelem, figyelem! – jelentette be Bob. – Én, Bob, a fácán, kiderítem, hová repül ez a méhecske."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.4,
+     "y": 0.64,
+     "k": 1.05,
+     "anim": [
+      "talk",
+      "blink"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.8,
+     "y": 0.3,
+     "k": 0.26,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Pszczółka wleciała do ula. A przy ulu, w miękkiej trawie, siedział jeżyk.",
+    "en": "The little bee flew into her hive. And beside the hive, in the soft grass, sat a little hedgehog.",
+    "de": "Die kleine Biene flog in ihren Bienenstock. Und neben dem Bienenstock, im weichen Gras, saß ein kleiner Igel.",
+    "es": "La abejita entró volando en la colmena. Y junto a la colmena, sobre la hierba suave, estaba sentado un erizo.",
+    "fr": "La petite abeille entra dans sa ruche. Et à côté de la ruche, dans l'herbe douce, était assis un petit hérisson.",
+    "it": "L'apina entrò nell'alveare. E vicino all'alveare, nell'erba morbida, c'era seduto un riccetto.",
+    "pt": "A abelhinha entrou na colmeia. E junto à colmeia, na erva macia, estava sentado o ouriço.",
+    "nl": "Het bijtje vloog de bijenkorf in. En naast de korf, in het zachte gras, zat een egeltje.",
+    "sv": "Det lilla biet flög in i sin kupa. Och bredvid kupan, i det mjuka gräset, satt en liten igelkott.",
+    "tr": "Küçük arı kovanına girdi. Kovanın yanında, yumuşacık çimenlerin arasında bir kirpicik oturuyordu.",
+    "ja": "ミツバチさんは、すばこの中へ入っていきました。すばこのそばの、やわらかい草の上には、ハリネズミくんがすわっていました。",
+    "zh": "小蜜蜂飞进了蜂箱。蜂箱旁边，软软的草丛里，坐着一只小刺猬。",
+    "uk": "Бджілка залетіла у вулик. А біля вулика, у м’якій травичці, сидів їжачок.",
+    "cs": "Včelka vletěla do úlu. A u úlu, v měkké trávě, seděl ježeček.",
+    "sk": "Včielka vletela do úľa. A pri úli, v mäkkej tráve, sedel ježko.",
+    "ro": "Albinuța a intrat în stup. Iar lângă stup, în iarba moale, stătea ariciul.",
+    "hu": "A méhecske berepült a kaptárba. A kaptár mellett pedig, a puha fűben, ott ült a sünike."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.62,
+     "y": 0.58,
+     "k": 0.9,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.55,
+     "y": 0.42,
+     "k": 0.26,
+     "anim": [
+      "fly:path"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.84,
+     "y": 0.76,
+     "k": 0.55,
+     "anim": [
+      "breathe",
+      "blink"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Ciii, Bobie - szepnął jeżyk. - Zajrzyjmy do środka, ale tylko troszeczkę. Pszczółki mają tam ważną sprawę.",
+    "en": "“Shh, Bob,” whispered the hedgehog. “Let's peek inside, but only a tiny bit. The bees have something important to do in there.”",
+    "de": "„Pst, Bob“, flüsterte der kleine Igel. „Lass uns hineinschauen, aber nur ein ganz kleines bisschen. Die Bienen haben da drinnen etwas Wichtiges zu tun.“",
+    "es": "-Shh, Bob -susurró el erizo-. Echemos un vistazo adentro, pero solo un poquito. Las abejitas tienen algo importante que hacer.",
+    "fr": "- Chut, Bob, chuchota le petit hérisson. Jetons un œil à l'intérieur, mais juste un tout petit peu. Les abeilles ont quelque chose d'important à faire.",
+    "it": "- Ssst, Bob - sussurrò il riccetto. - Diamo un'occhiata dentro, ma solo un pochino. Le api hanno una cosa importante da fare.",
+    "pt": "- Chiu, Bob - sussurrou o ouriço. - Vamos espreitar lá para dentro, mas só um bocadinho. As abelhas têm uma coisa importante para fazer.",
+    "nl": "“Sst, Bob,” fluisterde het egeltje. “Laten we even naar binnen kijken, maar heel eventjes. De bijtjes hebben daar iets belangrijks te doen.”",
+    "sv": "– Sch, Bob, viskade lilla igelkotten. – Vi kikar in, men bara lite grann. Bina har något viktigt att göra där inne.",
+    "tr": "- Şşş, Bob - diye fısıldadı kirpicik. - Haydi içeri bakalım, ama azıcık. Arıların orada önemli bir işi var.",
+    "ja": "「しーっ、ボブ」とハリネズミくんがささやきました。「中をのぞいてみよう。でも、ほんのちょっとだけね。ミツバチさんたちは、中でだいじなおしごとをしているんだ」",
+    "zh": "“嘘，鲍勃，”小刺猬小声说，“我们往里面看一看，只看一点点。小蜜蜂们在里面有重要的事情。”",
+    "uk": "- Тсс, Бобе, - прошепотів їжачок. - Зазирнімо всередину, але тільки трішечки. У бджілок там важлива справа.",
+    "cs": "„Pst, Bobe,“ zašeptal ježeček. „Nakoukneme dovnitř, ale jen maličko. Včelky tam mají důležitou práci.“",
+    "sk": "- Pst, Bob - zašepkal ježko. - Nazrime dnu, ale len troška. Včielky tam majú dôležitú prácu.",
+    "ro": "- Sst, Bob, a șoptit ariciul. Hai să ne uităm înăuntru, dar doar puțintel. Albinuțele au acolo o treabă importantă.",
+    "hu": "– Pszt, Bob – suttogta a sünike. – Kukkantsunk be, de csak egy icipicit. A méhecskéknek fontos dolguk van odabent."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.22,
+     "y": 0.66,
+     "k": 0.95,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.55,
+     "y": 0.58,
+     "k": 0.85,
+     "anim": []
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.82,
+     "y": 0.76,
+     "k": 0.55,
+     "anim": [
+      "talk",
+      "blink"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "W ulu było ciepło i pachniało miodem. Na plastrze stała nasza pszczółka, a wokół niej inne pszczoły.",
+    "en": "Inside the hive it was warm and smelled of honey. Our little bee stood on the honeycomb, with other bees all around her.",
+    "de": "Im Bienenstock war es warm und duftete nach Honig. Auf der Wabe stand unsere kleine Biene, und um sie herum standen andere Bienen.",
+    "es": "Dentro de la colmena hacía calorcito y olía a miel. Sobre el panal estaba nuestra abejita, y a su alrededor, otras abejas.",
+    "fr": "Dans la ruche, il faisait chaud et ça sentait le miel. Notre petite abeille se tenait sur le rayon, avec d'autres abeilles tout autour d'elle.",
+    "it": "Nell'alveare faceva caldo e c'era profumo di miele. Sul favo c'era la nostra apina, e intorno a lei tante altre api.",
+    "pt": "Dentro da colmeia estava quentinho e cheirava a mel. Em cima do favo estava a nossa abelhinha e, à volta dela, outras abelhas.",
+    "nl": "In de korf was het warm en het rook er naar honing. Op de honingraat stond ons bijtje, met andere bijen om haar heen.",
+    "sv": "Inne i kupan var det varmt och det doftade honung. Vårt lilla bi stod på vaxkakan, och runt omkring henne stod andra bin.",
+    "tr": "Kovanın içi sıcacıktı ve bal kokuyordu. Bizim küçük arı peteğin üstünde duruyordu, çevresinde de başka arılar vardı.",
+    "ja": "すばこの中は、あたたかくて、はちみつのにおいがしました。はちのすの上に、あのミツバチさんが立っています。まわりには、ほかのミツバチたちがいます。",
+    "zh": "蜂箱里暖暖的，飘着蜂蜜的香味。我们的小蜜蜂站在蜂巢上，周围是别的蜜蜂。",
+    "uk": "У вулику було тепло й пахло медом. На стільнику стояла наша бджілка, а навколо неї - інші бджоли.",
+    "cs": "V úlu bylo teplo a vonělo to tam medem. Na plástvi stála naše včelka a kolem ní další včely.",
+    "sk": "V úli bolo teplo a voňalo to medom. Na plástoch stála naša včielka a okolo nej ďalšie včely.",
+    "ro": "În stup era cald și mirosea a miere. Pe fagure stătea albinuța noastră, iar în jurul ei, alte albine.",
+    "hu": "A kaptárban meleg volt, és mézillat terjengett. A lépen ott állt a mi méhecskénk, körülötte a többi méh."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.52,
+     "k": 0.6,
+     "anim": [
+      "breathe",
+      "look:left"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.26,
+     "y": 0.62,
+     "k": 0.42,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.74,
+     "y": 0.62,
+     "k": 0.42,
+     "anim": [
+      "breathe"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "I wtedy pszczółka zaczęła tańczyć. Prosto, prosto, pupką kręci… i zawraca w prawo.",
+    "en": "And then the little bee began to dance. Straight ahead, wiggle, wiggle… and round to the right.",
+    "de": "Und dann fing die kleine Biene an zu tanzen. Geradeaus, geradeaus, wackel, wackel mit dem Po… und im Bogen nach rechts.",
+    "es": "Y entonces la abejita empezó a bailar. Derecho, derecho, mueve la colita… y da la vuelta a la derecha.",
+    "fr": "Et alors, la petite abeille se mit à danser. Tout droit, tout droit, le petit popotin frétille… et elle tourne à droite.",
+    "it": "E allora l'apina cominciò a ballare. Dritto, dritto, muove il sederino… e torna indietro a destra.",
+    "pt": "E então a abelhinha começou a dançar. Em frente, em frente, rabinho a abanar… e volta para a direita.",
+    "nl": "En toen begon het bijtje te dansen. Rechtuit, rechtuit, kontje wiebelt… en een boogje naar rechts.",
+    "sv": "Och då började det lilla biet dansa. Rakt fram, rakt fram, rumpan vickar… och svänger runt åt höger.",
+    "tr": "Sonra küçük arı dans etmeye başladı. Dümdüz, dümdüz, popoyu salla… ve sağa dön.",
+    "ja": "そして、ミツバチさんはおどりはじめました。まっすぐ、まっすぐ、おしりをふりふり……そして、みぎへくるり。",
+    "zh": "这时，小蜜蜂跳起舞来。直走，直走，摇摇小屁股……再向右转回来。",
+    "uk": "І тоді бджілка почала танцювати. Прямо, прямо, попкою крутить… і повертає праворуч.",
+    "cs": "A tu začala včelka tančit. Rovně, rovně, zadečkem vrtí… a otočí se doprava.",
+    "sk": "A vtedy začala včielka tancovať. Rovno, rovno, zadočkom vrtí… a otočí sa doprava.",
+    "ro": "Și atunci albinuța a început să danseze. Drept, drept, din funduleț dă… și se întoarce la dreapta.",
+    "hu": "És ekkor a méhecske táncolni kezdett. Előre, előre, popsiját riszálja… és jobbra visszafordul."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.5,
+     "k": 0.6,
+     "anim": [
+      "waggle"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.22,
+     "y": 0.66,
+     "k": 0.4,
+     "anim": [
+      "breathe",
+      "look:right"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Prosto, prosto, pupką kręci… i zawraca w lewo. Bzz, bzz, bzz.",
+    "en": "Straight ahead, wiggle, wiggle… and round to the left. Bzz, bzz, bzz.",
+    "de": "Geradeaus, geradeaus, wackel, wackel mit dem Po… und im Bogen nach links. Bzz, bzz, bzz.",
+    "es": "Derecho, derecho, mueve la colita… y da la vuelta a la izquierda. Bzz, bzz, bzz.",
+    "fr": "Tout droit, tout droit, le petit popotin frétille… et elle tourne à gauche. Bzz, bzz, bzz.",
+    "it": "Dritto, dritto, muove il sederino… e torna indietro a sinistra. Bzz, bzz, bzz.",
+    "pt": "Em frente, em frente, rabinho a abanar… e volta para a esquerda. Bzz, bzz, bzz.",
+    "nl": "Rechtuit, rechtuit, kontje wiebelt… en een boogje naar links. Bzz, bzz, bzz.",
+    "sv": "Rakt fram, rakt fram, rumpan vickar… och svänger runt åt vänster. Bzz, bzz, bzz.",
+    "tr": "Dümdüz, dümdüz, popoyu salla… ve sola dön. Bzz, bzz, bzz.",
+    "ja": "まっすぐ、まっすぐ、おしりをふりふり……そして、ひだりへくるり。ぶん、ぶん、ぶん。",
+    "zh": "直走，直走，摇摇小屁股……再向左转回来。嗡嗡，嗡嗡，嗡嗡。",
+    "uk": "Прямо, прямо, попкою крутить… і повертає ліворуч. Дзз, дзз, дзз.",
+    "cs": "Rovně, rovně, zadečkem vrtí… a otočí se doleva. Bzz, bzz, bzz.",
+    "sk": "Rovno, rovno, zadočkom vrtí… a otočí sa doľava. Bzz, bzz, bzz.",
+    "ro": "Drept, drept, din funduleț dă… și se întoarce la stânga. Bzz, bzz, bzz.",
+    "hu": "Előre, előre, popsiját riszálja… és balra visszafordul. Bzz, bzz, bzz."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.5,
+     "k": 0.6,
+     "anim": [
+      "waggle"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.78,
+     "y": 0.66,
+     "k": 0.4,
+     "anim": [
+      "breathe",
+      "look:left"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- Ojej - szepnął Bob. - Biedna pszczółka. Chyba zgubiła drogę i dlatego tak się kręci.",
+    "en": "“Oh dear,” whispered Bob. “Poor little bee. She must have lost her way, and that's why she keeps going round and round.”",
+    "de": "„Oje“, flüsterte Bob. „Die arme kleine Biene. Sie hat sich bestimmt verirrt und dreht sich deshalb so im Kreis.“",
+    "es": "-Ay, ay -susurró Bob-. Pobre abejita. Seguro que se perdió y por eso da tantas vueltas.",
+    "fr": "- Oh là là, chuchota Bob. Pauvre petite abeille. Elle a dû se perdre, c'est pour ça qu'elle tourne en rond.",
+    "it": "- Oh, poverina - sussurrò Bob. - Povera apina. Forse ha perso la strada, ed è per questo che gira così.",
+    "pt": "- Oh, não - sussurrou o Bob. - Pobre abelhinha. Deve ter-se perdido e por isso anda às voltas.",
+    "nl": "“O jee,” fluisterde Bob. “Arm bijtje. Ze is vast de weg kwijt, en daarom draait ze steeds maar rondjes.”",
+    "sv": "– Oj då, viskade Bob. – Stackars lilla bi. Hon har nog gått vilse, och därför snurrar hon runt så där.",
+    "tr": "- Eyvah - diye fısıldadı Bob. - Zavallı küçük arı. Galiba yolunu kaybetti, o yüzden böyle dönüp duruyor.",
+    "ja": "「おやおや」とボブはささやきました。「かわいそうなミツバチさん。きっとみちにまよって、それでくるくるまわっているんですね」",
+    "zh": "“哎呀，”鲍勃小声说，“可怜的小蜜蜂。她大概迷路了，所以才一直转圈圈。”",
+    "uk": "- Ой-ой, - прошепотів Боб. - Бідна бджілка. Мабуть, вона загубилася, тому так і кружляє.",
+    "cs": "„Ach jo,“ zašeptal Bob. „Chudinka včelka. Asi zabloudila, a proto se tak točí.“",
+    "sk": "- Ojoj - zašepkal Bob. - Chúďatko včielka. Asi zablúdila, a preto sa tak krúti.",
+    "ro": "- Vai, a șoptit Bob. Biata albinuță. Cred că s-a rătăcit și de-asta se tot învârte.",
+    "hu": "– Jaj – suttogta Bob. – Szegény méhecske. Biztosan eltévedt, azért forog így körbe-körbe."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.32,
+     "y": 0.64,
+     "k": 1.05,
+     "anim": [
+      "talk",
+      "blink"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.7,
+     "y": 0.58,
+     "k": 0.85,
+     "anim": []
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.88,
+     "y": 0.78,
+     "k": 0.5,
+     "anim": [
+      "breathe",
+      "blink"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- Znam to - dodał. - Ja też czasem tak chodzę, kiedy… eee… zwiedzam.",
+    "en": "“I know how that is,” he added. “I walk like that too sometimes, when I'm… um… exploring.”",
+    "de": "„Das kenne ich“, fügte er hinzu. „Ich laufe auch manchmal so herum, wenn ich… äh… auf Entdeckungsreise bin.“",
+    "es": "-Eso me pasa a mí también -añadió-. Yo también camino así a veces, cuando… eh… exploro.",
+    "fr": "- Je connais ça, ajouta-t-il. Moi aussi, je marche comme ça parfois, quand je… euh… j'explore.",
+    "it": "- Lo capisco bene - aggiunse. - Anch'io a volte cammino così, quando… ehm… esploro.",
+    "pt": "- Eu sei como é - acrescentou. - Às vezes também ando assim, quando estou… hã… a explorar.",
+    "nl": "“Dat ken ik,” zei hij erbij. “Zo loop ik soms ook, als ik… eh… op ontdekkingstocht ben.”",
+    "sv": "– Det känner jag igen, lade han till. – Jag går också så ibland, när jag… öh… utforskar.",
+    "tr": "- Bilirim o hâli - diye ekledi. - Ben de bazen böyle yürürüm, şey… etrafı gezerken.",
+    "ja": "「わかりますよ」とボブはつづけました。「わたしもときどき、そんなふうにあるくんです。それは……えーと……たんけんしているときです」",
+    "zh": "“我懂，”他又说，“我有时候也这样走，就是在……呃……探险的时候。”",
+    "uk": "- Знаю, як це, - додав він. - Я теж іноді так ходжу, коли… е-е-е… мандрую.",
+    "cs": "„To znám,“ dodal. „Já taky někdy takhle chodím, když… ehm… objevuju okolí.“",
+    "sk": "- To poznám - dodal. - Aj ja niekedy tak chodím, keď… ehm… skúmam okolie.",
+    "ro": "- Știu cum e, a adăugat el. Și eu merg uneori așa, când… ăă… explorez.",
+    "hu": "– Ismerem ezt – tette hozzá. – Én is járok így néha, amikor… öhm… felfedezek."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.45,
+     "y": 0.64,
+     "k": 1.1,
+     "anim": [
+      "talk",
+      "look:up"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- Ona się nie zgubiła, Bobie - uśmiechnął się jeżyk. - Ona mówi innym pszczołom, gdzie są kwiatki.",
+    "en": "“She isn't lost, Bob,” the hedgehog smiled. “She's telling the other bees where the flowers are.”",
+    "de": "„Sie hat sich nicht verirrt, Bob“, lächelte der kleine Igel. „Sie erzählt den anderen Bienen, wo die Blumen sind.“",
+    "es": "-No se ha perdido, Bob -sonrió el erizo-. Les está diciendo a las otras abejas dónde están las flores.",
+    "fr": "- Elle ne s'est pas perdue, Bob, sourit le petit hérisson. Elle dit aux autres abeilles où sont les fleurs.",
+    "it": "- Non si è persa, Bob - sorrise il riccetto. - Sta dicendo alle altre api dove sono i fiori.",
+    "pt": "- Ela não se perdeu, Bob - sorriu o ouriço. - Está a dizer às outras abelhas onde estão as flores.",
+    "nl": "“Ze is niet verdwaald, Bob,” glimlachte het egeltje. “Ze vertelt de andere bijen waar de bloemetjes zijn.”",
+    "sv": "– Hon har inte gått vilse, Bob, log igelkotten. – Hon berättar för de andra bina var blommorna finns.",
+    "tr": "- Yolunu kaybetmedi, Bob - diye gülümsedi kirpicik. - Öteki arılara çiçeklerin nerede olduğunu anlatıyor.",
+    "ja": "「まよってなんかいないよ、ボブ」とハリネズミくんはにっこりしました。「ほかのミツバチたちに、お花がどこにあるか、おしえているんだよ」",
+    "zh": "“她没有迷路，鲍勃，”小刺猬笑了，“她在告诉别的蜜蜂，花儿在哪里。”",
+    "uk": "- Вона не загубилася, Бобе, - усміхнувся їжачок. - Вона розповідає іншим бджолам, де є квіточки.",
+    "cs": "„Ona nezabloudila, Bobe,“ usmál se ježeček. „Ona říká ostatním včelám, kde jsou kytičky.“",
+    "sk": "- Ona nezablúdila, Bob - usmial sa ježko. - Hovorí ostatným včelám, kde sú kvietky.",
+    "ro": "- Nu s-a rătăcit, Bob, a zâmbit ariciul. Le spune celorlalte albine unde sunt florile.",
+    "hu": "– Nem tévedt el, Bob – mosolygott a sünike. – Elmondja a többi méhnek, hol vannak a virágok."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.68,
+     "y": 0.74,
+     "k": 0.6,
+     "anim": [
+      "talk",
+      "blink"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- Mówi? Bez ani jednego słowa? - zdziwił się Bob.",
+    "en": "“Telling them? Without a single word?” Bob was puzzled.",
+    "de": "„Erzählt? Ohne ein einziges Wort?“, wunderte sich Bob.",
+    "es": "-¿Diciendo? ¿Sin una sola palabra? -se sorprendió Bob.",
+    "fr": "- Elle le dit ? Sans un seul mot ? s'étonna Bob.",
+    "it": "- Lo dice? Senza nemmeno una parola? - si stupì Bob.",
+    "pt": "- A dizer? Sem uma única palavra? - admirou-se o Bob.",
+    "nl": "“Vertellen? Zonder één woord?” vroeg Bob verbaasd.",
+    "sv": "– Berättar? Utan ett enda ord? undrade Bob förvånat.",
+    "tr": "- Anlatıyor mu? Tek kelime etmeden mi? - diye şaşırdı Bob.",
+    "ja": "「おしえている？ ひとことも言わずに？」ボブはふしぎそうです。",
+    "zh": "“告诉她们？一个字都不说？”鲍勃很奇怪。",
+    "uk": "- Розповідає? Без жодного слова? - здивувався Боб.",
+    "cs": "„Říká? Bez jediného slova?“ divil se Bob.",
+    "sk": "- Hovorí? Bez jediného slova? - začudoval sa Bob.",
+    "ro": "- Le spune? Fără niciun cuvânt? s-a mirat Bob.",
+    "hu": "– Elmondja? Egyetlen szó nélkül? – csodálkozott Bob."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "talk",
+      "blink"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.68,
+     "y": 0.74,
+     "k": 0.6,
+     "anim": [
+      "breathe",
+      "blink"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Jeżyk kiwnął głową: - Bez słowa. Tańcem.",
+    "en": "The hedgehog nodded. “Without a word. With a dance.”",
+    "de": "Der kleine Igel nickte: „Ohne ein Wort. Mit einem Tanz.“",
+    "es": "El erizo asintió con la cabeza: -Sin palabras. Bailando.",
+    "fr": "Le petit hérisson hocha la tête : - Sans un mot. Avec une danse.",
+    "it": "Il riccetto fece sì con la testa: - Senza parole. Ballando.",
+    "pt": "O ouriço acenou com a cabeça: - Sem palavras. A dançar.",
+    "nl": "Het egeltje knikte: “Zonder een woord. Met een dans.”",
+    "sv": "Igelkotten nickade: – Utan ord. Med en dans.",
+    "tr": "Kirpicik başını salladı: - Tek kelime etmeden. Dansla.",
+    "ja": "ハリネズミくんはうなずきました。「ひとことも言わずに。ダンスでね」",
+    "zh": "小刺猬点点头：“一个字也不说。用跳舞来说。”",
+    "uk": "Їжачок кивнув: - Без слова. Танцем.",
+    "cs": "Ježeček kývl hlavou: „Beze slova. Tancem.“",
+    "sk": "Ježko prikývol: - Bez slova. Tancom.",
+    "ro": "Ariciul a dat din cap: - Fără niciun cuvânt. Cu dansul.",
+    "hu": "A sünike bólintott: – Szó nélkül. Tánccal."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.68,
+     "y": 0.74,
+     "k": 0.6,
+     "anim": [
+      "breathe",
+      "blink",
+      "talk"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- Prosty bieg pokazuje, w którą stronę lecieć - mówił jeżyk.",
+    "en": "“The straight run shows which way to fly,” said the hedgehog.",
+    "de": "„Das Geradeauslaufen zeigt, in welche Richtung sie fliegen sollen“, sagte der kleine Igel.",
+    "es": "-El tramo derecho muestra hacia dónde volar -explicó el erizo-.",
+    "fr": "- La course tout droit montre de quel côté voler, expliqua le petit hérisson.",
+    "it": "- La corsa dritta mostra da che parte volare - disse il riccetto.",
+    "pt": "- A corrida a direito mostra para que lado voar - explicou o ouriço.",
+    "nl": "“Het rechte stukje laat zien welke kant ze op moeten vliegen,” zei het egeltje.",
+    "sv": "– Den raka biten visar åt vilket håll de ska flyga, sa igelkotten.",
+    "tr": "- Düz koşu hangi yöne uçacaklarını gösterir - dedi kirpicik.",
+    "ja": "「まっすぐすすむむきが、どっちへとべばいいかをおしえるんだ」とハリネズミくんは言いました。",
+    "zh": "“直直地走，是告诉大家往哪边飞，”小刺猬说，",
+    "uk": "- Прямий біг показує, у який бік летіти, - пояснював їжачок.",
+    "cs": "„Rovný běh ukazuje, kterým směrem letět,“ vysvětloval ježeček.",
+    "sk": "- Rovný beh ukazuje, ktorým smerom letieť - hovoril ježko.",
+    "ro": "- Drumul drept arată în ce parte să zboare, a spus ariciul.",
+    "hu": "– Az egyenes futás megmutatja, merre kell repülni – magyarázta a sünike."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.5,
+     "k": 0.6,
+     "anim": [
+      "waggle"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- A im dłużej pszczółka kręci pupką, tym dalej rosną kwiatki.",
+    "en": "“And the longer the bee wiggles, the farther away the flowers grow.”",
+    "de": "„Und je länger die Biene mit dem Po wackelt, desto weiter weg wachsen die Blumen.“",
+    "es": "Y cuanto más rato mueve la colita la abejita, más lejos crecen las flores.",
+    "fr": "Et plus l'abeille frétille longtemps du popotin, plus les fleurs poussent loin.",
+    "it": "- E più a lungo l'apina muove il sederino, più lontano sono i fiori.",
+    "pt": "- E quanto mais tempo a abelhinha abana o rabinho, mais longe ficam as flores.",
+    "nl": "“En hoe langer het bijtje met haar kontje wiebelt, hoe verder weg de bloemetjes groeien.”",
+    "sv": "– Och ju längre biet vickar på rumpan, desto längre bort växer blommorna.",
+    "tr": "- Küçük arı popoyu ne kadar uzun sallarsa, çiçekler de o kadar uzakta açar.",
+    "ja": "「それから、おしりをふりふりする時間がながいほど、お花はとおくにさいているんだよ」",
+    "zh": "“小蜜蜂摇小屁股摇得越久，花儿就长得越远。”",
+    "uk": "- А що довше бджілка крутить попкою, то далі ростуть квіточки.",
+    "cs": "„A čím déle včelka vrtí zadečkem, tím dál kytičky rostou.“",
+    "sk": "- A čím dlhšie včielka vrtí zadočkom, tým ďalej rastú kvietky.",
+    "ro": "Și cu cât albinuța dă mai mult din funduleț, cu atât mai departe cresc florile.",
+    "hu": "– És minél tovább riszálja a popsiját a méhecske, annál messzebb nőnek a virágok."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.5,
+     "k": 0.6,
+     "anim": [
+      "waggle"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Inne pszczoły idą za nią krok w krok. Dotykają jej czułkami i czują zapach kwiatków.",
+    "en": "The other bees follow her, step by step. They touch her with their feelers and smell the scent of the flowers.",
+    "de": "Die anderen Bienen laufen ihr Schritt für Schritt hinterher. Sie berühren sie mit ihren Fühlern und riechen den Duft der Blumen.",
+    "es": "Las otras abejas la siguen paso a paso. La tocan con sus antenas y sienten el olor de las flores.",
+    "fr": "Les autres abeilles la suivent pas à pas. Elles la touchent avec leurs antennes et sentent le parfum des fleurs.",
+    "it": "Le altre api la seguono passo passo. La toccano con le antenne e sentono il profumo dei fiori.",
+    "pt": "As outras abelhas seguem-na passo a passo. Tocam-lhe com as antenas e sentem o cheiro das flores.",
+    "nl": "De andere bijen lopen stapje voor stapje achter haar aan. Ze voelen aan haar met hun voelsprieten en ruiken de geur van de bloemetjes.",
+    "sv": "De andra bina följer efter henne, steg för steg. De rör vid henne med sina känselspröt och känner doften av blommorna.",
+    "tr": "Öteki arılar adım adım onun peşinden gidiyor. Ona antenleriyle dokunuyor, çiçeklerin kokusunu alıyorlar.",
+    "ja": "ほかのミツバチたちは、ミツバチさんのあとを一歩一歩ついていきます。しょっかくでそっとさわって、お花のにおいをかぎます。",
+    "zh": "别的蜜蜂一步一步跟着她。她们用触角碰碰她，闻到了花儿的香味。",
+    "uk": "Інші бджоли йдуть за нею крок за кроком. Торкаються її вусиками й відчувають запах квіточок.",
+    "cs": "Ostatní včely jdou za ní krok za krokem. Dotýkají se jí tykadly a cítí vůni kytiček.",
+    "sk": "Ostatné včely idú za ňou krok za krokom. Dotýkajú sa jej tykadlami a cítia vôňu kvietkov.",
+    "ro": "Celelalte albine merg după ea pas cu pas. O ating cu antenele și simt mirosul florilor.",
+    "hu": "A többi méh lépésről lépésre követi. Megérintik a csápjukkal, és érzik rajta a virágok illatát."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.5,
+     "k": 0.58,
+     "anim": [
+      "waggle"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.34,
+     "y": 0.6,
+     "k": 0.44,
+     "anim": [
+      "walk:to-right"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.34,
+     "y": 0.4,
+     "k": 0.44,
+     "anim": [
+      "walk:to-right"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "A potem - frrr! - wylatują z ula. Lecą prosto do kwiatków, o których opowiedział taniec.",
+    "en": "And then - whirr! - out of the hive they fly, straight to the flowers the dance told them about.",
+    "de": "Und dann – frrr! – fliegen sie aus dem Bienenstock. Sie fliegen geradewegs zu den Blumen, von denen der Tanz erzählt hat.",
+    "es": "Y luego, ¡frrr!, salen volando de la colmena. Vuelan derechito a las flores de las que les habló el baile.",
+    "fr": "Et puis - frrr ! - elles s'envolent de la ruche. Elles volent tout droit vers les fleurs dont la danse a parlé.",
+    "it": "E poi, frrr, escono in volo dall'alveare. Volano dritte dritte verso i fiori di cui ha raccontato la danza.",
+    "pt": "E depois - frrr! - saem a voar da colmeia. Voam direitinhas às flores de que a dança lhes falou.",
+    "nl": "En dan – frrr! – vliegen ze de korf uit. Recht naar de bloemetjes waar de dans over vertelde.",
+    "sv": "Och sedan – surr! – flyger de ut ur kupan. De flyger raka vägen till blommorna som dansen berättade om.",
+    "tr": "Sonra da - vırrr! - kovandan uçup çıkıyorlar. Dansın anlattığı çiçeklere dosdoğru uçuyorlar.",
+    "ja": "それから、ぶーん！ とすばこからとびだします。ダンスがおしえてくれたお花へ、まっすぐとんでいきます。",
+    "zh": "然后--呼--她们飞出了蜂箱，一直飞到舞蹈说的那些花儿那里。",
+    "uk": "А потім - фррр! - вилітають із вулика. Летять прямо до квіточок, про які розповів танець.",
+    "cs": "A pak – frrr! – vylétnou z úlu. Letí rovnou ke kytičkám, o kterých vyprávěl tanec.",
+    "sk": "A potom - frrr! - vyletia z úľa. Letia rovno ku kvietkom, o ktorých im rozprával tanec.",
+    "ro": "Și apoi - frrr! - ies în zbor din stup. Zboară drept la florile despre care le-a povestit dansul.",
+    "hu": "Aztán – frrr! – kirepülnek a kaptárból. Egyenesen azokhoz a virágokhoz repülnek, amelyekről a tánc mesélt."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.3,
+     "y": 0.38,
+     "k": 0.32,
+     "anim": [
+      "fly:path"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.42,
+     "y": 0.3,
+     "k": 0.28,
+     "anim": [
+      "fly:path"
+     ]
+    },
+    {
+     "picture": "slonecznik",
+     "x": 0.8,
+     "y": 0.6,
+     "k": 0.85,
+     "anim": [
+      "sway"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Ha! Wiedziałem! - ogłosił Bob. - To taniec-wiadomość. Właśnie to miałem powiedzieć.",
+    "en": "“Ha! I knew it!” Bob announced. “It's a message dance. That's exactly what I was going to say.”",
+    "de": "„Ha! Wusste ich's doch!“, verkündete Bob. „Das ist ein Nachrichtentanz. Genau das wollte ich gerade sagen.“",
+    "es": "-¡Ja! ¡Lo sabía! -anunció Bob-. Es un baile-mensaje. Justo eso iba a decir yo.",
+    "fr": "- Ha ! Je le savais ! annonça Bob. C'est une danse-message. C'est exactement ce que j'allais dire.",
+    "it": "- Ah! Lo sapevo! - annunciò Bob. - È una danza-messaggio. Era proprio quello che stavo per dire.",
+    "pt": "- Ah! Eu sabia! - anunciou o Bob. - É uma dança-mensagem. Era mesmo isso que eu ia dizer.",
+    "nl": "“Ha! Dat wist ik wel!” riep Bob. “Het is een berichtjesdans. Dat wilde ik nou net zeggen.”",
+    "sv": "– Ha! Det visste jag väl! utropade Bob. – Det är en meddelandedans. Precis det tänkte jag säga.",
+    "tr": "- Ha! Biliyordum! - diye duyurdu Bob. - Bu bir haber dansı. Ben de tam bunu söyleyecektim.",
+    "ja": "「ははあ！ わかっていましたとも！」とボブは言いました。「これは、おしらせのダンスですね。ちょうど、わたしもそう言おうとしていたんです」",
+    "zh": "“哈！我就知道！”鲍勃宣布，“这是传消息的舞蹈。我正想这么说呢。”",
+    "uk": "- Ха! Я так і знав! - оголосив Боб. - Це танець-повідомлення. Саме це я й хотів сказати.",
+    "cs": "„Ha! Já to věděl!“ oznámil Bob. „To je tanec-zpráva. Přesně tohle jsem chtěl říct.“",
+    "sk": "- Ha! Vedel som to! - oznámil Bob. - To je tanec-správa. Presne to som chcel povedať.",
+    "ro": "- Ha! Știam eu! a anunțat Bob. E un dans-mesaj. Exact asta voiam să spun.",
+    "hu": "– Ha! Tudtam! – jelentette be Bob. – Ez egy üzenőtánc. Pont ezt akartam mondani."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.38,
+     "y": 0.64,
+     "k": 1.05,
+     "anim": [
+      "talk",
+      "blink"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.74,
+     "y": 0.76,
+     "k": 0.55,
+     "anim": [
+      "breathe",
+      "blink"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Teraz ja! - powiedział Bob i poszedł prosto, prosto, kręcąc ogonem. Raz w prawo… raz w lewo…",
+    "en": "“My turn!” said Bob, and he walked straight ahead, straight ahead, swishing his tail. Once to the right… once to the left…",
+    "de": "„Jetzt ich!“, sagte Bob und lief geradeaus, geradeaus und wackelte mit dem Schwanz. Einmal nach rechts… einmal nach links…",
+    "es": "-¡Ahora me toca a mí! -dijo Bob, y caminó derecho, derecho, moviendo la cola. Una vez a la derecha… una vez a la izquierda…",
+    "fr": "- À moi ! dit Bob, et il marcha tout droit, tout droit, en remuant la queue. Une fois à droite… une fois à gauche…",
+    "it": "- Adesso tocca a me! - disse Bob, e andò dritto, dritto, muovendo la coda. Una volta a destra… una volta a sinistra…",
+    "pt": "- Agora eu! - disse o Bob, e foi em frente, em frente, a abanar a cauda. Uma vez para a direita… uma vez para a esquerda…",
+    "nl": "“Nu ik!” zei Bob, en hij liep rechtuit, rechtuit, wiebelend met zijn staart. Eén keer naar rechts… één keer naar links…",
+    "sv": "– Nu är det min tur! sa Bob och gick rakt fram, rakt fram, och viftade med stjärten. En gång åt höger… en gång åt vänster…",
+    "tr": "- Şimdi sıra bende! - dedi Bob ve kuyruğunu sallaya sallaya dümdüz, dümdüz yürüdü. Bir sağa… bir sola…",
+    "ja": "「こんどはわたしのばん！」ボブはそう言って、しっぽをふりながら、まっすぐ、まっすぐあるきました。いちど、みぎへ……いちど、ひだりへ……",
+    "zh": "“该我了！”鲍勃说。他直走，直走，摇着尾巴。向右转一下……向左转一下……",
+    "uk": "- Тепер я! - сказав Боб і пішов прямо, прямо, крутячи хвостом. Раз праворуч… раз ліворуч…",
+    "cs": "„Teď já!“ řekl Bob a šel rovně, rovně a vrtěl ocasem. Jednou doprava… jednou doleva…",
+    "sk": "- Teraz ja! - povedal Bob a kráčal rovno, rovno a vrtel chvostom. Raz doprava… raz doľava…",
+    "ro": "- Acum eu! a zis Bob și a pornit drept, drept, dând din coadă. O dată la dreapta… o dată la stânga…",
+    "hu": "– Most én jövök! – mondta Bob, és elindult előre, előre, a farkát riszálva. Egyszer jobbra… egyszer balra…"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.45,
+     "y": 0.64,
+     "k": 1.05,
+     "anim": [
+      "sway",
+      "blink"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.82,
+     "y": 0.76,
+     "k": 0.5,
+     "anim": [
+      "breathe",
+      "blink"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Kręcił się i kręcił, aż zobaczył własny ogon. - Dzień dobry, ogonie - powiedział grzecznie. - Pięknie tańczysz.",
+    "en": "He turned and turned until he saw his own tail. “Good afternoon, tail,” he said politely. “You dance beautifully.”",
+    "de": "Er drehte sich und drehte sich, bis er seinen eigenen Schwanz sah. „Guten Tag, Schwanz“, sagte er höflich. „Du tanzt wunderschön.“",
+    "es": "Dio vueltas y más vueltas, hasta que vio su propia cola. -Buenos días, cola -dijo con educación-. Bailas precioso.",
+    "fr": "Il tourna et tourna, jusqu'à voir sa propre queue. - Bonjour, chère queue, dit-il poliment. Vous dansez très bien.",
+    "it": "Girò e girò finché non vide la propria coda. - Buongiorno, coda - disse educato. - Balli proprio bene.",
+    "pt": "Rodou e rodou, até ver a sua própria cauda. - Boa tarde, cauda - disse com educação. - Danças muito bem.",
+    "nl": "Hij draaide en draaide, tot hij zijn eigen staart zag. “Goedendag, staart,” zei hij beleefd. “Wat dans jij mooi.”",
+    "sv": "Han snurrade och snurrade, tills han fick syn på sin egen stjärt. – God dag, stjärten, sa han artigt. – Du dansar vackert.",
+    "tr": "Döndü de döndü, sonunda kendi kuyruğunu gördü. - İyi günler, kuyruk - dedi kibarca. - Ne güzel dans ediyorsun.",
+    "ja": "くるくる、くるくるまわっていると、じぶんのしっぽが見えました。「こんにちは、しっぽさん」とボブはていねいに言いました。「おどりがおじょうずですね」",
+    "zh": "他转呀转，转呀转，一直转到看见了自己的尾巴。“你好，尾巴，”他很有礼貌地说，“你跳得真好看。”",
+    "uk": "Він крутився й крутився, аж поки не побачив власний хвіст. - Добрий день, хвосте, - чемно сказав він. - Ти гарно танцюєш.",
+    "cs": "Točil se a točil, až uviděl vlastní ocas. „Dobrý den, ocásku,“ řekl zdvořile. „Krásně tančíš.“",
+    "sk": "Krútil sa a krútil, až uvidel vlastný chvost. - Dobrý deň, chvost - povedal slušne. - Krásne tancuješ.",
+    "ro": "S-a învârtit și s-a tot învârtit, până și-a văzut propria coadă. - Bună ziua, coadă, a spus el politicos. Dansezi minunat.",
+    "hu": "Forgott és forgott, amíg meg nem látta a saját farkát. – Jó napot, farok – mondta udvariasan. – Gyönyörűen táncolsz."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.48,
+     "y": 0.64,
+     "k": 1.05,
+     "anim": [
+      "talk",
+      "look:left"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Jeżyk zachichotał, a Bob zaśmiał się razem z nim.",
+    "en": "The hedgehog giggled, and Bob laughed along with him.",
+    "de": "Der kleine Igel kicherte, und Bob lachte mit ihm.",
+    "es": "El erizo soltó una risita, y Bob se rio con él.",
+    "fr": "Le petit hérisson pouffa de rire, et Bob rit avec lui.",
+    "it": "Il riccetto ridacchiò, e Bob rise insieme a lui.",
+    "pt": "O ouriço riu-se baixinho, e o Bob riu-se com ele.",
+    "nl": "Het egeltje giechelde en Bob lachte met hem mee.",
+    "sv": "Igelkotten fnissade, och Bob skrattade med honom.",
+    "tr": "Kirpicik kıkırdadı, Bob da onunla birlikte güldü.",
+    "ja": "ハリネズミくんはくすくすわらい、ボブもいっしょにわらいました。",
+    "zh": "小刺猬咯咯地笑了，鲍勃也跟着笑起来。",
+    "uk": "Їжачок захихотів, а Боб засміявся разом із ним.",
+    "cs": "Ježeček se zachichotal a Bob se smál s ním.",
+    "sk": "Ježko sa zachichotal a Bob sa smial spolu s ním.",
+    "ro": "Ariciul a chicotit, iar Bob a râs împreună cu el.",
+    "hu": "A sünike kuncogott, Bob pedig vele együtt nevetett."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.34,
+     "y": 0.64,
+     "k": 1.05,
+     "anim": [
+      "joy",
+      "blink"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.7,
+     "y": 0.76,
+     "k": 0.55,
+     "anim": [
+      "joy"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Mój taniec też coś mówi: tu tańczy bardzo wesoły bażant!",
+    "en": "“My dance says something too: here dances a very cheerful pheasant!”",
+    "de": "„Mein Tanz sagt auch etwas: Hier tanzt ein sehr fröhlicher Fasan!“",
+    "es": "-Mi baile también dice algo: ¡aquí baila un faisán muy alegre!",
+    "fr": "- Ma danse dit quelque chose, elle aussi : ici danse un faisan très joyeux !",
+    "it": "- Anche la mia danza dice qualcosa: qui balla un fagiano allegrissimo!",
+    "pt": "- A minha dança também diz uma coisa: aqui dança um faisão muito alegre!",
+    "nl": "“Mijn dans vertelt ook iets: hier danst een heel vrolijke fazant!”",
+    "sv": "– Min dans säger också något: här dansar en väldigt glad fasan!",
+    "tr": "- Benim dansım da bir şey anlatıyor: burada çok neşeli bir sülün dans ediyor!",
+    "ja": "「わたしのダンスも、ちゃんとなにかを言っていますよ。ここで、とってもごきげんなキジがおどっています、ってね！」",
+    "zh": "“我的舞蹈也在说话：这里有一只很快乐的野鸡在跳舞！”",
+    "uk": "- Мій танець теж дещо каже: тут танцює дуже веселий фазан!",
+    "cs": "„Můj tanec taky něco říká: tady tančí moc veselý bažant!“",
+    "sk": "- Aj môj tanec niečo hovorí: tu tancuje veľmi veselý bažant!",
+    "ro": "- Și dansul meu spune ceva: aici dansează un fazan foarte vesel!",
+    "hu": "– Az én táncom is üzen valamit: itt táncol egy nagyon vidám fácán!"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.34,
+     "y": 0.64,
+     "k": 1.05,
+     "anim": [
+      "joy",
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.7,
+     "y": 0.76,
+     "k": 0.55,
+     "anim": [
+      "joy"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Tymczasem słońce zeszło nisko i łąka zrobiła się różowa. Pszczółki wracały z kwiatków, jedna za drugą.",
+    "en": "Meanwhile, the sun sank low and the meadow turned pink. The bees were coming back from the flowers, one after another.",
+    "de": "Inzwischen stand die Sonne schon tief, und die Wiese wurde rosa. Die Bienen kamen von den Blumen zurück, eine nach der anderen.",
+    "es": "Mientras tanto, el sol bajó y la pradera se puso rosada. Las abejitas volvían de las flores, una detrás de otra.",
+    "fr": "Pendant ce temps, le soleil descendit tout bas et la prairie devint rose. Les abeilles revenaient des fleurs, l'une après l'autre.",
+    "it": "Intanto il sole si era abbassato e il prato era diventato rosa. Le api tornavano dai fiori, una dopo l'altra.",
+    "pt": "Entretanto, o sol desceu e o prado ficou cor-de-rosa. As abelhas voltavam das flores, umas atrás das outras.",
+    "nl": "Ondertussen zakte de zon laag en werd de wei roze. De bijtjes kwamen terug van de bloemetjes, de een na de ander.",
+    "sv": "Under tiden sjönk solen lågt, och ängen blev rosa. Bina kom tillbaka från blommorna, det ena efter det andra.",
+    "tr": "Bu arada güneş alçaldı ve çayır pembeye boyandı. Arılar birbiri ardına çiçeklerden dönüyordu.",
+    "ja": "そのうちに、おひさまはひくくしずみ、のはらはピンクいろになりました。ミツバチたちが、お花から一ぴき、また一ぴきとかえってきます。",
+    "zh": "这时候，太阳落得低低的，草地变成了粉红色。小蜜蜂们从花丛里飞回来，一只接着一只。",
+    "uk": "Тим часом сонце опустилося низько, і лужок став рожевим. Бджілки поверталися з квіточок одна за одною.",
+    "cs": "Mezitím sluníčko kleslo nízko a louka zrůžověla. Včelky se vracely z kytiček, jedna za druhou.",
+    "sk": "Medzitým slnko kleslo nízko a lúka zružovela. Včielky sa vracali z kvietkov, jedna za druhou.",
+    "ro": "Între timp, soarele a coborât jos și pajiștea s-a făcut roz. Albinuțele se întorceau de la flori, una după alta.",
+    "hu": "Közben a nap lejjebb ereszkedett, és a rét rózsaszínű lett. A méhecskék sorban jöttek vissza a virágoktól, egyik a másik után."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.66,
+     "y": 0.58,
+     "k": 0.9,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.22,
+     "y": 0.34,
+     "k": 0.28,
+     "anim": [
+      "fly:path"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.36,
+     "y": 0.28,
+     "k": 0.26,
+     "anim": [
+      "fly:path"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Bzz, bzz… Wracała i nasza pszczółka. Na nóżkach niosła żółty pyłek, a w brzuszku słodki nektar.",
+    "en": "Bzz, bzz… Our little bee came home too. She carried yellow pollen on her legs and sweet nectar in her tummy.",
+    "de": "Bzz, bzz… Auch unsere kleine Biene kam nach Hause. An ihren Beinchen trug sie gelben Blütenstaub und im Bäuchlein süßen Nektar.",
+    "es": "Bzz, bzz… También volvía nuestra abejita. En las patitas llevaba polen amarillo, y en la pancita, néctar dulce.",
+    "fr": "Bzz, bzz… Notre petite abeille rentrait elle aussi. Elle portait du pollen jaune sur ses pattes et du doux nectar dans son petit ventre.",
+    "it": "Bzz, bzz… Tornava anche la nostra apina. Sulle zampette portava il polline giallo, e nel pancino il dolce nettare.",
+    "pt": "Bzz, bzz… A nossa abelhinha também voltava. Nas patinhas trazia pólen amarelo e, na barriguinha, néctar docinho.",
+    "nl": "Bzz, bzz… Ook ons bijtje kwam terug. Aan haar pootjes droeg ze geel stuifmeel en in haar buikje zoete nectar.",
+    "sv": "Bzz, bzz… Vårt lilla bi kom också hem. På benen bar hon gult pollen, och i magen söt nektar.",
+    "tr": "Bzz, bzz… Bizim küçük arı da eve döndü. Bacaklarında sarı polen, karnında tatlı nektar taşıyordu.",
+    "ja": "ぶん、ぶん……あのミツバチさんもかえってきました。あしにはきいろいかふんを、おなかにはあまいみつをはこんでいます。",
+    "zh": "嗡嗡，嗡嗡……我们的小蜜蜂也回来了。她的腿上带着黄黄的花粉，肚子里装着甜甜的花蜜。",
+    "uk": "Дзз, дзз… Поверталася і наша бджілка. На ніжках вона несла жовтий пилок, а в животику - солодкий нектар.",
+    "cs": "Bzz, bzz… Vracela se i naše včelka. Na nožičkách nesla žlutý pyl a v bříšku sladký nektar.",
+    "sk": "Bzz, bzz… Vracala sa aj naša včielka. Na nožičkách niesla žltý peľ a v brušku sladký nektár.",
+    "ro": "Bzz, bzz… Se întorcea și albinuța noastră. Pe piciorușe ducea polen galben, iar în burtică, nectar dulce.",
+    "hu": "Bzz, bzz… Hazatért a mi méhecskénk is. A lábán sárga virágport hozott, a pocakjában édes nektárt."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.45,
+     "y": 0.45,
+     "k": 0.5,
+     "anim": [
+      "fly:path"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.8,
+     "y": 0.6,
+     "k": 0.75,
+     "anim": []
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Wieczorem pszczółki zostają w ulu. Odpoczywają blisko siebie, w cieple i w ciszy.",
+    "en": "In the evening the bees stay inside their hive. They rest close together, warm and quiet.",
+    "de": "Am Abend bleiben die Bienen im Bienenstock. Sie ruhen sich dicht beieinander aus, warm und still.",
+    "es": "Por la noche, las abejitas se quedan en la colmena. Descansan muy juntitas, calentitas y en silencio.",
+    "fr": "Le soir, les abeilles restent dans leur ruche. Elles se reposent serrées les unes contre les autres, au chaud et au calme.",
+    "it": "La sera le api restano nell'alveare. Riposano vicine vicine, al caldo e in silenzio.",
+    "pt": "À noite, as abelhas ficam na colmeia. Descansam juntinhas, no quentinho e no sossego.",
+    "nl": "'s Avonds blijven de bijtjes in de korf. Ze rusten dicht tegen elkaar aan, warm en stil.",
+    "sv": "På kvällen stannar bina inne i kupan. De vilar tätt intill varandra, varmt och tyst.",
+    "tr": "Akşam olunca arılar kovanda kalır. Sıcakta ve sessizlikte, birbirlerine sokulup dinlenirler.",
+    "ja": "よるになると、ミツバチたちはすばこの中ですごします。あたたかく、しずかに、よりそってやすみます。",
+    "zh": "到了晚上，小蜜蜂们待在蜂箱里。她们挨在一起休息，暖暖的，静静的。",
+    "uk": "Увечері бджілки залишаються у вулику. Вони відпочивають близенько одна до одної, у теплі й тиші.",
+    "cs": "Večer zůstávají včelky v úlu. Odpočívají těsně u sebe, v teple a v tichu.",
+    "sk": "Večer zostávajú včielky v úli. Odpočívajú blízko seba, v teple a v tichu.",
+    "ro": "Seara, albinuțele rămân în stup. Se odihnesc una lângă alta, la căldură și în liniște.",
+    "hu": "Este a méhecskék a kaptárban maradnak. Szorosan egymás mellett pihennek, melegben és csendben."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.6,
+     "y": 0.6,
+     "k": 1,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.42,
+     "y": 0.4,
+     "k": 0.3,
+     "anim": [
+      "fly:path"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Kiedy pszczółka śpi, jej czułki przestają się ruszać i opadają nisko, nisko. Ciii… pszczółki śpią.",
+    "en": "When a bee sleeps, her feelers stop moving and droop down low, low, low. Shh… the bees are asleep.",
+    "de": "Wenn eine Biene schläft, hören ihre Fühler auf, sich zu bewegen, und sinken tief, tief hinunter. Pst… die Bienen schlafen.",
+    "es": "Cuando una abejita duerme, sus antenas dejan de moverse y caen bajito, bajito. Shh… las abejitas duermen.",
+    "fr": "Quand une abeille dort, ses antennes ne bougent plus et retombent tout bas, tout bas. Chut… les abeilles dorment.",
+    "it": "Quando un'ape dorme, le sue antenne smettono di muoversi e si abbassano giù, giù, giù. Ssst… le api dormono.",
+    "pt": "Quando uma abelha dorme, as antenas deixam de se mexer e descaem, baixinho, baixinho. Chiu… as abelhas estão a dormir.",
+    "nl": "Als een bijtje slaapt, bewegen haar voelsprieten niet meer en hangen ze laag, laag naar beneden. Sst… de bijtjes slapen.",
+    "sv": "När ett bi sover slutar känselspröten att röra sig och hänger ner, lågt, lågt. Sch… bina sover.",
+    "tr": "Küçük arı uyuyunca antenleri kıpırdamaz olur ve aşağı, aşağı sarkar. Şşş… arılar uyuyor.",
+    "ja": "ミツバチがねむると、しょっかくはうごかなくなって、ひくく、ひくくさがります。しーっ……ミツバチさんたちは、ねむっています。",
+    "zh": "小蜜蜂睡觉的时候，触角不动了，低低地、低低地垂下来。嘘……小蜜蜂们睡着了。",
+    "uk": "Коли бджілка спить, її вусики перестають ворушитися й опускаються низько-низько. Тсс… бджілки сплять.",
+    "cs": "Když včelka spí, její tykadla se přestanou hýbat a klesnou nízko, nízko. Pst… včelky spí.",
+    "sk": "Keď včielka spí, jej tykadlá sa prestanú hýbať a klesnú nízko, nízučko. Pst… včielky spia.",
+    "ro": "Când albinuța doarme, antenele ei nu se mai mișcă și coboară jos, tot mai jos. Sst… albinuțele dorm.",
+    "hu": "Amikor a méhecske alszik, a csápjai nem mozdulnak, és lekonyulnak, le, egészen le. Pszt… a méhecskék alszanak."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.54,
+     "k": 0.6,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.26,
+     "y": 0.62,
+     "k": 0.42,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.74,
+     "y": 0.62,
+     "k": 0.42,
+     "anim": [
+      "breathe"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Na łąkę przyszła noc. - Dobranoc, Bobie - szepnął jeżyk i poszedł na nocny spacerek. Jeże lubią noc.",
+    "en": "Night came to the meadow. “Goodnight, Bob,” whispered the hedgehog, and off he went for his night-time stroll. Hedgehogs like the night.",
+    "de": "Die Nacht kam auf die Wiese. „Gute Nacht, Bob“, flüsterte der kleine Igel und ging zu seinem nächtlichen Spaziergang. Igel mögen die Nacht.",
+    "es": "Llegó la noche a la pradera. -Buenas noches, Bob -susurró el erizo, y se fue a dar su paseíto nocturno. A los erizos les gusta la noche.",
+    "fr": "La nuit arriva sur la prairie. - Bonne nuit, Bob, chuchota le petit hérisson, et il partit pour sa promenade de nuit. Les hérissons aiment la nuit.",
+    "it": "Sul prato arrivò la notte. - Buonanotte, Bob - sussurrò il riccetto, e se ne andò a fare la sua passeggiatina notturna. Ai ricci piace la notte.",
+    "pt": "A noite chegou ao prado. - Boa noite, Bob - sussurrou o ouriço, e foi dar o seu passeio noturno. Os ouriços gostam da noite.",
+    "nl": "Het werd nacht in de wei. “Welterusten, Bob,” fluisterde het egeltje, en hij ging op zijn nachtelijke wandelingetje. Egels houden van de nacht.",
+    "sv": "Natten kom till ängen. – God natt, Bob, viskade igelkotten och gav sig av på sin nattpromenad. Igelkottar tycker om natten.",
+    "tr": "Çayıra gece geldi. - İyi geceler, Bob - diye fısıldadı kirpicik ve gece yürüyüşüne çıktı. Kirpiler geceyi sever.",
+    "ja": "のはらに、よるがやってきました。「おやすみ、ボブ」とハリネズミくんはささやいて、よるのおさんぽに出かけました。ハリネズミは、よるがすきなのです。",
+    "zh": "夜晚来到了草地。“晚安，鲍勃，”小刺猬小声说，然后去夜里散步了。刺猬喜欢夜晚。",
+    "uk": "На лужок прийшла ніч. - На добраніч, Бобе, - прошепотів їжачок і пішов на нічну прогулянку. Їжаки люблять ніч.",
+    "cs": "Na louku přišla noc. „Dobrou noc, Bobe,“ zašeptal ježeček a vydal se na noční procházku. Ježci mají noc rádi.",
+    "sk": "Na lúku prišla noc. - Dobrú noc, Bob - zašepkal ježko a vybral sa na nočnú prechádzku. Ježe majú radi noc.",
+    "ro": "Peste pajiște s-a lăsat noaptea. - Noapte bună, Bob, a șoptit ariciul și a plecat la plimbarea lui de noapte. Aricilor le place noaptea.",
+    "hu": "Leszállt az éj a rétre. – Jó éjszakát, Bob – suttogta a sünike, és elindult éjszakai sétájára. A sünök szeretik az éjszakát."
+   },
+   "background": "meadow-night",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "sleepy",
+      "breathe"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.66,
+     "y": 0.76,
+     "k": 0.55,
+     "anim": [
+      "walk:to-right"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Bob wrócił pod swoje drzewo, do gniazda. Ułożył piórka, ułożył ogon i ziewnął szeroko.",
+    "en": "Bob went back to his nest under his tree. He tucked in his feathers, tucked in his tail, and gave a great big yawn.",
+    "de": "Bob ging zurück zu seinem Nest unter seinem Baum. Er legte die Federn zurecht, legte den Schwanz zurecht und gähnte ganz weit.",
+    "es": "Bob volvió a su nido, bajo su árbol. Acomodó las plumas, acomodó la cola y dio un gran bostezo.",
+    "fr": "Bob retourna à son nid, sous son arbre. Il rangea ses plumes, rangea sa queue et bâilla très grand.",
+    "it": "Bob tornò al suo nido sotto l'albero. Sistemò le piume, sistemò la coda e fece un grande sbadiglio.",
+    "pt": "O Bob voltou para o ninho, debaixo da sua árvore. Arrumou as penas, arrumou a cauda e deu um grande bocejo.",
+    "nl": "Bob ging terug naar zijn nest onder zijn boom. Hij legde zijn veertjes goed, legde zijn staart goed en gaapte heel breed.",
+    "sv": "Bob gick tillbaka till sitt bo under sitt träd. Han ordnade fjädrarna, ordnade stjärten och gäspade stort.",
+    "tr": "Bob ağacının altındaki yuvasına döndü. Tüylerini düzeltti, kuyruğunu toparladı ve kocaman esnedi.",
+    "ja": "ボブは、じぶんの木の下のすにかえりました。はねをととのえ、しっぽをととのえて、ふわあっと大きなあくびをしました。",
+    "zh": "鲍勃回到自己树下的窝里。他理好羽毛，收好尾巴，打了一个大大的哈欠。",
+    "uk": "Боб повернувся під своє дерево, до гнізда. Поправив пір’ячко, поправив хвіст і широко позіхнув.",
+    "cs": "Bob se vrátil pod svůj strom, do hnízda. Urovnal si peříčka, urovnal si ocas a zeširoka zívl.",
+    "sk": "Bob sa vrátil pod svoj strom, do hniezda. Upravil si pierka, upravil si chvost a široko zívol.",
+    "ro": "Bob s-a întors la cuibul lui de sub copac. Și-a aranjat penele, și-a aranjat coada și a căscat larg.",
+    "hu": "Bob visszament a fája alá, a fészkébe. Elrendezte a tollait, elrendezte a farkát, és nagyot ásított."
+   },
+   "background": "meadow-night",
+   "layers": [
+    {
+     "picture": "tree",
+     "x": 0.66,
+     "y": 0.46,
+     "k": 1.2,
+     "anim": []
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.5,
+     "y": 0.73,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.5,
+     "y": 0.6799999999999999,
+     "k": 0.85,
+     "anim": [
+      "sleepy",
+      "breathe"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.5,
+     "y": 0.73,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Zamknął oczy i pomyślał o tańcu pszczółki. Prosto, prosto, pupką kręci… bzz… bzz… bzz…",
+    "en": "He closed his eyes and thought about the little bee's dance. Straight ahead, wiggle, wiggle… bzz… bzz… bzz…",
+    "de": "Er schloss die Augen und dachte an den Tanz der kleinen Biene. Geradeaus, geradeaus, wackel, wackel mit dem Po… bzz… bzz… bzz…",
+    "es": "Cerró los ojos y pensó en el baile de la abejita. Derecho, derecho, mueve la colita… bzz… bzz… bzz…",
+    "fr": "Il ferma les yeux et pensa à la danse de la petite abeille. Tout droit, tout droit, le petit popotin frétille… bzz… bzz… bzz…",
+    "it": "Chiuse gli occhi e pensò alla danza dell'apina. Dritto, dritto, muove il sederino… bzz… bzz… bzz…",
+    "pt": "Fechou os olhos e pensou na dança da abelhinha. Em frente, em frente, rabinho a abanar… bzz… bzz… bzz…",
+    "nl": "Hij deed zijn ogen dicht en dacht aan de dans van het bijtje. Rechtuit, rechtuit, kontje wiebelt… bzz… bzz… bzz…",
+    "sv": "Han slöt ögonen och tänkte på det lilla biets dans. Rakt fram, rakt fram, rumpan vickar… bzz… bzz… bzz…",
+    "tr": "Gözlerini kapadı ve küçük arının dansını düşündü. Dümdüz, dümdüz, popoyu salla… bzz… bzz… bzz…",
+    "ja": "ボブは目をとじて、ミツバチさんのダンスのことを思いました。まっすぐ、まっすぐ、おしりをふりふり……ぶん……ぶん……ぶん……",
+    "zh": "他闭上眼睛，想着小蜜蜂的舞蹈。直走，直走，摇摇小屁股……嗡……嗡……嗡……",
+    "uk": "Він заплющив очі й подумав про танець бджілки. Прямо, прямо, попкою крутить… дзз… дзз… дзз…",
+    "cs": "Zavřel oči a myslel na tanec včelky. Rovně, rovně, zadečkem vrtí… bzz… bzz… bzz…",
+    "sk": "Zavrel oči a myslel na tanec včielky. Rovno, rovno, zadočkom vrtí… bzz… bzz… bzz…",
+    "ro": "A închis ochii și s-a gândit la dansul albinuței. Drept, drept, din funduleț dă… bzz… bzz… bzz…",
+    "hu": "Lehunyta a szemét, és a méhecske táncára gondolt. Előre, előre, popsiját riszálja… bzz… bzz… bzz…"
+   },
+   "background": "sky-stars",
+   "layers": [
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.5,
+     "y": 0.81,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.5,
+     "y": 0.76,
+     "k": 0.85,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.5,
+     "y": 0.81,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    }
+   ],
+   "sparkles": "stars"
+  }
+ ],
+ "end": {
+  "pl": "Śpi pszczółka w ciepłym ulu. Śpi bażant Bob pod drzewem. Bzz, bzz, dobranoc.",
+  "en": "The little bee sleeps in her warm hive. Bob the pheasant sleeps under his tree. Bzz, bzz, goodnight.",
+  "de": "Die kleine Biene schläft in ihrem warmen Bienenstock. Fasan Bob schläft unter seinem Baum. Bzz, bzz, gute Nacht.",
+  "es": "La abejita duerme en su colmena calentita. El faisán Bob duerme bajo su árbol. Bzz, bzz, buenas noches.",
+  "fr": "La petite abeille dort dans sa ruche bien chaude. Bob le faisan dort sous son arbre. Bzz, bzz, bonne nuit.",
+  "it": "Dorme l'apina nel suo alveare caldo. Dorme il fagiano Bob sotto il suo albero. Bzz, bzz, buonanotte.",
+  "pt": "A abelhinha dorme na sua colmeia quentinha. O faisão Bob dorme debaixo da sua árvore. Bzz, bzz, boa noite.",
+  "nl": "Het bijtje slaapt in haar warme korf. Fazant Bob slaapt onder zijn boom. Bzz, bzz, welterusten.",
+  "sv": "Det lilla biet sover i sin varma kupa. Fasanen Bob sover under sitt träd. Bzz, bzz, god natt.",
+  "tr": "Küçük arı sıcacık kovanında uyuyor. Sülün Bob ağacının altında uyuyor. Bzz, bzz, iyi geceler.",
+  "ja": "ミツバチさんは、あたたかいすばこの中でねむります。キジのボブは、木の下でねむります。ぶん、ぶん、おやすみなさい。",
+  "zh": "小蜜蜂在温暖的蜂箱里睡着了。野鸡鲍勃在树下睡着了。嗡嗡，嗡嗡，晚安。",
+  "uk": "Спить бджілка в теплому вулику. Спить фазан Боб під деревом. Дзз, дзз, на добраніч.",
+  "cs": "Spí včelka v teplém úlu. Spí bažant Bob pod stromem. Bzz, bzz, dobrou noc.",
+  "sk": "Včielka spí v teplom úli. Bažant Bob spí pod stromom. Bzz, bzz, dobrú noc.",
+  "ro": "Doarme albinuța în stupul ei cald. Doarme fazanul Bob sub copacul lui. Bzz, bzz, noapte bună.",
+  "hu": "Alszik a méhecske a meleg kaptárban. Alszik Bob, a fácán a fája alatt. Bzz, bzz, jó éjszakát."
+ },
+ "facts_checked": [
+  {
+   "claim": "Pszczoła zbieraczka po powrocie do ula tańczy, żeby powiedzieć innym pszczołom, gdzie są kwiaty (taniec wywijany, odkrycie Karla von Frischa). Robotnice to samice, stąd „ona”. (str. 7–12)",
+   "claims": {
+    "de": "Eine Sammelbiene tanzt nach der Rückkehr in den Stock, um den anderen Bienen zu zeigen, wo Blüten sind (Schwänzeltanz, entdeckt von Karl von Frisch). Arbeiterinnen sind Weibchen, daher „sie“. (S. 7–12)",
+    "es": "Al volver a la colmena, la abeja pecoreadora baila para decirles a las otras abejas dónde están las flores (la danza del meneo, descubierta por Karl von Frisch). Las obreras son hembras, por eso se dice «ella». (págs. 7–12)",
+    "fr": "De retour à la ruche, l'abeille butineuse danse pour indiquer aux autres abeilles où se trouvent les fleurs (la danse frétillante, découverte par Karl von Frisch). Les ouvrières sont des femelles, d'où le « elle ». (p. 7–12)",
+    "it": "Quando torna all'alveare, l'ape bottinatrice danza per dire alle altre api dove sono i fiori (la danza dell'addome, scoperta da Karl von Frisch). Le operaie sono femmine, perciò si dice «lei». (pag. 7–12)",
+    "pt": "Quando volta à colmeia, a abelha campeira dança para dizer às outras abelhas onde estão as flores (a dança do abanar, descoberta por Karl von Frisch). As obreiras são fêmeas, por isso «ela». (pág. 7–12)",
+    "nl": "Een haalbij die terugkomt in de korf danst om de andere bijen te vertellen waar de bloemen zijn (de kwispeldans, ontdekt door Karl von Frisch). Werkbijen zijn vrouwtjes, daarom ‘ze’. (p. 7–12)",
+    "sv": "När ett dragbi kommer tillbaka till kupan dansar det för att berätta för de andra bina var blommorna finns (svänsdansen, upptäckt av Karl von Frisch). Arbetsbina är honor, därför ”hon”. (s. 7–12)",
+    "tr": "Toplayıcı arı kovana döndüğünde, öteki arılara çiçeklerin nerede olduğunu anlatmak için dans eder (sallanma dansı, Karl von Frisch'in keşfi). İşçi arılar dişidir, bu yüzden masalda arıdan dişi olarak söz edilir. (s. 7–12)",
+    "ja": "花から巣に戻った採餌バチは、ほかのハチに花の場所を伝えるためにダンスをします（尻振りダンス、カール・フォン・フリッシュの発見）。働きバチはすべてメスなので、お話のミツバチも女の子として描いています。（7〜12ページ）",
+    "zh": "采集蜂回到蜂箱后会跳舞，告诉别的蜜蜂花在哪里（摇摆舞，由卡尔·冯·弗里施发现）。工蜂都是雌性，所以故事里用“她”。（第7–12页）",
+    "uk": "Бджола-збирачка, повернувшись до вулика, танцює, щоб повідомити інших бджіл, де квіти (виляючий танець, відкриття Карла фон Фріша). Робочі бджоли - самки, тому «вона». (с. 7–12)",
+    "cs": "Včela sběračka po návratu do úlu tančí, aby ostatním včelám řekla, kde jsou květy (vrtivý tanec, objev Karla von Frische). Dělnice jsou samičky, proto „ona“. (str. 7–12)",
+    "sk": "Včela zberačka po návrate do úľa tancuje, aby ostatným včelám povedala, kde sú kvety (vrtivý tanec, objav Karla von Frischa). Robotnice sú samičky, preto „ona“. (str. 7–12)",
+    "ro": "Albina culegătoare, după ce se întoarce în stup, dansează ca să le spună celorlalte albine unde sunt florile (dansul legănat, descoperit de Karl von Frisch). Lucrătoarele sunt femele, de aceea „ea”. (p. 7–12)",
+    "hu": "A gyűjtő méh, amikor visszatér a kaptárba, táncol, hogy elmondja a többi méhnek, hol vannak a virágok (riszálótánc, Karl von Frisch felfedezése). A dolgozók nőstények, ezért szerepel a méhecske nőként. (7–12. oldal)"
+   },
+   "source": "https://en.wikipedia.org/wiki/Waggle_dance"
+  },
+  {
+   "claim": "Taniec ma kształt ósemki: prosty bieg z kręceniem odwłokiem, potem powrót łukiem na zmianę w prawo i w lewo. (str. 7–8, refren)",
+   "claims": {
+    "de": "Der Tanz hat die Form einer Acht: ein gerader Lauf mit Schwänzeln des Hinterleibs, dann ein Rückweg im Bogen, abwechselnd nach rechts und nach links. (S. 7–8, Refrain)",
+    "es": "La danza tiene forma de ocho: un tramo recto moviendo el abdomen y luego una vuelta en arco, alternando a la derecha y a la izquierda. (págs. 7–8, estribillo)",
+    "fr": "La danse a la forme d'un huit : une course en ligne droite en frétillant de l'abdomen, puis un retour en arc de cercle, alternativement à droite et à gauche. (p. 7–8, refrain)",
+    "it": "La danza ha la forma di un otto: una corsa dritta muovendo l'addome, poi il ritorno ad arco, una volta a destra e una volta a sinistra. (pag. 7–8, ritornello)",
+    "pt": "A dança tem a forma de um oito: uma corrida a direito a abanar o abdómen e depois o regresso em arco, alternadamente para a direita e para a esquerda. (pág. 7–8, refrão)",
+    "nl": "De dans heeft de vorm van een acht: een recht stuk waarbij het achterlijf kwispelt, daarna een boogje terug, om de beurt naar rechts en naar links. (p. 7–8, refrein)",
+    "sv": "Dansen har formen av en åtta: en rak sträcka där biet vickar med bakkroppen, sedan en båge tillbaka, växelvis åt höger och åt vänster. (s. 7–8, refrängen)",
+    "tr": "Dans sekiz biçimindedir: karın sallanarak yapılan düz bir koşu, ardından sırayla sağdan ve soldan bir yayla başa dönüş. (s. 7–8, nakarat)",
+    "ja": "ダンスは8の字の形をしています。おしりを振りながらまっすぐ進み、そのあと右と左に交互に弧を描いて戻ります。（7〜8ページ、くり返しの部分）",
+    "zh": "这种舞的形状像数字8：先直走并摇摆腹部，然后沿弧线绕回来，一次向右，一次向左，轮流进行。（第7–8页，反复句）",
+    "uk": "Танець має форму вісімки: прямий біг із вилянням черевцем, потім повернення дугою по черзі праворуч і ліворуч. (с. 7–8, рефрен)",
+    "cs": "Tanec má tvar osmičky: rovný běh s vrtěním zadečkem, potom návrat obloukem střídavě doprava a doleva. (str. 7–8, refrén)",
+    "sk": "Tanec má tvar osmičky: rovný beh s vrtením zadočkom, potom návrat oblúkom striedavo doprava a doľava. (str. 7–8, refrén)",
+    "ro": "Dansul are forma cifrei opt: o alergare dreaptă cu legănarea abdomenului, apoi o întoarcere în arc, pe rând la dreapta și la stânga. (p. 7–8, refren)",
+    "hu": "A tánc nyolcas alakú: egyenes futás a potroh riszálásával, majd visszatérés ívben, felváltva jobbra és balra. (7–8. oldal, refrén)"
+   },
+   "source": "https://en.wikipedia.org/wiki/Waggle_dance"
+  },
+  {
+   "claim": "Kierunek prostego biegu wskazuje kierunek do kwiatów (względem słońca, uproszczone do „w którą stronę lecieć”), a im dłużej trwa bieg z kręceniem, tym dalej są kwiaty. (str. 13)",
+   "claims": {
+    "de": "Die Richtung des geraden Laufs zeigt die Richtung zu den Blüten (bezogen auf die Sonne, vereinfacht zu „in welche Richtung sie fliegen sollen“), und je länger der Schwänzellauf dauert, desto weiter entfernt sind die Blüten. (S. 13)",
+    "es": "La dirección del tramo recto indica la dirección hacia las flores (respecto al sol, simplificado como «hacia dónde volar»), y cuanto más dura el tramo con meneo, más lejos están las flores. (pág. 13)",
+    "fr": "La direction de la course droite indique la direction des fleurs (par rapport au soleil, simplifié en « de quel côté voler »), et plus la course frétillante dure longtemps, plus les fleurs sont loin. (p. 13)",
+    "it": "La direzione della corsa dritta indica la direzione dei fiori (rispetto al sole, semplificato in «da che parte volare»), e più dura la corsa con l'addome che si muove, più lontani sono i fiori. (pag. 13)",
+    "pt": "A direção da corrida a direito indica a direção das flores (em relação ao sol, simplificado para «para que lado voar») e, quanto mais tempo dura a corrida a abanar, mais longe ficam as flores. (pág. 13)",
+    "nl": "De richting van het rechte stuk wijst de richting naar de bloemen aan (ten opzichte van de zon, vereenvoudigd tot ‘welke kant ze op moeten vliegen’), en hoe langer het kwispelende stuk duurt, hoe verder weg de bloemen zijn. (p. 13)",
+    "sv": "Den raka sträckans riktning visar riktningen till blommorna (i förhållande till solen, förenklat till ”åt vilket håll de ska flyga”), och ju längre den vickande sträckan pågår, desto längre bort finns blommorna. (s. 13)",
+    "tr": "Düz koşunun yönü çiçeklerin yönünü gösterir (güneşe göre; masalda „hangi yöne uçacakları” diye basitleştirildi) ve sallanarak yapılan koşu ne kadar uzun sürerse çiçekler o kadar uzaktadır. (s. 13)",
+    "ja": "まっすぐ進む向きが花の方向を示し（実際には太陽を基準にした方向。お話では「どっちへ飛べばいいか」と簡単にしています）、おしりを振りながら進む時間が長いほど、花は遠くにあります。（13ページ）",
+    "zh": "直走的方向表示飞向花的方向（以太阳为参照，故事里简化为“往哪边飞”）；摇摆着直走的时间越长，花就越远。（第13页）",
+    "uk": "Напрямок прямого бігу вказує напрямок до квітів (відносно сонця, спрощено до «у який бік летіти»), а що довше триває біг із вилянням, то далі квіти. (с. 13)",
+    "cs": "Směr rovného běhu ukazuje směr ke květům (vzhledem ke slunci, zjednodušeno na „kterým směrem letět“) a čím déle běh s vrtěním trvá, tím dál květy jsou. (str. 13)",
+    "sk": "Smer rovného behu ukazuje smer ku kvetom (vzhľadom na slnko, zjednodušené na „ktorým smerom letieť“) a čím dlhšie trvá beh s vrtením, tým ďalej sú kvety. (str. 13)",
+    "ro": "Direcția alergării drepte arată direcția spre flori (față de soare, simplificat la „în ce parte să zboare”), iar cu cât alergarea cu legănare durează mai mult, cu atât florile sunt mai departe. (p. 13)",
+    "hu": "Az egyenes futás iránya a virágok felé vezető irányt mutatja (a naphoz viszonyítva, egyszerűsítve: „merre kell repülni”), és minél tovább tart a riszáló futás, annál messzebb vannak a virágok. (13. oldal)"
+   },
+   "source": "https://www.amnh.org/explore/news-blogs/honey-bee-waggle-dance"
+  },
+  {
+   "claim": "Inne pszczoły idą tuż za tancerką, dotykają jej czułkami i czują zapach odwiedzonych kwiatów; potem wylatują szukać pożytku. (str. 14–15)",
+   "claims": {
+    "de": "Andere Bienen laufen dicht hinter der Tänzerin her, berühren sie mit ihren Fühlern und riechen den Duft der besuchten Blüten; danach fliegen sie aus, um die Futterquelle zu suchen. (S. 14–15)",
+    "es": "Las otras abejas siguen de cerca a la bailarina, la tocan con las antenas y perciben el olor de las flores visitadas; luego salen a buscar alimento. (págs. 14–15)",
+    "fr": "Les autres abeilles suivent la danseuse de tout près, la touchent avec leurs antennes et sentent l'odeur des fleurs visitées ; ensuite, elles s'envolent pour chercher la nourriture. (p. 14–15)",
+    "it": "Le altre api seguono da vicino la danzatrice, la toccano con le antenne e sentono il profumo dei fiori visitati; poi escono in volo a cercare cibo. (pag. 14–15)",
+    "pt": "As outras abelhas seguem a dançarina de perto, tocam-lhe com as antenas e sentem o cheiro das flores visitadas; depois saem à procura de alimento. (pág. 14–15)",
+    "nl": "Andere bijen lopen vlak achter de danseres aan, raken haar aan met hun voelsprieten en ruiken de geur van de bezochte bloemen; daarna vliegen ze uit om voedsel te zoeken. (p. 14–15)",
+    "sv": "De andra bina följer tätt efter dansaren, rör vid henne med känselspröten och känner doften av blommorna hon besökt; sedan flyger de ut för att leta föda. (s. 14–15)",
+    "tr": "Öteki arılar dans eden arının hemen arkasından gider, ona antenleriyle dokunur ve ziyaret edilen çiçeklerin kokusunu alır; sonra yiyecek aramak için uçup giderler. (s. 14–15)",
+    "ja": "ほかのハチは踊るハチのすぐ後ろをついて歩き、触角でふれて、訪れた花のにおいを感じ取ります。そのあと、蜜や花粉を集めに飛び立ちます。（14〜15ページ）",
+    "zh": "别的蜜蜂紧跟在跳舞的蜜蜂后面，用触角碰她，闻到她去过的花的气味，然后飞出去寻找花蜜和花粉。（第14–15页）",
+    "uk": "Інші бджоли йдуть слідом за танцівницею, торкаються її вусиками (антенами) й відчувають запах відвіданих квітів; потім вилітають шукати взяток. (с. 14–15)",
+    "cs": "Ostatní včely jdou těsně za tanečnicí, dotýkají se jí tykadly a cítí vůni navštívených květů; potom vylétají hledat snůšku. (str. 14–15)",
+    "sk": "Ostatné včely idú tesne za tanečnicou, dotýkajú sa jej tykadlami a cítia vôňu navštívených kvetov; potom vyletia hľadať potravu. (str. 14–15)",
+    "ro": "Celelalte albine merg imediat în urma dansatoarei, o ating cu antenele și simt mirosul florilor vizitate; apoi zboară să caute hrană. (p. 14–15)",
+    "hu": "A többi méh szorosan a táncoló mögött halad, megérinti a csápjával, és érzi a meglátogatott virágok illatát; aztán kirepülnek táplálékot keresni. (14–15. oldal)"
+   },
+   "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1994276/"
+  },
+  {
+   "claim": "Zbieraczka niesie pyłek w koszyczkach na tylnych nóżkach, a nektar w wolu miodowym w odwłoku (uproszczone do „w brzuszku”). (str. 21)",
+   "claims": {
+    "de": "Die Sammelbiene trägt den Pollen in den Körbchen an den Hinterbeinen und den Nektar in der Honigblase im Hinterleib (vereinfacht zu „im Bäuchlein“). (S. 21)",
+    "es": "La pecoreadora lleva el polen en las corbículas de las patas traseras y el néctar en el buche melario del abdomen (simplificado como «en la pancita»). (pág. 21)",
+    "fr": "La butineuse transporte le pollen dans les corbeilles de ses pattes arrière, et le nectar dans son jabot, à l'intérieur de l'abdomen (simplifié en « dans son petit ventre »). (p. 21)",
+    "it": "La bottinatrice porta il polline nelle cestelle delle zampe posteriori e il nettare nella borsa melaria dell'addome (semplificato in «nel pancino»). (pag. 21)",
+    "pt": "A campeira transporta o pólen nas corbículas das patas traseiras e o néctar no papo de mel, dentro do abdómen (simplificado para «na barriguinha»). (pág. 21)",
+    "nl": "Een haalbij draagt stuifmeel in de korfjes aan haar achterpoten en nectar in de honingmaag in haar achterlijf (vereenvoudigd tot ‘in haar buikje’). (p. 21)",
+    "sv": "Dragbiet bär pollen i pollenkorgarna på bakbenen och nektar i honungsblåsan i bakkroppen (förenklat till ”i magen”). (s. 21)",
+    "tr": "Toplayıcı arı poleni arka bacaklarındaki polen sepetlerinde, nektarı ise karnındaki bal midesinde taşır (masalda „karnında” diye basitleştirildi). (s. 21)",
+    "ja": "採餌バチは花粉を後ろ脚の花粉かごに、蜜を腹部の蜜胃に入れて運びます（お話では「おなか」と簡単にしています）。（21ページ）",
+    "zh": "采集蜂把花粉装在后腿的花粉篮里，把花蜜装在腹部的蜜囊里（故事里简化为“肚子里”）。（第21页）",
+    "uk": "Збирачка несе пилок у кошичках на задніх ніжках, а нектар - у медовому зобику в черевці (спрощено до «у животику»). (с. 21)",
+    "cs": "Sběračka nese pyl v košíčcích na zadních nožkách a nektar v medném váčku v zadečku (zjednodušeno na „v bříšku“). (str. 21)",
+    "sk": "Zberačka nesie peľ v košíčkoch na zadných nožičkách a nektár v medovom vôľku v zadočku (zjednodušené na „v brušku“). (str. 21)",
+    "ro": "Culegătoarea duce polenul în coșulețele de pe picioarele din spate, iar nectarul în gușa de miere din abdomen (simplificat la „în burtică”). (p. 21)",
+    "hu": "A gyűjtő méh a virágport a hátsó lábain lévő kosárkákban viszi, a nektárt pedig a potrohában lévő mézgyomorban (egyszerűsítve: „a pocakjában”). (21. oldal)"
+   },
+   "source": "https://www.pbs.org/wgbh/nova/bees/hivefood.html"
+  },
+  {
+   "claim": "Pszczoły miodne śpią w ulu; zbieraczki śpią więcej i dłużej w nocy niż w dzień. (str. 22–23)",
+   "claims": {
+    "de": "Honigbienen schlafen im Stock; Sammelbienen schlafen nachts mehr und länger als tagsüber. (S. 22–23)",
+    "es": "Las abejas melíferas duermen dentro de la colmena; las pecoreadoras duermen más y más profundamente de noche que de día. (págs. 22–23)",
+    "fr": "Les abeilles domestiques dorment dans la ruche ; les butineuses dorment davantage et plus longtemps la nuit que le jour. (p. 22–23)",
+    "it": "Le api mellifere dormono nell'alveare; le bottinatrici dormono di più e più a lungo di notte che di giorno. (pag. 22–23)",
+    "pt": "As abelhas-do-mel dormem na colmeia; as campeiras dormem mais e durante mais tempo à noite do que de dia. (pág. 22–23)",
+    "nl": "Honingbijen slapen in de korf; haalbijen slapen ’s nachts meer en langer dan overdag. (p. 22–23)",
+    "sv": "Honungsbin sover i kupan; dragbina sover mer och längre på natten än på dagen. (s. 22–23)",
+    "tr": "Bal arıları kovanda uyur; toplayıcı arılar gece gündüze göre daha çok ve daha uzun uyur. (s. 22–23)",
+    "ja": "ミツバチは巣の中で眠ります。採餌バチは昼よりも夜に多く、長く眠ります。（22〜23ページ）",
+    "zh": "蜜蜂在蜂箱里睡觉；采集蜂夜里睡得比白天更多、更久。（第22–23页）",
+    "uk": "Медоносні бджоли сплять у вулику; збирачки сплять більше й довше вночі, ніж удень. (с. 22–23)",
+    "cs": "Včely medonosné spí v úlu; sběračky spí víc a déle v noci než ve dne. (str. 22–23)",
+    "sk": "Včely medonosné spia v úli; zberačky spia viac a dlhšie v noci než cez deň. (str. 22–23)",
+    "ro": "Albinele melifere dorm în stup; culegătoarele dorm mai mult și mai lung noaptea decât ziua. (p. 22–23)",
+    "hu": "A mézelő méhek a kaptárban alszanak; a gyűjtők éjjel többet és hosszabban alszanak, mint nappal. (22–23. oldal)"
+   },
+   "source": "https://askdruniverse.wsu.edu/2018/07/31/where-do-bees-sleep/"
+  },
+  {
+   "claim": "Zbieraczki w nocy śpią (rytm dobowy snu u robotnic).",
+   "claims": {
+    "de": "Sammelbienen schlafen nachts (Tagesrhythmus des Schlafs bei Arbeiterinnen).",
+    "es": "Las pecoreadoras duermen de noche (ritmo diario de sueño en las obreras).",
+    "fr": "Les butineuses dorment la nuit (rythme quotidien du sommeil chez les ouvrières).",
+    "it": "Di notte le bottinatrici dormono (ritmo giornaliero del sonno nelle operaie).",
+    "pt": "As campeiras dormem à noite (ritmo diário de sono nas obreiras).",
+    "nl": "Haalbijen slapen ’s nachts (dag-en-nachtritme van slaap bij werkbijen).",
+    "sv": "Dragbin sover på natten (arbetsbinas dygnsrytm för sömn).",
+    "tr": "Toplayıcı arılar geceleri uyur (işçi arılarda günlük uyku ritmi).",
+    "ja": "採餌バチは夜に眠ります（働きバチには一日のリズムに沿った睡眠があります）。",
+    "zh": "采集蜂夜里睡觉（工蜂的睡眠有昼夜节律）。",
+    "uk": "Збирачки вночі сплять (добовий ритм сну в робочих бджіл).",
+    "cs": "Sběračky v noci spí (denní rytmus spánku u dělnic).",
+    "sk": "Zberačky v noci spia (denný rytmus spánku u robotníc).",
+    "ro": "Culegătoarele dorm noaptea (ritmul zilnic al somnului la lucrătoare).",
+    "hu": "A gyűjtő méhek éjjel alszanak (a dolgozók alvásának napi ritmusa)."
+   },
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7414769/"
+  },
+  {
+   "claim": "Śpiąca pszczoła ma rozluźnione, opuszczone i nieruchome czułki; pszczoły nie mają powiek. (str. 23)",
+   "claims": {
+    "de": "Eine schlafende Biene hat entspannte, herabhängende und unbewegte Fühler; Bienen haben keine Augenlider. (S. 23)",
+    "es": "Una abeja dormida tiene las antenas relajadas, caídas e inmóviles; las abejas no tienen párpados. (pág. 23)",
+    "fr": "Une abeille endormie a les antennes relâchées, baissées et immobiles ; les abeilles n'ont pas de paupières. (p. 23)",
+    "it": "Un'ape che dorme ha le antenne rilassate, abbassate e ferme; le api non hanno palpebre. (pag. 23)",
+    "pt": "Uma abelha a dormir tem as antenas relaxadas, descaídas e imóveis; as abelhas não têm pálpebras. (pág. 23)",
+    "nl": "Bij een slapende bij zijn de voelsprieten ontspannen, hangen ze naar beneden en bewegen ze niet; bijen hebben geen oogleden. (p. 23)",
+    "sv": "Ett sovande bi har avslappnade, nedhängande och stilla känselspröt; bin har inga ögonlock. (s. 23)",
+    "tr": "Uyuyan arının antenleri gevşer, aşağı sarkar ve kıpırdamaz; arıların göz kapağı yoktur. (s. 23)",
+    "ja": "眠っているミツバチの触角は力が抜けて下がり、動かなくなります。ミツバチにはまぶたがありません。（23ページ）",
+    "zh": "睡着的蜜蜂触角放松、下垂、不动；蜜蜂没有眼睑。（第23页）",
+    "uk": "У сплячої бджоли розслаблені, опущені й нерухомі вусики; повік бджоли не мають. (с. 23)",
+    "cs": "Spící včela má uvolněná, svěšená a nehybná tykadla; včely nemají víčka. (str. 23)",
+    "sk": "Spiaca včela má uvoľnené, sklopené a nehybné tykadlá; včely nemajú viečka. (str. 23)",
+    "ro": "Albina care doarme are antenele relaxate, coborâte și nemișcate; albinele nu au pleoape. (p. 23)",
+    "hu": "Az alvó méh csápjai ellazultak, lelógnak és mozdulatlanok; a méheknek nincs szemhéjuk. (23. oldal)"
+   },
+   "source": "https://cob.silverchair.com/jeb/article/211/15/2408/17515/Differences-in-the-sleep-architecture-of-forager"
+  },
+  {
+   "claim": "Jeż europejski jest aktywny głównie nocą: o zmierzchu wychodzi szukać jedzenia. (str. 24)",
+   "claims": {
+    "de": "Der Braunbrustigel ist vor allem nachts aktiv: In der Dämmerung geht er auf Futtersuche. (S. 24)",
+    "es": "El erizo europeo es activo sobre todo de noche: al atardecer sale a buscar comida. (pág. 24)",
+    "fr": "Le hérisson d'Europe est surtout actif la nuit : au crépuscule, il sort chercher sa nourriture. (p. 24)",
+    "it": "Il riccio europeo è attivo soprattutto di notte: al tramonto esce a cercare cibo. (pag. 24)",
+    "pt": "O ouriço-cacheiro é ativo sobretudo à noite: ao anoitecer sai à procura de comida. (pág. 24)",
+    "nl": "De Europese egel is vooral ’s nachts actief: in de schemering gaat hij op zoek naar eten. (p. 24)",
+    "sv": "Den europeiska igelkotten är mest aktiv på natten: i skymningen går den ut för att leta mat. (s. 24)",
+    "tr": "Avrupa kirpisi çoğunlukla geceleri hareketlidir: alacakaranlıkta yiyecek aramaya çıkar. (s. 24)",
+    "ja": "ヨーロッパハリネズミはおもに夜に活動し、夕暮れになるとえさを探しに出かけます。（24ページ）",
+    "zh": "欧洲刺猬主要在夜间活动：黄昏时出来找吃的。（第24页）",
+    "uk": "Їжак звичайний (європейський) активний переважно вночі: у сутінках виходить шукати їжу. (с. 24)",
+    "cs": "Ježek západní je aktivní hlavně v noci: za soumraku vychází hledat potravu. (str. 24)",
+    "sk": "Jež európsky je aktívny najmä v noci: za súmraku vychádza hľadať potravu. (str. 24)",
+    "ro": "Ariciul european este activ mai ales noaptea: la amurg iese să caute hrană. (p. 24)",
+    "hu": "A keleti sün főleg éjjel aktív: alkonyatkor indul élelmet keresni. (24. oldal)"
+   },
+   "source": "https://www.wildlifeonline.me.uk/animals/article/european-hedgehog-activity"
+  },
+  {
+   "claim": "Uproszczenia obrazu (nie fałsz): w ulu jest ciemno, pszczoły czują taniec dotykiem, drganiami i zapachem; na obrazkach plastry są jasne. Taniec okrężny (kwiaty blisko) pominięty, żeby bajka miała jeden prosty taniec. Bob ani jeżyk nie wchodzą do ula i pszczoły ich nie dotykają; Bob tańczy w miejscu, daleko od ula.",
+   "claims": {
+    "de": "Vereinfachungen im Bild (keine Fehler): Im Stock ist es dunkel, die Bienen nehmen den Tanz über Berührung, Vibrationen und Duft wahr; auf den Bildern sind die Waben hell. Der Rundtanz (Blüten in der Nähe) wurde weggelassen, damit die Geschichte nur einen einfachen Tanz hat. Weder Bob noch der kleine Igel gehen in den Bienenstock, und die Bienen berühren sie nicht; Bob tanzt an seinem Platz, weit weg vom Stock.",
+    "es": "Simplificaciones de las ilustraciones (no errores): dentro de la colmena está oscuro y las abejas perciben la danza por el tacto, las vibraciones y el olor; en los dibujos los panales se ven claros. Se omite la danza en círculo (flores cercanas) para que el cuento tenga un solo baile sencillo. Ni Bob ni el erizo entran en la colmena y las abejas no los tocan; Bob baila en su sitio, lejos de la colmena.",
+    "fr": "Simplifications des images (pas des erreurs) : dans la ruche il fait sombre, et les abeilles perçoivent la danse par le toucher, les vibrations et l'odeur ; sur les images, les rayons sont clairs. La danse en rond (fleurs proches) est laissée de côté pour que l'histoire n'ait qu'une seule danse simple. Ni Bob ni le petit hérisson n'entrent dans la ruche, et les abeilles ne les touchent pas ; Bob danse sur place, loin de la ruche.",
+    "it": "Semplificazioni delle illustrazioni (non errori): nell'alveare è buio e le api percepiscono la danza con il tatto, le vibrazioni e l'odore; nelle illustrazioni i favi sono chiari. La danza circolare (fiori vicini) è stata omessa, perché la storia abbia una sola danza semplice. Né Bob né il riccetto entrano nell'alveare e le api non li toccano; Bob balla sul posto, lontano dall'alveare.",
+    "pt": "Simplificações da imagem (não falsidades): dentro da colmeia está escuro e as abelhas sentem a dança pelo toque, pelas vibrações e pelo cheiro; nas ilustrações os favos são claros. A dança em círculo (flores perto) foi omitida para que a história tenha uma só dança simples. Nem o Bob nem o ouriço entram na colmeia e as abelhas não lhes tocam; o Bob dança no seu lugar, longe da colmeia.",
+    "nl": "Vereenvoudigingen in de plaatjes (geen onwaarheden): in de korf is het donker en bijen voelen de dans via aanraking, trillingen en geur; op de plaatjes zijn de raten licht. De rondedans (bloemen dichtbij) is weggelaten, zodat het verhaal één eenvoudige dans heeft. Bob en het egeltje gaan de korf niet in en de bijen raken hen niet aan; Bob danst op zijn plek, ver van de korf.",
+    "sv": "Förenklingar i bilderna (inte felaktigheter): i kupan är det mörkt, och bina uppfattar dansen genom beröring, vibrationer och doft; på bilderna är vaxkakorna ljusa. Runddansen (blommor nära) är utelämnad, så att sagan har en enda enkel dans. Varken Bob eller igelkotten går in i kupan och bina rör inte vid dem; Bob dansar på stället, långt från kupan.",
+    "tr": "Resimdeki basitleştirmeler (yanlış bilgi değil): kovanın içi karanlıktır, arılar dansı dokunarak, titreşimlerle ve kokuyla algılar; resimlerde petekler aydınlık gösterildi. Masalda tek ve basit bir dans olsun diye dairesel dans (çiçekler yakındayken yapılan) anlatılmadı. Bob ve kirpicik kovana girmez, arılar onlara dokunmaz; Bob kovandan uzakta, olduğu yerde dans eder.",
+    "ja": "絵の上での簡略化（誤りではありません）：巣の中は暗く、ハチはダンスを触覚・振動・においで感じ取りますが、絵では巣板を明るく描いています。花が近いときの円形ダンスは、お話をひとつのシンプルなダンスにするため省いています。ボブとハリネズミは巣の中に入らず、ハチにもふれません。ボブがおどるのは、巣から離れた場所です。",
+    "zh": "画面上的简化（不是错误）：蜂箱里其实很暗，蜜蜂靠触碰、振动和气味感受舞蹈；插图里的蜂巢画得很明亮。圆舞（花在近处时跳的舞）没有写进故事，让故事只有一种简单的舞。鲍勃和小刺猬都没有进入蜂箱，蜜蜂也没有碰到他们；鲍勃是在远离蜂箱的地方原地跳舞的。",
+    "uk": "Спрощення в ілюстраціях (не неправда): у вулику темно, бджоли відчувають танець дотиком, вібраціями й запахом; на малюнках стільники світлі. Круговий танець (квіти близько) пропущено, щоб у казці був один простий танець. Ні Боб, ні їжачок не заходять у вулик, і бджоли їх не торкаються; Боб танцює на місці, далеко від вулика.",
+    "cs": "Zjednodušení obrazu (ne nepravda): v úlu je tma, včely vnímají tanec dotykem, chvěním a vůní; na obrázcích jsou plástve světlé. Kruhový tanec (květy blízko) je vynechán, aby pohádka měla jeden jednoduchý tanec. Bob ani ježeček do úlu nevstupují a včely se jich nedotýkají; Bob tančí na místě, daleko od úlu.",
+    "sk": "Zjednodušenia obrazu (nie nepravda): v úli je tma, včely cítia tanec dotykom, chvením a vôňou; na obrázkoch sú plásty svetlé. Kruhový tanec (kvety blízko) je vynechaný, aby rozprávka mala jeden jednoduchý tanec. Bob ani ježko nevchádzajú do úľa a včely sa ich nedotýkajú; Bob tancuje na mieste, ďaleko od úľa.",
+    "ro": "Simplificări ale imaginii (nu neadevăruri): în stup e întuneric, iar albinele simt dansul prin atingere, vibrații și miros; în ilustrații fagurii sunt luminoși. Dansul în cerc (flori aproape) a fost lăsat deoparte, ca povestea să aibă un singur dans simplu. Nici Bob, nici ariciul nu intră în stup și albinele nu îi ating; Bob dansează pe loc, departe de stup.",
+    "hu": "A képek egyszerűsítései (nem tévedések): a kaptárban sötét van, a méhek tapintással, rezgéssel és illattal érzékelik a táncot; a képeken a lépek világosak. A körtáncot (közeli virágok) kihagytuk, hogy a mesében egyetlen egyszerű tánc legyen. Sem Bob, sem a sünike nem megy be a kaptárba, és a méhek nem érintik meg őket; Bob egy helyben táncol, messze a kaptártól."
+   },
+   "source": "channel/episodes/bob-pszczoly-taniec.json (facts[1], facts[6], facts[9])"
+  }
+ ]
+}

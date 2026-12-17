@@ -1,0 +1,1695 @@
+{
+ "slug": "skad-sie-bierze-miod",
+ "episode": "bob-pszczoly-miod",
+ "status": "published",
+ "langs": [
+  "pl",
+  "en",
+  "de",
+  "es",
+  "fr",
+  "it",
+  "pt",
+  "nl",
+  "sv",
+  "tr",
+  "ja",
+  "zh",
+  "uk",
+  "cs",
+  "sk",
+  "ro",
+  "hu"
+ ],
+ "title": {
+  "pl": "Skąd się bierze miód?",
+  "en": "Where does honey come from?",
+  "de": "Woher kommt der Honig?",
+  "es": "¿De dónde viene la miel?",
+  "fr": "D'où vient le miel ?",
+  "it": "Da dove viene il miele?",
+  "pt": "De onde vem o mel?",
+  "nl": "Waar komt honing vandaan?",
+  "sv": "Var kommer honungen ifrån?",
+  "tr": "Bal nereden gelir?",
+  "ja": "はちみつは、どこからくるの？",
+  "zh": "蜂蜜是从哪里来的？",
+  "uk": "Звідки береться мед?",
+  "cs": "Odkud se bere med?",
+  "sk": "Odkiaľ sa berie med?",
+  "ro": "De unde vine mierea?",
+  "hu": "Honnan lesz a méz?"
+ },
+ "blurb": {
+  "pl": "Bob idzie za pszczółką od kwiatka aż do ula i odkrywa, jak powstaje miód. A wieczorem cały ul cichutko zasypia.",
+  "en": "Bob follows a little bee from a flower all the way to the hive and finds out how honey is made. And in the evening, the whole hive quietly falls asleep.",
+  "de": "Fasan Bob folgt einer kleinen Biene von der Blume bis zum Bienenstock und entdeckt, wie Honig entsteht. Und am Abend schläft der ganze Bienenstock leise ein.",
+  "es": "El faisán Bob sigue a una abejita desde una flor hasta la colmena y descubre cómo se hace la miel. Y por la noche, toda la colmena se duerme en silencio.",
+  "fr": "Bob suit une petite abeille de la fleur jusqu'à la ruche et découvre comment se fait le miel. Et le soir, toute la ruche s'endort sans bruit.",
+  "it": "Il fagiano Bob segue un'apetta dal fiore fino all'alveare e scopre come nasce il miele. E la sera tutto l'alveare si addormenta piano piano.",
+  "pt": "O Bob segue uma abelhinha desde a flor até à colmeia e descobre como se faz o mel. E, à noite, a colmeia inteira adormece de mansinho.",
+  "nl": "Bob volgt een bijtje van een bloem helemaal tot aan de bijenkorf en ontdekt hoe honing wordt gemaakt. En 's avonds valt de hele bijenkorf heel stilletjes in slaap.",
+  "sv": "Fasanen Bob följer ett litet bi från en blomma ända fram till kupan och upptäcker hur honung blir till. Och på kvällen somnar hela kupan, tyst och stilla.",
+  "tr": "Sülün Bob, bir çiçekten kovana kadar minik bir arının peşinden gider ve balın nasıl yapıldığını öğrenir. Akşam olunca da bütün kovan usulca uykuya dalar.",
+  "ja": "キジのボブは、ちいさなみつばちのあとをついて、お花からすばこまでいき、はちみつがどうやってできるのかをしります。そして、よるになると、すばこのなかはみんな、しずかにねむります。",
+  "zh": "野鸡鲍勃跟着一只小蜜蜂，从花朵一直走到蜂箱，发现了蜂蜜是怎么来的。到了晚上，整个蜂箱都静静地睡着了。",
+  "uk": "Боб іде за бджілкою від квітки аж до вулика й дізнається, як з'являється мед. А ввечері весь вулик тихесенько засинає.",
+  "cs": "Bažant Bob jde za včelkou od kytičky až do úlu a zjistí, jak vzniká med. A večer celý úl potichoučku usne.",
+  "sk": "Bob ide za včielkou od kvietka až do úľa a zistí, ako vzniká med. A večer celý úľ potichučky zaspí.",
+  "ro": "Bob merge după o albinuță de la floare până la stup și află cum se face mierea. Iar seara, tot stupul adoarme în liniște.",
+  "hu": "Bob, a fácán egy méhecskét követ a virágtól egészen a kaptárig, és megtudja, hogyan készül a méz. Este pedig az egész kaptár csendben elalszik."
+ },
+ "age": "2–6",
+ "minutes": 7,
+ "cover": {
+  "background": "meadow-dusk",
+  "layers": [
+   {
+    "picture": "beehive",
+    "x": 0.66,
+    "y": 0.6,
+    "k": 0.9,
+    "anim": [
+     "breathe"
+    ]
+   },
+   {
+    "picture": "bazant",
+    "x": 0.28,
+    "y": 0.66,
+    "k": 1,
+    "anim": [
+     "breathe",
+     "blink",
+     "look:right"
+    ]
+   },
+   {
+    "picture": "bee",
+    "x": 0.6,
+    "y": 0.32,
+    "k": 0.3,
+    "anim": [
+     "fly:loop"
+    ]
+   }
+  ],
+  "sparkles": "pollen"
+ },
+ "pages": [
+  {
+   "text": {
+    "pl": "Na łące, pod starym drzewem, mieszka bażant Bob. Bob uwielbia miód: złoty, gęsty i słodki.",
+    "en": "In the meadow, under an old tree, lives Bob the pheasant. Bob loves honey: golden, thick and sweet.",
+    "de": "Auf der Wiese, unter einem alten Baum, wohnt Fasan Bob. Bob liebt Honig: golden, dick und süß.",
+    "es": "En la pradera, bajo un árbol viejo, vive el faisán Bob. A Bob le encanta la miel: dorada, espesa y dulce.",
+    "fr": "Dans le pré, sous un vieil arbre, vit Bob le faisan. Bob adore le miel : doré, épais et sucré.",
+    "it": "Nel prato, sotto un vecchio albero, vive il fagiano Bob. Bob adora il miele: dorato, denso e dolce.",
+    "pt": "No prado, debaixo de uma árvore velha, vive o faisão Bob. O Bob adora mel: dourado, espesso e doce.",
+    "nl": "In de wei, onder een oude boom, woont fazant Bob. Bob is dol op honing: goudgeel, dik en zoet.",
+    "sv": "På ängen, under ett gammalt träd, bor fasanen Bob. Bob älskar honung: gyllene, tjock och söt.",
+    "tr": "Çayırda, yaşlı bir ağacın altında Sülün Bob yaşar. Bob balı çok sever: altın sarısı, koyu ve tatlı balı.",
+    "ja": "のはらの、ふるい木のしたに、キジのボブがすんでいます。ボブは、はちみつがだいすき。きんいろで、とろりとして、あまいはちみつです。",
+    "zh": "在草地上，一棵老树下面，住着野鸡鲍勃。鲍勃最喜欢蜂蜜了：金黄金黄的，稠稠的，甜甜的。",
+    "uk": "На лузі, під старим деревом, живе фазан Боб. Боб дуже любить мед: золотий, густий і солодкий.",
+    "cs": "Na louce pod starým stromem bydlí bažant Bob. Bob miluje med: zlatý, hustý a sladký.",
+    "sk": "Na lúke, pod starým stromom, býva bažant Bob. Bob zbožňuje med: zlatý, hustý a sladký.",
+    "ro": "Pe pajiște, sub un copac bătrân, locuiește fazanul Bob. Bob iubește mierea: aurie, deasă și dulce.",
+    "hu": "A réten, egy öreg fa alatt lakik Bob, a fácán. Bob imádja a mézet: aranyszínű, sűrű és édes."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "tree",
+     "x": 0.18,
+     "y": 0.5,
+     "k": 1.2,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.5,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink"
+     ]
+    },
+    {
+     "picture": "kropla-miodu-na-lyzeczce",
+     "x": 0.74,
+     "y": 0.62,
+     "k": 0.45,
+     "anim": []
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- Skąd się bierze miód? - zastanawia się Bob. - Ha! Wiedziałem! W każdym kwiatku stoi malutki słoiczek.",
+    "en": "“Where does honey come from?” Bob wonders. “Ha! I knew it! Every flower has a tiny little jar inside.”",
+    "de": "„Woher kommt der Honig?“, überlegt Bob. „Ha! Ich wusste es! In jeder Blume steht ein winziges Gläschen.“",
+    "es": "-¿De dónde viene la miel? -se pregunta Bob-. ¡Ja! ¡Ya lo sabía! Dentro de cada flor hay un tarrito chiquitito.",
+    "fr": "« D'où vient le miel ? se demande Bob. Ha ! Je le savais ! Dans chaque fleur, il y a un tout petit pot. »",
+    "it": "«Da dove viene il miele?» si chiede Bob. «Ah! Lo sapevo! In ogni fiore c'è un vasetto piccolo piccolo.»",
+    "pt": "- De onde vem o mel? - pergunta-se o Bob. - Ah! Eu sabia! Dentro de cada flor há um frasquinho pequenino.",
+    "nl": "‘Waar komt honing vandaan?’ vraagt Bob zich af. ‘Ha! Ik wist het! In elke bloem staat een piepklein potje.’",
+    "sv": "”Var kommer honungen ifrån?” undrar Bob. ”Ha! Jag visste det! I varje blomma står en pytteliten burk.”",
+    "tr": "- Bal nereden gelir? - diye merak eder Bob. - Ha! Biliyordum! Her çiçeğin içinde minicik bir kavanoz vardır.",
+    "ja": "「はちみつは、どこからくるのかな？」と、ボブはかんがえます。「はっ！わかったぞ！どのお花のなかにも、ちいさなちいさなびんがあるんだ」",
+    "zh": "“蜂蜜是从哪里来的呢？”鲍勃想。“哈！我知道了！每朵花里都放着一个小小的罐子。”",
+    "uk": "- Звідки береться мед? - міркує Боб. - Ага! Я так і знав! У кожній квітці стоїть малесенька баночка.",
+    "cs": "„Odkud se bere med?“ přemýšlí Bob. „Ha! Já to věděl! V každé kytičce stojí malinká sklenička.“",
+    "sk": "„Odkiaľ sa berie med?“ premýšľa Bob. „Ha! Vedel som to! V každom kvietku stojí maličký pohárik.“",
+    "ro": "- De unde vine mierea? - se întreabă Bob. - Ha! Știam eu! În fiecare floare stă un borcănel mititel.",
+    "hu": "– Honnan lesz a méz? – tűnődik Bob. – Ha! Tudtam! Minden virágban áll egy pici kis üvegcse."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.42,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "flower",
+     "x": 0.72,
+     "y": 0.68,
+     "k": 0.6,
+     "anim": [
+      "sway"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Bob zagląda do kwiatka. Słoiczka nie ma. Jest tylko jedna mała, błyszcząca kropelka.",
+    "en": "Bob peeks into the flower. There is no jar. There is only one small, shiny drop.",
+    "de": "Bob schaut in die Blume hinein. Da ist kein Gläschen. Da ist nur ein kleines, glänzendes Tröpfchen.",
+    "es": "Bob se asoma a la flor. No hay ningún tarrito. Solo hay una gotita pequeña y brillante.",
+    "fr": "Bob regarde dans la fleur. Pas de petit pot. Il y a seulement une petite goutte qui brille.",
+    "it": "Bob sbircia dentro il fiore. Il vasetto non c'è. C'è solo una gocciolina piccola e luccicante.",
+    "pt": "O Bob espreita para dentro da flor. Não há frasquinho nenhum. Há só uma gotinha pequena e brilhante.",
+    "nl": "Bob kijkt in de bloem. Er is geen potje. Er is alleen één klein, glanzend druppeltje.",
+    "sv": "Bob tittar in i blomman. Där finns ingen burk. Där finns bara en liten, glänsande droppe.",
+    "tr": "Bob çiçeğin içine bakar. Kavanoz yok. Yalnızca küçük, parlak bir damla var.",
+    "ja": "ボブは、お花のなかをのぞきます。びんは、ありません。ちいさな、きらきらのしずくが、ひとつあるだけです。",
+    "zh": "鲍勃往花里瞧了瞧。没有罐子。只有小小的一滴，亮晶晶的。",
+    "uk": "Боб зазирає у квітку. Баночки немає. Є тільки одна маленька блискуча крапелька.",
+    "cs": "Bob nakoukne do kytičky. Sklenička tam není. Je tam jen jedna malá, třpytivá kapička.",
+    "sk": "Bob nazrie do kvietka. Pohárik tam nie je. Je tam len jedna malá, lesklá kvapôčka.",
+    "ro": "Bob se uită în floare. Borcănel nu e. E doar o picătură mică și strălucitoare.",
+    "hu": "Bob belekukucskál a virágba. Üvegcse nincs benne. Csak egy kicsi, csillogó cseppecske."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "kropla-nektaru",
+     "x": 0.62,
+     "y": 0.6,
+     "k": 1.1,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "blink",
+      "look:right"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Bzz, bzz, przylatuje pszczółka. Ta kropelka to nektar, słodki sok z kwiatka.",
+    "en": "Buzz, buzz, a little bee flies in. That drop is nectar, the sweet juice of the flower.",
+    "de": "Bzz, bzz, da kommt eine kleine Biene geflogen. Das Tröpfchen ist Nektar, der süße Saft der Blume.",
+    "es": "Bzz, bzz, llega volando una abejita. Esa gotita es néctar, el jugo dulce de la flor.",
+    "fr": "Bzz, bzz, une petite abeille arrive. Cette goutte, c'est du nectar, le jus sucré de la fleur.",
+    "it": "Bzz, bzz, arriva un'apetta. Quella gocciolina è il nettare, il succo dolce del fiore.",
+    "pt": "Bzz, bzz, chega uma abelhinha a voar. Aquela gotinha é néctar, o sumo doce da flor.",
+    "nl": "Zoem, zoem, daar komt een bijtje aanvliegen. Dat druppeltje is nectar, het zoete sap van de bloem.",
+    "sv": "Bzz, bzz, ett litet bi kommer flygande. Droppen är nektar, blommans söta saft.",
+    "tr": "Vız, vız, minik bir arı uçarak gelir. Bu damla nektardır, çiçeğin tatlı suyu.",
+    "ja": "ぶんぶん、ちいさなみつばちがとんできました。このしずくは、みつ。お花の、あまいしるです。",
+    "zh": "嗡嗡，嗡嗡，飞来了一只小蜜蜂。这一小滴是花蜜，是花朵里甜甜的汁水。",
+    "uk": "Бзз, бзз, прилітає бджілка. Ця крапелька - нектар, солодкий сік квітки.",
+    "cs": "Bzz, bzz, přiletí včelka. Ta kapička je nektar, sladká šťáva z kytičky.",
+    "sk": "Bzz, bzz, prilieta včielka. Tá kvapôčka je nektár, sladká šťava z kvietka.",
+    "ro": "Bzz, bzz, sosește o albinuță. Picătura asta e nectar, sucul dulce al florii.",
+    "hu": "Bzz, bzz, odarepül egy méhecske. Ez a cseppecske a nektár, a virág édes leve."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "flower",
+     "x": 0.62,
+     "y": 0.62,
+     "k": 1,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.66,
+     "y": 0.4,
+     "k": 0.35,
+     "anim": [
+      "fly:path",
+      "flap",
+      "talk"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.28,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "blink",
+      "look:right"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Nektar - powtarza Bob z ważną miną. - Ładne słowo.",
+    "en": "“Nectar,” Bob repeats importantly. “What a nice word.”",
+    "de": "„Nektar“, wiederholt Bob mit wichtiger Miene. „Ein schönes Wort.“",
+    "es": "-Néctar -repite Bob muy serio-. Qué palabra tan bonita.",
+    "fr": "« Nectar, répète Bob d'un air important. Joli mot. »",
+    "it": "«Nettare» ripete Bob con aria importante. «Che bella parola.»",
+    "pt": "- Néctar - repete o Bob, com ar muito importante. - Que palavra bonita.",
+    "nl": "‘Nectar,’ herhaalt Bob met een gewichtig gezicht. ‘Wat een mooi woord.’",
+    "sv": "”Nektar”, upprepar Bob viktigt. ”Vilket fint ord.”",
+    "tr": "- Nektar - diye tekrarlar Bob, önemli bir tavırla. - Ne güzel bir kelime.",
+    "ja": "「みつ」と、ボブはすましたかおでくりかえします。「すてきなことばだね」",
+    "zh": "“花蜜。”鲍勃一本正经地跟着说。“真好听的词。”",
+    "uk": "- Нектар, - поважно повторює Боб. - Гарне слово.",
+    "cs": "„Nektar,“ opakuje Bob s důležitým výrazem. „Hezké slovo.“",
+    "sk": "„Nektár,“ zopakuje Bob s dôležitým výrazom. „Pekné slovo.“",
+    "ro": "- Nectar - repetă Bob cu un aer important. - Ce cuvânt frumos.",
+    "hu": "– Nektár – ismétli Bob fontoskodó arccal. – Szép szó."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "flower",
+     "x": 0.62,
+     "y": 0.62,
+     "k": 1,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.66,
+     "y": 0.4,
+     "k": 0.35,
+     "anim": [
+      "flap"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.28,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "blink",
+      "look:right",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Pszczółka ma długi języczek, jak słomkę. Pije nektar powolutku, łyczek po łyczku.",
+    "en": "The bee has a long tongue, like a straw. She sips the nectar slowly, sip by sip.",
+    "de": "Die Biene hat eine lange Zunge, wie ein Strohhalm. Sie trinkt den Nektar ganz langsam, Schlückchen für Schlückchen.",
+    "es": "La abejita tiene una lengua larga, como una pajita. Bebe el néctar despacito, sorbito a sorbito.",
+    "fr": "La petite abeille a une longue langue, comme une paille. Elle boit le nectar tout doucement, gorgée après gorgée.",
+    "it": "L'apetta ha una lingua lunga, come una cannuccia. Beve il nettare piano piano, un sorso alla volta.",
+    "pt": "A abelhinha tem uma língua comprida, como uma palhinha. Bebe o néctar devagarinho, golinho a golinho.",
+    "nl": "Het bijtje heeft een lange tong, net een rietje. Ze drinkt de nectar heel langzaam, slokje voor slokje.",
+    "sv": "Biet har en lång tunga, som ett sugrör. Hon dricker nektarn långsamt, klunk för klunk.",
+    "tr": "Minik arının uzun bir dili var, tıpkı bir pipet gibi. Nektarı yavaş yavaş, yudum yudum içer.",
+    "ja": "みつばちには、ストローみたいな、ながいしたがあります。みつを、ゆっくり、ひとくち、またひとくち、のみます。",
+    "zh": "小蜜蜂有一条长长的舌头，像一根吸管。她慢慢地喝着花蜜，一小口，又一小口。",
+    "uk": "У бджілки довгий язичок, наче соломинка. Вона п'є нектар повільно, ковточок за ковточком.",
+    "cs": "Včelka má dlouhý jazýček, jako brčko. Pije nektar pomaloučku, doušek po doušku.",
+    "sk": "Včielka má dlhý jazýček, ako slamku. Pije nektár pomaličky, dúšok po dúšku.",
+    "ro": "Albinuța are o limbuță lungă, ca un pai. Bea nectarul încetișor, sorbitură cu sorbitură.",
+    "hu": "A méhecskének hosszú nyelvecskéje van, olyan, mint egy szívószál. Lassacskán issza a nektárt, kortyról kortyra."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "pszczolka-na-kwiatku",
+     "x": 0.5,
+     "y": 0.56,
+     "k": 1.2,
+     "anim": [
+      "breathe"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Ale to jeszcze nie jest miód. Nektar jest rzadki, prawie jak woda. Co z nim zrobi pszczółka?",
+    "en": "But this isn't honey yet. Nectar is runny, almost like water. What will the bee do with it?",
+    "de": "Aber das ist noch kein Honig. Nektar ist dünn, fast wie Wasser. Was macht die Biene nun damit?",
+    "es": "Pero esto todavía no es miel. El néctar es muy líquido, casi como el agua. ¿Qué hará la abejita con él?",
+    "fr": "Mais ce n'est pas encore du miel. Le nectar est très liquide, presque comme de l'eau. Que va en faire la petite abeille ?",
+    "it": "Ma questo non è ancora miele. Il nettare è liquido, quasi come l'acqua. Che cosa ne farà l'apetta?",
+    "pt": "Mas isto ainda não é mel. O néctar é ralo, quase como água. O que vai a abelhinha fazer com ele?",
+    "nl": "Maar dit is nog geen honing. Nectar is dun, bijna net water. Wat gaat het bijtje ermee doen?",
+    "sv": "Men det är inte honung än. Nektarn är tunn, nästan som vatten. Vad ska biet göra med den?",
+    "tr": "Ama bu henüz bal değil. Nektar sulu, neredeyse su gibi. Minik arı onunla ne yapacak?",
+    "ja": "でも、これはまだ、はちみつではありません。みつは、さらさら。まるで、おみずみたいです。みつばちは、これをどうするのかな？",
+    "zh": "可这还不是蜂蜜。花蜜稀稀的，差不多像水一样。小蜜蜂要拿它做什么呢？",
+    "uk": "Але це ще не мед. Нектар рідкий, майже як вода. Що ж бджілка з ним зробить?",
+    "cs": "Ale to ještě není med. Nektar je řídký, skoro jako voda. Co s ním včelka udělá?",
+    "sk": "Ale to ešte nie je med. Nektár je riedky, skoro ako voda. Čo s ním včielka urobí?",
+    "ro": "Dar asta încă nu e miere. Nectarul e subțire, aproape ca apa. Ce o să facă albinuța cu el?",
+    "hu": "De ez még nem méz. A nektár híg, majdnem olyan, mint a víz. Mit csinál vele a méhecske?"
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "pszczolka-na-kwiatku",
+     "x": 0.66,
+     "y": 0.58,
+     "k": 0.9,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "blink",
+      "look:up"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Pszczółka chowa nektar w specjalnym brzuszku na miód i leci do domu. Bzz, bzz, kropelka po kropelce.",
+    "en": "The bee keeps the nectar in her special honey tummy and flies home. Buzz, buzz, drop by drop.",
+    "de": "Die Biene bewahrt den Nektar in ihrem besonderen Honigbäuchlein auf und fliegt nach Hause. Bzz, bzz, Tröpfchen für Tröpfchen.",
+    "es": "La abejita guarda el néctar en su barriguita especial para la miel y vuela a casa. Bzz, bzz, gota a gota.",
+    "fr": "La petite abeille garde le nectar dans un ventre spécial pour le miel et rentre chez elle. Bzz, bzz, goutte à goutte.",
+    "it": "L'apetta tiene il nettare in una pancina speciale per il miele e vola verso casa. Bzz, bzz, goccia dopo goccia.",
+    "pt": "A abelhinha guarda o néctar numa barriguinha especial para o mel e voa para casa. Bzz, bzz, gotinha a gotinha.",
+    "nl": "Het bijtje bewaart de nectar in haar speciale honingbuikje en vliegt naar huis. Zoem, zoem, druppel voor druppel.",
+    "sv": "Biet gömmer nektarn i sin särskilda honungsmage och flyger hem. Bzz, bzz, droppe för droppe.",
+    "tr": "Minik arı nektarı özel bal karnında saklar ve eve uçar. Vız, vız, damla damla.",
+    "ja": "みつばちは、みつを、はちみつのためのとくべつなおなかにしまって、おうちへとんでいきます。ぶんぶん、ひとしずく、またひとしずく。",
+    "zh": "小蜜蜂把花蜜装进一个专门装蜜的小肚子里，飞回家去。嗡嗡，嗡嗡，一滴又一滴。",
+    "uk": "Бджілка ховає нектар в особливий медовий животик і летить додому. Бзз, бзз, крапелька за крапелькою.",
+    "cs": "Včelka si schová nektar do zvláštního bříška na med a letí domů. Bzz, bzz, kapička po kapičce.",
+    "sk": "Včielka si schová nektár do špeciálneho bruška na med a letí domov. Bzz, bzz, kvapôčka po kvapôčke.",
+    "ro": "Albinuța ține nectarul într-o burtică specială pentru miere și zboară acasă. Bzz, bzz, picătură cu picătură.",
+    "hu": "A méhecske a nektárt egy különleges kis mézes pocakban viszi, és hazarepül. Bzz, bzz, cseppről cseppre."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.55,
+     "y": 0.36,
+     "k": 0.4,
+     "anim": [
+      "fly:path",
+      "flap"
+     ]
+    },
+    {
+     "picture": "stokrotka",
+     "x": 0.22,
+     "y": 0.78,
+     "k": 0.5,
+     "anim": [
+      "sway"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Bob idzie za nią przez łąkę. Tup, tup, przez trawę. Tup, tup, obok stokrotek.",
+    "en": "Bob follows her across the meadow. Pitter-pat through the grass. Pitter-pat past the daisies.",
+    "de": "Bob geht ihr über die Wiese nach. Tapp, tapp, durch das Gras. Tapp, tapp, an den Gänseblümchen vorbei.",
+    "es": "Bob la sigue por la pradera. Tip, tap, por la hierba. Tip, tap, junto a las margaritas.",
+    "fr": "Bob la suit à travers le pré. Tap, tap, dans l'herbe. Tap, tap, près des pâquerettes.",
+    "it": "Bob la segue attraverso il prato. Tip, tap, nell'erba. Tip, tap, vicino alle margherite.",
+    "pt": "O Bob vai atrás dela pelo prado. Tip, tap, pela relva. Tip, tap, ao pé das margaridas.",
+    "nl": "Bob loopt achter haar aan door de wei. Trip, trap, door het gras. Trip, trap, langs de madeliefjes.",
+    "sv": "Bob följer efter henne över ängen. Tipp, tapp, genom gräset. Tipp, tapp, förbi tusenskönorna.",
+    "tr": "Bob onun peşinden çayırı geçer. Pıtı pıtı, çimenlerin arasından. Pıtı pıtı, papatyaların yanından.",
+    "ja": "ボブは、みつばちのあとをついて、のはらをあるきます。とこ、とこ、くさのなかを。とこ、とこ、ひなぎくのそばを。",
+    "zh": "鲍勃跟着她穿过草地。嗒，嗒，走过青草。嗒，嗒，走过雏菊。",
+    "uk": "Боб іде за нею через луг. Туп, туп, крізь траву. Туп, туп, повз маргаритки.",
+    "cs": "Bob jde za ní přes louku. Cupy, cupy, přes trávu. Cupy, cupy, kolem sedmikrásek.",
+    "sk": "Bob ide za ňou cez lúku. Cupi, cupi, cez trávu. Cupi, cupi, popri sedmokráskach.",
+    "ro": "Bob merge după ea peste pajiște. Tup, tup, prin iarbă. Tup, tup, pe lângă margarete.",
+    "hu": "Bob követi őt a réten át. Tipp-topp, a fűben. Tipp-topp, a százszorszépek mellett."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.42,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "walk:to-right",
+      "blink"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.78,
+     "y": 0.34,
+     "k": 0.3,
+     "anim": [
+      "fly:loop"
+     ]
+    },
+    {
+     "picture": "stokrotka",
+     "x": 0.2,
+     "y": 0.8,
+     "k": 0.45,
+     "anim": []
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Na skraju łąki stoi ul, dom pszczółek. Bob jest za duży, żeby wejść do środka.",
+    "en": "At the edge of the meadow stands a hive, the bees' home. Bob is too big to go inside.",
+    "de": "Am Rand der Wiese steht ein Bienenstock, das Zuhause der Bienen. Bob ist zu groß, um hineinzugehen.",
+    "es": "Al borde de la pradera está la colmena, la casa de las abejitas. Bob es demasiado grande para entrar.",
+    "fr": "Au bord du pré, il y a une ruche, la maison des abeilles. Bob est trop grand pour entrer.",
+    "it": "Al bordo del prato c'è un alveare, la casa delle api. Bob è troppo grande per entrare.",
+    "pt": "À beira do prado há uma colmeia, a casa das abelhinhas. O Bob é grande demais para entrar.",
+    "nl": "Aan de rand van de wei staat een bijenkorf, het huis van de bijtjes. Bob is te groot om naar binnen te gaan.",
+    "sv": "Vid kanten av ängen står en kupa, binas hem. Bob är för stor för att gå in.",
+    "tr": "Çayırın kenarında bir kovan durur, arıların evi. Bob içeri girmek için çok büyük.",
+    "ja": "のはらのはしっこに、すばこがあります。みつばちのおうちです。ボブはおおきすぎて、なかにははいれません。",
+    "zh": "草地边上有一个蜂箱，那是小蜜蜂的家。鲍勃个子太大，进不去。",
+    "uk": "На краю лугу стоїть вулик, дім бджілок. Боб завеликий, щоб зайти всередину.",
+    "cs": "Na kraji louky stojí úl, domeček včelek. Bob je moc velký, aby se dostal dovnitř.",
+    "sk": "Na kraji lúky stojí úľ, domček včielok. Bob je príliš veľký, aby vošiel dnu.",
+    "ro": "La marginea pajiștii se află un stup, casa albinuțelor. Bob e prea mare ca să intre înăuntru.",
+    "hu": "A rét szélén áll a kaptár, a méhecskék háza. Bob túl nagy ahhoz, hogy bemenjen."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.66,
+     "y": 0.58,
+     "k": 1,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.28,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.68,
+     "y": 0.36,
+     "k": 0.28,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Ale w ulu jest małe okienko. Bob zagląda ostrożnie. Ojej, jak tu złociście i ciepło.",
+    "en": "But the hive has a little window. Bob peeks in carefully. Oh my, how golden and warm it is in here.",
+    "de": "Aber der Bienenstock hat ein kleines Fenster. Bob schaut vorsichtig hinein. Oh, wie golden und warm es hier ist.",
+    "es": "Pero la colmena tiene una ventanita. Bob se asoma con cuidado. Ay, qué dorado y calentito está aquí dentro.",
+    "fr": "Mais la ruche a une petite fenêtre. Bob regarde à l'intérieur, tout doucement. Oh là là, comme c'est doré et chaud ici.",
+    "it": "Ma l'alveare ha una finestrella. Bob sbircia con attenzione. Oh, com'è tutto dorato e caldo qui dentro.",
+    "pt": "Mas a colmeia tem uma janelinha. O Bob espreita com cuidado. Ai, que dourado e quentinho que é aqui dentro.",
+    "nl": "Maar de bijenkorf heeft een klein raampje. Bob kijkt voorzichtig naar binnen. O, wat is het hier goudgeel en warm.",
+    "sv": "Men kupan har ett litet fönster. Bob tittar försiktigt in. Oj, vad gyllene och varmt det är här inne.",
+    "tr": "Ama kovanın küçük bir penceresi var. Bob dikkatlice içeri bakar. Aman, burası ne kadar altın sarısı ve sıcak.",
+    "ja": "でも、すばこには、ちいさなまどがあります。ボブは、そうっとのぞきます。わあ、なかはきんいろで、ぽかぽかです。",
+    "zh": "不过，蜂箱上有一扇小窗户。鲍勃小心地往里瞧。哎呀，里面金灿灿的，暖洋洋的。",
+    "uk": "Але у вулику є маленьке віконце. Боб обережно зазирає. Ой, як тут золотисто й тепло.",
+    "cs": "Ale úl má malé okénko. Bob opatrně nakoukne. Jéje, jak je tu zlatavo a teploučko.",
+    "sk": "Ale úľ má malé okienko. Bob opatrne nazrie dnu. Ojoj, aké je tu všetko zlaté a teplé.",
+    "ro": "Dar stupul are o ferestruică. Bob se uită cu grijă. Vai, ce auriu și ce cald e aici.",
+    "hu": "De a kaptáron van egy kis ablak. Bob óvatosan bekukucskál. Hű, milyen aranyló és meleg itt minden!"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.6,
+     "y": 0.58,
+     "k": 1.15,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.32,
+     "y": 0.64,
+     "k": 1,
+     "anim": [
+      "blink",
+      "look:right"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "W środku wiszą plastry z wosku. Mają mnóstwo malutkich komórek, a każda ma sześć ścianek. Wosk pszczółki robią same.",
+    "en": "Inside hang combs made of wax, with lots of tiny cells. Each cell has six sides. The bees make the wax themselves.",
+    "de": "Drinnen hängen Waben aus Wachs. Sie haben ganz viele winzige Zellen, und jede Zelle hat sechs Seiten. Das Wachs machen die Bienen selbst.",
+    "es": "Dentro cuelgan panales de cera. Tienen muchísimas celdas chiquititas, y cada una tiene seis lados. La cera la hacen las propias abejitas.",
+    "fr": "À l'intérieur pendent des rayons de cire. Ils ont plein de toutes petites alvéoles, et chacune a six côtés. Cette cire, les abeilles la fabriquent elles-mêmes.",
+    "it": "Dentro sono appesi i favi di cera. Hanno tantissime celle piccole piccole, e ogni cella ha sei lati. La cera la fanno le api da sole.",
+    "pt": "Lá dentro estão pendurados favos de cera. Têm montes de celinhas pequeninas, e cada uma tem seis lados. A cera é feita pelas próprias abelhinhas.",
+    "nl": "Binnen hangen raten van was. Ze hebben heel veel piepkleine cellen, en elke cel heeft zes kantjes. De was maken de bijtjes zelf.",
+    "sv": "Där inne hänger kakor av vax. De har massor av pyttesmå celler, och varje cell har sex sidor. Vaxet gör bina själva.",
+    "tr": "İçeride mumdan petekler asılı. Peteklerde bir sürü minicik göz var ve her gözün altı kenarı var. Mumu arılar kendileri yapar.",
+    "ja": "なかには、みつろうでできた、はちのすがさがっています。ちいさなおへやがたくさんあって、どのおへやも、かべがむっつあります。みつろうは、みつばちがじぶんでつくるのです。",
+    "zh": "里面挂着用蜂蜡做的蜂巢，上面有好多好多小格子，每个格子都有六条边。蜂蜡是小蜜蜂自己做的。",
+    "uk": "Усередині висять стільники з воску. У них безліч малесеньких комірок, і кожна має шість стінок. Віск бджілки роблять самі.",
+    "cs": "Uvnitř visí plástve z vosku. Mají spoustu malinkých buněk a každá má šest stěn. Vosk si včelky dělají samy.",
+    "sk": "Vnútri visia plásty z vosku. Majú veľa maličkých buniek a každá má šesť stienok. Vosk si včielky robia samy.",
+    "ro": "Înăuntru atârnă faguri de ceară. Au o mulțime de celule mititele, și fiecare are șase pereți. Ceara o fac albinuțele singure.",
+    "hu": "Bent viaszból készült lépek lógnak. Rengeteg pici sejt van bennük, és mindegyiknek hat fala van. A viaszt a méhecskék maguk készítik."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "plaster",
+     "x": 0.5,
+     "y": 0.58,
+     "k": 1.3,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.24,
+     "y": 0.3,
+     "k": 0.34,
+     "anim": [
+      "fly:loop"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.74,
+     "y": 0.34,
+     "k": 0.34,
+     "anim": [
+      "fly:loop"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.56,
+     "y": 0.56,
+     "k": 0.4,
+     "anim": [
+      "sweep"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Pszczółka z łąki podaje nektar innej pszczółce. A ta podaje go następnej. Bzz, bzz, kropelka po kropelce.",
+    "en": "The bee from the meadow passes the nectar to another bee. And that bee passes it on to the next. Buzz, buzz, drop by drop.",
+    "de": "Die Biene von der Wiese gibt den Nektar an eine andere Biene weiter. Und die gibt ihn an die nächste. Bzz, bzz, Tröpfchen für Tröpfchen.",
+    "es": "La abejita de la pradera le pasa el néctar a otra abejita. Y esa se lo pasa a la siguiente. Bzz, bzz, gota a gota.",
+    "fr": "La petite abeille du pré donne le nectar à une autre abeille. Et celle-ci le donne à la suivante. Bzz, bzz, goutte à goutte.",
+    "it": "L'apetta del prato passa il nettare a un'altra apetta. E quella lo passa alla successiva. Bzz, bzz, goccia dopo goccia.",
+    "pt": "A abelhinha do prado passa o néctar a outra abelhinha. E essa passa-o à seguinte. Bzz, bzz, gotinha a gotinha.",
+    "nl": "Het bijtje uit de wei geeft de nectar aan een ander bijtje. En dat bijtje geeft hem weer door aan het volgende. Zoem, zoem, druppel voor druppel.",
+    "sv": "Biet från ängen ger nektarn till ett annat bi. Och det biet ger den vidare till nästa. Bzz, bzz, droppe för droppe.",
+    "tr": "Çayırdan gelen arı nektarı başka bir arıya verir. O da bir sonrakine verir. Vız, vız, damla damla.",
+    "ja": "のはらからきたみつばちは、みつを、ほかのみつばちにわたします。そのみつばちは、またつぎのみつばちにわたします。ぶんぶん、ひとしずく、またひとしずく。",
+    "zh": "从草地飞回来的小蜜蜂，把花蜜交给另一只小蜜蜂。那只小蜜蜂又把它交给下一只。嗡嗡，嗡嗡，一滴又一滴。",
+    "uk": "Бджілка з лугу передає нектар іншій бджілці. А та передає його наступній. Бзз, бзз, крапелька за крапелькою.",
+    "cs": "Včelka z louky podá nektar jiné včelce. A ta ho podá další. Bzz, bzz, kapička po kapičce.",
+    "sk": "Včielka z lúky podá nektár inej včielke. A tá ho podá ďalšej. Bzz, bzz, kvapôčka po kvapôčke.",
+    "ro": "Albinuța de pe pajiște dă nectarul altei albinuțe. Iar aceea îl dă mai departe următoarei. Bzz, bzz, picătură cu picătură.",
+    "hu": "A rétről jött méhecske átadja a nektárt egy másik méhecskének. Az pedig továbbadja a következőnek. Bzz, bzz, cseppről cseppre."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.22,
+     "y": 0.56,
+     "k": 0.55,
+     "face": -1,
+     "anim": [
+      "handoff",
+      "blink"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.5,
+     "k": 0.55,
+     "anim": [
+      "breathe",
+      "blink"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.78,
+     "y": 0.56,
+     "k": 0.55,
+     "anim": [
+      "breathe",
+      "blink"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Potem pszczółki wlewają nektar do komórek. Ale nektar wciąż jest rzadki, prawie jak woda.",
+    "en": "Then the bees pour the nectar into the cells. But the nectar is still runny, almost like water.",
+    "de": "Dann füllen die Bienen den Nektar in die Zellen. Aber der Nektar ist immer noch dünn, fast wie Wasser.",
+    "es": "Después, las abejitas echan el néctar en las celdas. Pero el néctar sigue siendo muy líquido, casi como el agua.",
+    "fr": "Ensuite, les abeilles versent le nectar dans les alvéoles. Mais le nectar est toujours très liquide, presque comme de l'eau.",
+    "it": "Poi le apette versano il nettare nelle celle. Ma il nettare è ancora liquido, quasi come l'acqua.",
+    "pt": "Depois, as abelhinhas deitam o néctar nas celinhas. Mas o néctar ainda está ralo, quase como água.",
+    "nl": "Dan gieten de bijtjes de nectar in de cellen. Maar de nectar is nog steeds dun, bijna net water.",
+    "sv": "Sedan häller bina nektarn i cellerna. Men nektarn är fortfarande tunn, nästan som vatten.",
+    "tr": "Sonra arılar nektarı gözlere doldurur. Ama nektar hâlâ sulu, neredeyse su gibi.",
+    "ja": "それから、みつばちたちは、みつをおへやにいれます。でも、みつはまだ、さらさら。まるで、おみずみたいです。",
+    "zh": "然后，小蜜蜂们把花蜜倒进小格子里。可是花蜜还是稀稀的，差不多像水一样。",
+    "uk": "Потім бджілки наливають нектар у комірки. Але нектар досі рідкий, майже як вода.",
+    "cs": "Potom včelky nalévají nektar do buněk. Ale nektar je pořád řídký, skoro jako voda.",
+    "sk": "Potom včielky nalejú nektár do buniek. Ale nektár je stále riedky, skoro ako voda.",
+    "ro": "Apoi albinuțele toarnă nectarul în celule. Dar nectarul e tot subțire, aproape ca apa.",
+    "hu": "Aztán a méhecskék a sejtekbe töltik a nektárt. De a nektár még mindig híg, majdnem olyan, mint a víz."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.46,
+     "k": 0.5,
+     "anim": [
+      "breathe",
+      "blink"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Nagle pszczółki zaczynają machać skrzydełkami. Frr, frr, frr.",
+    "en": "Suddenly the bees start fluttering their wings. Frr, frr, frr.",
+    "de": "Auf einmal fangen die Bienen an, mit den Flügeln zu schlagen. Frr, frr, frr.",
+    "es": "De pronto, las abejitas empiezan a mover las alas. Frr, frr, frr.",
+    "fr": "Soudain, les abeilles se mettent à battre des ailes. Frr, frr, frr.",
+    "it": "All'improvviso le apette cominciano a muovere le ali. Frr, frr, frr.",
+    "pt": "De repente, as abelhinhas começam a bater as asinhas. Frr, frr, frr.",
+    "nl": "Opeens beginnen de bijtjes met hun vleugeltjes te wapperen. Frr, frr, frr.",
+    "sv": "Plötsligt börjar bina vifta med vingarna. Frr, frr, frr.",
+    "tr": "Birden arılar kanatlarını çırpmaya başlar. Fırr, fırr, fırr.",
+    "ja": "とつぜん、みつばちたちが、はねをうごかしはじめました。ふるる、ふるる、ふるる。",
+    "zh": "忽然，小蜜蜂们扇起了翅膀。扑扑，扑扑，扑扑。",
+    "uk": "Раптом бджілки починають махати крильцями. Фрр, фрр, фрр.",
+    "cs": "Najednou začnou včelky mávat křidélky. Frr, frr, frr.",
+    "sk": "Zrazu začnú včielky mávať krídelkami. Frr, frr, frr.",
+    "ro": "Deodată albinuțele încep să bată din aripioare. Frr, frr, frr.",
+    "hu": "Egyszer csak a méhecskék verdesni kezdenek a szárnyacskájukkal. Frr, frr, frr."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.32,
+     "y": 0.5,
+     "k": 0.45,
+     "anim": [
+      "flap"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.52,
+     "y": 0.42,
+     "k": 0.45,
+     "anim": [
+      "flap"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.72,
+     "y": 0.52,
+     "k": 0.45,
+     "anim": [
+      "flap"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- Ha! Machają do mnie na powitanie! - cieszy się Bob.",
+    "en": "“Ha! They're waving hello to me!” Bob says happily.",
+    "de": "„Ha! Sie winken mir zur Begrüßung!“, freut sich Bob.",
+    "es": "-¡Ja! ¡Me están saludando! -dice Bob, muy contento.",
+    "fr": "« Ha ! Elles me font coucou ! » se réjouit Bob.",
+    "it": "«Ah! Mi salutano!» dice Bob tutto contento.",
+    "pt": "- Ah! Estão a acenar-me olá! - diz o Bob, todo contente.",
+    "nl": "‘Ha! Ze zwaaien naar me om hallo te zeggen!’ zegt Bob blij.",
+    "sv": "”Ha! De vinkar hej till mig!” säger Bob glatt.",
+    "tr": "- Ha! Bana merhaba diye el sallıyorlar! - diye sevinir Bob.",
+    "ja": "「はっ！ぼくに、こんにちはって、てをふってるんだ！」と、ボブはうれしそう。",
+    "zh": "“哈！她们在跟我打招呼呢！”鲍勃高兴地说。",
+    "uk": "- Ага! Вони махають мені на привітання! - радіє Боб.",
+    "cs": "„Ha! Mávají mi na pozdrav!“ raduje se Bob.",
+    "sk": "„Ha! Mávajú mi na pozdrav!“ teší sa Bob.",
+    "ro": "- Ha! Îmi fac semn de bun venit! - se bucură Bob.",
+    "hu": "– Ha! Integetnek nekem, így köszönnek! – örül Bob."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.32,
+     "y": 0.5,
+     "k": 0.45,
+     "anim": [
+      "flap"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.52,
+     "y": 0.42,
+     "k": 0.45,
+     "anim": [
+      "flap"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.72,
+     "y": 0.52,
+     "k": 0.45,
+     "anim": [
+      "flap"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Nie, Bobie. Pszczółki wachlują skrzydełkami nad nektarem. Woda powoli ulatuje w powietrze, a nektar robi się gęsty.",
+    "en": "Not quite, Bob. The bees are fanning their wings over the nectar. The water slowly drifts up into the air, and the nectar gets thick.",
+    "de": "Nein, Bob. Die Bienen fächeln mit ihren Flügeln über dem Nektar. Das Wasser steigt langsam in die Luft, und der Nektar wird dick.",
+    "es": "No, Bob. Las abejitas abanican con las alas sobre el néctar. El agua sube despacito al aire, y el néctar se vuelve espeso.",
+    "fr": "Non, Bob. Les abeilles éventent le nectar avec leurs ailes. L'eau s'envole doucement dans l'air, et le nectar devient épais.",
+    "it": "Non proprio, Bob. Le apette fanno vento con le ali sopra il nettare. L'acqua sale piano piano nell'aria, e il nettare diventa denso.",
+    "pt": "Não é bem isso, Bob. As abelhinhas estão a abanar as asinhas por cima do néctar. A água vai subindo devagarinho para o ar, e o néctar fica espesso.",
+    "nl": "Nee, Bob. De bijtjes wuiven met hun vleugeltjes boven de nectar, net als een waaier. Het water zweeft langzaam de lucht in, en de nectar wordt dik.",
+    "sv": "Inte riktigt, Bob. Bina fläktar med vingarna över nektarn. Vattnet stiger sakta upp i luften, och nektarn blir tjock.",
+    "tr": "Hayır, Bob. Arılar kanatlarıyla nektarı yelpazeliyor. Su yavaş yavaş havaya karışıyor ve nektar koyulaşıyor.",
+    "ja": "ちがうよ、ボブ。みつばちたちは、みつのうえで、はねをうごかして、あおいでいるのです。おみずがゆっくり、くうきのなかへとんでいき、みつは、とろりとしてきます。",
+    "zh": "不是的，鲍勃。小蜜蜂们是在花蜜上面扇风。水慢慢飞到空气里去了，花蜜就变得稠稠的。",
+    "uk": "Ні, Бобе. Бджілки обмахують нектар крильцями. Вода потихеньку відлітає в повітря, а нектар густішає.",
+    "cs": "Ne, Bobe. Včelky ovívají nektar křidélky. Voda pomalu odchází do vzduchu a nektar houstne.",
+    "sk": "Nie, Bob. Včielky krídelkami ovievajú nektár. Voda pomaly uniká do vzduchu a nektár hustne.",
+    "ro": "Nu, Bob. Albinuțele fac vânt cu aripioarele deasupra nectarului. Apa se ridică încet în aer, iar nectarul se îngroașă.",
+    "hu": "Nem egészen, Bob. A méhecskék a szárnyacskájukkal legyezik a nektárt. A víz lassan elszáll a levegőbe, a nektár pedig besűrűsödik."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.42,
+     "y": 0.5,
+     "k": 0.55,
+     "anim": [
+      "flap"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.64,
+     "y": 0.5,
+     "k": 0.55,
+     "face": -1,
+     "anim": [
+      "flap"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- Wachlują! Właśnie to miałem powiedzieć - mówi Bob.",
+    "en": "“Fanning! That's exactly what I was going to say,” says Bob.",
+    "de": "„Fächeln! Genau das wollte ich gerade sagen“, sagt Bob.",
+    "es": "-¡Abanican! Eso mismo iba a decir yo -dice Bob.",
+    "fr": "« Elles éventent ! C'est exactement ce que j'allais dire », dit Bob.",
+    "it": "«Fanno vento! Era proprio quello che stavo per dire» dice Bob.",
+    "pt": "- A abanar! Era mesmo isso que eu ia dizer - diz o Bob.",
+    "nl": "‘Waaieren! Dat wilde ik nou net zeggen,’ zegt Bob.",
+    "sv": "”Fläktar! Det var precis det jag tänkte säga”, säger Bob.",
+    "tr": "- Yelpazeliyorlar! Ben de tam bunu söyleyecektim - der Bob.",
+    "ja": "「あおいでる！ちょうど、そういおうとおもってたんだ」と、ボブ。",
+    "zh": "“扇风！我正想这么说呢。”鲍勃说。",
+    "uk": "- Обмахують! Саме це я й хотів сказати, - каже Боб.",
+    "cs": "„Ovívají! Přesně to jsem chtěl říct,“ povídá Bob.",
+    "sk": "„Ovievajú! Presne to som chcel povedať,“ hovorí Bob.",
+    "ro": "- Fac vânt! Exact asta voiam să spun - zice Bob.",
+    "hu": "– Legyezik! Pont ezt akartam mondani – mondja Bob."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.4,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "flap",
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "kepka-trawy",
+     "x": 0.66,
+     "y": 0.8,
+     "k": 0.6,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.8,
+     "y": 0.58,
+     "k": 0.7,
+     "anim": []
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "I też macha skrzydłami. Frr, frr. Tylko trawa się kołysze.",
+    "en": "And he flaps his wings too. Frr, frr. Only the grass sways.",
+    "de": "Und er schlägt auch mit den Flügeln. Frr, frr. Nur das Gras wiegt sich hin und her.",
+    "es": "Y él también agita las alas. Frr, frr. Solo se mece la hierba.",
+    "fr": "Et lui aussi bat des ailes. Frr, frr. Seule l'herbe se balance.",
+    "it": "E muove anche lui le ali. Frr, frr. Si dondola solo l'erba.",
+    "pt": "E também bate as asas. Frr, frr. Só a relva é que baloiça.",
+    "nl": "En hij wappert ook met zijn vleugels. Frr, frr. Alleen het gras wiegt heen en weer.",
+    "sv": "Och han viftar med vingarna han också. Frr, frr. Bara gräset gungar.",
+    "tr": "O da kanatlarını çırpar. Fırr, fırr. Sadece çimenler sallanır.",
+    "ja": "そして、ボブもはねをぱたぱた。ふるる、ふるる。ゆれたのは、くさだけでした。",
+    "zh": "他也扇起了翅膀。扑扑，扑扑。只有小草轻轻摇了摇。",
+    "uk": "І теж махає крилами. Фрр, фрр. Тільки трава гойдається.",
+    "cs": "A taky mává křídly. Frr, frr. Jen tráva se zhoupne.",
+    "sk": "A tiež mávne krídlami. Frr, frr. Iba tráva sa zakolíše.",
+    "ro": "Și dă și el din aripi. Frr, frr. Doar iarba se leagănă.",
+    "hu": "És ő is meglebbenti a szárnyait. Frr, frr. Csak a fű hajladozik."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.4,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "flap",
+      "blink"
+     ]
+    },
+    {
+     "picture": "kepka-trawy",
+     "x": 0.66,
+     "y": 0.8,
+     "k": 0.6,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.8,
+     "y": 0.58,
+     "k": 0.7,
+     "anim": []
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Teraz nektar jest gęsty i złoty. To już miód. Pszczółki zamykają każdą komórkę cieniutką pokrywką z wosku.",
+    "en": "Now the nectar is thick and golden. Now it is honey. The bees close each cell with a thin little lid of wax.",
+    "de": "Jetzt ist der Nektar dick und golden. Jetzt ist es Honig. Die Bienen verschließen jede Zelle mit einem hauchdünnen Deckelchen aus Wachs.",
+    "es": "Ahora el néctar está espeso y dorado. Ya es miel. Las abejitas cierran cada celda con una tapita fina de cera.",
+    "fr": "Maintenant, le nectar est épais et doré. C'est du miel. Les abeilles ferment chaque alvéole avec un tout petit couvercle de cire très fin.",
+    "it": "Adesso il nettare è denso e dorato. Adesso è miele. Le apette chiudono ogni cella con un coperchietto sottile di cera.",
+    "pt": "Agora o néctar está espesso e dourado. Já é mel. As abelhinhas fecham cada celinha com uma tampinha fininha de cera.",
+    "nl": "Nu is de nectar dik en goudgeel. Nu is het honing. De bijtjes sluiten elke cel af met een dun dekseltje van was.",
+    "sv": "Nu är nektarn tjock och gyllene. Nu är det honung. Bina stänger varje cell med ett tunt litet lock av vax.",
+    "tr": "Artık nektar koyu ve altın sarısı. Artık bu bal. Arılar her gözü ince, minik bir mum kapakla kapatır.",
+    "ja": "いま、みつはとろりとして、きんいろ。これで、はちみつのできあがりです。みつばちたちは、どのおへやにも、みつろうのうすいふたをします。",
+    "zh": "现在花蜜变得又稠又金黄。这就是蜂蜜啦。小蜜蜂们给每个格子盖上一个薄薄的蜂蜡小盖子。",
+    "uk": "Тепер нектар густий і золотий. Це вже мед. Бджілки закривають кожну комірку тоненькою восковою кришечкою.",
+    "cs": "Teď je nektar hustý a zlatý. To už je med. Včelky zavřou každou buňku tenoučkým víčkem z vosku.",
+    "sk": "Teraz je nektár hustý a zlatý. To už je med. Včielky zavrú každú bunku tenučkým viečkom z vosku.",
+    "ro": "Acum nectarul e des și auriu. Acum e miere. Albinuțele închid fiecare celulă cu un căpăcel subțire de ceară.",
+    "hu": "Most már a nektár sűrű és aranyszínű. Ez már méz. A méhecskék minden sejtet lezárnak egy vékonyka viaszfedővel."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.44,
+     "k": 0.5,
+     "anim": [
+      "breathe",
+      "blink"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- Ojej - szepcze Bob. - Jednak są malutkie słoiczki! Tylko nie w kwiatkach, a w ulu.",
+    "en": "“Oh my,” Bob whispers. “There are tiny jars after all! Only they're not in the flowers. They're in the hive.”",
+    "de": "„Oh“, flüstert Bob. „Es gibt doch winzige Gläschen! Nur nicht in den Blumen, sondern im Bienenstock.“",
+    "es": "-Ay -susurra Bob-. ¡Sí que hay tarritos chiquititos! Pero no están en las flores, sino en la colmena.",
+    "fr": "« Oh là là, chuchote Bob. Il y a bien des petits pots ! Mais pas dans les fleurs : dans la ruche. »",
+    "it": "«Oh» sussurra Bob. «I vasetti piccoli piccoli ci sono davvero! Solo che non sono nei fiori, ma nell'alveare.»",
+    "pt": "- Ai - sussurra o Bob. - Afinal há frasquinhos pequeninos! Só que não estão nas flores. Estão na colmeia.",
+    "nl": "‘O,’ fluistert Bob. ‘Er zijn toch piepkleine potjes! Alleen niet in de bloemen, maar in de bijenkorf.’",
+    "sv": "”Oj”, viskar Bob. ”Det finns pyttesmå burkar ändå! Fast inte i blommorna, utan i kupan.”",
+    "tr": "- Aman - diye fısıldar Bob. - Minicik kavanozlar varmış meğer! Ama çiçeklerde değil, kovanda.",
+    "ja": "「わあ」と、ボブはささやきます。「やっぱり、ちいさなびんがあったんだ！お花のなかじゃなくて、すばこのなかにね」",
+    "zh": "“哎呀，”鲍勃小声说，“真的有小罐子！只不过不在花里，而是在蜂箱里。”",
+    "uk": "- Ой, - шепоче Боб. - Таки є малесенькі баночки! Тільки не у квітках, а у вулику.",
+    "cs": "„Jéje,“ šeptá Bob. „Malinké skleničky přece jen jsou! Jenže ne v kytičkách, ale v úlu.“",
+    "sk": "„Ojoj,“ šepká Bob. „Predsa len sú tu maličké poháriky! Lenže nie v kvietkoch, ale v úli.“",
+    "ro": "- Vai - șoptește Bob. - Până la urmă chiar există borcănele mititele! Doar că nu în flori, ci în stup.",
+    "hu": "– Hű – suttogja Bob. – Mégis vannak pici üvegcsék! Csak nem a virágokban, hanem a kaptárban."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.34,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "joy",
+      "blink"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.68,
+     "y": 0.58,
+     "k": 0.95,
+     "anim": []
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Jedna pszczółka przez całe życie robi mniej miodu, niż mieści się na łyżeczce.",
+    "en": "In her whole life, one bee makes less honey than fits on a teaspoon.",
+    "de": "Eine Biene macht in ihrem ganzen Leben weniger Honig, als auf einen Teelöffel passt.",
+    "es": "En toda su vida, una abejita hace menos miel de la que cabe en una cucharadita.",
+    "fr": "Pendant toute sa vie, une abeille fait moins de miel qu'il n'en tient dans une petite cuillère.",
+    "it": "In tutta la sua vita, un'ape fa meno miele di quanto ne stia in un cucchiaino.",
+    "pt": "Uma abelhinha, durante a vida inteira, faz menos mel do que cabe numa colher de chá.",
+    "nl": "Eén bijtje maakt in haar hele leven minder honing dan er op een theelepeltje past.",
+    "sv": "Under hela sitt liv gör ett bi mindre honung än vad som får plats på en tesked.",
+    "tr": "Bir arı bütün hayatı boyunca bir çay kaşığına sığandan daha az bal yapar.",
+    "ja": "いっぴきのみつばちが、いっしょうかけてつくるはちみつは、ちいさなスプーンいっぱいよりも、すくないのです。",
+    "zh": "一只小蜜蜂一辈子做的蜂蜜，还装不满一小勺。",
+    "uk": "Одна бджілка за все своє життя робить менше меду, ніж уміщається в чайній ложечці.",
+    "cs": "Jedna včelka udělá za celý svůj život méně medu, než se vejde na lžičku.",
+    "sk": "Jedna včielka za celý život urobí menej medu, ako sa zmestí na lyžičku.",
+    "ro": "O singură albinuță face, în toată viața ei, mai puțină miere decât încape într-o linguriță.",
+    "hu": "Egy méhecske egész élete alatt kevesebb mézet készít, mint amennyi egy kiskanálba belefér."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "kropla-miodu-na-lyzeczce",
+     "x": 0.6,
+     "y": 0.62,
+     "k": 0.6,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.38,
+     "y": 0.42,
+     "k": 0.4,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Dlatego pszczółki pracują razem. Bzz, bzz, kropelka po kropelce.",
+    "en": "That's why the bees work together. Buzz, buzz, drop by drop.",
+    "de": "Darum arbeiten die Bienen zusammen. Bzz, bzz, Tröpfchen für Tröpfchen.",
+    "es": "Por eso las abejitas trabajan juntas. Bzz, bzz, gota a gota.",
+    "fr": "C'est pour ça que les abeilles travaillent ensemble. Bzz, bzz, goutte à goutte.",
+    "it": "Per questo le apette lavorano insieme. Bzz, bzz, goccia dopo goccia.",
+    "pt": "É por isso que as abelhinhas trabalham juntas. Bzz, bzz, gotinha a gotinha.",
+    "nl": "Daarom werken de bijtjes samen. Zoem, zoem, druppel voor druppel.",
+    "sv": "Därför arbetar bina tillsammans. Bzz, bzz, droppe för droppe.",
+    "tr": "Bu yüzden arılar birlikte çalışır. Vız, vız, damla damla.",
+    "ja": "だから、みつばちたちは、みんなでいっしょにはたらきます。ぶんぶん、ひとしずく、またひとしずく。",
+    "zh": "所以小蜜蜂们要一起干活。嗡嗡，嗡嗡，一滴又一滴。",
+    "uk": "Тому бджілки працюють разом. Бзз, бзз, крапелька за крапелькою.",
+    "cs": "Proto včelky pracují spolu. Bzz, bzz, kapička po kapičce.",
+    "sk": "Preto včielky pracujú spolu. Bzz, bzz, kvapôčka po kvapôčke.",
+    "ro": "De aceea albinuțele lucrează împreună. Bzz, bzz, picătură cu picătură.",
+    "hu": "Ezért dolgoznak a méhecskék együtt. Bzz, bzz, cseppről cseppre."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "kropla-miodu-na-lyzeczce",
+     "x": 0.6,
+     "y": 0.62,
+     "k": 0.6,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.38,
+     "y": 0.42,
+     "k": 0.4,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Miód to jedzenie pszczółek na zimę. Gdy zrobią go więcej, niż potrzebują, pszczelarz bierze odrobinę dla nas.",
+    "en": "Honey is the bees' food for winter. When they make more than they need, the beekeeper takes a little for us.",
+    "de": "Honig ist das Futter der Bienen für den Winter. Wenn sie mehr machen, als sie brauchen, nimmt der Imker ein kleines bisschen für uns.",
+    "es": "La miel es la comida de las abejitas para el invierno. Cuando hacen más de la que necesitan, el apicultor toma un poquito para nosotros.",
+    "fr": "Le miel, c'est la nourriture des abeilles pour l'hiver. Quand elles en font plus qu'il ne leur en faut, l'apiculteur en prend un peu pour nous.",
+    "it": "Il miele è il cibo delle api per l'inverno. Quando ne fanno più di quanto serve, l'apicoltore ne prende un pochino per noi.",
+    "pt": "O mel é a comida das abelhinhas para o inverno. Quando fazem mais do que precisam, o apicultor tira um bocadinho para nós.",
+    "nl": "Honing is het eten van de bijtjes voor de winter. Als ze meer maken dan ze nodig hebben, neemt de imker een klein beetje voor ons.",
+    "sv": "Honung är binas mat på vintern. När de gör mer än de behöver tar biodlaren lite grann till oss.",
+    "tr": "Bal, arıların kış yiyeceğidir. İhtiyaçlarından fazlasını yaptıklarında arıcı bizim için birazını alır.",
+    "ja": "はちみつは、みつばちたちの、ふゆのごはんです。ひつようなぶんより、たくさんできたときには、みつばちのおせわをするひとが、すこしだけ、わたしたちのためにわけてもらいます。",
+    "zh": "蜂蜜是小蜜蜂过冬的食物。她们做的蜂蜜比需要的多时，养蜂人就拿走一点点给我们。",
+    "uk": "Мед - це їжа бджілок на зиму. Коли вони зроблять його більше, ніж їм потрібно, пасічник бере трішки для нас.",
+    "cs": "Med je pro včelky jídlo na zimu. Když ho udělají víc, než potřebují, včelař si vezme trošku pro nás.",
+    "sk": "Med je pre včielky jedlo na zimu. Keď ho urobia viac, ako potrebujú, včelár vezme trošku aj pre nás.",
+    "ro": "Mierea e hrana albinuțelor pentru iarnă. Când fac mai multă decât le trebuie, apicultorul ia puțin și pentru noi.",
+    "hu": "A méz a méhecskék téli eledele. Ha többet készítenek, mint amennyire szükségük van, a méhész elvesz egy keveset nekünk."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.6,
+     "y": 0.58,
+     "k": 1,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "kropla-miodu-na-lyzeczce",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 0.45,
+     "anim": []
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Słońce chowa się za łąką. Ostatnie pszczółki wracają do ula. - Dziękuję wam za miód - mówi cicho Bob.",
+    "en": "The sun slips down behind the meadow. The last bees fly back to the hive. “Thank you for the honey,” Bob says softly.",
+    "de": "Die Sonne versinkt hinter der Wiese. Die letzten Bienen fliegen zurück in den Bienenstock. „Danke für den Honig“, sagt Bob leise.",
+    "es": "El sol se esconde detrás de la pradera. Las últimas abejitas vuelven a la colmena. -Gracias por la miel -dice Bob en voz bajita.",
+    "fr": "Le soleil se cache derrière le pré. Les dernières abeilles rentrent à la ruche. « Merci pour le miel », dit doucement Bob.",
+    "it": "Il sole scende dietro il prato. Le ultime apette tornano all'alveare. «Grazie per il miele» dice piano Bob.",
+    "pt": "O sol esconde-se atrás do prado. As últimas abelhinhas voltam para a colmeia. - Obrigado pelo mel - diz o Bob baixinho.",
+    "nl": "De zon zakt weg achter de wei. De laatste bijtjes vliegen terug naar de bijenkorf. ‘Dank jullie wel voor de honing,’ zegt Bob zachtjes.",
+    "sv": "Solen sjunker ner bakom ängen. De sista bina flyger hem till kupan. ”Tack för honungen”, säger Bob lågt.",
+    "tr": "Güneş çayırın ardına saklanır. Son arılar kovana döner. - Bal için teşekkür ederim - der Bob usulca.",
+    "ja": "おひさまが、のはらのむこうにしずんでいきます。さいごのみつばちたちが、すばこへかえっていきます。「はちみつを、ありがとう」と、ボブはしずかにいいます。",
+    "zh": "太阳落到草地后面去了。最后几只小蜜蜂飞回蜂箱。“谢谢你们的蜂蜜。”鲍勃轻轻地说。",
+    "uk": "Сонце ховається за лугом. Останні бджілки повертаються до вулика. - Дякую вам за мед, - тихо каже Боб.",
+    "cs": "Sluníčko zapadá za louku. Poslední včelky se vracejí do úlu. „Děkuju vám za med,“ říká potichu Bob.",
+    "sk": "Slnko sa schováva za lúku. Posledné včielky sa vracajú do úľa. „Ďakujem vám za med,“ povie potichu Bob.",
+    "ro": "Soarele se ascunde după pajiște. Ultimele albinuțe se întorc în stup. - Vă mulțumesc pentru miere - spune Bob încet.",
+    "hu": "A nap lebukik a rét mögött. Az utolsó méhecskék is hazarepülnek a kaptárba. – Köszönöm a mézet – mondja halkan Bob."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.68,
+     "y": 0.58,
+     "k": 0.95,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.36,
+     "k": 0.3,
+     "anim": [
+      "fly:path"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.26,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Zapada noc. W ulu robi się cicho. Pszczółki, które latały do kwiatków, teraz śpią. Czułki powoli im opadają.",
+    "en": "Night falls. The hive grows quiet. The bees who flew to the flowers are sleeping now. Their little feelers slowly droop.",
+    "de": "Es wird Nacht. Im Bienenstock wird es still. Die Bienen, die zu den Blumen geflogen sind, schlafen jetzt. Ihre Fühler sinken langsam herab.",
+    "es": "Llega la noche. La colmena se queda en silencio. Las abejitas que volaron a las flores ahora duermen. Sus antenitas bajan despacito.",
+    "fr": "La nuit tombe. Dans la ruche, tout devient calme. Les abeilles qui volaient vers les fleurs dorment maintenant. Leurs antennes s'abaissent doucement.",
+    "it": "Scende la notte. Nell'alveare tutto si fa silenzioso. Le apette che volavano dai fiori adesso dormono. Le loro antenne si abbassano piano piano.",
+    "pt": "Cai a noite. A colmeia fica em silêncio. As abelhinhas que voaram até às flores agora dormem. As anteninhas vão descaindo devagar.",
+    "nl": "Het wordt nacht. In de bijenkorf wordt het stil. De bijtjes die naar de bloemen vlogen, slapen nu. Hun voelsprietjes zakken langzaam omlaag.",
+    "sv": "Natten kommer. Det blir tyst i kupan. Bina som flög till blommorna sover nu. Deras små antenner sjunker sakta ner.",
+    "tr": "Gece olur. Kovan sessizleşir. Çiçeklere uçan arılar şimdi uyuyor. Minik antenleri yavaş yavaş aşağı iniyor.",
+    "ja": "よるになりました。すばこのなかは、しずかです。お花へとんでいったみつばちたちは、いまはねむっています。ちいさなしょっかくが、ゆっくりさがっていきます。",
+    "zh": "天黑了。蜂箱里静悄悄的。飞去采花的小蜜蜂，现在都睡着了。她们的小触角慢慢垂了下来。",
+    "uk": "Настає ніч. У вулику стає тихо. Бджілки, що літали до квіточок, тепер сплять. Їхні вусики потихеньку опускаються.",
+    "cs": "Přichází noc. V úlu se rozhostí ticho. Včelky, které létaly ke kytičkám, teď spí. Tykadélka jim pomalu klesají.",
+    "sk": "Padá noc. V úli je ticho. Včielky, ktoré lietali ku kvietkom, teraz spia. Tykadielka im pomaly klesajú.",
+    "ro": "Se lasă noaptea. În stup se face liniște. Albinuțele care au zburat la flori dorm acum. Antenele li se lasă încet în jos.",
+    "hu": "Leszáll az éj. A kaptárban csend lesz. A méhecskék, akik a virágokhoz repültek, most alszanak. A csápocskáik lassan lekonyulnak."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "bee",
+     "x": 0.4,
+     "y": 0.54,
+     "k": 0.5,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.62,
+     "y": 0.5,
+     "k": 0.5,
+     "face": -1,
+     "anim": [
+      "breathe"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Tylko przy wejściu kilka pszczółek wciąż cichutko wachluje. Frr… frr… W ulu jest ciepło i słodko.",
+    "en": "Only by the door, a few bees are still fanning, very softly. Frr… frr… Inside the hive it is warm and sweet.",
+    "de": "Nur am Eingang fächeln noch ein paar Bienen, ganz leise. Frr… frr… Im Bienenstock ist es warm und süß.",
+    "es": "Solo junto a la entrada, unas pocas abejitas siguen abanicando, muy suavecito. Frr… frr… Dentro de la colmena está calentito y huele dulce.",
+    "fr": "Seules quelques abeilles, près de l'entrée, éventent encore tout doucement. Frr… frr… Dans la ruche, il fait chaud et doux.",
+    "it": "Solo vicino all'ingresso alcune apette fanno ancora vento, piano piano. Frr… frr… Nell'alveare è caldo e dolce.",
+    "pt": "Só junto à entrada umas quantas abelhinhas ainda abanam as asinhas, muito baixinho. Frr… frr… Dentro da colmeia está quentinho e docinho.",
+    "nl": "Alleen bij de ingang waaieren een paar bijtjes nog heel zachtjes. Frr… frr… In de bijenkorf is het warm en zoet.",
+    "sv": "Bara vid ingången fläktar några bin fortfarande, alldeles tyst. Frr… frr… I kupan är det varmt och sött.",
+    "tr": "Yalnızca kapının yanında birkaç arı hâlâ usulca yelpaze yapıyor. Fırr… fırr… Kovanın içi sıcak ve tatlı.",
+    "ja": "いりぐちのところでだけ、なんびきかのみつばちが、まだそうっとあおいでいます。ふるる……ふるる……。すばこのなかは、ぽかぽかで、あまいにおいがします。",
+    "zh": "只有门口还有几只小蜜蜂，在轻轻地扇着风。扑……扑……蜂箱里暖暖的，甜甜的。",
+    "uk": "Тільки біля входу кілька бджілок усе ще тихесенько обмахують крильцями. Фрр… фрр… У вулику тепло й солодко.",
+    "cs": "Jen u vchodu pár včelek pořád tichounce ovívá. Frr… frr… V úlu je teplo a sladko.",
+    "sk": "Len pri vchode ešte niekoľko včielok potichučky ovieva krídelkami. Frr… frr… V úli je teplo a sladko.",
+    "ro": "Doar la intrare câteva albinuțe mai fac vânt, încetișor. Frr… frr… În stup e cald și dulce.",
+    "hu": "Csak a bejáratnál legyez még néhány méhecske, egészen halkan. Frr… frr… A kaptárban meleg van, és minden olyan édes."
+   },
+   "background": "meadow-night",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.55,
+     "y": 0.58,
+     "k": 1.1,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.55,
+     "y": 0.72,
+     "k": 0.25,
+     "anim": [
+      "flap"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Bob wraca do swojego gniazda pod drzewem. Ziewa szeroko i stroszy piórka. Dziś odkrył, skąd się bierze miód.",
+    "en": "Bob walks home to his nest under the tree. He yawns and fluffs his feathers. Today he found out where honey comes from.",
+    "de": "Bob geht nach Hause zu seinem Nest unter dem Baum. Er gähnt herzhaft und plustert seine Federn auf. Heute hat er entdeckt, woher der Honig kommt.",
+    "es": "Bob vuelve a su nido bajo el árbol. Bosteza muy grande y ahueca las plumas. Hoy ha descubierto de dónde viene la miel.",
+    "fr": "Bob rentre à son nid sous l'arbre. Il fait un grand bâillement et ébouriffe ses plumes. Aujourd'hui, il a découvert d'où vient le miel.",
+    "it": "Bob torna al suo nido sotto l'albero. Fa un grande sbadiglio e arruffa le piume. Oggi ha scoperto da dove viene il miele.",
+    "pt": "O Bob volta para o seu ninho debaixo da árvore. Dá um grande bocejo e afofa as peninhas. Hoje descobriu de onde vem o mel.",
+    "nl": "Bob loopt terug naar zijn nest onder de boom. Hij gaapt heel wijd en schudt zijn veertjes op. Vandaag heeft hij ontdekt waar honing vandaan komt.",
+    "sv": "Bob går hem till sitt bo under trädet. Han gäspar stort och burrar upp fjädrarna. I dag fick han veta var honungen kommer ifrån.",
+    "tr": "Bob ağacın altındaki yuvasına döner. Kocaman esner ve tüylerini kabartır. Bugün balın nereden geldiğini öğrendi.",
+    "ja": "ボブは、木のしたのじぶんのすへかえります。おおきなあくびをして、はねをふくらませます。きょう、ボブは、はちみつがどこからくるのかをしりました。",
+    "zh": "鲍勃走回老树下自己的窝。他张大嘴打了个哈欠，抖松了羽毛。今天，他知道了蜂蜜是从哪里来的。",
+    "uk": "Боб повертається до свого гнізда під деревом. Він широко позіхає і настовбурчує пір'ячко. Сьогодні він дізнався, звідки береться мед.",
+    "cs": "Bob se vrací do svého hnízda pod stromem. Zeširoka zívne a načechrá si peříčka. Dnes zjistil, odkud se bere med.",
+    "sk": "Bob sa vracia do svojho hniezda pod stromom. Široko zíva a načuchrá si pierka. Dnes zistil, odkiaľ sa berie med.",
+    "ro": "Bob se întoarce la cuibul lui de sub copac. Cască larg și își înfoaie penele. Azi a aflat de unde vine mierea.",
+    "hu": "Bob hazasétál a fészkébe, a fa alá. Nagyot ásít, és felborzolja a tollait. Ma megtudta, honnan lesz a méz."
+   },
+   "background": "meadow-night",
+   "layers": [
+    {
+     "picture": "tree",
+     "x": 0.66,
+     "y": 0.48,
+     "k": 1.2,
+     "anim": []
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.62,
+     "y": 0.73,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.62,
+     "y": 0.6799999999999999,
+     "k": 0.85,
+     "anim": [
+      "sleepy",
+      "breathe"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.62,
+     "y": 0.73,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Kwiatek, nektar, ul i miód. Bob szepcze to jeszcze raz, coraz ciszej… i zasypia.",
+    "en": "Flower, nectar, hive and honey. Bob whispers it once more, softer and softer… and falls asleep.",
+    "de": "Blume, Nektar, Bienenstock und Honig. Bob flüstert es noch einmal, immer leiser… und schläft ein.",
+    "es": "Flor, néctar, colmena y miel. Bob lo susurra otra vez, cada vez más bajito… y se queda dormido.",
+    "fr": "Fleur, nectar, ruche et miel. Bob le chuchote encore une fois, de plus en plus bas… et il s'endort.",
+    "it": "Fiore, nettare, alveare e miele. Bob lo sussurra ancora una volta, sempre più piano… e si addormenta.",
+    "pt": "Flor, néctar, colmeia e mel. O Bob sussurra tudo outra vez, cada vez mais baixinho… e adormece.",
+    "nl": "Bloem, nectar, bijenkorf en honing. Bob fluistert het nog één keer, steeds zachter… en valt in slaap.",
+    "sv": "Blomma, nektar, kupa och honung. Bob viskar det en gång till, tystare och tystare… och somnar.",
+    "tr": "Çiçek, nektar, kovan ve bal. Bob bunları bir kez daha fısıldar, gittikçe daha sessizce… ve uykuya dalar.",
+    "ja": "お花、みつ、すばこ、そして、はちみつ。ボブは、もういちど、だんだんちいさなこえでささやいて……すやすやねむります。",
+    "zh": "花朵，花蜜，蜂箱，还有蜂蜜。鲍勃又小声念了一遍，声音越来越轻……睡着了。",
+    "uk": "Квітка, нектар, вулик і мед. Боб шепоче це ще раз, усе тихіше й тихіше… і засинає.",
+    "cs": "Kytička, nektar, úl a med. Bob to šeptá ještě jednou, čím dál tišeji… a usíná.",
+    "sk": "Kvietok, nektár, úľ a med. Bob to zašepká ešte raz, čoraz tichšie… a zaspí.",
+    "ro": "Floare, nectar, stup și miere. Bob le mai șoptește o dată, tot mai încet… și adoarme.",
+    "hu": "Virág, nektár, kaptár és méz. Bob még egyszer elsuttogja, egyre halkabban… és elalszik."
+   },
+   "background": "sky-stars",
+   "layers": [
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.42,
+     "y": 0.81,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.42,
+     "y": 0.76,
+     "k": 0.85,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.42,
+     "y": 0.81,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    }
+   ],
+   "sparkles": "stars"
+  }
+ ],
+ "end": {
+  "pl": "Bzz, bzz, kropelka po kropelce. Dobranoc, pszczółki. Dobranoc, Bobie.",
+  "en": "Buzz, buzz, drop by drop. Goodnight, little bees. Goodnight, Bob.",
+  "de": "Bzz, bzz, Tröpfchen für Tröpfchen. Gute Nacht, ihr kleinen Bienen. Gute Nacht, Bob.",
+  "es": "Bzz, bzz, gota a gota. Buenas noches, abejitas. Buenas noches, Bob.",
+  "fr": "Bzz, bzz, goutte à goutte. Bonne nuit, les petites abeilles. Bonne nuit, Bob.",
+  "it": "Bzz, bzz, goccia dopo goccia. Buonanotte, apette. Buonanotte, Bob.",
+  "pt": "Bzz, bzz, gotinha a gotinha. Boa noite, abelhinhas. Boa noite, Bob.",
+  "nl": "Zoem, zoem, druppel voor druppel. Welterusten, bijtjes. Welterusten, Bob.",
+  "sv": "Bzz, bzz, droppe för droppe. God natt, små bin. God natt, Bob.",
+  "tr": "Vız, vız, damla damla. İyi geceler, minik arılar. İyi geceler, Bob.",
+  "ja": "ぶんぶん、ひとしずく、またひとしずく。おやすみ、みつばちさん。おやすみ、ボブ。",
+  "zh": "嗡嗡，嗡嗡，一滴又一滴。晚安，小蜜蜂。晚安，鲍勃。",
+  "uk": "Бзз, бзз, крапелька за крапелькою. На добраніч, бджілки. На добраніч, Бобе.",
+  "cs": "Bzz, bzz, kapička po kapičce. Dobrou noc, včelky. Dobrou noc, Bobe.",
+  "sk": "Bzz, bzz, kvapôčka po kvapôčke. Dobrú noc, včielky. Dobrú noc, Bob.",
+  "ro": "Bzz, bzz, picătură cu picătură. Noapte bună, albinuțe. Noapte bună, Bob.",
+  "hu": "Bzz, bzz, cseppről cseppre. Jó éjszakát, méhecskék. Jó éjszakát, Bob."
+ },
+ "facts_checked": [
+  {
+   "claim": "Miód nie rośnie w kwiatkach. Kwiaty wydzielają nektar, słodki, wodnisty sok; pszczoły robią z niego miód.",
+   "claims": {
+    "de": "Honig wächst nicht in Blumen. Blüten bilden Nektar, einen süßen, wässrigen Saft; die Bienen machen daraus Honig.",
+    "es": "La miel no crece en las flores. Las flores producen néctar, un jugo dulce y acuoso; las abejas hacen la miel con él.",
+    "fr": "Le miel ne pousse pas dans les fleurs. Les fleurs produisent du nectar, un jus sucré et liquide ; les abeilles en font du miel.",
+    "it": "Il miele non cresce nei fiori. I fiori producono il nettare, un succo dolce e acquoso; le api lo trasformano in miele.",
+    "pt": "O mel não cresce nas flores. As flores produzem néctar, um suco doce e aguado; as abelhas transformam-no em mel.",
+    "nl": "Honing groeit niet in bloemen. Bloemen maken nectar, een zoet, waterig sap; bijen maken daar honing van.",
+    "sv": "Honung växer inte i blommor. Blommorna utsöndrar nektar, en söt, vattnig saft; bina gör honung av den.",
+    "tr": "Bal çiçeklerde yetişmez. Çiçekler nektar denen tatlı, sulu bir öz salgılar; arılar balı bundan yapar.",
+    "ja": "はちみつは花の中にあるわけではありません。花が出すのは甘くて水分の多い花蜜で、ミツバチがそれをはちみつにします。",
+    "zh": "蜂蜜不是长在花里的。花朵分泌花蜜，一种甜甜的、含水很多的汁液；蜜蜂用花蜜酿成蜂蜜。",
+    "uk": "Мед не росте у квітках. Квіти виділяють нектар, солодкий водянистий сік; бджоли роблять із нього мед.",
+    "cs": "Med neroste v květech. Květy vylučují nektar, sladkou vodnatou šťávu; včely z něj dělají med.",
+    "sk": "Med nerastie v kvetoch. Kvety vylučujú nektár, sladkú vodnatú šťavu; včely z neho robia med.",
+    "ro": "Mierea nu crește în flori. Florile produc nectar, un suc dulce și apos; albinele fac din el miere.",
+    "hu": "A méz nem a virágokban terem. A virágok nektárt, édes, vizes nedvet termelnek; ebből készítik a méhek a mézet."
+   },
+   "source": "https://en.wikipedia.org/wiki/Honey"
+  },
+  {
+   "claim": "Pszczoła wysysa nektar długim języczkiem (ssawką) i niesie go do ula w wolu miodowym, osobnym zbiorniku przed żołądkiem („specjalny brzuszek na miód”, jak w odcinku).",
+   "claims": {
+    "de": "Die Biene saugt den Nektar mit ihrer langen Zunge (dem Rüssel) auf und trägt ihn in der Honigblase, einem eigenen Behälter vor dem Magen, zum Bienenstock („besonderes Honigbäuchlein“, wie in der Geschichte).",
+    "es": "La abeja sorbe el néctar con su lengua larga (probóscide) y lo lleva a la colmena en el buche melario, un depósito aparte situado antes del estómago (la «barriguita especial para la miel» del cuento).",
+    "fr": "L'abeille aspire le nectar avec sa longue langue (le proboscis) et le transporte jusqu'à la ruche dans son jabot, une poche séparée située avant l'estomac (le « ventre spécial pour le miel » de l'histoire).",
+    "it": "L'ape aspira il nettare con la lingua lunga (la ligula) e lo porta all'alveare nella borsa melaria, un serbatoio separato davanti allo stomaco (la «pancina speciale per il miele» della storia).",
+    "pt": "A abelha suga o néctar com a língua comprida (probóscide) e leva-o para a colmeia no papo de mel, um reservatório à parte antes do estômago (a «barriguinha especial para o mel», como no episódio).",
+    "nl": "Een bij zuigt nectar op met haar lange tong (de zuigsnuit) en draagt die naar de korf in haar honingmaag, een aparte voorraadzak vóór de echte maag (het 'speciale honingbuikje' uit het verhaal).",
+    "sv": "Biet suger upp nektarn med sin långa tunga (snabel) och bär den till kupan i honungsblåsan, en särskild behållare framför magen (”en särskild honungsmage”, som i avsnittet).",
+    "tr": "Arı nektarı uzun diliyle (hortumuyla) emer ve midesinin önündeki ayrı bir hazne olan bal midesinde kovana taşır (bölümdeki “özel bal karnı”).",
+    "ja": "ミツバチは長い舌（口器）で花蜜を吸い、胃の手前にある別の袋「蜜胃」に入れて巣箱へ運びます（お話では「はちみつのためのとくべつなおなか」）。",
+    "zh": "蜜蜂用长长的舌头（口器）吸取花蜜，把它装在蜜囊里带回蜂箱。蜜囊是胃前面一个单独的储存囊（就是故事里说的“专门装蜜的小肚子”）。",
+    "uk": "Бджола висмоктує нектар довгим язичком (хоботком) і несе його до вулика в медовому зобику, окремому резервуарі перед шлунком («особливий медовий животик», як у казці).",
+    "cs": "Včela sbírá nektar dlouhým jazýčkem (sosákem) a nese ho do úlu v medném váčku, zvláštní nádržce před žaludkem („zvláštní bříško na med“, jako v příběhu).",
+    "sk": "Včela nasáva nektár dlhým jazýčkom (cuciakom) a nesie ho do úľa v medovom vôľatku, samostatnom zásobníku pred žalúdkom („špeciálne bruško na med“, ako v rozprávke).",
+    "ro": "Albina sună nectarul cu limba lungă (trompa) și îl duce la stup în gușa de miere, un rezervor separat aflat înaintea stomacului („burtica specială pentru miere”, ca în episod).",
+    "hu": "A méh hosszú nyelvével (szívókájával) szívja fel a nektárt, és a mézhólyagjában viszi a kaptárba; ez egy külön tároló a gyomra előtt (a mesében „különleges kis mézes pocak”)."
+   },
+   "source": "https://en.wikipedia.org/wiki/Honey"
+  },
+  {
+   "claim": "W ulu zbieraczka oddaje nektar pszczołom ulowym, które podają go dalej, jedna drugiej, i rozkładają go w komórkach plastra (enzymy pomijamy).",
+   "claims": {
+    "de": "Im Bienenstock gibt die Sammlerin den Nektar an Stockbienen ab, die ihn von Biene zu Biene weiterreichen und in den Zellen der Wabe verteilen (Enzyme lassen wir weg).",
+    "es": "En la colmena, la pecoreadora entrega el néctar a las abejas de la colmena, que se lo pasan de una a otra y lo depositan en las celdas del panal (en el cuento no se mencionan las enzimas).",
+    "fr": "Dans la ruche, la butineuse donne le nectar aux abeilles d'intérieur, qui se le passent de l'une à l'autre et le déposent dans les alvéoles des rayons (nous laissons de côté les enzymes).",
+    "it": "Nell'alveare la bottinatrice passa il nettare alle api di casa, che se lo passano l'una all'altra e lo depongono nelle celle del favo (gli enzimi li tralasciamo).",
+    "pt": "Na colmeia, a abelha campeira entrega o néctar às abelhas da colmeia, que o passam umas às outras e o distribuem pelas células do favo (deixamos as enzimas de fora).",
+    "nl": "In de korf geeft de verzamelbij de nectar af aan binnenbijen, die hem aan elkaar doorgeven en in de cellen van de raat verdelen (enzymen laten we buiten beschouwing).",
+    "sv": "I kupan lämnar dragbiet nektarn till husbin, som skickar den vidare från bi till bi och fördelar den i vaxkakans celler (enzymerna tar vi inte upp).",
+    "tr": "Kovanda toplayıcı arı nektarı kovan arılarına verir; onlar da nektarı birbirine aktarır ve petek gözlerine yerleştirir (enzimlerden bahsetmiyoruz).",
+    "ja": "巣箱に戻った採餌蜂は花蜜を内勤蜂に渡し、内勤蜂どうしで次々に受け渡しながら巣房に広げます（酵素の働きはお話では省いています）。",
+    "zh": "在蜂箱里，采集蜂把花蜜交给内勤蜂，内勤蜂一只传给一只，再把花蜜放进巢房里（故事里略去了酶的作用）。",
+    "uk": "У вулику бджола-збирачка віддає нектар вуликовим бджолам, які передають його далі, одна одній, і розкладають у комірки стільника (ферменти ми пропускаємо).",
+    "cs": "V úlu sběračka předá nektar úlovým včelám, které si ho předávají dál jedna druhé a ukládají ho do buněk plástve (enzymy vynecháváme).",
+    "sk": "V úli zberačka odovzdá nektár úľovým včelám, ktoré si ho podávajú jedna druhej a ukladajú ho do buniek plástu (enzýmy vynechávame).",
+    "ro": "În stup, culegătoarea dă nectarul albinelor din stup, care îl transmit mai departe, de la una la alta, și îl depun în celulele fagurelui (enzimele le omitem).",
+    "hu": "A kaptárban a gyűjtőméh átadja a nektárt a kaptárban dolgozó méheknek, amelyek egymásnak adják tovább, majd a lép sejtjeibe helyezik (az enzimeket kihagyjuk)."
+   },
+   "source": "https://en.wikipedia.org/wiki/Honey"
+  },
+  {
+   "claim": "Nektar ma dużo wody (zwykle ok. 70–80%), dojrzały miód ok. 17–18%. Pszczoły wachlują skrzydłami, ruch powietrza odparowuje wodę i nektar gęstnieje.",
+   "claims": {
+    "de": "Nektar enthält viel Wasser (meist etwa 70–80 %), reifer Honig etwa 17–18 %. Die Bienen fächeln mit den Flügeln, die Luftbewegung lässt das Wasser verdunsten, und der Nektar wird dicker.",
+    "es": "El néctar tiene mucha agua (normalmente entre un 70 y un 80 %) y la miel madura alrededor de un 17-18 %. Las abejas abanican con las alas, el movimiento del aire evapora el agua y el néctar se espesa.",
+    "fr": "Le nectar contient beaucoup d'eau (en général environ 70 à 80 %), le miel mûr environ 17 à 18 %. Les abeilles ventilent avec leurs ailes ; le mouvement de l'air fait s'évaporer l'eau et le nectar s'épaissit.",
+    "it": "Il nettare contiene molta acqua (di solito circa il 70–80%), il miele maturo circa il 17–18%. Le api ventilano con le ali, il movimento dell'aria fa evaporare l'acqua e il nettare si addensa.",
+    "pt": "O néctar tem muita água (normalmente cerca de 70–80%), o mel maduro cerca de 17–18%. As abelhas abanam as asas, o movimento do ar faz evaporar a água e o néctar engrossa.",
+    "nl": "Nectar bevat veel water (meestal ongeveer 70–80%), rijpe honing ongeveer 17–18%. Bijen waaieren met hun vleugels; door de luchtstroom verdampt het water en wordt de nectar dikker.",
+    "sv": "Nektar innehåller mycket vatten (oftast cirka 70–80 %), mogen honung cirka 17–18 %. Bina fläktar med vingarna, luftrörelsen får vattnet att avdunsta och nektarn blir tjockare.",
+    "tr": "Nektar çok su içerir (genellikle yaklaşık %70–80), olgun bal ise yaklaşık %17–18. Arılar kanatlarıyla yelpaze yapar, hava akımı suyu buharlaştırır ve nektar koyulaşır.",
+    "ja": "花蜜は水分が多く（ふつう約70～80％）、熟したはちみつの水分は約17～18％です。ミツバチが羽であおぐと空気が動いて水分が蒸発し、花蜜が濃くなります。",
+    "zh": "花蜜含水很多（通常约70–80%），成熟的蜂蜜约含17–18%的水。蜜蜂扇动翅膀，空气流动让水分蒸发，花蜜就变稠了。",
+    "uk": "У нектарі багато води (зазвичай близько 70–80%), у зрілому меді близько 17–18%. Бджоли обмахують його крильцями, рух повітря випаровує воду, і нектар густішає.",
+    "cs": "Nektar obsahuje hodně vody (obvykle asi 70–80 %), zralý med asi 17–18 %. Včely ovívají křídly, proudění vzduchu odpařuje vodu a nektar houstne.",
+    "sk": "Nektár obsahuje veľa vody (zvyčajne asi 70–80 %), zrelý med asi 17–18 %. Včely ovievajú krídlami, prúdenie vzduchu odparuje vodu a nektár hustne.",
+    "ro": "Nectarul conține multă apă (de obicei cam 70–80%), mierea maturată cam 17–18%. Albinele fac vânt cu aripile, mișcarea aerului evaporă apa, iar nectarul se îngroașă.",
+    "hu": "A nektárban sok a víz (általában kb. 70–80%), az érett mézben kb. 17–18%. A méhek a szárnyukkal legyeznek, a légmozgás elpárologtatja a vizet, és a nektár besűrűsödik."
+   },
+   "source": "https://uaex.uada.edu/farm-ranch/special-programs/beekeeping/uabeeblog/posts/workinghoney.aspx"
+  },
+  {
+   "claim": "Plaster jest z wosku, który robotnice wytwarzają same, w gruczołach woskowych na odwłoku (płatki wosku). Komórki plastra są sześciokątne.",
+   "claims": {
+    "de": "Die Wabe besteht aus Wachs, das die Arbeiterinnen selbst in Wachsdrüsen am Hinterleib bilden (Wachsplättchen). Die Zellen der Wabe sind sechseckig.",
+    "es": "El panal es de cera, que las obreras producen ellas mismas en glándulas cereras del abdomen (en forma de escamas de cera). Las celdas del panal son hexagonales.",
+    "fr": "Les rayons sont en cire, que les ouvrières fabriquent elles-mêmes grâce à des glandes cirières situées sur l'abdomen (de petites écailles de cire). Les alvéoles des rayons sont hexagonales.",
+    "it": "Il favo è fatto di cera, che le operaie producono da sole con le ghiandole ceripare sull'addome (scagliette di cera). Le celle del favo sono esagonali.",
+    "pt": "O favo é feito de cera, que as obreiras produzem sozinhas, em glândulas de cera no abdómen (escamas de cera). As células do favo são hexagonais.",
+    "nl": "De raat is van was, die de werksters zelf maken in wasklieren aan hun achterlijf (wasplaatjes). De cellen van de raat zijn zeshoekig.",
+    "sv": "Vaxkakan är gjord av vax som arbetsbina själva tillverkar i vaxkörtlar på bakkroppen (vaxfjäll). Cellerna i vaxkakan är sexkantiga.",
+    "tr": "Petek, işçi arıların karınlarındaki mum bezlerinde kendilerinin ürettiği mumdan (mum pulcukları) yapılır. Petek gözleri altıgendir.",
+    "ja": "巣板は蜜ろうでできていて、働き蜂が腹部のろう腺から自分でつくります（ろうの薄片）。巣房は六角形です。",
+    "zh": "巢脾是用蜂蜡做的，蜂蜡由工蜂自己分泌，来自腹部的蜡腺（蜡鳞）。巢房是六边形的。",
+    "uk": "Стільник зроблено з воску, який робочі бджоли виробляють самі у воскових залозах на черевці (воскові лусочки). Комірки стільника шестикутні.",
+    "cs": "Plást je z vosku, který si dělnice vyrábějí samy ve voskových žlázách na zadečku (vosková šupinky). Buňky plástve jsou šestiúhelníkové.",
+    "sk": "Plást je z vosku, ktorý si robotnice vyrábajú samy vo voskových žľazách na zadočku (voskové šupinky). Bunky plástu sú šesťuholníkové.",
+    "ro": "Fagurele este din ceară, pe care lucrătoarele o produc singure, în glandele cerifere de pe abdomen (solzi de ceară). Celulele fagurelui sunt hexagonale.",
+    "hu": "A lép viaszból van, amelyet a dolgozó méhek maguk termelnek a potrohukon lévő viaszmirigyekkel (viaszlemezkék formájában). A lép sejtjei hatszögletűek."
+   },
+   "source": "https://en.wikipedia.org/wiki/Beeswax"
+  },
+  {
+   "claim": "Gdy miód jest dojrzały (ok. 18% wody), pszczoły zamykają każdą komórkę pokrywką ze świeżego wosku (zasklep).",
+   "claims": {
+    "de": "Wenn der Honig reif ist (etwa 18 % Wasser), verschließen die Bienen jede Zelle mit einem Deckel aus frischem Wachs (Verdeckelung).",
+    "es": "Cuando la miel está madura (alrededor de un 18 % de agua), las abejas cierran cada celda con una tapa de cera fresca (opérculo).",
+    "fr": "Quand le miel est mûr (environ 18 % d'eau), les abeilles ferment chaque alvéole avec un petit couvercle de cire fraîche (l'opercule).",
+    "it": "Quando il miele è maturo (circa il 18% di acqua), le api chiudono ogni cella con un coperchio di cera fresca (l'opercolo).",
+    "pt": "Quando o mel está maduro (cerca de 18% de água), as abelhas fecham cada célula com uma tampa de cera fresca (opérculo).",
+    "nl": "Als de honing rijp is (ongeveer 18% water), sluiten de bijen elke cel af met een dekseltje van verse was (de verzegeling).",
+    "sv": "När honungen är mogen (cirka 18 % vatten) täcker bina varje cell med ett lock av färskt vax (täckning).",
+    "tr": "Bal olgunlaştığında (yaklaşık %18 su) arılar her gözü taze mumdan bir kapakla kapatır (sırlama).",
+    "ja": "はちみつが熟すと（水分約18％）、ミツバチは新しい蜜ろうのふたで巣房を一つずつ閉じます（蜜ぶた）。",
+    "zh": "蜂蜜成熟后（含水约18%），蜜蜂会用新鲜的蜂蜡给每个巢房封上盖子（封盖）。",
+    "uk": "Коли мед дозріває (близько 18% води), бджоли закривають кожну комірку кришечкою зі свіжого воску (печаткою).",
+    "cs": "Když je med zralý (asi 18 % vody), včely zavíčkují každou buňku víčkem z čerstvého vosku.",
+    "sk": "Keď je med zrelý (asi 18 % vody), včely zavrú každú bunku viečkom z čerstvého vosku (zaviečkovanie).",
+    "ro": "Când mierea este maturată (cam 18% apă), albinele închid fiecare celulă cu un căpăcel de ceară proaspătă (căpăcire).",
+    "hu": "Amikor a méz érett (kb. 18% víz), a méhek minden sejtet friss viaszból készült fedővel zárnak le (fedelezés)."
+   },
+   "source": "https://uaex.uada.edu/farm-ranch/special-programs/beekeeping/uabeeblog/posts/workinghoney.aspx"
+  },
+  {
+   "claim": "Jedna robotnica przez całe życie robi ok. 1/12 łyżeczki miodu, czyli mniej niż łyżeczkę; miód to praca wielu pszczół razem.",
+   "claims": {
+    "de": "Eine Arbeiterin macht in ihrem ganzen Leben etwa 1/12 Teelöffel Honig, also weniger als einen Teelöffel; Honig ist die gemeinsame Arbeit vieler Bienen.",
+    "es": "Una obrera produce en toda su vida alrededor de 1/12 de cucharadita de miel, es decir, menos de una cucharadita; la miel es el trabajo de muchas abejas juntas.",
+    "fr": "Une ouvrière produit au cours de toute sa vie environ 1/12 de cuillère à café de miel, donc moins d'une cuillère ; le miel est le travail de nombreuses abeilles ensemble.",
+    "it": "Un'operaia in tutta la sua vita produce circa 1/12 di cucchiaino di miele, cioè meno di un cucchiaino; il miele è il lavoro di tante api insieme.",
+    "pt": "Uma obreira produz, em toda a vida, cerca de 1/12 de uma colher de chá de mel, ou seja, menos de uma colher de chá; o mel é trabalho de muitas abelhas juntas.",
+    "nl": "Eén werkster maakt in haar hele leven ongeveer 1/12 theelepel honing, dus minder dan een theelepel; honing is het werk van heel veel bijen samen.",
+    "sv": "Ett arbetsbi gör under hela sitt liv cirka 1/12 tesked honung, alltså mindre än en tesked; honung är många bins gemensamma arbete.",
+    "tr": "Bir işçi arı bütün hayatı boyunca yaklaşık 1/12 çay kaşığı, yani bir çay kaşığından az bal yapar; bal birçok arının ortak emeğidir.",
+    "ja": "働き蜂1匹が一生でつくるはちみつは小さじ約12分の1で、小さじ1杯に足りません。はちみつはたくさんのミツバチの共同作業です。",
+    "zh": "一只工蜂一生大约只酿出1/12茶匙的蜂蜜，比一茶匙还少；蜂蜜是许多蜜蜂一起劳动的成果。",
+    "uk": "Одна робоча бджола за все життя робить близько 1/12 чайної ложки меду, тобто менше за ложечку; мед - це спільна праця багатьох бджіл.",
+    "cs": "Jedna dělnice vyrobí za celý život asi 1/12 lžičky medu, tedy méně než lžičku; med je práce mnoha včel dohromady.",
+    "sk": "Jedna robotnica urobí za celý život asi 1/12 lyžičky medu, teda menej ako lyžičku; med je spoločná práca mnohých včiel.",
+    "ro": "O lucrătoare face în toată viața ei cam 1/12 dintr-o linguriță de miere, adică mai puțin de o linguriță; mierea este munca multor albine împreună.",
+    "hu": "Egy dolgozó méh egész élete alatt kb. 1/12 teáskanálnyi mézet készít, vagyis kevesebbet egy kiskanálnyinál; a méz sok méh közös munkája."
+   },
+   "source": "https://www.in.gov/dnr/kids/animals/insects/honeybees"
+  },
+  {
+   "claim": "Miód to zapas pożywienia rodziny na zimę; pszczelarz zabiera tylko nadmiar i zostawia pszczołom zapas na zimę (jak w odcinku bob-pszczoly-miod, m14–m15).",
+   "claims": {
+    "de": "Honig ist der Futtervorrat des Bienenvolks für den Winter; der Imker nimmt nur den Überschuss und lässt den Bienen einen Wintervorrat.",
+    "es": "La miel es la reserva de alimento de la colonia para el invierno; el apicultor solo se lleva el excedente y deja a las abejas reservas para el invierno (como en el episodio bob-pszczoly-miod, m14-m15).",
+    "fr": "Le miel est la réserve de nourriture de la colonie pour l'hiver ; l'apiculteur ne prend que le surplus et laisse aux abeilles des provisions pour l'hiver.",
+    "it": "Il miele è la scorta di cibo della famiglia per l'inverno; l'apicoltore prende solo l'eccedenza e lascia alle api la scorta per l'inverno (come nell'episodio bob-pszczoly-miod, m14–m15).",
+    "pt": "O mel é a reserva de comida da colónia para o inverno; o apicultor tira só o excedente e deixa às abelhas uma reserva para o inverno (como no episódio bob-pszczoly-miod, m14–m15).",
+    "nl": "Honing is de voedselvoorraad van het bijenvolk voor de winter; de imker neemt alleen het overschot en laat de bijen genoeg voorraad voor de winter (zoals in de aflevering bob-pszczoly-miod, m14–m15).",
+    "sv": "Honung är familjens matförråd för vintern; biodlaren tar bara överskottet och lämnar ett vinterförråd åt bina (som i avsnittet bob-pszczoly-miod, m14–m15).",
+    "tr": "Bal, arı kolonisinin kış için yiyecek stoğudur; arıcı yalnızca fazlasını alır ve arılara kış için yeterli stok bırakır (bob-pszczoly-miod bölümündeki gibi, m14–m15).",
+    "ja": "はちみつはコロニーの冬の食料です。養蜂家は余った分だけを採り、冬越しの分はミツバチに残します（エピソード bob-pszczoly-miod の m14～m15 と同じ）。",
+    "zh": "蜂蜜是蜂群过冬的储备食物；养蜂人只取走多余的部分，给蜜蜂留下过冬的储备（与bob-pszczoly-miod一集的m14–m15一致）。",
+    "uk": "Мед - це запас їжі бджолиної родини на зиму; пасічник забирає тільки надлишок і залишає бджолам запас на зиму (як в епізоді bob-pszczoly-miod, m14–m15).",
+    "cs": "Med je zásoba potravy včelstva na zimu; včelař odebírá jen přebytek a včelám nechává zásobu na zimu.",
+    "sk": "Med je zásoba potravy včelstva na zimu; včelár berie iba prebytok a včelám nechá zásobu na zimu (ako v rozprávke bob-pszczoly-miod, m14–m15).",
+    "ro": "Mierea este rezerva de hrană a familiei de albine pentru iarnă; apicultorul ia doar surplusul și le lasă albinelor rezerva pentru iarnă (ca în episodul bob-pszczoly-miod, m14–m15).",
+    "hu": "A méz a méhcsalád téli élelemtartaléka; a méhész csak a felesleget veszi el, és téli tartalékot hagy a méheknek (mint a bob-pszczoly-miod epizódban, m14–m15)."
+   },
+   "source": "https://www.in.gov/dnr/kids/animals/insects/honeybees"
+  },
+  {
+   "claim": "Zbieraczki śpią w nocy (jak ludzie); śpiąca pszczoła ma rozluźnioną głowę i opuszczone, nieruchome czułki.",
+   "claims": {
+    "de": "Sammlerinnen schlafen nachts (wie Menschen); bei einer schlafenden Biene ist der Kopf entspannt und die Fühler hängen bewegungslos herab.",
+    "es": "Las pecoreadoras duermen por la noche (como las personas); una abeja dormida tiene la cabeza relajada y las antenas caídas e inmóviles.",
+    "fr": "Les butineuses dorment la nuit (comme les humains) ; une abeille endormie a la tête relâchée et les antennes abaissées et immobiles.",
+    "it": "Le bottinatrici di notte dormono (come le persone); un'ape che dorme ha la testa rilassata e le antenne abbassate e immobili.",
+    "pt": "As campeiras dormem de noite (como as pessoas); uma abelha a dormir tem a cabeça relaxada e as antenas descaídas e imóveis.",
+    "nl": "Verzamelbijen slapen 's nachts (net als mensen); een slapende bij heeft een ontspannen kopje en omlaag hangende, stille voelsprieten.",
+    "sv": "Dragbin sover på natten (precis som människor); ett sovande bi har avslappnat huvud och sänkta, stilla antenner.",
+    "tr": "Toplayıcı arılar geceleri uyur (insanlar gibi); uyuyan arının başı gevşer, antenleri aşağı sarkar ve kıpırdamaz.",
+    "ja": "採餌蜂は夜に眠ります（人と同じように）。眠っているミツバチは頭の力が抜け、触角が下がって動かなくなります。",
+    "zh": "采集蜂夜里会睡觉（和人一样）；睡着的蜜蜂头部放松，触角垂下、一动不动。",
+    "uk": "Бджоли-збирачки вночі сплять (як люди); у бджоли, що спить, розслаблена голова й опущені, нерухомі вусики.",
+    "cs": "Sběračky v noci spí (jako lidé); spící včela má uvolněnou hlavu a svěšená, nehybná tykadla.",
+    "sk": "Zberačky v noci spia (ako ľudia); spiaca včela má uvoľnenú hlavu a sklopené, nehybné tykadlá.",
+    "ro": "Culegătoarele dorm noaptea (ca oamenii); o albină care doarme are capul relaxat și antenele lăsate în jos, nemișcate.",
+    "hu": "A gyűjtőméhek éjszaka alszanak (mint az emberek); az alvó méh feje elernyed, a csápjai lelógnak és mozdulatlanok."
+   },
+   "source": "https://doi.org/10.1242/jeb.017426 (Klein, Olzsowy, Klein, Saunders, Seeley 2008, J Exp Biol 211:3028); https://pmc.ncbi.nlm.nih.gov/articles/PMC4100802 (Klein & Seeley)"
+  },
+  {
+   "claim": "Także nocą przy wylocie ula część pszczół wachluje skrzydłami i przewietrza ul.",
+   "claims": {
+    "de": "Auch nachts fächeln einige Bienen am Flugloch mit den Flügeln und belüften den Bienenstock.",
+    "es": "También por la noche, junto a la entrada de la colmena, algunas abejas abanican con las alas y ventilan la colmena.",
+    "fr": "Même la nuit, à l'entrée de la ruche, une partie des abeilles bat des ailes pour aérer la ruche.",
+    "it": "Anche di notte, vicino all'ingresso dell'alveare, alcune api ventilano con le ali e arieggiano l'alveare.",
+    "pt": "Também de noite, à entrada da colmeia, algumas abelhas abanam as asas e arejam a colmeia.",
+    "nl": "Ook 's nachts waaieren sommige bijen bij de ingang van de korf met hun vleugels om de korf te luchten.",
+    "sv": "Även på natten fläktar en del bin med vingarna vid kupans ingång och vädrar kupan.",
+    "tr": "Gece de kovanın girişinde bazı arılar kanatlarıyla yelpaze yapıp kovanı havalandırır.",
+    "ja": "夜でも、巣門の近くでは一部のミツバチが羽であおぎ、巣箱の中に風を通しています。",
+    "zh": "夜里，蜂箱出入口处也有一部分蜜蜂扇动翅膀，给蜂箱通风。",
+    "uk": "Навіть уночі біля входу до вулика частина бджіл обмахує крильцями й провітрює вулик.",
+    "cs": "I v noci část včel u česna ovívá křídly a větrá úl.",
+    "sk": "Aj v noci časť včiel pri vchode do úľa ovieva krídlami a vetrá úľ.",
+    "ro": "Și noaptea, la urdinișul stupului, o parte dintre albine fac vânt cu aripile și aerisesc stupul.",
+    "hu": "Éjszaka is legyez a szárnyával a méhek egy része a kaptár kijáratánál, és így szellőzteti a kaptárt."
+   },
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6364655 (Peters, Peleg, Mahadevan 2019, Collective ventilation in honeybee nests, J R Soc Interface)"
+  }
+ ]
+}

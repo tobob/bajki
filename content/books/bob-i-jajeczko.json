@@ -1,0 +1,1723 @@
+{
+ "slug": "bob-i-jajeczko",
+ "episode": "bob-pszczoly-jajeczko",
+ "status": "published",
+ "langs": [
+  "pl",
+  "en",
+  "de",
+  "es",
+  "fr",
+  "it",
+  "pt",
+  "nl",
+  "sv",
+  "tr",
+  "ja",
+  "zh",
+  "uk",
+  "cs",
+  "sk",
+  "ro",
+  "hu"
+ ],
+ "title": {
+  "pl": "Bob i jajeczko pszczółki",
+  "en": "Bob and the bee’s tiny egg",
+  "de": "Bob und das winzige Bienenei",
+  "es": "Bob y el huevito de la abeja",
+  "fr": "Bob et le tout petit œuf de l’abeille",
+  "it": "Bob e l'uovo dell'apetta",
+  "pt": "Bob e o ovinho da abelhinha",
+  "nl": "Bob en het eitje van het bijtje",
+  "sv": "Bob och biets lilla ägg",
+  "tr": "Bob ve arının minik yumurtası",
+  "ja": "ボブとミツバチのちいさなたまご",
+  "zh": "鲍勃和小蜜蜂的小卵",
+  "uk": "Боб і яєчко бджілки",
+  "cs": "Bob a včelí vajíčko",
+  "sk": "Bob a vajíčko včielky",
+  "ro": "Bob și oul albinuței",
+  "hu": "Bob és a méhecske pici tojása"
+ },
+ "blurb": {
+  "pl": "Co rośnie w ulu? Bob zagląda przez malutkie drzwiczki i poznaje drogę od jajeczka do pszczółki.",
+  "en": "What grows inside a beehive? Bob peeks through a tiny door and learns how an egg becomes a little bee.",
+  "de": "Was wächst in einem Bienenstock? Fasan Bob schaut durch eine winzige Tür und erfährt, wie aus einem Ei eine kleine Biene wird.",
+  "es": "¿Qué crece dentro de una colmena? Bob se asoma por una puertecita diminuta y descubre cómo un huevito se convierte en abejita.",
+  "fr": "Que se passe-t-il dans une ruche ? Bob regarde par une toute petite porte et découvre comment un œuf devient une petite abeille.",
+  "it": "Che cosa cresce nell'alveare? Bob sbircia da una porticina piccola piccola e scopre come da un uovo nasce un'apetta.",
+  "pt": "O que cresce dentro de uma colmeia? O Bob espreita por uma portinha pequenina e descobre o caminho do ovinho até à abelhinha.",
+  "nl": "Wat groeit er in een bijenkorf? Bob gluurt door een piepklein deurtje en ontdekt hoe een eitje een bijtje wordt.",
+  "sv": "Vad växer inne i en bikupa? Fasanen Bob kikar genom en pytteliten dörr och får veta hur ett ägg blir ett litet bi.",
+  "tr": "Kovanın içinde ne büyür? Bob minicik bir kapıdan içeri bakıyor ve yumurtadan arıya uzanan yolu öğreniyor.",
+  "ja": "すばこのなかでは、なにがそだっているのかな？キジのボブがちいさなとびらからのぞいて、たまごがミツバチになるまでのみちのりを知ります。",
+  "zh": "蜂箱里长着什么呢？鲍勃从小小的门往里看，知道了一颗卵是怎样慢慢变成小蜜蜂的。",
+  "uk": "Що росте у вулику? Боб зазирає крізь маленькі дверцята й дізнається, як із яєчка виростає бджілка.",
+  "cs": "Co roste v úlu? Bob nahlíží malinkými dvířky a poznává cestu od vajíčka k včelce.",
+  "sk": "Čo rastie v úli? Bob nazrie maličkými dvierkami a spozná cestu od vajíčka k včielke.",
+  "ro": "Ce crește într-un stup? Bob se uită printr-o ușiță mititică și află drumul de la ouț la albinuță.",
+  "hu": "Mi nő a kaptárban? Bob, a fácán bekukucskál egy pici ajtón, és megtudja, hogyan lesz a tojáskából méhecske."
+ },
+ "age": "2–6",
+ "minutes": 7,
+ "cover": {
+  "background": "meadow-dusk",
+  "layers": [
+   {
+    "picture": "bazant",
+    "x": 0.3,
+    "y": 0.64,
+    "k": 1,
+    "anim": [
+     "breathe",
+     "blink"
+    ]
+   },
+   {
+    "picture": "beehive",
+    "x": 0.68,
+    "y": 0.6,
+    "k": 0.95,
+    "anim": [
+     "breathe"
+    ]
+   },
+   {
+    "picture": "bee",
+    "x": 0.6,
+    "y": 0.36,
+    "k": 0.32,
+    "anim": [
+     "fly:loop"
+    ]
+   }
+  ],
+  "sparkles": "fireflies"
+ },
+ "pages": [
+  {
+   "text": {
+    "pl": "Był ciepły, złoty wieczór. Pszczółki wracały z łąki do ula, jedna za drugą. Bzz, bzz, do domu.",
+    "en": "It was a warm, golden evening. The bees were flying home from the meadow, one after another. Bzz, bzz, home we go.",
+    "de": "Es war ein warmer, goldener Abend. Die Bienen flogen von der Wiese nach Hause, eine nach der anderen. Bzz, bzz, nach Hause.",
+    "es": "Era una tarde cálida y dorada. Las abejitas volvían del prado a la colmena, una detrás de otra. Bzz, bzz, a casa.",
+    "fr": "C’était un soir doux et doré. Les abeilles rentraient de la prairie à la ruche, l’une après l’autre. Bzz, bzz, à la maison.",
+    "it": "Era una sera calda e dorata. Le apette tornavano dal prato all'alveare, una dopo l'altra. Bzz, bzz, a casa.",
+    "pt": "Era um fim de tarde quente e dourado. As abelhinhas voltavam do prado para a colmeia, uma atrás da outra. Bzz, bzz, para casa.",
+    "nl": "Het was een warme, gouden avond. De bijtjes vlogen van de wei terug naar de korf, de een na de ander. Bzz, bzz, naar huis.",
+    "sv": "Det var en varm, gyllene kväll. Bina flög hem från ängen till kupan, det ena efter det andra. Bzz, bzz, hem till kupan.",
+    "tr": "Sıcak, altın renkli bir akşamdı. Arılar çayırdan kovana dönüyordu, birbiri ardına. Vızz, vızz, haydi eve.",
+    "ja": "あたたかい、きんいろの夕方でした。ミツバチたちが、はらっぱからすばこへかえってきます。いっぴき、またいっぴき。ぶんぶん、おうちへかえろう。",
+    "zh": "那是一个温暖的、金色的傍晚。小蜜蜂们从草地飞回蜂箱，一只跟着一只。嗡嗡，嗡嗡，回家喽。",
+    "uk": "Був теплий, золотий вечір. Бджілки поверталися з луки до вулика, одна за одною. Бзз, бзз, додому.",
+    "cs": "Byl teplý, zlatý večer. Včelky se vracely z louky do úlu, jedna za druhou. Bzz, bzz, domů.",
+    "sk": "Bol teplý, zlatý večer. Včielky sa vracali z lúky do úľa, jedna za druhou. Bzz, bzz, domov.",
+    "ro": "Era o seară caldă și aurie. Albinuțele se întorceau de pe pajiște la stup, una după alta. Bzz, bzz, spre casă.",
+    "hu": "Meleg, aranyló este volt. A méhecskék hazafelé repültek a rétről a kaptárba, egymás után. Bzz, bzz, haza."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.62,
+     "y": 0.6,
+     "k": 0.95,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.2,
+     "y": 0.32,
+     "k": 0.32,
+     "anim": [
+      "fly:path"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.34,
+     "y": 0.26,
+     "k": 0.28,
+     "anim": [
+      "fly:path"
+     ]
+    },
+    {
+     "picture": "stokrotka",
+     "x": 0.26,
+     "y": 0.8,
+     "k": 0.45,
+     "anim": [
+      "sway"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Obok ula przechadzał się bażant Bob. Nagle stanął i nadstawił ucha. - Uwaga, uwaga! Ten ul mruczy jak kotek!",
+    "en": "Bob the pheasant was strolling past the hive. Suddenly he stopped and listened. “Attention, everyone! This hive is purring like a kitten!”",
+    "de": "Fasan Bob spazierte am Bienenstock vorbei. Plötzlich blieb er stehen und lauschte. „Achtung, Achtung! Dieser Bienenstock schnurrt wie ein Kätzchen!“",
+    "es": "Junto a la colmena paseaba el faisán Bob. De pronto se detuvo y aguzó el oído. -¡Atención, atención! ¡Esta colmena ronronea como un gatito!",
+    "fr": "Bob le faisan se promenait près de la ruche. Soudain, il s’arrêta et tendit l’oreille. « Attention, attention ! Cette ruche ronronne comme un chaton ! »",
+    "it": "Accanto all'alveare passeggiava il fagiano Bob. All'improvviso si fermò e tese l'orecchio. - Attenzione, attenzione! Quest'alveare fa le fusa come un gattino!",
+    "pt": "O faisão Bob passeava junto à colmeia. De repente, parou e pôs-se à escuta. - Atenção, atenção! Esta colmeia ronrona como um gatinho!",
+    "nl": "Fazant Bob wandelde langs de bijenkorf. Opeens bleef hij staan en spitste zijn oren. “Let op, let op! Deze korf spint als een poesje!”",
+    "sv": "Fasanen Bob promenerade förbi kupan. Plötsligt stannade han och lyssnade. – Hör upp, hör upp! Den här kupan spinner som en kattunge!",
+    "tr": "Sülün Bob kovanın yanında geziniyordu. Birden durdu ve kulak kabarttı. - Dikkat, dikkat! Bu kovan kedicik gibi mırlıyor!",
+    "ja": "すばこのそばを、キジのボブがおさんぽしていました。ボブはふいに立ちどまって、耳をすませました。「みなさん、ちゅうもく！このすばこ、こねこみたいにゴロゴロいってるよ！」",
+    "zh": "野鸡鲍勃在蜂箱旁边散步。他忽然停下来，竖起耳朵听。“注意，注意！这个蜂箱像小猫一样在打呼噜！”",
+    "uk": "Повз вулик походжав фазан Боб. Раптом він зупинився й прислухався. - Увага, увага! Цей вулик муркоче, як кошеня!",
+    "cs": "Kolem úlu se procházel bažant Bob. Najednou se zastavil a zaposlouchal se. „Pozor, pozor! Tenhle úl přede jako koťátko!“",
+    "sk": "Popri úli sa prechádzal bažant Bob. Zrazu zastal a nastražil uši. „Pozor, pozor! Tento úľ pradie ako mačiatko!“",
+    "ro": "Pe lângă stup se plimba fazanul Bob. Deodată s-a oprit și a ciulit urechea. - Atenție, atenție! Stupul ăsta toarce ca o pisicuță!",
+    "hu": "Bob, a fácán a kaptár mellett sétálgatott. Egyszer csak megállt, és fülelni kezdett. – Figyelem, figyelem! Ez a kaptár dorombol, mint egy cica!"
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.27,
+     "y": 0.64,
+     "k": 1,
+     "anim": [
+      "walk:from-left",
+      "blink"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.7,
+     "y": 0.6,
+     "k": 0.95,
+     "anim": [
+      "breathe"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "- Dobry wieczór, Bobie - zabzyczała pszczółka przy drzwiczkach. - To nie kotek. To nasz dom. W środku rosną nasze maluszki.",
+    "en": "“Good evening, Bob,” buzzed a little bee by the door. “It isn’t a kitten. It’s our home. Our babies are growing inside.”",
+    "de": "„Guten Abend, Bob“, summte eine kleine Biene an der Tür. „Das ist kein Kätzchen. Das ist unser Zuhause. Drinnen wachsen unsere Kleinen.“",
+    "es": "-Buenas tardes, Bob -zumbó una abejita junto a la puertecita-. No es un gatito. Es nuestra casa. Dentro crecen nuestros bebés.",
+    "fr": "« Bonsoir, Bob, bourdonna une petite abeille près de la porte. Ce n’est pas un chaton. C’est notre maison. Nos bébés grandissent à l’intérieur. »",
+    "it": "- Buonasera, Bob - ronzò un'apetta vicino alla porticina. - Non è un gattino. È la nostra casa. Qui dentro crescono i nostri piccolini.",
+    "pt": "- Boa noite, Bob - zumbiu uma abelhinha junto à portinha. - Não é um gatinho. É a nossa casa. Lá dentro crescem os nossos bebés.",
+    "nl": "“Goedenavond, Bob,” zoemde een bijtje bij het deurtje. “Dat is geen poesje. Dat is ons huis. Binnen groeien onze kleintjes.”",
+    "sv": "– God kväll, Bob, surrade det lilla biet vid dörren. – Det är ingen kattunge. Det är vårt hem. Där inne växer våra små.",
+    "tr": "- İyi akşamlar, Bob - diye vızıldadı kapıcığın yanındaki minik arı. - O bir kedicik değil. Burası bizim evimiz. İçeride yavrularımız büyüyor.",
+    "ja": "「こんばんは、ボブ」と、とびらのそばのミツバチが、ぶんぶんいいました。「こねこじゃないのよ。ここはわたしたちのおうち。なかで、あかちゃんたちがそだっているの」",
+    "zh": "“晚上好，鲍勃。”门口的小蜜蜂嗡嗡地说，“这不是小猫。这是我们的家。我们的宝宝在里面长大呢。”",
+    "uk": "- Добрий вечір, Бобе, - продзижчала бджілка біля дверцят. - Це не кошеня. Це наш дім. Усередині ростуть наші малятка.",
+    "cs": "„Dobrý večer, Bobe,“ zabzučela včelka u dvířek. „To není koťátko. To je náš domov. Uvnitř rostou naše miminka.“",
+    "sk": "„Dobrý večer, Bob,“ zabzučala včielka pri dvierkach. „To nie je mačiatko. To je náš domov. Vnútri rastú naše mláďatká.“",
+    "ro": "- Bună seara, Bob - a bâzâit albinuța de lângă ușiță. - Nu e o pisicuță. E casa noastră. Înăuntru cresc puișorii noștri.",
+    "hu": "– Jó estét, Bob – zümmögte egy méhecske a kis ajtónál. – Ez nem cica. Ez a mi otthonunk. Odabent nőnek a kicsinyeink."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.26,
+     "y": 0.64,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.7,
+     "y": 0.6,
+     "k": 0.95,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.6,
+     "y": 0.5,
+     "k": 0.32,
+     "anim": [
+      "talk",
+      "flap"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Bob przyłożył oko do drzwiczek. Patrzył i patrzył. - Widzę… ciemno - szepnął. - Bardzo ciekawe ciemno.",
+    "en": "Bob put his eye to the little door. He looked and he looked. “I can see… darkness,” he whispered. “Very interesting darkness.”",
+    "de": "Bob hielt ein Auge an die kleine Tür. Er schaute und schaute. „Ich sehe … Dunkelheit“, flüsterte er. „Sehr spannende Dunkelheit.“",
+    "es": "Bob acercó el ojo a la puertecita. Miró y miró. -Veo… oscuridad -susurró-. Una oscuridad muy interesante.",
+    "fr": "Bob colla son œil contre la petite porte. Il regarda, et regarda encore. « Je vois… du noir, chuchota-t-il. Un noir très intéressant. »",
+    "it": "Bob avvicinò l'occhio alla porticina. Guardò e guardò. - Vedo… buio - sussurrò. - Un buio molto interessante.",
+    "pt": "O Bob encostou o olho à portinha. Olhou e olhou. - Vejo… escuro - sussurrou. - Um escuro muito interessante.",
+    "nl": "Bob drukte zijn oog tegen het deurtje. Hij keek en keek. “Ik zie… donker,” fluisterde hij. “Heel interessant donker.”",
+    "sv": "Bob satte ögat mot den lilla dörren. Han tittade och tittade. – Jag ser … mörker, viskade han. – Väldigt spännande mörker.",
+    "tr": "Bob gözünü küçük kapıya dayadı. Baktı da baktı. - Bir şey görüyorum… karanlık - diye fısıldadı. - Çok ilginç bir karanlık.",
+    "ja": "ボブは、ちいさなとびらに目をくっつけました。じっと、じーっと見ました。「見えるよ……まっくら」と、ボブはささやきました。「とってもおもしろい、まっくらだ」",
+    "zh": "鲍勃把眼睛凑到小门上。他看呀看呀。“我看见……黑乎乎的，”他小声说，“非常有意思的黑乎乎。”",
+    "uk": "Боб приклав око до дверцят. Дивився й дивився. - Бачу… темряву, - прошепотів він. - Дуже цікаву темряву.",
+    "cs": "Bob přiložil oko ke dvířkům. Díval se a díval. „Vidím… tmu,“ zašeptal. „Moc zajímavou tmu.“",
+    "sk": "Bob priložil oko k dvierkam. Pozeral a pozeral. „Vidím… tmu,“ zašepkal. „Veľmi zaujímavú tmu.“",
+    "ro": "Bob și-a lipit ochiul de ușiță. S-a uitat și s-a tot uitat. - Văd… întuneric - a șoptit el. - Un întuneric foarte interesant.",
+    "hu": "Bob a kis ajtóhoz tette a szemét. Nézett és nézett. – Látok… sötétet – suttogta. – Nagyon érdekes sötétet."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.44,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "look:right",
+      "blink"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.72,
+     "y": 0.6,
+     "k": 0.95,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.82,
+     "y": 0.3,
+     "k": 0.28,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Pszczółka zaśmiała się cichutko. - Opowiem ci, co tam jest. Zajrzyjmy razem do środka.",
+    "en": "The little bee laughed softly. “I’ll tell you what’s in there. Let’s peek inside together.”",
+    "de": "Die kleine Biene lachte leise. „Ich erzähle dir, was da drin ist. Schauen wir zusammen hinein.“",
+    "es": "La abejita se rio bajito. -Te contaré lo que hay ahí. Vamos a mirar dentro juntos.",
+    "fr": "La petite abeille rit tout doucement. « Je vais te raconter ce qu’il y a dedans. Regardons à l’intérieur ensemble. »",
+    "it": "L'apetta rise piano piano. - Ti racconto io che cosa c'è. Diamo un'occhiata dentro insieme.",
+    "pt": "A abelhinha riu-se baixinho. - Eu conto-te o que lá está. Vamos espreitar juntos lá para dentro.",
+    "nl": "Het bijtje lachte zachtjes. “Ik vertel je wat daar is. Laten we samen naar binnen kijken.”",
+    "sv": "Det lilla biet skrattade tyst. – Jag ska berätta vad som finns där inne. Vi kikar in tillsammans.",
+    "tr": "Minik arı usulca güldü. - Sana içeride ne olduğunu anlatayım. Haydi, birlikte içeri bakalım.",
+    "ja": "ミツバチは、くすくすとわらいました。「なかになにがあるか、おしえてあげる。いっしょに、のぞいてみましょう」",
+    "zh": "小蜜蜂轻轻地笑了。“我来告诉你里面有什么。我们一起往里看看吧。”",
+    "uk": "Бджілка тихенько засміялася. - Я розповім тобі, що там є. Зазирнімо всередину разом.",
+    "cs": "Včelka se potichoučku zasmála. „Povím ti, co tam je. Pojďme se spolu podívat dovnitř.“",
+    "sk": "Včielka sa potichučky zasmiala. „Porozprávam ti, čo je tam. Nazrime spolu dnu.“",
+    "ro": "Albinuța a râs încetișor. - Îți spun eu ce e acolo. Hai să ne uităm împreună înăuntru.",
+    "hu": "A méhecske halkan felnevetett. – Elmesélem, mi van odabent. Kukucskáljunk be együtt."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.26,
+     "y": 0.64,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.7,
+     "y": 0.6,
+     "k": 0.95,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.58,
+     "y": 0.42,
+     "k": 0.32,
+     "anim": [
+      "joy"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "W ulu jest ciepło i pachnie miodem. Małe komórki z wosku stoją jedna przy drugiej. Bzz, bzz, ciepło i cicho.",
+    "en": "Inside the hive it is warm and smells of honey. Little wax cells sit side by side. Bzz, bzz, warm and quiet.",
+    "de": "Im Bienenstock ist es warm und es duftet nach Honig. Kleine Zellen aus Wachs stehen dicht an dicht. Bzz, bzz, warm und still.",
+    "es": "Dentro de la colmena hace calorcito y huele a miel. Las celditas de cera están una junto a otra. Bzz, bzz, calentito y tranquilo.",
+    "fr": "Dans la ruche, il fait chaud et ça sent le miel. De petites alvéoles en cire sont serrées les unes contre les autres. Bzz, bzz, au chaud et au calme.",
+    "it": "Nell'alveare fa caldo e c'è profumo di miele. Le piccole celle di cera stanno una accanto all'altra. Bzz, bzz, caldo e silenzio.",
+    "pt": "Dentro da colmeia está quentinho e cheira a mel. As pequenas células de cera estão lado a lado. Bzz, bzz, quentinho e sossegado.",
+    "nl": "In de korf is het warm en het ruikt er naar honing. Kleine cellen van was staan naast elkaar. Bzz, bzz, warm en stil.",
+    "sv": "Inne i kupan är det varmt och det doftar honung. Små celler av vax sitter tätt bredvid varandra. Bzz, bzz, varmt och tyst.",
+    "tr": "Kovanın içi sıcacık ve bal kokuyor. Mumdan minik gözler yan yana duruyor. Vızz, vızz, sıcacık ve sessiz.",
+    "ja": "すばこのなかは、あたたかくて、はちみつのにおいがします。ろうでできたちいさなおへやが、ぴったりならんでいます。ぶんぶん、あたたかくて、しずか。",
+    "zh": "蜂箱里很暖和，飘着蜂蜜的香味。一个个蜂蜡做的小格子，一个挨着一个。嗡嗡，嗡嗡，暖暖的，静静的。",
+    "uk": "У вулику тепло й пахне медом. Маленькі воскові комірки стоять одна біля одної. Бзз, бзз, тепло й тихо.",
+    "cs": "V úlu je teplo a voní to tam medem. Malé voskové buňky stojí jedna vedle druhé. Bzz, bzz, teplo a ticho.",
+    "sk": "V úli je teplo a vonia to medom. Malé bunky z vosku stoja jedna vedľa druhej. Bzz, bzz, teplo a ticho.",
+    "ro": "În stup e cald și miroase a miere. Celule mici de ceară stau una lângă alta. Bzz, bzz, cald și liniștit.",
+    "hu": "A kaptárban meleg van és mézillat. Kis viaszsejtek sorakoznak egymás mellett. Bzz, bzz, meleg és csend."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "plaster",
+     "x": 0.5,
+     "y": 0.55,
+     "k": 1.3,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.78,
+     "y": 0.3,
+     "k": 0.3,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "W jednej komórce stoi jajeczko. Malutkie, białe i podłużne. Złożyła je tu pszczela królowa.",
+    "en": "In one cell stands an egg. Tiny, white and long. The queen bee laid it here.",
+    "de": "In einer Zelle steht ein Ei. Winzig klein, weiß und länglich. Die Bienenkönigin hat es hier hineingelegt.",
+    "es": "En una celdita hay un huevito. Diminuto, blanco y alargado. Lo puso aquí la abeja reina.",
+    "fr": "Dans une alvéole se tient un œuf. Tout petit, blanc et allongé. C’est la reine des abeilles qui l’a pondu ici.",
+    "it": "In una cella c'è un uovo, dritto in piedi. Piccolissimo, bianco e allungato. L'ha deposto qui l'ape regina.",
+    "pt": "Numa das células está um ovinho. Pequenino, branco e comprido. Foi a abelha-rainha que o pôs aqui.",
+    "nl": "In één cel staat een eitje. Piepklein, wit en langwerpig. De bijenkoningin heeft het hier gelegd.",
+    "sv": "I en cell står ett ägg. Pyttelitet, vitt och avlångt. Bidrottningen har lagt det här.",
+    "tr": "Gözlerden birinde bir yumurta duruyor. Minicik, beyaz ve uzunca. Onu buraya kraliçe arı bıraktı.",
+    "ja": "ひとつのおへやに、たまごがひとつ立っています。ちいさくて、しろくて、ほそながいたまご。じょおうバチが、ここにうんだのです。",
+    "zh": "一个小格子里立着一颗卵。小小的，白白的，长长的。是蜂王把它产在这里的。",
+    "uk": "В одній комірці стоїть яєчко. Крихітне, біле й довгасте. Його відклала тут бджолина королева.",
+    "cs": "V jedné buňce stojí vajíčko. Malinké, bílé a podlouhlé. Snesla ho sem včelí královna.",
+    "sk": "V jednej bunke stojí vajíčko. Maličké, biele a podlhovasté. Zniesla ho sem včelia kráľovná.",
+    "ro": "Într-o celulă stă un ouț. Mititel, alb și lunguieț. L-a depus aici regina albinelor.",
+    "hu": "Az egyik sejtben egy tojáska áll. Pici, fehér és hosszúkás. A méhkirálynő rakta ide."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "komorka-jajeczko",
+     "x": 0.5,
+     "y": 0.55,
+     "k": 1.2,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.22,
+     "y": 0.32,
+     "k": 0.3,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Jajeczko! - ucieszył się Bob. - Na jajeczkach to ja się znam. Mogę je ogrzać, mam bardzo ciepłe pióra.",
+    "en": "“An egg!” said Bob happily. “I know all about eggs. I can keep it warm, my feathers are very cosy.”",
+    "de": "„Ein Ei!“, freute sich Bob. „Mit Eiern kenne ich mich aus. Ich kann es wärmen, meine Federn sind ganz warm.“",
+    "es": "-¡Un huevito! -se alegró Bob-. De huevos yo sé mucho. Puedo darle calor, mis plumas son muy calentitas.",
+    "fr": "« Un œuf ! se réjouit Bob. Les œufs, ça me connaît. Je peux le tenir au chaud, mes plumes sont très douillettes. »",
+    "it": "- Un uovo! - esclamò Bob tutto contento. - Di uova me ne intendo io. Posso scaldarlo, ho delle piume caldissime.",
+    "pt": "- Um ovinho! - alegrou-se o Bob. - De ovos percebo eu. Posso aquecê-lo, as minhas penas são muito quentinhas.",
+    "nl": "“Een eitje!” zei Bob blij. “Van eitjes weet ik alles. Ik kan het warm houden, mijn veren zijn lekker warm.”",
+    "sv": "– Ett ägg! sa Bob glatt. – Ägg kan jag allt om. Jag kan värma det, mina fjädrar är väldigt varma och mjuka.",
+    "tr": "- Yumurta! - diye sevindi Bob. - Yumurtalardan ben çok iyi anlarım. Onu ısıtabilirim, tüylerim çok sıcacıktır.",
+    "ja": "「たまごだ！」と、ボブはよろこびました。「たまごのことなら、ぼく、よく知ってるよ。あたためてあげようか。ぼくのはね、とってもあったかいんだ」",
+    "zh": "“一颗卵！”鲍勃高兴地说，“说到蛋，我可最懂了。我能给它暖一暖，我的羽毛可暖和了。”",
+    "uk": "- Яєчко! - зрадів Боб. - На яєчках я знаюся. Можу його зігріти, у мене дуже теплі пір'їнки.",
+    "cs": "„Vajíčko!“ zaradoval se Bob. „Vajíčkům já rozumím. Můžu ho zahřát, mám moc teplé peří.“",
+    "sk": "„Vajíčko!“ potešil sa Bob. „Vajíčkam ja rozumiem. Môžem ho zohriať, mám veľmi teplé perie.“",
+    "ro": "- Un ouț! - s-a bucurat Bob. - Despre ouă știu eu multe. Pot să-l încălzesc, am pene foarte călduroase.",
+    "hu": "– Egy tojáska! – örült meg Bob. – A tojásokhoz én aztán értek. Meg tudom melegíteni, nagyon meleg a tollam."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.64,
+     "k": 1,
+     "anim": [
+      "joy",
+      "talk"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.72,
+     "y": 0.6,
+     "k": 0.95,
+     "anim": [
+      "breathe"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "- Dziękuję, Bobie - odpowiedziała pszczółka. - Ale ono jest mniejsze niż twoje oczko. My, pszczoły, grzejemy wszystkie maluszki razem.",
+    "en": "“Thank you, Bob,” said the little bee. “But it’s smaller than your eye. We bees keep all the babies warm together.”",
+    "de": "„Danke, Bob“, antwortete die kleine Biene. „Aber es ist kleiner als dein Auge. Wir Bienen wärmen alle unsere Kleinen gemeinsam.“",
+    "es": "-Gracias, Bob -respondió la abejita-. Pero es más pequeño que tu ojito. Nosotras, las abejas, damos calor a todos los bebés juntas.",
+    "fr": "« Merci, Bob, répondit la petite abeille. Mais il est plus petit que ton œil. Nous, les abeilles, nous tenons tous les bébés au chaud ensemble. »",
+    "it": "- Grazie, Bob - rispose l'apetta. - Ma è più piccolo del tuo occhietto. Noi api scaldiamo tutti i piccolini insieme.",
+    "pt": "- Obrigada, Bob - respondeu a abelhinha. - Mas ele é mais pequeno do que o teu olho. Nós, as abelhas, aquecemos todos os bebés juntas.",
+    "nl": "“Dank je wel, Bob,” zei het bijtje. “Maar het is kleiner dan jouw oogje. Wij bijen houden alle kleintjes samen warm.”",
+    "sv": "– Tack, Bob, svarade det lilla biet. – Men det är mindre än ditt öga. Vi bin värmer alla våra små tillsammans.",
+    "tr": "- Teşekkür ederim, Bob - dedi minik arı. - Ama o senin gözünden bile küçük. Biz arılar bütün yavruları hep birlikte ısıtırız.",
+    "ja": "「ありがとう、ボブ」と、ミツバチはこたえました。「でも、このたまごは、あなたの目よりもちいさいの。あかちゃんたちは、わたしたちミツバチが、みんなでいっしょにあたためるのよ」",
+    "zh": "“谢谢你，鲍勃。”小蜜蜂回答，“可是它比你的眼睛还小呢。我们蜜蜂会一起给所有的宝宝取暖。”",
+    "uk": "- Дякую, Бобе, - відповіла бджілка. - Але воно менше за твоє оченятко. Ми, бджоли, гріємо всіх малят разом.",
+    "cs": "„Děkuju, Bobe,“ odpověděla včelka. „Ale je menší než tvoje očko. My včely zahříváme všechna miminka společně.“",
+    "sk": "„Ďakujem, Bob,“ odpovedala včielka. „Ale je menšie ako tvoje očko. My, včely, zohrievame všetky mláďatká spolu.“",
+    "ro": "- Mulțumesc, Bob - a răspuns albinuța. - Dar e mai mic decât ochișorul tău. Noi, albinele, îi încălzim pe toți puișorii împreună.",
+    "hu": "– Köszönöm, Bob – felelte a méhecske. – De ez kisebb, mint a te szemed. Mi, méhek, együtt melegítjük az összes kicsinyünket."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.26,
+     "y": 0.64,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.7,
+     "y": 0.6,
+     "k": 0.95,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.58,
+     "y": 0.44,
+     "k": 0.32,
+     "anim": [
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Po trzech dniach z jajeczka wychodzi larwa. Leży w komórce, zwinięta jak mały rogalik.",
+    "en": "After three days, a larva comes out of the egg. It lies in its cell, curled up like a little croissant.",
+    "de": "Nach drei Tagen schlüpft aus dem Ei eine Larve. Sie liegt in ihrer Zelle, zusammengerollt wie ein kleines Hörnchen.",
+    "es": "A los tres días, del huevito sale una larva. Está acostada en su celdita, enroscada como un pequeño cruasán.",
+    "fr": "Au bout de trois jours, une larve sort de l’œuf. Elle est couchée dans son alvéole, enroulée comme un petit croissant.",
+    "it": "Dopo tre giorni dall'uovo esce una larva. Sta sdraiata nella cella, arrotolata come un piccolo cornetto.",
+    "pt": "Ao fim de três dias, do ovinho sai uma larva. Fica deitada na célula, enroladinha como um pequeno croissant.",
+    "nl": "Na drie dagen komt er een larve uit het eitje. Ze ligt in haar cel, opgekruld als een klein croissantje.",
+    "sv": "Efter tre dagar kryper en larv ut ur ägget. Den ligger i sin cell, hoprullad som en liten giffel.",
+    "tr": "Üç gün sonra yumurtadan bir larva çıkar. Gözünün içinde yatar, küçük bir ay çöreği gibi kıvrılmış.",
+    "ja": "みっかたつと、たまごからよう虫が出てきます。よう虫はおへやのなかで、ちいさなクロワッサンみたいにまるくなっています。",
+    "zh": "过了三天，卵里钻出一只幼虫。它躺在小格子里，蜷成一团，像一个小小的牛角包。",
+    "uk": "Через три дні з яєчка виходить личинка. Вона лежить у комірці, згорнута, як маленький рогалик.",
+    "cs": "Po třech dnech se z vajíčka vylíhne larva. Leží v buňce, stočená jako malý rohlíček.",
+    "sk": "Po troch dňoch sa z vajíčka vyliahne larva. Leží v bunke, stočená ako malý rožtek.",
+    "ro": "După trei zile, din ouț iese o larvă. Stă în celula ei, încolăcită ca un cornuleț.",
+    "hu": "Három nap múlva a tojáskából kibújik a lárva. Ott fekszik a sejtben, összegömbölyödve, mint egy kis kifli."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "komorka-larwa",
+     "x": 0.5,
+     "y": 0.55,
+     "k": 1.2,
+     "anim": [
+      "breathe"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Ha! Wiedziałem! Biała kluseczka! - zawołał Bob.",
+    "en": "“Ha! I knew it! A little white dumpling!” Bob called.",
+    "de": "„Ha! Wusste ich’s doch! Ein kleiner weißer Knödel!“, rief Bob.",
+    "es": "-¡Ja! ¡Lo sabía! ¡Un ñoquito blanco! -exclamó Bob.",
+    "fr": "« Ha ! Je le savais ! Une petite boulette blanche ! » s’exclama Bob.",
+    "it": "- Ah! Lo sapevo! Un gnocchetto bianco! - esclamò Bob.",
+    "pt": "- Ah! Eu sabia! Um bolinho branco! - exclamou o Bob.",
+    "nl": "“Ha! Ik wist het! Een klein wit knoedeltje!” riep Bob.",
+    "sv": "– Ha! Jag visste det! En liten vit klimp! ropade Bob.",
+    "tr": "- Ha! Biliyordum! Minicik beyaz bir mantı! - diye seslendi Bob.",
+    "ja": "「ほら！やっぱり！しろいおだんごだ！」と、ボブはいいました。",
+    "zh": "“哈！我就知道！一个白白的小汤圆！”鲍勃喊道。",
+    "uk": "- Ха! Я так і знав! Біла галушечка! - вигукнув Боб.",
+    "cs": "„Ha! Já to věděl! Bílý knedlíček!“ zvolal Bob.",
+    "sk": "„Ha! Vedel som to! Biela haluška!“ zvolal Bob.",
+    "ro": "- Ha! Știam eu! O găluștiță albă! - a strigat Bob.",
+    "hu": "– Ha! Tudtam! Egy kis fehér gombóc! – kiáltott fel Bob."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.26,
+     "y": 0.64,
+     "k": 1,
+     "anim": [
+      "talk",
+      "blink"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.7,
+     "y": 0.6,
+     "k": 0.95,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.58,
+     "y": 0.44,
+     "k": 0.32,
+     "anim": [
+      "breathe"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "- To larwa, Bobie - zabzyczała pszczółka. - Pszczółka, która jest jeszcze całkiem maleńka.",
+    "en": "“It’s a larva, Bob,” buzzed the bee. “A bee who is still very, very small.”",
+    "de": "„Das ist eine Larve, Bob“, summte die Biene. „Eine Biene, die noch ganz, ganz klein ist.“",
+    "es": "-Es una larva, Bob -zumbó la abejita-. Una abeja que todavía es muy, muy chiquitita.",
+    "fr": "« C’est une larve, Bob », bourdonna l’abeille. « Une abeille qui est encore toute, toute petite. »",
+    "it": "- È una larva, Bob - ronzò l'apetta. - Un'ape ancora piccola piccola.",
+    "pt": "- É uma larva, Bob - zumbiu a abelhinha. - Uma abelha que ainda é muito, muito pequenina.",
+    "nl": "“Het is een larve, Bob,” zoemde het bijtje. “Een bij die nog heel, heel klein is.”",
+    "sv": "– Det är en larv, Bob, surrade biet. – Ett bi som fortfarande är alldeles pyttelitet.",
+    "tr": "- O bir larva, Bob - diye vızıldadı minik arı. - Henüz çok ama çok küçük bir arı.",
+    "ja": "「それはよう虫よ、ボブ」と、ミツバチがぶんぶんいいました。「まだまだ、とってもちいさなミツバチなの」",
+    "zh": "“这是幼虫，鲍勃。”小蜜蜂嗡嗡地说，“是一只还非常非常小的蜜蜂。”",
+    "uk": "- Це личинка, Бобе, - продзижчала бджілка. - Бджілка, яка ще зовсім-зовсім крихітна.",
+    "cs": "„To je larva, Bobe,“ zabzučela včelka. „Včelka, která je ještě úplně maličká.“",
+    "sk": "„To je larva, Bob,“ zabzučala včielka. „Včielka, ktorá je ešte celkom maličká.“",
+    "ro": "- E o larvă, Bob - a bâzâit albinuța. - O albinuță care e încă foarte, foarte mică.",
+    "hu": "– Ez egy lárva, Bob – zümmögte a méhecske. – Egy méhecske, aki még egészen-egészen pici."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.26,
+     "y": 0.64,
+     "k": 1,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.7,
+     "y": 0.6,
+     "k": 0.95,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.58,
+     "y": 0.44,
+     "k": 0.32,
+     "anim": [
+      "breathe",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Pszczoły nianie karmią larwę, a ona rośnie i rośnie. Z każdym dniem jest większa. Bzz, bzz, ciepło i cicho.",
+    "en": "The nurse bees feed the larva, and it grows and grows. Each day it is a little bigger. Bzz, bzz, warm and quiet.",
+    "de": "Die Ammenbienen füttern die Larve, und sie wächst und wächst. Jeden Tag ist sie ein bisschen größer. Bzz, bzz, warm und still.",
+    "es": "Las abejas niñeras alimentan a la larva, y ella crece y crece. Cada día es un poco más grande. Bzz, bzz, calentito y tranquilo.",
+    "fr": "Les abeilles nourrices donnent à manger à la larve, et elle grandit, grandit. Chaque jour, elle est un peu plus grande. Bzz, bzz, au chaud et au calme.",
+    "it": "Le api nutrici danno da mangiare alla larva, e lei cresce e cresce. Ogni giorno è un po' più grande. Bzz, bzz, caldo e silenzio.",
+    "pt": "As abelhas amas alimentam a larva, e ela cresce e cresce. Cada dia está um bocadinho maior. Bzz, bzz, quentinho e sossegado.",
+    "nl": "De voedsterbijen voeren de larve, en ze groeit en groeit. Elke dag wordt ze een beetje groter. Bzz, bzz, warm en stil.",
+    "sv": "Ammbina matar larven, och den växer och växer. För varje dag blir den lite större. Bzz, bzz, varmt och tyst.",
+    "tr": "Dadı arılar larvayı besler, o da büyür de büyür. Her gün biraz daha büyük olur. Vızz, vızz, sıcacık ve sessiz.",
+    "ja": "おせわがかりのミツバチたちがごはんをあげると、よう虫はどんどん大きくなります。一日ごとに、すこしずつ大きくなります。ぶんぶん、あたたかくて、しずか。",
+    "zh": "蜜蜂保姆们喂幼虫吃东西，它长呀长呀。一天比一天大一点。嗡嗡，嗡嗡，暖暖的，静静的。",
+    "uk": "Бджоли-няньки годують личинку, а вона росте й росте. З кожним днем вона більша. Бзз, бзз, тепло й тихо.",
+    "cs": "Včely chůvy krmí larvu a ona roste a roste. Každým dnem je větší. Bzz, bzz, teplo a ticho.",
+    "sk": "Včely opatrovateľky kŕmia larvu a ona rastie a rastie. Každým dňom je väčšia. Bzz, bzz, teplo a ticho.",
+    "ro": "Albinele doici hrănesc larva, iar ea crește și tot crește. În fiecare zi e mai mare. Bzz, bzz, cald și liniștit.",
+    "hu": "A dajkaméhek etetik a lárvát, ő pedig nő és nő. Napról napra egy kicsit nagyobb. Bzz, bzz, meleg és csend."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "komorka-larwa",
+     "x": 0.42,
+     "y": 0.58,
+     "k": 1.25,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.74,
+     "y": 0.42,
+     "k": 0.42,
+     "anim": [
+      "flap"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Kiedy larwa jest już duża, pszczoły zamykają komórkę pokrywką z wosku. Jak cieplutką kołderką.",
+    "en": "When the larva is big, the bees close its cell with a wax lid. Like a cosy little blanket.",
+    "de": "Wenn die Larve groß ist, verschließen die Bienen ihre Zelle mit einem Deckel aus Wachs. Wie mit einer kuscheligen Decke.",
+    "es": "Cuando la larva ya es grande, las abejas cierran su celdita con una tapita de cera. Como una mantita calentita.",
+    "fr": "Quand la larve est grande, les abeilles ferment son alvéole avec un couvercle de cire. Comme une petite couverture bien chaude.",
+    "it": "Quando la larva è ormai grande, le api chiudono la cella con un coperchio di cera. Come una copertina calda calda.",
+    "pt": "Quando a larva já está grande, as abelhas fecham a célula com uma tampinha de cera. Como um cobertorzinho quentinho.",
+    "nl": "Als de larve groot is, sluiten de bijen haar cel met een dekseltje van was. Als een warm dekentje.",
+    "sv": "När larven är stor stänger bina cellen med ett lock av vax. Som ett varmt litet täcke.",
+    "tr": "Larva büyüyünce arılar onun gözünü mumdan bir kapakla kapatır. Sıcacık bir yorgan gibi.",
+    "ja": "よう虫が大きくなると、ミツバチたちは、ろうのふたでおへやをとじます。ぬくぬくの、ちいさなおふとんみたいに。",
+    "zh": "等幼虫长大了，蜜蜂们就用蜂蜡做的小盖子把格子盖上。就像一床暖暖的小被子。",
+    "uk": "Коли личинка вже велика, бджоли закривають комірку восковою кришечкою. Наче тепленькою ковдрочкою.",
+    "cs": "Když je larva už velká, včely zavřou buňku voskovým víčkem. Jako teploučkou peřinkou.",
+    "sk": "Keď je larva už veľká, včely zavrú bunku viečkom z vosku. Ako teplučkou perinkou.",
+    "ro": "Când larva s-a făcut mare, albinele îi închid celula cu un căpăcel de ceară. Ca o plăpumioară călduță.",
+    "hu": "Amikor a lárva már nagy, a méhek viaszfedővel lezárják a sejtjét. Mint egy meleg kis takaróval."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "komorka-pokrywka",
+     "x": 0.5,
+     "y": 0.55,
+     "k": 1.2,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.78,
+     "y": 0.32,
+     "k": 0.3,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Ciii… - szepnął Bob. - Ktoś tu poszedł spać.",
+    "en": "“Shh…” whispered Bob. “Someone has gone to bed.”",
+    "de": "„Pssst …“, flüsterte Bob. „Hier ist jemand schlafen gegangen.“",
+    "es": "-Shhh… -susurró Bob-. Alguien se ha ido a dormir.",
+    "fr": "« Chut… » chuchota Bob. « Quelqu’un est allé se coucher. »",
+    "it": "- Sss… - sussurrò Bob. - Qualcuno è andato a dormire.",
+    "pt": "- Chiu… - sussurrou o Bob. - Alguém foi dormir.",
+    "nl": "“Sst…” fluisterde Bob. “Hier is iemand gaan slapen.”",
+    "sv": "– Schh … viskade Bob. – Här har någon gått och lagt sig.",
+    "tr": "- Şşş… - diye fısıldadı Bob. - Biri uyumaya gitmiş.",
+    "ja": "「しーっ……」と、ボブはささやきました。「だれか、ねんねしたんだね」",
+    "zh": "“嘘……”鲍勃小声说，“有人睡觉啦。”",
+    "uk": "- Цсс… - прошепотів Боб. - Хтось тут ліг спати.",
+    "cs": "„Pst…“ zašeptal Bob. „Tady někdo šel spát.“",
+    "sk": "„Pšš…“ zašepkal Bob. „Niekto tu išiel spať.“",
+    "ro": "- Șșș… - a șoptit Bob. - Cineva s-a culcat.",
+    "hu": "– Pszt… – suttogta Bob. – Valaki aludni tért."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.26,
+     "y": 0.64,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "look:right",
+      "talk"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.7,
+     "y": 0.6,
+     "k": 0.95,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.58,
+     "y": 0.44,
+     "k": 0.32,
+     "anim": []
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "- Prawie - mruknęła pszczółka. - Pod pokrywką larwa zmienia się w poczwarkę.",
+    "en": "“Almost,” hummed the bee. “Under the lid, the larva turns into a pupa.”",
+    "de": "„Fast“, brummte die Biene. „Unter dem Deckel verwandelt sich die Larve in eine Puppe.“",
+    "es": "-Casi -murmuró la abejita-. Bajo la tapita, la larva se convierte en pupa.",
+    "fr": "« Presque », murmura l’abeille. « Sous le couvercle, la larve se transforme en nymphe. »",
+    "it": "- Quasi - mormorò l'apetta. - Sotto il coperchio la larva si trasforma in pupa.",
+    "pt": "- Quase - murmurou a abelhinha. - Debaixo da tampinha, a larva transforma-se em pupa.",
+    "nl": "“Bijna,” zoemde het bijtje. “Onder het dekseltje verandert de larve in een pop.”",
+    "sv": "– Nästan, mumlade biet. – Under locket förvandlas larven till en puppa.",
+    "tr": "- Neredeyse - diye mırıldandı minik arı. - Kapağın altında larva pupaya dönüşüyor.",
+    "ja": "「もうすこしね」と、ミツバチがちいさくいいました。「ふたのしたで、よう虫はさなぎにかわるのよ」",
+    "zh": "“差不多吧，”小蜜蜂轻轻哼着说，“在盖子下面，幼虫会变成蛹。”",
+    "uk": "- Майже, - промуркотіла бджілка. - Під кришечкою личинка перетворюється на лялечку.",
+    "cs": "„Skoro,“ zabručela včelka. „Pod víčkem se larva mění v kuklu.“",
+    "sk": "„Takmer,“ zamrmlala včielka. „Pod viečkom sa larva mení na kuklu.“",
+    "ro": "- Aproape - a murmurat albinuța. - Sub căpăcel, larva se transformă în pupă.",
+    "hu": "– Majdnem – dünnyögte a méhecske. – A fedő alatt a lárvából báb lesz."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.26,
+     "y": 0.64,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.7,
+     "y": 0.6,
+     "k": 0.95,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.58,
+     "y": 0.44,
+     "k": 0.32,
+     "anim": [
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Poczwarka leży cichutko. Powoli rosną jej oczy, nóżki i skrzydełka. Dzień po dniu, po cichutku.",
+    "en": "The pupa lies very still. Slowly, its eyes, legs and wings grow. Day by day, ever so quietly.",
+    "de": "Die Puppe liegt ganz still. Langsam wachsen ihr Augen, Beinchen und Flügel. Tag für Tag, ganz leise.",
+    "es": "La pupa está muy quietecita. Poco a poco le crecen los ojos, las patitas y las alitas. Día tras día, muy despacito.",
+    "fr": "La nymphe reste toute tranquille. Doucement, ses yeux, ses pattes et ses ailes poussent. Jour après jour, tout doucement.",
+    "it": "La pupa sta ferma ferma. Piano piano le crescono gli occhi, le zampette e le ali. Giorno dopo giorno, in silenzio.",
+    "pt": "A pupa fica quietinha. Devagarinho, crescem-lhe os olhos, as patinhas e as asinhas. Dia após dia, muito baixinho.",
+    "nl": "De pop ligt heel stil. Langzaam groeien haar ogen, pootjes en vleugeltjes. Dag na dag, heel zachtjes.",
+    "sv": "Puppan ligger alldeles stilla. Sakta växer dess ögon, ben och vingar. Dag efter dag, alldeles tyst.",
+    "tr": "Pupa kıpırdamadan yatar. Yavaş yavaş gözleri, bacakları ve kanatları büyür. Gün be gün, usulcacık.",
+    "ja": "さなぎは、じっとしずかにしています。ゆっくり、ゆっくり、目と、あしと、はねができていきます。一日、また一日、そっと、しずかに。",
+    "zh": "蛹静静地躺着。它的眼睛、小腿和翅膀慢慢长出来。一天又一天，悄悄地。",
+    "uk": "Лялечка лежить тихесенько. Поволі в неї ростуть очі, ніжки й крильця. День за днем, тихенько-тихенько.",
+    "cs": "Kukla leží potichoučku. Pomalu jí rostou oči, nožičky a křidélka. Den po dni, potichoučku.",
+    "sk": "Kukla leží potichučky. Pomaly jej rastú oči, nožičky a krídelká. Deň za dňom, potichučky.",
+    "ro": "Pupa stă liniștită. Încet-încet îi cresc ochii, picioarele și aripioarele. Zi după zi, în liniște.",
+    "hu": "A báb csendben fekszik. Lassan megnő a szeme, a lába és a szárnya. Napról napra, csendesen."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "komorka-poczwarka",
+     "x": 0.5,
+     "y": 0.55,
+     "k": 1.2,
+     "anim": [
+      "breathe"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Długo tak będzie rosła? - zapytał Bob.",
+    "en": "“Will it grow for long?” asked Bob.",
+    "de": "„Wächst sie noch lange?“, fragte Bob.",
+    "es": "-¿Va a crecer mucho tiempo? -preguntó Bob.",
+    "fr": "« Elle va grandir longtemps comme ça ? » demanda Bob.",
+    "it": "- Crescerà ancora per tanto? - chiese Bob.",
+    "pt": "- Vai crescer durante muito tempo? - perguntou o Bob.",
+    "nl": "“Groeit ze nog lang?” vroeg Bob.",
+    "sv": "– Kommer den att växa länge? frågade Bob.",
+    "tr": "- Uzun süre mi büyüyecek? - diye sordu Bob.",
+    "ja": "「ながいあいだ、そだつの？」と、ボブはききました。",
+    "zh": "“它要长很久吗？”鲍勃问。",
+    "uk": "- І довго вона так ростиме? - запитав Боб.",
+    "cs": "„Bude takhle růst dlouho?“ zeptal se Bob.",
+    "sk": "„Bude tak rásť dlho?“ spýtal sa Bob.",
+    "ro": "- O să tot crească așa multă vreme? - a întrebat Bob.",
+    "hu": "– Sokáig nő még így? – kérdezte Bob."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.26,
+     "y": 0.64,
+     "k": 1,
+     "anim": [
+      "talk",
+      "look:up"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.7,
+     "y": 0.6,
+     "k": 0.95,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.58,
+     "y": 0.44,
+     "k": 0.32,
+     "anim": [
+      "breathe"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "- Od jajeczka do pszczółki mijają około trzech tygodni. - To bardzo dużo wieczorów! - westchnął Bob.",
+    "en": "“From egg to bee takes about three weeks.” “That’s a lot of evenings!” sighed Bob.",
+    "de": "„Vom Ei bis zur Biene dauert es ungefähr drei Wochen.“ „Das sind aber viele Abende!“, seufzte Bob.",
+    "es": "-Del huevito a la abeja pasan unas tres semanas. -¡Eso son muchísimas tardes! -suspiró Bob.",
+    "fr": "« De l’œuf à l’abeille, il faut environ trois semaines. » « Ça fait beaucoup de soirs ! » soupira Bob.",
+    "it": "- Dall'uovo all'ape passano circa tre settimane. - Sono tantissime sere! - sospirò Bob.",
+    "pt": "- Do ovinho até à abelha passam cerca de três semanas. - São muitos serões! - suspirou o Bob.",
+    "nl": "“Van eitje tot bij duurt het ongeveer drie weken.” “Dat zijn heel veel avonden!” zuchtte Bob.",
+    "sv": "– Från ägg till bi tar det ungefär tre veckor. – Det är väldigt många kvällar! suckade Bob.",
+    "tr": "- Yumurtadan arıya kadar yaklaşık üç hafta geçer. - Bu çok fazla akşam demek! - diye iç çekti Bob.",
+    "ja": "「たまごからミツバチになるまで、だいたいさんしゅうかんよ」「それは、ずいぶんたくさんの夕方だなあ！」と、ボブはためいきをつきました。",
+    "zh": "“从卵到小蜜蜂，大约要三个星期。”“那可是好多好多个晚上呀！”鲍勃叹了口气。",
+    "uk": "- Від яєчка до бджілки минає близько трьох тижнів. - Це ж дуже багато вечорів! - зітхнув Боб.",
+    "cs": "„Od vajíčka k včelce uběhnou asi tři týdny.“ „To je hodně večerů!“ povzdechl si Bob.",
+    "sk": "„Od vajíčka po včielku prejdú asi tri týždne.“ „To je veľmi veľa večerov!“ vzdychol si Bob.",
+    "ro": "- De la ouț la albinuță trec cam trei săptămâni. - Asta înseamnă foarte multe seri! - a oftat Bob.",
+    "hu": "– A tojáskától a méhecskéig körülbelül három hét telik el. – Az nagyon sok este! – sóhajtott Bob."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.26,
+     "y": 0.64,
+     "k": 1,
+     "anim": [
+      "look:up"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.7,
+     "y": 0.6,
+     "k": 0.95,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.58,
+     "y": 0.44,
+     "k": 0.32,
+     "anim": [
+      "breathe",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Nagle w jednej komórce coś zaskrobało. Skrob, skrob. Ktoś od środka przegryzał pokrywkę.",
+    "en": "Suddenly, something scratched inside one cell. Scritch, scratch. Someone was nibbling through the lid from the inside.",
+    "de": "Plötzlich kratzte es in einer Zelle. Kritz, kratz. Jemand knabberte sich von innen durch den Deckel.",
+    "es": "De pronto, algo rascó dentro de una celdita. Ras, ras. Alguien mordisqueaba la tapita desde dentro.",
+    "fr": "Soudain, quelque chose gratta dans une alvéole. Gratt, gratt. Quelqu’un grignotait le couvercle de l’intérieur.",
+    "it": "All'improvviso, in una cella, qualcosa grattò. Grat, grat. Qualcuno da dentro stava rosicchiando il coperchio.",
+    "pt": "De repente, dentro de uma célula, alguma coisa raspou. Ras, ras. Alguém roía a tampinha por dentro.",
+    "nl": "Opeens krabde er iets in een van de cellen. Krits, krats. Iemand knaagde van binnenuit door het dekseltje.",
+    "sv": "Plötsligt skrapade det till i en av cellerna. Skrap, skrap. Någon gnagde sig igenom locket inifrån.",
+    "tr": "Birden gözlerden birinin içinde bir şey tırmaladı. Kırt, kırt. Biri içeriden kapağı kemiriyordu.",
+    "ja": "すると、ひとつのおへやで、なにかがカリカリと音をたてました。カリ、カリ。だれかが、なかからふたをかじっているのです。",
+    "zh": "忽然，一个小格子里传出沙沙的声音。沙沙，沙沙。有谁在里面啃盖子。",
+    "uk": "Раптом в одній комірці щось зашкрябало. Шкряб, шкряб. Хтось зсередини прогризав кришечку.",
+    "cs": "Najednou to v jedné buňce zaškrábalo. Škrab, škrab. Někdo zevnitř prokousával víčko.",
+    "sk": "Zrazu v jednej bunke niečo zaškrabkalo. Škrab, škrab. Niekto zvnútra prehrýzal viečko.",
+    "ro": "Deodată, într-o celulă s-a auzit ceva zgâriind. Hârș, hârș. Cineva rodea căpăcelul dinăuntru.",
+    "hu": "Egyszer csak az egyik sejtben valami kaparászni kezdett. Kapar, kapar. Valaki belülről rágta át a fedőt."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "komorka-pokrywka",
+     "x": 0.5,
+     "y": 0.55,
+     "k": 1.2,
+     "anim": [
+      "tremble"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Pojawiła się dziurka, a w niej dwa czułki. I wygramoliła się młoda pszczółka, puszysta i jeszcze trochę zaspana.",
+    "en": "A little hole appeared, and in it two feelers. Then out climbed a young bee, fuzzy and still a bit sleepy.",
+    "de": "Ein kleines Loch erschien, und darin zwei Fühler. Dann krabbelte eine junge Biene heraus, flauschig und noch ein bisschen verschlafen.",
+    "es": "Apareció un agujerito, y en él, dos antenas. Y salió trepando una abeja joven, peludita y todavía un poco dormida.",
+    "fr": "Un petit trou apparut, et dedans, deux antennes. Puis une jeune abeille sortit tant bien que mal, toute duveteuse et encore un peu endormie.",
+    "it": "Apparve un buchino, e nel buchino due antenne. E fuori si arrampicò una giovane apetta, pelosetta e ancora un po' assonnata.",
+    "pt": "Apareceu um buraquinho e, nele, duas antenas. E lá saiu, a custo, uma abelhinha jovem, fofinha e ainda um pouco ensonada.",
+    "nl": "Er verscheen een gaatje, en daarin twee voelsprieten. En toen klauterde er een jong bijtje uit, donzig en nog een beetje slaperig.",
+    "sv": "Ett litet hål dök upp, och i det två antenner. Och ut kravlade ett ungt bi, luddigt och fortfarande lite sömnigt.",
+    "tr": "Küçük bir delik açıldı, içinde iki duyarga göründü. Ve dışarı genç bir arı tırmandı, tüylü tüylü ve hâlâ biraz uykulu.",
+    "ja": "ちいさなあながあいて、そこから、しょっかくが二ほん。そして、わかいミツバチが、よいしょとはい出してきました。ふわふわで、まだちょっぴりねむそうです。",
+    "zh": "盖子上出现了一个小洞，洞里伸出两根触角。接着，一只年轻的小蜜蜂爬了出来，毛茸茸的，还有点儿睡眼蒙眬。",
+    "uk": "З'явилася дірочка, а в ній два вусики. І вилізла молода бджілка, пухнаста й ще трохи заспана.",
+    "cs": "Objevila se dírka a v ní dvě tykadla. A ven se vysoukala mladá včelka, chundelatá a ještě trochu rozespalá.",
+    "sk": "Objavila sa dierka a v nej dve tykadlá. A von sa vyštverala mladá včielka, chlpatučká a ešte trochu ospalá.",
+    "ro": "A apărut o găurică, iar în ea două antene. Apoi s-a cățărat afară o albinuță tânără, pufoasă și încă puțin somnoroasă.",
+    "hu": "Egy kis lyuk jelent meg, benne két csáp. Aztán kimászott egy fiatal méhecske, bolyhos és még kicsit álmos."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "komorka-dziurka",
+     "x": 0.42,
+     "y": 0.6,
+     "k": 1.2,
+     "anim": [
+      "swap:out"
+     ]
+    },
+    {
+     "picture": "komorka-pusta",
+     "x": 0.42,
+     "y": 0.6,
+     "k": 1.2,
+     "anim": [
+      "swap:in"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.42,
+     "y": 0.34,
+     "k": 0.5,
+     "anim": [
+      "emerge"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Witaj, pszczółko! - szepnął Bob najciszej, jak umiał. - Wiedziałem, że ktoś tam jest. No… prawie wiedziałem.",
+    "en": "“Welcome, little bee!” Bob whispered, as quietly as he could. “I knew someone was in there. Well… almost knew.”",
+    "de": "„Willkommen, kleine Biene!“, flüsterte Bob, so leise er konnte. „Ich wusste, dass da jemand drin ist. Na ja … fast wusste ich es.“",
+    "es": "-¡Bienvenida, abejita! -susurró Bob lo más bajito que pudo-. Sabía que había alguien ahí. Bueno… casi lo sabía.",
+    "fr": "« Bienvenue, petite abeille ! chuchota Bob, aussi doucement qu’il le pouvait. Je savais qu’il y avait quelqu’un là-dedans. Enfin… je le savais presque. »",
+    "it": "- Benvenuta, apetta! - sussurrò Bob, piano piano, più piano che poteva. - Lo sapevo che lì dentro c'era qualcuno. Beh… quasi lo sapevo.",
+    "pt": "- Bem-vinda, abelhinha! - sussurrou o Bob, o mais baixinho que conseguiu. - Eu sabia que estava alguém aí dentro. Bem… quase sabia.",
+    "nl": "“Welkom, bijtje!” fluisterde Bob zo zacht als hij kon. “Ik wist wel dat daar iemand zat. Nou ja… bijna wist ik het.”",
+    "sv": "– Välkommen, lilla bi! viskade Bob så tyst han kunde. – Jag visste att någon fanns där inne. Nja … nästan visste.",
+    "tr": "- Hoş geldin, minik arı! - diye fısıldadı Bob, olabildiğince sessizce. - İçeride birinin olduğunu biliyordum. Yani… neredeyse biliyordum.",
+    "ja": "「ようこそ、ミツバチさん！」と、ボブはできるだけちいさなこえでささやきました。「だれかいるって、わかってたよ。ええと……だいたい、わかってた」",
+    "zh": "“欢迎你，小蜜蜂！”鲍勃用最小最小的声音说，“我就知道里面有人。嗯……差不多知道。”",
+    "uk": "- Вітаю, бджілко! - прошепотів Боб так тихо, як тільки міг. - Я знав, що там хтось є. Ну… майже знав.",
+    "cs": "„Vítej, včelko!“ zašeptal Bob tak potichu, jak jen uměl. „Věděl jsem, že tam někdo je. No… skoro jsem to věděl.“",
+    "sk": "„Vitaj, včielka!“ zašepkal Bob najtichšie, ako vedel. „Vedel som, že tam niekto je. No… skoro som vedel.“",
+    "ro": "- Bine ai venit, albinuțo! - a șoptit Bob cât de încet a putut. - Știam eu că e cineva acolo. Ei… aproape știam.",
+    "hu": "– Isten hozott, méhecske! – suttogta Bob olyan halkan, ahogy csak tudott. – Tudtam, hogy van ott valaki. Hát… majdnem tudtam."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.64,
+     "k": 1,
+     "anim": [
+      "talk",
+      "blink"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.72,
+     "y": 0.6,
+     "k": 0.95,
+     "anim": [
+      "breathe"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "A co młoda pszczółka zrobiła najpierw? Posprzątała swoją komórkę. Żeby królowa mogła tam złożyć nowe jajeczko.",
+    "en": "And what did the young bee do first? She tidied up her own cell, so the queen could lay a new egg there.",
+    "de": "Und was hat die junge Biene als Erstes gemacht? Sie hat ihre eigene Zelle aufgeräumt. Damit die Königin dort ein neues Ei hineinlegen kann.",
+    "es": "¿Y qué hizo primero la abeja joven? Limpió su celdita. Para que la reina pudiera poner allí un huevito nuevo.",
+    "fr": "Et que fit la jeune abeille en premier ? Elle nettoya son alvéole. Pour que la reine puisse y pondre un nouvel œuf.",
+    "it": "E la giovane apetta, che cosa fece per prima cosa? Pulì la sua cella. Così la regina poteva deporci un uovo nuovo.",
+    "pt": "E qual foi a primeira coisa que a abelhinha jovem fez? Arrumou a sua célula. Para que a rainha pudesse lá pôr um novo ovinho.",
+    "nl": "En wat deed het jonge bijtje als eerste? Ze maakte haar eigen cel schoon. Zodat de koningin er een nieuw eitje in kon leggen.",
+    "sv": "Och vad gjorde det unga biet först? Det städade sin egen cell. Så att drottningen kunde lägga ett nytt ägg där.",
+    "tr": "Peki genç arı ilk olarak ne yaptı? Kendi gözünü temizledi. Kraliçe oraya yeni bir yumurta bırakabilsin diye.",
+    "ja": "さて、わかいミツバチがさいしょにしたことは、なんでしょう？じぶんのおへやを、おそうじしたのです。じょおうバチが、そこにあたらしいたまごをうめるように。",
+    "zh": "年轻的小蜜蜂做的第一件事是什么呢？她把自己的小格子打扫干净了，这样蜂王就能在里面产下一颗新卵。",
+    "uk": "А що молода бджілка зробила найперше? Прибрала свою комірку. Щоб королева могла відкласти там нове яєчко.",
+    "cs": "A co mladá včelka udělala nejdřív? Uklidila svou buňku. Aby do ní královna mohla snést nové vajíčko.",
+    "sk": "A čo urobila mladá včielka najprv? Upratala svoju bunku. Aby tam kráľovná mohla zniesť nové vajíčko.",
+    "ro": "Și ce a făcut mai întâi albinuța cea tânără? Și-a curățat celula. Ca regina să poată depune acolo un ouț nou.",
+    "hu": "És mit csinált először a fiatal méhecske? Kitakarította a saját sejtjét. Hogy a királynő új tojáskát rakhasson bele."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "plaster",
+     "x": 0.5,
+     "y": 0.58,
+     "k": 1.2,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.5,
+     "k": 0.45,
+     "anim": [
+      "sweep"
+     ]
+    }
+   ],
+   "sparkles": "dust"
+  },
+  {
+   "text": {
+    "pl": "Bob policzył na piórkach: - Jajeczko. Larwa. Poczwarka. I pszczółka! - Właśnie tak - zabzyczała pszczółka i ziewnęła.",
+    "en": "Bob counted on his feathers: “Egg. Larva. Pupa. And a bee!” “Just like that,” buzzed the little bee, and yawned.",
+    "de": "Bob zählte an seinen Federn ab: „Ei. Larve. Puppe. Und eine Biene!“ „Ganz genau“, summte die kleine Biene und gähnte.",
+    "es": "Bob contó con las plumas: -Huevito. Larva. Pupa. ¡Y abeja! -Así es -zumbó la abejita, y bostezó.",
+    "fr": "Bob compta sur ses plumes : « L’œuf. La larve. La nymphe. Et l’abeille ! - C’est exactement ça », bourdonna la petite abeille, et elle bâilla.",
+    "it": "Bob contò sulle piume: - Uovo. Larva. Pupa. E apetta! - Proprio così - ronzò l'apetta, e sbadigliò.",
+    "pt": "O Bob contou pelas penas: - Ovinho. Larva. Pupa. E abelhinha! - Isso mesmo - zumbiu a abelhinha, e bocejou.",
+    "nl": "Bob telde op zijn veertjes: “Eitje. Larve. Pop. En een bij!” “Precies,” zoemde het bijtje, en ze gaapte.",
+    "sv": "Bob räknade på fjädrarna: – Ägg. Larv. Puppa. Och ett bi! – Precis så, surrade det lilla biet och gäspade.",
+    "tr": "Bob tüylerinde saydı: - Yumurta. Larva. Pupa. Ve arı! - İşte tam böyle - diye vızıldadı minik arı ve esnedi.",
+    "ja": "ボブは、はねでかぞえました。「たまご。よう虫。さなぎ。そして、ミツバチ！」「そのとおり」と、ミツバチはぶんぶんいって、あくびをしました。",
+    "zh": "鲍勃用羽毛数着：“卵。幼虫。蛹。还有小蜜蜂！”“就是这样。”小蜜蜂嗡嗡地说，打了个哈欠。",
+    "uk": "Боб полічив на пір'їнках: - Яєчко. Личинка. Лялечка. І бджілка! - Саме так, - продзижчала бджілка й позіхнула.",
+    "cs": "Bob počítal na pírkách: „Vajíčko. Larva. Kukla. A včelka!“ „Přesně tak,“ zabzučela včelka a zívla.",
+    "sk": "Bob počítal na pierkach: „Vajíčko. Larva. Kukla. A včielka!“ „Presne tak,“ zabzučala včielka a zívla.",
+    "ro": "Bob a numărat pe penițe: - Ouț. Larvă. Pupă. Și albinuță! - Întocmai - a bâzâit albinuța și a căscat.",
+    "hu": "Bob a tollain számolta: – Tojáska. Lárva. Báb. És méhecske! – Pontosan így – zümmögte a méhecske, és ásított."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.26,
+     "y": 0.64,
+     "k": 1,
+     "anim": [
+      "talk",
+      "blink"
+     ]
+    },
+    {
+     "picture": "beehive",
+     "x": 0.7,
+     "y": 0.6,
+     "k": 0.95,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.58,
+     "y": 0.46,
+     "k": 0.32,
+     "anim": [
+      "sleepy"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Zrobiło się ciemno. W ulu pszczółki odpoczywają, a czułki opadają im nisko. Bzz… cichutko.",
+    "en": "Now it was dark. Inside the hive the bees rest, and their feelers droop down low. Bzz… so quietly.",
+    "de": "Es wurde dunkel. Im Bienenstock ruhen die Bienen, und ihre Fühler sinken tief hinab. Bzz … ganz leise.",
+    "es": "Ya era de noche. En la colmena las abejitas descansan, y las antenas les caen hacia abajo. Bzz… bajito.",
+    "fr": "Il faisait nuit maintenant. Dans la ruche, les abeilles se reposent, et leurs antennes s’abaissent tout bas. Bzz… tout doucement.",
+    "it": "Si fece buio. Nell'alveare le apette riposano, e le antenne si abbassano piano. Bzz… in silenzio.",
+    "pt": "Ficou escuro. Na colmeia, as abelhinhas descansam, e as antenas descaem-lhes, bem baixinhas. Bzz… baixinho.",
+    "nl": "Het was donker geworden. In de korf rusten de bijtjes, en hun voelsprieten hangen laag. Bzz… heel zachtjes.",
+    "sv": "Nu hade det blivit mörkt. Inne i kupan vilar bina, och deras antenner hänger lågt. Bzz … alldeles tyst.",
+    "tr": "Hava karardı. Kovanda arılar dinleniyor, duyargaları aşağı sarkıyor. Vızz… usulcacık.",
+    "ja": "あたりは、くらくなりました。すばこのなかで、ミツバチたちはやすんでいます。しょっかくが、ひくくたれさがっています。ぶーん……しずかに。",
+    "zh": "天黑了。蜂箱里，小蜜蜂们在休息，触角低低地垂下来。嗡……轻轻的。",
+    "uk": "Стало темно. У вулику бджілки відпочивають, а вусики в них низько опускаються. Бзз… тихенько.",
+    "cs": "Setmělo se. V úlu včelky odpočívají a tykadla jim klesají nízko. Bzz… potichoučku.",
+    "sk": "Zotmelo sa. V úli včielky odpočívajú a tykadlá im klesajú nízko. Bzz… potichučky.",
+    "ro": "S-a făcut întuneric. În stup albinuțele se odihnesc, iar antenele le atârnă în jos. Bzz… încetișor.",
+    "hu": "Besötétedett. A kaptárban a méhecskék pihennek, és a csápjuk lekonyul. Bzz… csendesen."
+   },
+   "background": "meadow-night",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.55,
+     "y": 0.6,
+     "k": 1,
+     "anim": [
+      "breathe"
+     ]
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "W ulu ciepło i cicho. Jajeczko w komórce. Larwa w komórce. Poczwarka pod kołderką z wosku. A młoda pszczółka już śpi.",
+    "en": "Warm and quiet in the hive. An egg, a larva, a pupa under its wax blanket. And the young bee is fast asleep.",
+    "de": "Im Bienenstock ist es warm und still. Ein Ei in seiner Zelle. Eine Larve in ihrer Zelle. Eine Puppe unter ihrer Decke aus Wachs. Und die junge Biene schläft schon.",
+    "es": "En la colmena, calentito y tranquilo. Un huevito en su celdita. Una larva en su celdita. Una pupa bajo su mantita de cera. Y la abeja joven ya duerme.",
+    "fr": "Dans la ruche, il fait chaud et calme. Un œuf dans son alvéole. Une larve dans son alvéole. Une nymphe sous sa couverture de cire. Et la jeune abeille dort déjà.",
+    "it": "Nell'alveare caldo e silenzio. Un uovo nella cella. Una larva nella cella. Una pupa sotto la copertina di cera. E la giovane apetta dorme già.",
+    "pt": "Na colmeia, quentinho e sossegado. Um ovinho na célula. Uma larva na célula. Uma pupa debaixo do cobertorzinho de cera. E a abelhinha jovem já dorme.",
+    "nl": "Warm en stil in de korf. Een eitje in een cel. Een larve in een cel. Een pop onder een dekentje van was. En het jonge bijtje slaapt al.",
+    "sv": "Varmt och tyst i kupan. Ett ägg i sin cell. En larv i sin cell. En puppa under sitt täcke av vax. Och det unga biet sover redan.",
+    "tr": "Kovanda sıcacık ve sessiz. Gözde bir yumurta. Gözde bir larva. Mumdan yorganın altında bir pupa. Genç arı ise çoktan uyudu.",
+    "ja": "すばこのなかは、あたたかくて、しずか。おへやには、たまご。おへやには、よう虫。ろうのおふとんのしたには、さなぎ。そして、わかいミツバチは、もうぐっすりねむっています。",
+    "zh": "蜂箱里暖暖的，静静的。卵在格子里。幼虫在格子里。蛹盖着蜂蜡小被子。年轻的小蜜蜂已经睡着了。",
+    "uk": "У вулику тепло й тихо. Яєчко в комірці. Личинка в комірці. Лялечка під восковою ковдрочкою. А молода бджілка вже спить.",
+    "cs": "V úlu je teplo a ticho. Vajíčko v buňce. Larva v buňce. Kukla pod voskovou peřinkou. A mladá včelka už spí.",
+    "sk": "V úli je teplo a ticho. Vajíčko v bunke. Larva v bunke. Kukla pod voskovou perinkou. A mladá včielka už spí.",
+    "ro": "În stup e cald și liniștit. Un ouț în celulă. O larvă în celulă. O pupă sub plăpumioara de ceară. Iar albinuța cea tânără doarme deja.",
+    "hu": "A kaptárban meleg van és csend. Tojáska a sejtben. Lárva a sejtben. Báb a viasztakaró alatt. A fiatal méhecske pedig már alszik."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "plaster",
+     "x": 0.5,
+     "y": 0.58,
+     "k": 1.2,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.38,
+     "k": 0.34,
+     "anim": [
+      "breathe"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Bob ziewnął szeroko i poczłapał pod swoje drzewo. - Ja też mam kołderkę - mruknął, wtulając się w gniazdko. - Z piórek.",
+    "en": "Bob gave a big yawn and padded off to his tree. “I have a blanket too,” he murmured, snuggling into his nest. “A feather one.”",
+    "de": "Bob gähnte ganz weit und tapste zu seinem Baum. „Ich habe auch eine Decke“, murmelte er und kuschelte sich in sein Nest. „Aus Federn.“",
+    "es": "Bob bostezó muy grande y se fue despacito hasta su árbol. -Yo también tengo una mantita -murmuró, acurrucándose en su nido-. De plumas.",
+    "fr": "Bob bâilla grand et s’en alla à petits pas vers son arbre. « Moi aussi, j’ai une couverture, murmura-t-il en se blottissant dans son nid. En plumes. »",
+    "it": "Bob fece un grande sbadiglio e se ne andò a passettini sotto il suo albero. - Anch'io ho una copertina - mormorò, accoccolandosi nel nido. - Di piume.",
+    "pt": "O Bob deu um grande bocejo e foi, passinho a passinho, para debaixo da sua árvore. - Eu também tenho um cobertorzinho - murmurou, aconchegando-se no ninho. - De penas.",
+    "nl": "Bob gaapte heel breed en sjokte naar zijn boom. “Ik heb ook een dekentje,” mompelde hij, terwijl hij in zijn nestje kroop. “Van veertjes.”",
+    "sv": "Bob gäspade stort och trippade bort till sitt träd. – Jag har också ett täcke, mumlade han och kröp ner i sitt bo. – Av fjädrar.",
+    "tr": "Bob kocaman esnedi ve paytak paytak ağacının altına gitti. - Benim de yorganım var - diye mırıldandı, yuvasına sokulurken. - Tüyden.",
+    "ja": "ボブは大きなあくびをして、じぶんの木のしたへ、とことこあるいていきました。「ぼくにも、おふとんがあるんだ」と、じぶんのすにもぐりこみながら、むにゃむにゃいいました。「はねのおふとんがね」",
+    "zh": "鲍勃打了个大大的哈欠，慢慢走回他的大树下。“我也有被子，”他一边钻进小窝，一边嘟囔，“是羽毛做的。”",
+    "uk": "Боб широко позіхнув і почалапав під своє дерево. - У мене теж є ковдрочка, - пробурмотів він, умощуючись у гніздечку. - З пір'їнок.",
+    "cs": "Bob zeširoka zívl a odcupital pod svůj strom. „Já mám taky peřinku,“ zabručel, když se uvelebil v hnízdečku. „Z pírek.“",
+    "sk": "Bob široko zívol a odcupkal pod svoj strom. „Aj ja mám perinku,“ zamrmlal a pritúlil sa do hniezdočka. „Z pierok.“",
+    "ro": "Bob a căscat larg și a pornit agale spre copacul lui. - Și eu am o plăpumioară - a murmurat el, cuibărindu-se în cuib. - Din pene.",
+    "hu": "Bob nagyot ásított, és elballagott a fájához. – Nekem is van takaróm – dünnyögte, és befészkelte magát a fészkébe. – Tollból."
+   },
+   "background": "meadow-night",
+   "layers": [
+    {
+     "picture": "tree",
+     "x": 0.66,
+     "y": 0.5,
+     "k": 1.2,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.42,
+     "y": 0.73,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.42,
+     "y": 0.68,
+     "k": 0.85,
+     "anim": [
+      "sleepy"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.42,
+     "y": 0.73,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Nad łąką świecą gwiazdy. Bob śpi i śni o małej, puszystej pszczółce. Bzz, bzz… dobranoc.",
+    "en": "Stars shine over the meadow. Bob is asleep, dreaming of a fuzzy little bee. Bzz, bzz… goodnight.",
+    "de": "Über der Wiese leuchten die Sterne. Bob schläft und träumt von einer kleinen, flauschigen Biene. Bzz, bzz … gute Nacht.",
+    "es": "Sobre el prado brillan las estrellas. Bob duerme y sueña con una abejita pequeña y peludita. Bzz, bzz… buenas noches.",
+    "fr": "Les étoiles brillent au-dessus de la prairie. Bob dort et rêve d’une petite abeille toute duveteuse. Bzz, bzz… bonne nuit.",
+    "it": "Sopra il prato brillano le stelle. Bob dorme e sogna una piccola apetta pelosetta. Bzz, bzz… buonanotte.",
+    "pt": "Sobre o prado brilham as estrelas. O Bob dorme e sonha com uma abelhinha pequenina e fofinha. Bzz, bzz… boa noite.",
+    "nl": "Boven de wei schijnen de sterren. Bob slaapt en droomt van een klein, donzig bijtje. Bzz, bzz… welterusten.",
+    "sv": "Över ängen lyser stjärnorna. Bob sover och drömmer om ett litet luddigt bi. Bzz, bzz … god natt.",
+    "tr": "Çayırın üstünde yıldızlar parlıyor. Bob uyuyor ve tüylü, minik bir arıyı düşlüyor. Vızz, vızz… iyi geceler.",
+    "ja": "はらっぱのうえに、おほしさまがひかっています。ボブはねむって、ふわふわのちいさなミツバチのゆめを見ています。ぶんぶん……おやすみなさい。",
+    "zh": "星星在草地上空闪闪发亮。鲍勃睡着了，梦见一只毛茸茸的小蜜蜂。嗡嗡，嗡嗡……晚安。",
+    "uk": "Над лукою сяють зорі. Боб спить, і йому сниться маленька пухнаста бджілка. Бзз, бзз… на добраніч.",
+    "cs": "Nad loukou svítí hvězdy. Bob spí a zdá se mu o malé chundelaté včelce. Bzz, bzz… dobrou noc.",
+    "sk": "Nad lúkou svietia hviezdy. Bob spí a sníva o malej chlpatučkej včielke. Bzz, bzz… dobrú noc.",
+    "ro": "Deasupra pajiștii strălucesc stelele. Bob doarme și visează o albinuță mică și pufoasă. Bzz, bzz… noapte bună.",
+    "hu": "A rét fölött csillagok ragyognak. Bob alszik, és egy kis bolyhos méhecskéről álmodik. Bzz, bzz… jó éjszakát."
+   },
+   "background": "sky-stars",
+   "layers": [
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.5,
+     "y": 0.81,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.5,
+     "y": 0.76,
+     "k": 0.85,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.5,
+     "y": 0.81,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    }
+   ],
+   "sparkles": "stars"
+  }
+ ],
+ "end": {
+  "pl": "Dobranoc, Bobie. Dobranoc, pszczółki. Dobranoc, maluszku.",
+  "en": "Goodnight, Bob. Goodnight, little bees. Goodnight, little one.",
+  "de": "Gute Nacht, Bob. Gute Nacht, ihr kleinen Bienen. Gute Nacht, mein Kleines.",
+  "es": "Buenas noches, Bob. Buenas noches, abejitas. Buenas noches, pequeñín.",
+  "fr": "Bonne nuit, Bob. Bonne nuit, les petites abeilles. Bonne nuit, mon tout-petit.",
+  "it": "Buonanotte, Bob. Buonanotte, apette. Buonanotte, piccolino.",
+  "pt": "Boa noite, Bob. Boa noite, abelhinhas. Boa noite, pequenino.",
+  "nl": "Welterusten, Bob. Welterusten, bijtjes. Welterusten, kleintje.",
+  "sv": "God natt, Bob. God natt, små bin. God natt, lilla vän.",
+  "tr": "İyi geceler, Bob. İyi geceler, minik arılar. İyi geceler, küçüğüm.",
+  "ja": "おやすみ、ボブ。おやすみ、ミツバチさんたち。おやすみ、かわいい子。",
+  "zh": "晚安，鲍勃。晚安，小蜜蜂。晚安，小宝贝。",
+  "uk": "На добраніч, Бобе. На добраніч, бджілки. На добраніч, малятко.",
+  "cs": "Dobrou noc, Bobe. Dobrou noc, včelky. Dobrou noc, drobečku.",
+  "sk": "Dobrú noc, Bob. Dobrú noc, včielky. Dobrú noc, drobček.",
+  "ro": "Noapte bună, Bob. Noapte bună, albinuțelor. Noapte bună, puiule.",
+  "hu": "Jó éjszakát, Bob. Jó éjszakát, méhecskék. Jó éjszakát, kicsikém."
+ },
+ "facts_checked": [
+  {
+   "claim": "Młode pszczoły miodne rozwijają się w sześciokątnych komórkach z wosku w ulu; od jajeczka do robotnicy mija ok. 21 dni („około trzech tygodni”).",
+   "claims": {
+    "de": "Junge Honigbienen entwickeln sich in sechseckigen Wachszellen im Bienenstock; vom Ei bis zur Arbeiterin vergehen etwa 21 Tage („ungefähr drei Wochen“).",
+    "es": "Las abejas melíferas jóvenes se desarrollan en celdas hexagonales de cera dentro de la colmena; del huevo a la obrera pasan unos 21 días («unas tres semanas»).",
+    "fr": "Les jeunes abeilles domestiques se développent dans des alvéoles hexagonales en cire, dans la ruche ; de l’œuf à l’ouvrière, il faut environ 21 jours (« environ trois semaines »).",
+    "it": "Le giovani api da miele si sviluppano nelle celle esagonali di cera dell'alveare; dall'uovo all'operaia passano circa 21 giorni («circa tre settimane»).",
+    "pt": "As abelhas-do-mel jovens desenvolvem-se em células hexagonais de cera dentro da colmeia; do ovo até à obreira passam cerca de 21 dias («cerca de três semanas»).",
+    "nl": "Jonge honingbijen ontwikkelen zich in zeshoekige cellen van was in de bijenkorf; van eitje tot werkster duurt het ongeveer 21 dagen („ongeveer drie weken”).",
+    "sv": "Unga honungsbin utvecklas i sexkantiga celler av vax i kupan; från ägg till arbetsbi går det cirka 21 dagar (”ungefär tre veckor”).",
+    "tr": "Genç bal arıları kovanda mumdan yapılmış altıgen gözlerde gelişir; yumurtadan işçi arıya kadar yaklaşık 21 gün geçer (\"yaklaşık üç hafta\").",
+    "ja": "ミツバチの子どもは、巣箱の中にある六角形のろうの巣房で育ちます。卵から働きバチになるまで約21日（「だいたい三週間」）かかります。",
+    "zh": "小蜜蜂在蜂箱里六边形的蜂蜡巢房中发育；从卵到工蜂大约需要21天（“大约三个星期”）。",
+    "uk": "Молоді медоносні бджоли розвиваються в шестикутних воскових комірках у вулику; від яйця до робочої бджоли минає близько 21 дня («близько трьох тижнів»).",
+    "cs": "Mladé včely medonosné se vyvíjejí v šestibokých voskových buňkách v úlu; od vajíčka k dělnici uplyne asi 21 dní („asi tři týdny“).",
+    "sk": "Mladé včely medonosné sa vyvíjajú v šesťuholníkových voskových bunkách v úli; od vajíčka po robotnicu prejde asi 21 dní („asi tri týždne“).",
+    "ro": "Puii albinelor melifere se dezvoltă în celule hexagonale de ceară din stup; de la ou la albina lucrătoare trec cca 21 de zile („cam trei săptămâni”).",
+    "hu": "A fiatal mézelő méhek a kaptárban, hatszögletű viaszsejtekben fejlődnek; a petétől a dolgozóig kb. 21 nap telik el („körülbelül három hét”)."
+   },
+   "source": "https://en.wikipedia.org/wiki/Honey_bee_life_cycle"
+  },
+  {
+   "claim": "Królowa składa po jednym jajeczku do komórki; jajeczko jest białe, podłużne, ok. 1–1,5 mm (mniejsze niż oko bażanta) i stoi na dnie komórki.",
+   "claims": {
+    "de": "Die Königin legt jeweils ein Ei in eine Zelle; das Ei ist weiß, länglich, etwa 1–1,5 mm groß (kleiner als das Auge eines Fasans) und steht aufrecht am Zellboden.",
+    "es": "La reina pone un solo huevo en cada celda; el huevo es blanco, alargado, de unos 1–1,5 mm (más pequeño que el ojo de un faisán) y se mantiene de pie en el fondo de la celda.",
+    "fr": "La reine pond un seul œuf par alvéole ; l’œuf est blanc, allongé, d’environ 1 à 1,5 mm (plus petit que l’œil d’un faisan) et se tient debout au fond de l’alvéole.",
+    "it": "La regina depone un solo uovo per cella; l'uovo è bianco, allungato, lungo circa 1–1,5 mm (più piccolo dell'occhio di un fagiano) e sta dritto sul fondo della cella.",
+    "pt": "A rainha põe um ovo em cada célula; o ovo é branco, alongado, com cerca de 1–1,5 mm (mais pequeno do que o olho de um faisão) e fica de pé no fundo da célula.",
+    "nl": "De koningin legt één eitje per cel; het eitje is wit, langwerpig, ongeveer 1–1,5 mm (kleiner dan het oog van een fazant) en staat rechtop op de bodem van de cel.",
+    "sv": "Drottningen lägger ett ägg i varje cell; ägget är vitt, avlångt, cirka 1–1,5 mm (mindre än en fasans öga) och står upprätt på cellens botten.",
+    "tr": "Kraliçe her göze bir yumurta bırakır; yumurta beyaz, uzunca, yaklaşık 1–1,5 mm boyundadır (bir sülünün gözünden küçük) ve gözün dibinde dik durur.",
+    "ja": "女王バチは一つの巣房に卵を一つずつ産みます。卵は白く細長く、長さ約1〜1.5 mm（キジの目より小さい）で、巣房の底に立っています。",
+    "zh": "蜂王在每个巢房里只产一颗卵；卵是白色、长形的，长约1–1.5毫米（比野鸡的眼睛还小），立在巢房底部。",
+    "uk": "Матка (королева) відкладає по одному яйцю в комірку; яйце біле, довгасте, близько 1–1,5 мм (менше за око фазана) і стоїть на дні комірки.",
+    "cs": "Královna klade do každé buňky jedno vajíčko; vajíčko je bílé, podlouhlé, asi 1–1,5 mm dlouhé (menší než oko bažanta) a stojí na dně buňky.",
+    "sk": "Kráľovná kladie do každej bunky po jednom vajíčku; vajíčko je biele, podlhovasté, asi 1–1,5 mm (menšie ako oko bažanta) a stojí na dne bunky.",
+    "ro": "Regina depune câte un singur ou într-o celulă; oul este alb, alungit, de cca 1–1,5 mm (mai mic decât ochiul unui fazan) și stă drept pe fundul celulei.",
+    "hu": "A királynő sejtenként egy petét rak; a pete fehér, hosszúkás, kb. 1–1,5 mm (kisebb, mint a fácán szeme), és a sejt alján áll."
+   },
+   "source": "https://beeculture.com/the-quiet-quick-life-of-the-honey-bee-egg/"
+  },
+  {
+   "claim": "Z jajeczka po ok. 3 dniach wychodzi larwa.",
+   "claims": {
+    "de": "Nach etwa 3 Tagen schlüpft aus dem Ei eine Larve.",
+    "es": "A los 3 días aproximadamente, del huevo sale una larva.",
+    "fr": "Une larve sort de l’œuf au bout d’environ 3 jours.",
+    "it": "Dall'uovo, dopo circa 3 giorni, esce una larva.",
+    "pt": "Do ovo sai uma larva ao fim de cerca de 3 dias.",
+    "nl": "Na ongeveer 3 dagen komt er een larve uit het eitje.",
+    "sv": "Efter cirka 3 dagar kläcks en larv ur ägget.",
+    "tr": "Yaklaşık 3 gün sonra yumurtadan larva çıkar.",
+    "ja": "卵からは約3日で幼虫がかえります。",
+    "zh": "卵产下约3天后孵出幼虫。",
+    "uk": "Приблизно через 3 дні з яйця виходить личинка.",
+    "cs": "Z vajíčka se asi po 3 dnech vylíhne larva.",
+    "sk": "Z vajíčka sa asi po 3 dňoch vyliahne larva.",
+    "ro": "Din ou iese larva după cca 3 zile.",
+    "hu": "A petéből kb. 3 nap múlva kikel a lárva."
+   },
+   "source": "https://en.wikipedia.org/wiki/Honey_bee_life_cycle"
+  },
+  {
+   "claim": "Larwa leży na dnie komórki zwinięta w kształt litery C („jak rogalik”).",
+   "claims": {
+    "de": "Die Larve liegt am Zellboden, zu einem C gekrümmt („wie ein Hörnchen“).",
+    "es": "La larva se encuentra en el fondo de la celda, enroscada en forma de C («como un cruasán»).",
+    "fr": "La larve est couchée au fond de l’alvéole, enroulée en forme de C (« comme un croissant »).",
+    "it": "La larva sta sul fondo della cella arrotolata a forma di C («come un cornetto»).",
+    "pt": "A larva fica deitada no fundo da célula, enrolada em forma de C («como um croissant»).",
+    "nl": "De larve ligt op de bodem van de cel, opgekruld in de vorm van een C („als een croissantje”).",
+    "sv": "Larven ligger på cellens botten, hoprullad i form av bokstaven C (”som en giffel”).",
+    "tr": "Larva gözün dibinde C harfi şeklinde kıvrılmış yatar (\"ay çöreği gibi\").",
+    "ja": "幼虫は巣房の底で、C字形（「クロワッサンのような形」）に丸まっています。",
+    "zh": "幼虫躺在巢房底部，蜷成字母C的形状（“像牛角包”）。",
+    "uk": "Личинка лежить на дні комірки, згорнута у формі літери C («як рогалик»).",
+    "cs": "Larva leží na dně buňky stočená do tvaru písmene C („jako rohlíček“).",
+    "sk": "Larva leží na dne bunky stočená do tvaru písmena C („ako rožtek“).",
+    "ro": "Larva stă pe fundul celulei, încolăcită în formă de litera C („ca un cornuleț”).",
+    "hu": "A lárva a sejt alján C alakban összegömbölyödve fekszik („mint egy kifli”)."
+   },
+   "source": "https://bee-health.extension.org/?p=74"
+  },
+  {
+   "claim": "Larwy karmią młode robotnice (pszczoły nianie); larwa rośnie bardzo szybko (ok. 3,4 mg w 5. dniu → ok. 155 mg w 9. dniu).",
+   "claims": {
+    "de": "Die Larven werden von jungen Arbeiterinnen (Ammenbienen) gefüttert; die Larve wächst sehr schnell (etwa 3,4 mg am 5. Tag → etwa 155 mg am 9. Tag).",
+    "es": "Las larvas son alimentadas por obreras jóvenes (abejas nodrizas); la larva crece muy rápido (unos 3,4 mg el 5.º día → unos 155 mg el 9.º día).",
+    "fr": "Les larves sont nourries par de jeunes ouvrières (les abeilles nourrices) ; la larve grandit très vite (environ 3,4 mg au 5e jour → environ 155 mg au 9e jour).",
+    "it": "Le larve vengono nutrite dalle giovani operaie (api nutrici); la larva cresce molto in fretta (circa 3,4 mg al 5° giorno → circa 155 mg al 9° giorno).",
+    "pt": "As larvas são alimentadas por obreiras jovens (abelhas amas); a larva cresce muito depressa (cerca de 3,4 mg ao 5.º dia → cerca de 155 mg ao 9.º dia).",
+    "nl": "De larven worden gevoerd door jonge werksters (voedsterbijen); de larve groeit heel snel (ongeveer 3,4 mg op dag 5 → ongeveer 155 mg op dag 9).",
+    "sv": "Larverna matas av unga arbetsbin (ammbin); larven växer mycket snabbt (cirka 3,4 mg dag 5 → cirka 155 mg dag 9).",
+    "tr": "Larvaları genç işçi arılar (dadı arılar) besler; larva çok hızlı büyür (5. günde yaklaşık 3,4 mg → 9. günde yaklaşık 155 mg).",
+    "ja": "幼虫には若い働きバチ（育児バチ）がえさを与えます。幼虫はとても速く成長します（5日目の約3.4 mgから9日目には約155 mgに）。",
+    "zh": "幼虫由年轻的工蜂（哺育蜂，故事里的“蜜蜂保姆”）喂养；幼虫长得非常快（第5天约3.4毫克，第9天约155毫克）。",
+    "uk": "Личинок годують молоді робочі бджоли (бджоли-годувальниці, «няньки»); личинка росте дуже швидко (близько 3,4 мг на 5-й день → близько 155 мг на 9-й день).",
+    "cs": "Larvy krmí mladé dělnice (včely kojičky, v příběhu „chůvy“); larva roste velmi rychle (asi 3,4 mg 5. den → asi 155 mg 9. den).",
+    "sk": "Larvy kŕmia mladé robotnice (včely opatrovateľky); larva rastie veľmi rýchlo (asi 3,4 mg na 5. deň → asi 155 mg na 9. deň).",
+    "ro": "Larvele sunt hrănite de lucrătoarele tinere (albinele doici); larva crește foarte repede (cca 3,4 mg în ziua a 5-a → cca 155 mg în ziua a 9-a).",
+    "hu": "A lárvákat fiatal dolgozók (dajkaméhek) etetik; a lárva nagyon gyorsan nő (kb. 3,4 mg az 5. napon → kb. 155 mg a 9. napon)."
+   },
+   "source": "https://en.wikipedia.org/wiki/Honey_bee_life_cycle"
+  },
+  {
+   "claim": "Gdy larwa jest duża (ok. 8.–9. dzień), robotnice zasklepiają komórkę woskiem; pod wieczkiem larwa przeobraża się w poczwarkę. Uproszczenie: pomijamy kokon, który larwa przędzie pod wieczkiem.",
+   "claims": {
+    "de": "Wenn die Larve groß ist (etwa am 8.–9. Tag), verdeckeln die Arbeiterinnen die Zelle mit Wachs; unter dem Deckel verwandelt sich die Larve in eine Puppe. Vereinfachung: Den Kokon, den die Larve unter dem Deckel spinnt, lassen wir weg.",
+    "es": "Cuando la larva es grande (hacia el 8.º–9.º día), las obreras sellan la celda con cera; bajo el opérculo la larva se transforma en pupa. Simplificación: omitimos el capullo que la larva teje bajo el opérculo.",
+    "fr": "Quand la larve est grande (vers le 8e-9e jour), les ouvrières operculent l’alvéole avec de la cire ; sous l’opercule, la larve se transforme en nymphe. Simplification : nous omettons le cocon que la larve tisse sous l’opercule.",
+    "it": "Quando la larva è grande (circa all'8°–9° giorno), le operaie chiudono la cella con la cera; sotto l'opercolo la larva si trasforma in pupa. Semplificazione: tralasciamo il bozzolo che la larva fila sotto l'opercolo.",
+    "pt": "Quando a larva está grande (por volta do 8.º–9.º dia), as obreiras operculam a célula com cera; debaixo do opérculo, a larva transforma-se em pupa. Simplificação: omitimos o casulo que a larva tece debaixo do opérculo.",
+    "nl": "Als de larve groot is (rond dag 8–9), sluiten de werksters de cel af met was; onder het dekseltje verandert de larve in een pop. Vereenvoudiging: de cocon die de larve onder het dekseltje spint, laten we weg.",
+    "sv": "När larven är stor (cirka dag 8–9) täcker arbetsbina cellen med ett vaxlock; under locket förvandlas larven till en puppa. Förenkling: vi utelämnar kokongen som larven spinner under locket.",
+    "tr": "Larva büyüyünce (yaklaşık 8.–9. gün) işçi arılar gözü mumla kapatır; kapağın altında larva pupaya dönüşür. Basitleştirme: larvanın kapağın altında ördüğü kozayı anlatmıyoruz.",
+    "ja": "幼虫が大きくなると（8〜9日目ごろ）、働きバチが巣房をろうでふたをします（蓋がけ）。ふたの下で幼虫はさなぎに変わります。簡略化のため、幼虫がふたの下で作るまゆについては省いています。",
+    "zh": "幼虫长大后（约第8–9天），工蜂用蜂蜡把巢房封盖；在盖子下面，幼虫变成蛹。简化说明：故事省略了幼虫在盖子下吐丝结的茧。",
+    "uk": "Коли личинка велика (приблизно 8–9-й день), робочі бджоли запечатують комірку воском; під кришечкою личинка перетворюється на лялечку. Спрощення: ми не згадуємо кокон, який личинка пряде під кришечкою.",
+    "cs": "Když je larva velká (asi 8.–9. den), dělnice buňku zavíčkují voskem; pod víčkem se larva promění v kuklu. Zjednodušení: vynecháváme kokon, který si larva pod víčkem spřádá.",
+    "sk": "Keď je larva veľká (asi 8. – 9. deň), robotnice bunku zaviečkujú voskom; pod viečkom sa larva premení na kuklu. Zjednodušenie: vynechávame zámotok, ktorý si larva pod viečkom spradie.",
+    "ro": "Când larva e mare (cca ziua a 8-a–a 9-a), lucrătoarele căpăcesc celula cu ceară; sub căpăcel larva se transformă în pupă. Simplificare: omitem coconul pe care larva îl țese sub căpăcel.",
+    "hu": "Amikor a lárva nagy (kb. a 8–9. napon), a dolgozók viasszal lefedik a sejtet; a fedő alatt a lárva bábbá alakul. Egyszerűsítés: kihagyjuk a gubót, amelyet a lárva a fedő alatt sző."
+   },
+   "source": "https://extension.psu.edu/an-introduction-to-queen-honey-bee-development"
+  },
+  {
+   "claim": "W stadium poczwarki pszczoła nabiera cech dorosłej: oczy, nóżki, skrzydła (oczy pierwsze ciemnieją).",
+   "claims": {
+    "de": "Im Puppenstadium bekommt die Biene die Merkmale einer erwachsenen Biene: Augen, Beine, Flügel (die Augen färben sich zuerst dunkel).",
+    "es": "En la fase de pupa, la abeja adquiere los rasgos del adulto: ojos, patas y alas (los ojos son lo primero en oscurecerse).",
+    "fr": "Au stade de nymphe, l’abeille acquiert les traits de l’adulte : yeux, pattes, ailes (les yeux foncent en premier).",
+    "it": "Nello stadio di pupa l'ape acquista le caratteristiche dell'adulto: occhi, zampe, ali (gli occhi sono i primi a scurirsi).",
+    "pt": "Na fase de pupa, a abelha ganha as características do adulto: olhos, patas, asas (os olhos são os primeiros a escurecer).",
+    "nl": "In het popstadium krijgt de bij de kenmerken van een volwassen bij: ogen, pootjes, vleugels (de ogen worden als eerste donker).",
+    "sv": "Under puppstadiet får biet den vuxnas drag: ögon, ben och vingar (ögonen mörknar först).",
+    "tr": "Pupa evresinde arı yetişkin özelliklerini kazanır: gözler, bacaklar, kanatlar (ilk önce gözler koyulaşır).",
+    "ja": "さなぎの間に、ハチは成虫の体（目、脚、翅）をととのえていきます（最初に色が濃くなるのは目です）。",
+    "zh": "在蛹期，蜜蜂逐渐长出成虫的特征：眼睛、腿和翅膀（眼睛最先变深）。",
+    "uk": "На стадії лялечки бджола набуває рис дорослої: очі, ніжки, крила (першими темніють очі).",
+    "cs": "Ve stadiu kukly včela získává znaky dospělce: oči, nohy, křídla (jako první tmavnou oči).",
+    "sk": "V štádiu kukly včela získava znaky dospelej včely: oči, nohy, krídla (ako prvé tmavnú oči).",
+    "ro": "În stadiul de pupă albina capătă trăsăturile adultului: ochi, picioare, aripi (ochii se închid la culoare primii).",
+    "hu": "A báb állapotban a méh felveszi a kifejlett méh jegyeit: szem, lábak, szárnyak (először a szemek sötétednek be)."
+   },
+   "source": "https://bee-health.extension.org/?p=74"
+  },
+  {
+   "claim": "Dorosła młoda pszczoła sama przegryza woskowe wieczko i wychodzi z komórki.",
+   "claims": {
+    "de": "Die erwachsene junge Biene knabbert sich selbst durch den Wachsdeckel und verlässt die Zelle.",
+    "es": "La abeja joven adulta roe por sí misma el opérculo de cera y sale de la celda.",
+    "fr": "La jeune abeille adulte ronge elle-même l’opercule de cire et sort de l’alvéole.",
+    "it": "La giovane ape adulta rosicchia da sola l'opercolo di cera ed esce dalla cella.",
+    "pt": "A abelha jovem adulta rói sozinha o opérculo de cera e sai da célula.",
+    "nl": "De volwassen jonge bij knaagt zelf door het wasdekseltje en komt uit de cel.",
+    "sv": "Det unga vuxna biet gnager själv igenom vaxlocket och kryper ut ur cellen.",
+    "tr": "Yetişkin genç arı mumdan kapağı kendisi kemirip gözden çıkar.",
+    "ja": "成虫になった若いハチは、自分でろうのふたをかじって巣房から出てきます。",
+    "zh": "发育成熟的年轻蜜蜂会自己咬开蜂蜡盖子，从巢房里爬出来。",
+    "uk": "Доросла молода бджола сама прогризає воскову кришечку й виходить із комірки.",
+    "cs": "Dospělá mladá včela sama prokouše voskové víčko a vyleze z buňky.",
+    "sk": "Dospelá mladá včela sama prehryzie voskové viečko a vylezie z bunky.",
+    "ro": "Albina tânără adultă roade singură căpăcelul de ceară și iese din celulă.",
+    "hu": "A kifejlett fiatal méh maga rágja át a viaszfedőt, és kimászik a sejtből."
+   },
+   "source": "https://ucanr.edu/node/155154"
+  },
+  {
+   "claim": "Pierwsza praca młodej pszczoły: sprzątanie komórki (także własnej), żeby królowa mogła złożyć w niej nowe jajo.",
+   "claims": {
+    "de": "Die erste Aufgabe einer jungen Biene ist das Putzen von Zellen (auch der eigenen), damit die Königin dort ein neues Ei legen kann.",
+    "es": "La primera tarea de una abeja joven es limpiar celdas (también la suya) para que la reina pueda poner en ellas un nuevo huevo.",
+    "fr": "Le premier travail d’une jeune abeille : nettoyer les alvéoles (y compris la sienne), pour que la reine puisse y pondre un nouvel œuf.",
+    "it": "Il primo lavoro di una giovane ape è pulire le celle (anche la propria), così che la regina possa deporvi un nuovo uovo.",
+    "pt": "O primeiro trabalho de uma abelha jovem é limpar células (incluindo a sua), para que a rainha possa pôr nelas um novo ovo.",
+    "nl": "Het eerste werk van een jonge bij: cellen schoonmaken (ook haar eigen cel), zodat de koningin er een nieuw eitje in kan leggen.",
+    "sv": "Det unga biets första arbete är att städa celler (även sin egen), så att drottningen kan lägga ett nytt ägg där.",
+    "tr": "Genç bir arının ilk işi gözleri (kendi gözü dahil) temizlemektir; böylece kraliçe oraya yeni bir yumurta bırakabilir.",
+    "ja": "若いハチの最初の仕事は巣房（自分のものも含む）の掃除で、女王バチがそこに新しい卵を産めるようにします。",
+    "zh": "年轻蜜蜂的第一份工作是清理巢房（包括自己出生的巢房），好让蜂王在里面产下新卵。",
+    "uk": "Перша робота молодої бджоли: прибирання комірки (зокрема своєї), щоб матка могла відкласти в неї нове яйце.",
+    "cs": "První prací mladé včely je úklid buněk (i té vlastní), aby do nich královna mohla naklást nová vajíčka.",
+    "sk": "Prvou prácou mladej včely je upratovanie buniek (aj vlastnej), aby do nich kráľovná mohla zniesť nové vajíčko.",
+    "ro": "Prima muncă a albinei tinere: curățarea celulelor (inclusiv a propriei celule), ca regina să poată depune în ea un ou nou.",
+    "hu": "A fiatal méh első munkája a sejtek (a sajátja is) kitakarítása, hogy a királynő új petét rakhasson beléjük."
+   },
+   "source": "https://extension.arizona.edu/sites/default/files/2024-08/az2018-2022.pdf"
+  },
+  {
+   "claim": "Pszczoły wspólnie ogrzewają czerw (jaja, larwy, poczwarki) do ok. 33–36 °C, m.in. ciepłem mięśni skrzydeł.",
+   "claims": {
+    "de": "Die Bienen wärmen die Brut (Eier, Larven, Puppen) gemeinsam auf etwa 33–36 °C, unter anderem mit der Wärme ihrer Flugmuskeln.",
+    "es": "Las abejas calientan juntas la cría (huevos, larvas y pupas) a unos 33–36 °C, entre otras cosas con el calor de los músculos de las alas.",
+    "fr": "Les abeilles réchauffent ensemble le couvain (œufs, larves, nymphes) à environ 33-36 °C, notamment grâce à la chaleur des muscles de leurs ailes.",
+    "it": "Le api scaldano insieme la covata (uova, larve, pupe) a circa 33–36 °C, tra l'altro con il calore dei muscoli delle ali.",
+    "pt": "As abelhas aquecem em conjunto a criação (ovos, larvas, pupas) a cerca de 33–36 °C, entre outras formas com o calor dos músculos das asas.",
+    "nl": "Bijen houden het broed (eitjes, larven, poppen) samen warm op ongeveer 33–36 °C, onder andere met warmte van hun vliegspieren.",
+    "sv": "Bina värmer tillsammans yngelet (ägg, larver, puppor) till cirka 33–36 °C, bland annat med värme från vingmusklerna.",
+    "tr": "Arılar yavruları (yumurtalar, larvalar, pupalar) birlikte yaklaşık 33–36 °C'de ısıtır; bunun için kanat kaslarının ısısını da kullanırlar.",
+    "ja": "ミツバチはみんなで蜂児（卵・幼虫・さなぎ）を約33〜36 °Cに温めます。その熱の一部は、翅を動かす筋肉から生まれます。",
+    "zh": "蜜蜂一起给蜂子（卵、幼虫和蛹）保温，温度约33–36 °C，其中一种方式是靠翅膀肌肉产生热量。",
+    "uk": "Бджоли разом зігрівають розплід (яйця, личинки, лялечки) приблизно до 33–36 °C, зокрема теплом м'язів крил.",
+    "cs": "Včely společně zahřívají plod (vajíčka, larvy, kukly) na asi 33–36 °C, mimo jiné teplem z létacích svalů.",
+    "sk": "Včely spoločne zohrievajú plod (vajíčka, larvy, kukly) na asi 33–36 °C, okrem iného teplom z letových svalov.",
+    "ro": "Albinele încălzesc împreună puietul (ouă, larve, pupe) la cca 33–36 °C, printre altele cu căldura mușchilor aripilor.",
+    "hu": "A méhek közösen melegítik a fiasítást (petéket, lárvákat, bábokat) kb. 33–36 °C-ra, többek között a szárnyizmaik hőjével."
+   },
+   "source": "https://link.springer.com/content/pdf/10.1007/s00114-002-0338-7.pdf"
+  },
+  {
+   "claim": "Pszczoły miodne śpią/odpoczywają w ulu, także nocą (na zmiany); śpiąca pszczoła przestaje ruszać czułkami, a czułki opadają.",
+   "claims": {
+    "de": "Honigbienen schlafen bzw. ruhen im Bienenstock, auch nachts (abwechselnd); eine schlafende Biene bewegt ihre Fühler nicht mehr, und die Fühler sinken herab.",
+    "es": "Las abejas melíferas duermen o descansan en la colmena, también de noche (por turnos); una abeja dormida deja de mover las antenas y las antenas le caen.",
+    "fr": "Les abeilles domestiques dorment ou se reposent dans la ruche, y compris la nuit (à tour de rôle) ; une abeille endormie cesse de bouger ses antennes, et ses antennes s’abaissent.",
+    "it": "Le api da miele dormono o riposano nell'alveare, anche di notte (a turni); un'ape che dorme smette di muovere le antenne e le antenne si abbassano.",
+    "pt": "As abelhas-do-mel dormem/descansam na colmeia, também à noite (por turnos); uma abelha a dormir deixa de mexer as antenas, que descaem.",
+    "nl": "Honingbijen slapen/rusten in de korf, ook 's nachts (in ploegen); een slapende bij beweegt haar voelsprieten niet meer en de voelsprieten zakken omlaag.",
+    "sv": "Honungsbin sover/vilar i kupan, även på natten (i skift); ett sovande bi slutar röra antennerna, och antennerna hänger ner.",
+    "tr": "Bal arıları kovanda, geceleri de (nöbetleşe) uyur ya da dinlenir; uyuyan arı duyargalarını oynatmayı bırakır ve duyargaları aşağı sarkar.",
+    "ja": "ミツバチは巣箱の中で、夜も含めて交代で眠ったり休んだりします。眠っているハチは触角を動かさなくなり、触角が垂れ下がります。",
+    "zh": "蜜蜂会在蜂箱里睡觉或休息，夜里也是这样（轮流休息）；睡着的蜜蜂不再摆动触角，触角会垂下来。",
+    "uk": "Медоносні бджоли сплять/відпочивають у вулику, також уночі (позмінно); бджола, що спить, перестає рухати вусиками, і вусики опускаються.",
+    "cs": "Včely medonosné v úlu spí a odpočívají, i v noci (na směny); spící včela přestane hýbat tykadly a tykadla jí poklesnou.",
+    "sk": "Včely medonosné spia a odpočívajú v úli, aj v noci (striedajú sa); spiaca včela prestane hýbať tykadlami a tykadlá jej klesnú.",
+    "ro": "Albinele melifere dorm/se odihnesc în stup, inclusiv noaptea (pe rând); albina care doarme nu mai mișcă antenele, iar antenele îi atârnă în jos.",
+    "hu": "A mézelő méhek a kaptárban alszanak/pihennek, éjszaka is (váltásokban); az alvó méh nem mozgatja a csápjait, és a csápjai lekonyulnak."
+   },
+   "source": "https://askdruniverse.wsu.edu/2018/07/31/where-do-bees-sleep/"
+  },
+  {
+   "claim": "Opadające czułki jako oznaka snu pszczoły (badania Kaisera).",
+   "claims": {
+    "de": "Herabhängende Fühler als Zeichen für den Schlaf einer Biene (Forschung von Kaiser).",
+    "es": "Las antenas caídas como señal de sueño de la abeja (investigaciones de Kaiser).",
+    "fr": "Les antennes abaissées comme signe de sommeil chez l’abeille (travaux de Kaiser).",
+    "it": "Le antenne abbassate come segno del sonno dell'ape (ricerche di Kaiser).",
+    "pt": "As antenas descaídas como sinal de sono da abelha (estudos de Kaiser).",
+    "nl": "Hangende voelsprieten als teken dat een bij slaapt (onderzoek van Kaiser).",
+    "sv": "Nedhängande antenner som tecken på att ett bi sover (Kaisers forskning).",
+    "tr": "Aşağı sarkan duyargalar arının uyuduğunun bir işaretidir (Kaiser'in araştırmaları).",
+    "ja": "触角が垂れ下がることは、ハチが眠っているしるしとされています（カイザーの研究）。",
+    "zh": "触角下垂是蜜蜂睡眠的标志（凯泽的研究）。",
+    "uk": "Опущені вусики як ознака сну бджоли (дослідження Кайзера).",
+    "cs": "Poklesnutá tykadla jako známka spánku včely (výzkumy Waltera Kaisera).",
+    "sk": "Klesnuté tykadlá ako znak spánku včely (výskumy Kaisera).",
+    "ro": "Antenele lăsate în jos ca semn al somnului la albine (cercetările lui Kaiser).",
+    "hu": "A lekonyuló csáp mint a méh alvásának jele (Kaiser kutatásai)."
+   },
+   "source": "https://www.discovermagazine.com/mind/what-crouching-cockroaches-tell-us-about-why-we-sleep"
+  },
+  {
+   "claim": "Rozmowa Boba z pszczółką, „mruczenie” ula jak kotek, „śpiące” jajeczko i larwa na str. 23 to bajkowa konwencja; Bob nie wchodzi do ula i pszczoły go nie dotykają (zasady serii). Bob śpi w gnieździe pod drzewem zgodnie z personas (prawdziwe bażanty nocują zwykle na gałęziach).",
+   "claims": {
+    "de": "Das Gespräch zwischen Bob und der Biene, das „Schnurren“ des Bienenstocks wie ein Kätzchen sowie das „schlafende“ Ei und die Larve auf Seite 23 sind märchenhafte Erzählweise; Bob betritt den Bienenstock nicht, und die Bienen berühren ihn nicht (Regeln der Reihe). Bob schläft laut Figurenbeschreibung in einem Nest unter einem Baum (echte Fasane übernachten meist auf Ästen).",
+    "es": "La conversación de Bob con la abejita, el «ronroneo» de la colmena como un gatito y el huevo y la larva «dormidos» en la página 23 son recursos de cuento; Bob no entra en la colmena y las abejas no lo tocan (reglas de la serie). Bob duerme en un nido bajo un árbol según su ficha de personaje (los faisanes reales suelen pasar la noche en las ramas).",
+    "fr": "La conversation de Bob avec la petite abeille, la ruche qui « ronronne » comme un chaton, l’œuf et la larve « endormis » à la p. 23 relèvent de la convention du conte ; Bob n’entre pas dans la ruche et les abeilles ne le touchent pas (règles de la série). Bob dort dans un nid au pied d’un arbre, conformément aux fiches des personnages (les vrais faisans passent généralement la nuit sur des branches).",
+    "it": "La conversazione di Bob con l'apetta, l'alveare che «fa le fusa» come un gattino, l'uovo e la larva «addormentati» a pagina 23 sono una convenzione da fiaba; Bob non entra nell'alveare e le api non lo toccano (regole della serie). Bob dorme in un nido sotto un albero, come previsto dalla sua scheda personaggio (i fagiani veri di solito passano la notte sui rami).",
+    "pt": "A conversa do Bob com a abelhinha, o «ronronar» da colmeia como um gatinho, o ovinho e a larva «a dormir» na pág. 23 são convenção de conto; o Bob não entra na colmeia e as abelhas não lhe tocam (regras da série). O Bob dorme num ninho debaixo de uma árvore, de acordo com as personas (os faisões verdadeiros costumam passar a noite nos ramos).",
+    "nl": "Het gesprek van Bob met het bijtje, het „spinnen” van de korf als een poesje en het „slapende” eitje en de larve op pagina 23 zijn sprookjesachtige vrijheden; Bob gaat de korf niet in en de bijen raken hem niet aan (regels van de serie). Bob slaapt in een nest onder een boom, zoals in de personages beschreven (echte fazanten overnachten meestal op takken).",
+    "sv": "Bobs samtal med biet, att kupan ”spinner” som en kattunge och det ”sovande” ägget och larven på sidan 23 är sagokonvention; Bob går inte in i kupan och bina rör honom inte (seriens regler). Bob sover i ett bo under ett träd enligt personbeskrivningen (riktiga fasaner övernattar oftast på grenar).",
+    "tr": "Bob'un minik arıyla konuşması, kovanın kedicik gibi \"mırlaması\" ve 23. sayfadaki \"uyuyan\" yumurta ve larva masalın anlatım biçimidir; Bob kovana girmez ve arılar ona dokunmaz (serinin kuralları). Bob, karakter tanımına uygun olarak bir ağacın altındaki yuvasında uyur (gerçek sülünler geceyi genellikle dallarda geçirir).",
+    "ja": "ボブとミツバチの会話、巣箱が子ねこのように「ゴロゴロ」いうこと、23ページの「眠っている」卵や幼虫はお話の中の表現です。ボブは巣箱に入らず、ハチもボブに触れません（シリーズの決まり）。ボブはキャラクター設定にしたがって木の下の巣で眠ります（実際のキジはふつう木の枝の上で夜を過ごします）。",
+    "zh": "鲍勃和小蜜蜂说话、蜂箱像小猫一样“打呼噜”、第23页“睡着”的卵和幼虫，都是童话里的写法；鲍勃不进蜂箱，蜜蜂也不碰他（本系列的规则）。按照角色设定，鲍勃睡在树下的窝里（真正的野鸡通常在树枝上过夜）。",
+    "uk": "Розмова Боба з бджілкою, «муркотіння» вулика, як у кошеняти, «сплячі» яєчко й личинка на с. 23 - казкова умовність; Боб не заходить у вулик, і бджоли його не торкаються (правила серії). Боб спить у гнізді під деревом згідно з personas (справжні фазани зазвичай ночують на гілках).",
+    "cs": "Rozhovor Boba se včelkou, úl, který „přede“ jako koťátko, a „spící“ vajíčko a larva na str. 23 jsou pohádková nadsázka; Bob do úlu nevstupuje a včely se ho nedotýkají (pravidla série). Bob spí v hnízdě pod stromem podle popisu postavy (skuteční bažanti obvykle nocují na větvích).",
+    "sk": "Rozhovor Boba s včielkou, „pradenie“ úľa ako mačiatko a „spiace“ vajíčko a larva na str. 23 sú rozprávková konvencia; Bob nevchádza do úľa a včely sa ho nedotýkajú (pravidlá série). Bob spí v hniezde pod stromom podľa opisu postavy (skutočné bažanty zvyčajne nocujú na konároch).",
+    "ro": "Discuția lui Bob cu albinuța, „torsul” stupului ca al unei pisicuțe, oul și larva care „dorm” la pag. 23 sunt convenție de poveste; Bob nu intră în stup, iar albinele nu îl ating (regulile seriei). Bob doarme în cuib sub copac, conform personas (fazanii adevărați înnoptează de obicei pe crengi).",
+    "hu": "Bob beszélgetése a méhecskével, a kaptár cicaszerű „dorombolása”, valamint az „alvó” pete és lárva a 23. oldalon mesei elem; Bob nem megy be a kaptárba, és a méhek nem érnek hozzá (a sorozat szabályai). Bob a personas szerint egy fa alatti fészekben alszik (a valódi fácánok általában ágakon éjszakáznak)."
+   },
+   "source": "personas/personas.json; channel/episodes/bob-pszczoly-jajeczko.json"
+  }
+ ]
+}
