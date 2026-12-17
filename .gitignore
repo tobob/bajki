@@ -43,3 +43,8 @@ example
 /android
 tools/.out/
 tools/e2e/.out/
+
+# store-shots output we do not commit (regenerate: node studio/tools/store-shots/compose.mjs bajki --contact)
+store/marketing/en-GB/
+store/marketing/play/
+store/marketing/contact-*.jpg
