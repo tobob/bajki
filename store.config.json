@@ -1,0 +1,111 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "copyright": "2026 tobob",
+    "categories": [
+      "EDUCATION",
+      "BOOKS"
+    ],
+    "advisory": {
+      "alcoholTobaccoOrDrugUseOrReferences": "NONE",
+      "contests": "NONE",
+      "gamblingSimulated": "NONE",
+      "gunsOrOtherWeapons": "NONE",
+      "horrorOrFearThemes": "NONE",
+      "matureOrSuggestiveThemes": "NONE",
+      "medicalOrTreatmentInformation": "NONE",
+      "profanityOrCrudeHumor": "NONE",
+      "sexualContentGraphicAndNudity": "NONE",
+      "sexualContentOrNudity": "NONE",
+      "violenceCartoonOrFantasy": "NONE",
+      "violenceRealistic": "NONE",
+      "violenceRealisticProlongedGraphicOrSadistic": "NONE",
+      "advertising": false,
+      "ageAssurance": false,
+      "gambling": false,
+      "healthOrWellnessTopics": false,
+      "lootBox": false,
+      "messagingAndChat": false,
+      "parentalControls": false,
+      "unrestrictedWebAccess": false,
+      "userGeneratedContent": false,
+      "kidsAgeBand": "FIVE_AND_UNDER",
+      "ageRatingOverride": "NONE",
+      "ageRatingOverrideV2": "NONE",
+      "koreaAgeRatingOverride": "NONE",
+      "developerAgeRatingInfoUrl": null
+    },
+    "release": {
+      "automaticRelease": true
+    },
+    "review": {
+      "demoRequired": false,
+      "notes": "SCREEN RECORDING (to be attached): physical iPhone, latest iOS, from app launch: Bob the pheasant's intro, the library, reading a story (turning pages by arrow, swipe and tap), night mode, the \"Goodnight\" end page, the true facts with the parental gate, and the grown-ups' area.\n\nPURPOSE AND AUDIENCE\nRead-aloud picture books for bedtime, for children aged 2-6 and the grown-up who reads to them. Each page shows a gently animated picture and a short text the grown-up reads aloud. The stories are the ones published on pastelki.club (Bob the pheasant and the bees), bundled in the app. Made for Kids (5 and under). Free: no in-app purchases, ads, accounts or data collection. The app makes no network requests and asks for no permissions.\n\nNO LOGIN NEEDED. HOW TO TEST\n1. First launch: Bob the pheasant introduces the reader in 15 short steps with a light on each control (speech bubble; spoken in Polish and English). \"Next\" goes on, \"Skip\" ends it. It can be replayed from the library (\"How to read?\") or the grown-ups' area.\n2. Library: stories in groups. Tap \"Read\" on a story.\n3. Cover: tap \"Start reading\". Turn pages with the arrows at the bottom, a horizontal swipe on the picture, or a tap on the picture's left/right edge. The top bar (shown with the round arrow button) has back, night mode (moon), music (note) and hide.\n4. The last screen is \"Goodnight\", with \"Read it again\", \"More read-aloud stories\" and the true facts of the story.\n\nPARENTAL GATE\n- Opening a fact's source (a web page in the browser) and the grown-ups' area (\"For grown-ups\" button in the library) are behind the gate.\n- Press and HOLD the button for 3 seconds, lift the finger, then answer a multiplication written in words (e.g. \"What is seven times four?\") by tapping one of 4 numbers; random each time. A wrong answer or Cancel goes back.\n- Inside the grown-ups' area: language (automatic or one of 17), music, Bob's intro again, about the app, privacy. Addresses there are plain text, not links.\n\nAUDIO AND MOTION\nPastelki's own quiet music (MIT) starts only when reading starts, follows the silent switch, mixes with other audio and stops in the background; Bob's intro voice is synthetic (Chatterbox, MIT). No microphone. With Reduce Motion the pictures are still.\n\nEXTERNAL SERVICES, REGIONS, REGULATION\nNo third-party services, SDKs, analytics or payments; the app contacts no server. Same in every region (17 languages); not a regulated industry.\n\nKIDS CATEGORY (GUIDELINE 1.3)\n- Third-party analytics: none (no analytics of any kind).\n- Third-party advertising: none.\n- Data shared with third parties: none; the app sends nothing. The only links out (fact sources) are behind the parental gate.\n- Other user/device data: nothing leaves the device; the language, night mode, music and last page read are stored only on the device; no accounts, IDs or IDFA. App Privacy: Data Not Collected."
+    },
+    "info": {
+      "pl": {
+        "title": "Bajki do czytania",
+        "subtitle": "Ruchome książeczki na dobranoc",
+        "description": "Ruchome książeczki na wieczór dla dzieci w wieku od 2 do 6 lat. Obrazek na każdej stronie spokojnie się porusza, a Ty czytasz dziecku tekst na głos.\n\nBajki do czytania to te same bajki, które czytacie na pastelki.club, zebrane w aplikacji, która działa bez internetu. Bohaterami są bażant Bob i pszczółki: skąd się bierze miód, jak pszczółki zimują w ulu, skąd się biorą jabłka, jak tańczą pszczoły i co się dzieje z jajeczkiem w plastrze.\n\nJAK SIĘ CZYTA\n• Na górze ruchomy obrazek, pod nim tekst do przeczytania na głos.\n• Strony przewracasz strzałką, przesunięciem palca albo stuknięciem w brzeg obrazka. Nic nie gra i nie przewraca się samo.\n• Tryb nocny jest włączony od razu: ciemniejszy ekran, łagodny dla oczu przed snem.\n• Cicha muzyka w tle, a na ostatnich stronach kołysanka. Można ją wyłączyć jednym stuknięciem.\n• Każda bajka kończy się spokojnym „Dobranoc”.\n• Przy pierwszym uruchomieniu bażant Bob pokazuje dorosłemu, jak czytać. Można to pominąć i obejrzeć później.\n\nPRAWDZIWE FAKTY\nBajki uczą o przyrodzie. Fakty, na których się opierają, są sprawdzone i wypisane na końcu bajki, ze źródłami dla dorosłych.\n\nDLA RODZICÓW\n• Za darmo, bez reklam i bez zakupów w aplikacji.\n• Działa całkowicie offline i nie zbiera żadnych danych.\n• 17 języków: polski, angielski, niemiecki, hiszpański, francuski, włoski, portugalski, niderlandzki, szwedzki, turecki, japoński, chiński, ukraiński, czeski, słowacki, rumuński i węgierski.\n• Linki do źródeł i ustawienia są za bramką dla dorosłych.\n• Nowe bajki z pastelki.club przychodzą z aktualizacjami aplikacji.\n\nObrazki pochodzą z Pastelek, darmowej biblioteki łagodnych ilustracji dla małych dzieci.\nBajki do czytania to aplikacja open source: github.com/tobob/bajki",
+        "keywords": [
+          "bajki",
+          "na dobranoc",
+          "czytanie",
+          "dzieci",
+          "książeczki",
+          "pszczoły",
+          "przyroda",
+          "maluch",
+          "przedszkolak",
+          "pastelki"
+        ],
+        "promoText": "Pięć bajek z bażantem Bobem i pszczółkami, z prawdziwymi faktami o przyrodzie. Za darmo, bez reklam i bez internetu.",
+        "supportUrl": "https://tobob.github.io/bajki-site/",
+        "privacyPolicyUrl": "https://tobob.github.io/bajki-site/privacy/",
+        "marketingUrl": "https://pastelki.club/pl/bajki-do-czytania?utm_source=bajki&utm_medium=appstore"
+      },
+      "en-US": {
+        "title": "Read-Aloud Bedtime Stories",
+        "subtitle": "Moving picture books for kids",
+        "description": "Moving picture books for bedtime, for children aged 2 to 6. The picture on every page moves gently while you read the words aloud.\n\nRead-Aloud Bedtime Stories brings the stories from pastelki.club into an app that works offline. They star Bob the pheasant and the bees: where honey comes from, how bees spend the winter in the hive, where apples come from, how bees dance and what happens to a tiny egg in the honeycomb.\n\nHOW IT WORKS\n• A gently moving picture on top, the words to read aloud below it.\n• Turn the pages with an arrow, a swipe or a tap on the picture's edge. Nothing plays or turns by itself.\n• Night mode is on from the start: a darker screen, easy on the eyes before sleep.\n• Quiet music in the background and a lullaby on the last pages. One tap turns it off.\n• Every story ends with a calm \"Goodnight\".\n• On the first launch, Bob the pheasant shows the grown-up how to read. You can skip it and watch it later.\n\nTRUE FACTS\nThe stories teach about nature. The facts behind them are checked and listed at the end of each story, with sources for grown-ups.\n\nFOR PARENTS\n• Free, with no ads and no in-app purchases.\n• Works completely offline and collects no data.\n• 17 languages: English, Polish, German, Spanish, French, Italian, Portuguese, Dutch, Swedish, Turkish, Japanese, Chinese, Ukrainian, Czech, Slovak, Romanian and Hungarian.\n• Links to sources and the settings are behind a grown-ups' gate.\n• New stories from pastelki.club arrive with app updates.\n\nThe pictures come from Pastelki, a free library of gentle illustrations for small children.\nRead-Aloud Bedtime Stories is open source: github.com/tobob/bajki",
+        "keywords": [
+          "bedtime",
+          "stories",
+          "read aloud",
+          "picture book",
+          "kids",
+          "toddler",
+          "bees",
+          "nature",
+          "preschool",
+          "pastelki"
+        ],
+        "promoText": "Five stories with Bob the pheasant and the bees, with true facts about nature. Free, no ads, works offline.",
+        "supportUrl": "https://tobob.github.io/bajki-site/",
+        "privacyPolicyUrl": "https://tobob.github.io/bajki-site/privacy/",
+        "marketingUrl": "https://pastelki.club/en/bajki-do-czytania?utm_source=bajki&utm_medium=appstore"
+      },
+      "en-GB": {
+        "title": "Read-Aloud Bedtime Stories",
+        "subtitle": "Moving picture books for kids",
+        "description": "Moving picture books for bedtime, for children aged 2 to 6. The picture on every page moves gently while you read the words aloud.\n\nRead-Aloud Bedtime Stories brings the stories from pastelki.club into an app that works offline. They star Bob the pheasant and the bees: where honey comes from, how bees spend the winter in the hive, where apples come from, how bees dance and what happens to a tiny egg in the honeycomb.\n\nHOW IT WORKS\n• A gently moving picture on top, the words to read aloud below it.\n• Turn the pages with an arrow, a swipe or a tap on the picture's edge. Nothing plays or turns by itself.\n• Night mode is on from the start: a darker screen, easy on the eyes before sleep.\n• Quiet music in the background and a lullaby on the last pages. One tap turns it off.\n• Every story ends with a calm \"Goodnight\".\n• On the first launch, Bob the pheasant shows the grown-up how to read. You can skip it and watch it later.\n\nTRUE FACTS\nThe stories teach about nature. The facts behind them are checked and listed at the end of each story, with sources for grown-ups.\n\nFOR PARENTS\n• Free, with no ads and no in-app purchases.\n• Works completely offline and collects no data.\n• 17 languages: English, Polish, German, Spanish, French, Italian, Portuguese, Dutch, Swedish, Turkish, Japanese, Chinese, Ukrainian, Czech, Slovak, Romanian and Hungarian.\n• Links to sources and the settings are behind a grown-ups' gate.\n• New stories from pastelki.club arrive with app updates.\n\nThe pictures come from Pastelki, a free library of gentle illustrations for small children.\nRead-Aloud Bedtime Stories is open source: github.com/tobob/bajki",
+        "keywords": [
+          "bedtime",
+          "stories",
+          "read aloud",
+          "picture book",
+          "kids",
+          "toddler",
+          "bees",
+          "nature",
+          "preschool",
+          "pastelki"
+        ],
+        "promoText": "Five stories with Bob the pheasant and the bees, with true facts about nature. Free, no ads, works offline.",
+        "supportUrl": "https://tobob.github.io/bajki-site/",
+        "privacyPolicyUrl": "https://tobob.github.io/bajki-site/privacy/",
+        "marketingUrl": "https://pastelki.club/en/bajki-do-czytania?utm_source=bajki&utm_medium=appstore"
+      }
+    }
+  }
+}
