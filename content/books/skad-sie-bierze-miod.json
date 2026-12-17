@@ -1484,6 +1484,7 @@
   {
    "claim": "Miód nie rośnie w kwiatkach. Kwiaty wydzielają nektar, słodki, wodnisty sok; pszczoły robią z niego miód.",
    "claims": {
+    "en": "Honey does not grow in flowers. Flowers make nectar, a sweet, watery juice; bees make honey from it.",
     "de": "Honig wächst nicht in Blumen. Blüten bilden Nektar, einen süßen, wässrigen Saft; die Bienen machen daraus Honig.",
     "es": "La miel no crece en las flores. Las flores producen néctar, un jugo dulce y acuoso; las abejas hacen la miel con él.",
     "fr": "Le miel ne pousse pas dans les fleurs. Les fleurs produisent du nectar, un jus sucré et liquide ; les abeilles en font du miel.",
@@ -1503,29 +1504,31 @@
    "source": "https://en.wikipedia.org/wiki/Honey"
   },
   {
-   "claim": "Pszczoła wysysa nektar długim języczkiem (ssawką) i niesie go do ula w wolu miodowym, osobnym zbiorniku przed żołądkiem („specjalny brzuszek na miód”, jak w odcinku).",
+   "claim": "Pszczoła wysysa nektar długim języczkiem (ssawką) i niesie go do ula w wolu miodowym, osobnym zbiorniku przed żołądkiem („specjalny brzuszek na miód”).",
    "claims": {
-    "de": "Die Biene saugt den Nektar mit ihrer langen Zunge (dem Rüssel) auf und trägt ihn in der Honigblase, einem eigenen Behälter vor dem Magen, zum Bienenstock („besonderes Honigbäuchlein“, wie in der Geschichte).",
-    "es": "La abeja sorbe el néctar con su lengua larga (probóscide) y lo lleva a la colmena en el buche melario, un depósito aparte situado antes del estómago (la «barriguita especial para la miel» del cuento).",
-    "fr": "L'abeille aspire le nectar avec sa longue langue (le proboscis) et le transporte jusqu'à la ruche dans son jabot, une poche séparée située avant l'estomac (le « ventre spécial pour le miel » de l'histoire).",
-    "it": "L'ape aspira il nettare con la lingua lunga (la ligula) e lo porta all'alveare nella borsa melaria, un serbatoio separato davanti allo stomaco (la «pancina speciale per il miele» della storia).",
-    "pt": "A abelha suga o néctar com a língua comprida (probóscide) e leva-o para a colmeia no papo de mel, um reservatório à parte antes do estômago (a «barriguinha especial para o mel», como no episódio).",
-    "nl": "Een bij zuigt nectar op met haar lange tong (de zuigsnuit) en draagt die naar de korf in haar honingmaag, een aparte voorraadzak vóór de echte maag (het 'speciale honingbuikje' uit het verhaal).",
-    "sv": "Biet suger upp nektarn med sin långa tunga (snabel) och bär den till kupan i honungsblåsan, en särskild behållare framför magen (”en särskild honungsmage”, som i avsnittet).",
-    "tr": "Arı nektarı uzun diliyle (hortumuyla) emer ve midesinin önündeki ayrı bir hazne olan bal midesinde kovana taşır (bölümdeki “özel bal karnı”).",
-    "ja": "ミツバチは長い舌（口器）で花蜜を吸い、胃の手前にある別の袋「蜜胃」に入れて巣箱へ運びます（お話では「はちみつのためのとくべつなおなか」）。",
-    "zh": "蜜蜂用长长的舌头（口器）吸取花蜜，把它装在蜜囊里带回蜂箱。蜜囊是胃前面一个单独的储存囊（就是故事里说的“专门装蜜的小肚子”）。",
-    "uk": "Бджола висмоктує нектар довгим язичком (хоботком) і несе його до вулика в медовому зобику, окремому резервуарі перед шлунком («особливий медовий животик», як у казці).",
-    "cs": "Včela sbírá nektar dlouhým jazýčkem (sosákem) a nese ho do úlu v medném váčku, zvláštní nádržce před žaludkem („zvláštní bříško na med“, jako v příběhu).",
-    "sk": "Včela nasáva nektár dlhým jazýčkom (cuciakom) a nesie ho do úľa v medovom vôľatku, samostatnom zásobníku pred žalúdkom („špeciálne bruško na med“, ako v rozprávke).",
-    "ro": "Albina sună nectarul cu limba lungă (trompa) și îl duce la stup în gușa de miere, un rezervor separat aflat înaintea stomacului („burtica specială pentru miere”, ca în episod).",
-    "hu": "A méh hosszú nyelvével (szívókájával) szívja fel a nektárt, és a mézhólyagjában viszi a kaptárba; ez egy külön tároló a gyomra előtt (a mesében „különleges kis mézes pocak”)."
+    "en": "A bee sucks up nectar with her long tongue (the proboscis) and carries it to the hive in her honey stomach, a separate tank in front of the stomach (\"a special tummy for honey\").",
+    "de": "Die Biene saugt den Nektar mit ihrer langen Zunge (dem Rüssel) auf und trägt ihn in der Honigblase, einem eigenen Behälter vor dem Magen, zum Bienenstock („besonderes Honigbäuchlein“).",
+    "es": "La abeja sorbe el néctar con su lengua larga (probóscide) y lo lleva a la colmena en el buche melario, un depósito aparte situado antes del estómago («barriguita especial para la miel»).",
+    "fr": "L'abeille aspire le nectar avec sa longue langue (le proboscis) et le transporte jusqu'à la ruche dans son jabot, une poche séparée située avant l'estomac (« ventre spécial pour le miel »).",
+    "it": "L'ape aspira il nettare con la lingua lunga (la ligula) e lo porta all'alveare nella borsa melaria, un serbatoio separato davanti allo stomaco («pancina speciale per il miele»).",
+    "pt": "A abelha suga o néctar com a língua comprida (probóscide) e leva-o para a colmeia no papo de mel, um reservatório à parte antes do estômago («barriguinha especial para o mel»).",
+    "nl": "Een bij zuigt nectar op met haar lange tong (de zuigsnuit) en draagt die naar de korf in haar honingmaag, een aparte voorraadzak vóór de echte maag ('speciaal honingbuikje').",
+    "sv": "Biet suger upp nektarn med sin långa tunga (snabel) och bär den till kupan i honungsblåsan, en särskild behållare framför magen (”en särskild honungsmage”).",
+    "tr": "Arı nektarı uzun diliyle (hortumuyla) emer ve midesinin önündeki ayrı bir hazne olan bal midesinde kovana taşır (“özel bal karnı”).",
+    "ja": "ミツバチは長い舌（口器）で花蜜を吸い、胃の手前にある別の袋「蜜胃」に入れて巣箱へ運びます（「はちみつのためのとくべつなおなか」）。",
+    "zh": "蜜蜂用长长的舌头（口器）吸取花蜜，把它装在蜜囊里带回蜂箱。蜜囊是胃前面一个单独的储存囊（“专门装蜜的小肚子”）。",
+    "uk": "Бджола висмоктує нектар довгим язичком (хоботком) і несе його до вулика в медовому зобику, окремому резервуарі перед шлунком («особливий медовий животик»).",
+    "cs": "Včela sbírá nektar dlouhým jazýčkem (sosákem) a nese ho do úlu v medném váčku, zvláštní nádržce před žaludkem („zvláštní bříško na med“).",
+    "sk": "Včela nasáva nektár dlhým jazýčkom (cuciakom) a nesie ho do úľa v medovom vôľatku, samostatnom zásobníku pred žalúdkom („špeciálne bruško na med“).",
+    "ro": "Albina sună nectarul cu limba lungă (trompa) și îl duce la stup în gușa de miere, un rezervor separat aflat înaintea stomacului („burtica specială pentru miere”).",
+    "hu": "A méh hosszú nyelvével (szívókájával) szívja fel a nektárt, és a mézhólyagjában viszi a kaptárba; ez egy külön tároló a gyomra előtt („különleges kis mézes pocak”)."
    },
    "source": "https://en.wikipedia.org/wiki/Honey"
   },
   {
    "claim": "W ulu zbieraczka oddaje nektar pszczołom ulowym, które podają go dalej, jedna drugiej, i rozkładają go w komórkach plastra (enzymy pomijamy).",
    "claims": {
+    "en": "In the hive the forager hands the nectar to the house bees, who pass it on from one bee to the next and spread it in the cells of the comb (we leave out the enzymes).",
     "de": "Im Bienenstock gibt die Sammlerin den Nektar an Stockbienen ab, die ihn von Biene zu Biene weiterreichen und in den Zellen der Wabe verteilen (Enzyme lassen wir weg).",
     "es": "En la colmena, la pecoreadora entrega el néctar a las abejas de la colmena, que se lo pasan de una a otra y lo depositan en las celdas del panal (en el cuento no se mencionan las enzimas).",
     "fr": "Dans la ruche, la butineuse donne le nectar aux abeilles d'intérieur, qui se le passent de l'une à l'autre et le déposent dans les alvéoles des rayons (nous laissons de côté les enzymes).",
@@ -1547,6 +1550,7 @@
   {
    "claim": "Nektar ma dużo wody (zwykle ok. 70–80%), dojrzały miód ok. 17–18%. Pszczoły wachlują skrzydłami, ruch powietrza odparowuje wodę i nektar gęstnieje.",
    "claims": {
+    "en": "Nectar contains a lot of water (usually about 70–80%), ripe honey about 17–18%. The bees fan their wings, the moving air evaporates the water and the nectar thickens.",
     "de": "Nektar enthält viel Wasser (meist etwa 70–80 %), reifer Honig etwa 17–18 %. Die Bienen fächeln mit den Flügeln, die Luftbewegung lässt das Wasser verdunsten, und der Nektar wird dicker.",
     "es": "El néctar tiene mucha agua (normalmente entre un 70 y un 80 %) y la miel madura alrededor de un 17-18 %. Las abejas abanican con las alas, el movimiento del aire evapora el agua y el néctar se espesa.",
     "fr": "Le nectar contient beaucoup d'eau (en général environ 70 à 80 %), le miel mûr environ 17 à 18 %. Les abeilles ventilent avec leurs ailes ; le mouvement de l'air fait s'évaporer l'eau et le nectar s'épaissit.",
@@ -1568,6 +1572,7 @@
   {
    "claim": "Plaster jest z wosku, który robotnice wytwarzają same, w gruczołach woskowych na odwłoku (płatki wosku). Komórki plastra są sześciokątne.",
    "claims": {
+    "en": "The comb is made of wax that the worker bees make themselves, in wax glands on their abdomen (wax flakes). The cells of the comb are six-sided.",
     "de": "Die Wabe besteht aus Wachs, das die Arbeiterinnen selbst in Wachsdrüsen am Hinterleib bilden (Wachsplättchen). Die Zellen der Wabe sind sechseckig.",
     "es": "El panal es de cera, que las obreras producen ellas mismas en glándulas cereras del abdomen (en forma de escamas de cera). Las celdas del panal son hexagonales.",
     "fr": "Les rayons sont en cire, que les ouvrières fabriquent elles-mêmes grâce à des glandes cirières situées sur l'abdomen (de petites écailles de cire). Les alvéoles des rayons sont hexagonales.",
@@ -1589,6 +1594,7 @@
   {
    "claim": "Gdy miód jest dojrzały (ok. 18% wody), pszczoły zamykają każdą komórkę pokrywką ze świeżego wosku (zasklep).",
    "claims": {
+    "en": "When the honey is ripe (about 18% water), the bees close each cell with a lid of fresh wax (the capping).",
     "de": "Wenn der Honig reif ist (etwa 18 % Wasser), verschließen die Bienen jede Zelle mit einem Deckel aus frischem Wachs (Verdeckelung).",
     "es": "Cuando la miel está madura (alrededor de un 18 % de agua), las abejas cierran cada celda con una tapa de cera fresca (opérculo).",
     "fr": "Quand le miel est mûr (environ 18 % d'eau), les abeilles ferment chaque alvéole avec un petit couvercle de cire fraîche (l'opercule).",
@@ -1610,6 +1616,7 @@
   {
    "claim": "Jedna robotnica przez całe życie robi ok. 1/12 łyżeczki miodu, czyli mniej niż łyżeczkę; miód to praca wielu pszczół razem.",
    "claims": {
+    "en": "In her whole life one worker bee makes about 1/12 of a teaspoon of honey, so less than a teaspoon; honey is the work of many bees together.",
     "de": "Eine Arbeiterin macht in ihrem ganzen Leben etwa 1/12 Teelöffel Honig, also weniger als einen Teelöffel; Honig ist die gemeinsame Arbeit vieler Bienen.",
     "es": "Una obrera produce en toda su vida alrededor de 1/12 de cucharadita de miel, es decir, menos de una cucharadita; la miel es el trabajo de muchas abejas juntas.",
     "fr": "Une ouvrière produit au cours de toute sa vie environ 1/12 de cuillère à café de miel, donc moins d'une cuillère ; le miel est le travail de nombreuses abeilles ensemble.",
@@ -1629,29 +1636,31 @@
    "source": "https://www.in.gov/dnr/kids/animals/insects/honeybees"
   },
   {
-   "claim": "Miód to zapas pożywienia rodziny na zimę; pszczelarz zabiera tylko nadmiar i zostawia pszczołom zapas na zimę (jak w odcinku bob-pszczoly-miod, m14–m15).",
+   "claim": "Miód to zapas pożywienia rodziny na zimę; pszczelarz zabiera tylko nadmiar i zostawia pszczołom zapas na zimę.",
    "claims": {
+    "en": "Honey is the colony's food store for winter; the beekeeper takes only the surplus and leaves the bees enough to last the winter.",
     "de": "Honig ist der Futtervorrat des Bienenvolks für den Winter; der Imker nimmt nur den Überschuss und lässt den Bienen einen Wintervorrat.",
-    "es": "La miel es la reserva de alimento de la colonia para el invierno; el apicultor solo se lleva el excedente y deja a las abejas reservas para el invierno (como en el episodio bob-pszczoly-miod, m14-m15).",
+    "es": "La miel es la reserva de alimento de la colonia para el invierno; el apicultor solo se lleva el excedente y deja a las abejas reservas para el invierno.",
     "fr": "Le miel est la réserve de nourriture de la colonie pour l'hiver ; l'apiculteur ne prend que le surplus et laisse aux abeilles des provisions pour l'hiver.",
-    "it": "Il miele è la scorta di cibo della famiglia per l'inverno; l'apicoltore prende solo l'eccedenza e lascia alle api la scorta per l'inverno (come nell'episodio bob-pszczoly-miod, m14–m15).",
-    "pt": "O mel é a reserva de comida da colónia para o inverno; o apicultor tira só o excedente e deixa às abelhas uma reserva para o inverno (como no episódio bob-pszczoly-miod, m14–m15).",
-    "nl": "Honing is de voedselvoorraad van het bijenvolk voor de winter; de imker neemt alleen het overschot en laat de bijen genoeg voorraad voor de winter (zoals in de aflevering bob-pszczoly-miod, m14–m15).",
-    "sv": "Honung är familjens matförråd för vintern; biodlaren tar bara överskottet och lämnar ett vinterförråd åt bina (som i avsnittet bob-pszczoly-miod, m14–m15).",
-    "tr": "Bal, arı kolonisinin kış için yiyecek stoğudur; arıcı yalnızca fazlasını alır ve arılara kış için yeterli stok bırakır (bob-pszczoly-miod bölümündeki gibi, m14–m15).",
-    "ja": "はちみつはコロニーの冬の食料です。養蜂家は余った分だけを採り、冬越しの分はミツバチに残します（エピソード bob-pszczoly-miod の m14～m15 と同じ）。",
-    "zh": "蜂蜜是蜂群过冬的储备食物；养蜂人只取走多余的部分，给蜜蜂留下过冬的储备（与bob-pszczoly-miod一集的m14–m15一致）。",
-    "uk": "Мед - це запас їжі бджолиної родини на зиму; пасічник забирає тільки надлишок і залишає бджолам запас на зиму (як в епізоді bob-pszczoly-miod, m14–m15).",
+    "it": "Il miele è la scorta di cibo della famiglia per l'inverno; l'apicoltore prende solo l'eccedenza e lascia alle api la scorta per l'inverno.",
+    "pt": "O mel é a reserva de comida da colónia para o inverno; o apicultor tira só o excedente e deixa às abelhas uma reserva para o inverno.",
+    "nl": "Honing is de voedselvoorraad van het bijenvolk voor de winter; de imker neemt alleen het overschot en laat de bijen genoeg voorraad voor de winter.",
+    "sv": "Honung är familjens matförråd för vintern; biodlaren tar bara överskottet och lämnar ett vinterförråd åt bina.",
+    "tr": "Bal, arı kolonisinin kış için yiyecek stoğudur; arıcı yalnızca fazlasını alır ve arılara kış için yeterli stok bırakır.",
+    "ja": "はちみつはコロニーの冬の食料です。養蜂家は余った分だけを採り、冬越しの分はミツバチに残します。",
+    "zh": "蜂蜜是蜂群过冬的储备食物；养蜂人只取走多余的部分，给蜜蜂留下过冬的储备。",
+    "uk": "Мед - це запас їжі бджолиної родини на зиму; пасічник забирає тільки надлишок і залишає бджолам запас на зиму.",
     "cs": "Med je zásoba potravy včelstva na zimu; včelař odebírá jen přebytek a včelám nechává zásobu na zimu.",
-    "sk": "Med je zásoba potravy včelstva na zimu; včelár berie iba prebytok a včelám nechá zásobu na zimu (ako v rozprávke bob-pszczoly-miod, m14–m15).",
-    "ro": "Mierea este rezerva de hrană a familiei de albine pentru iarnă; apicultorul ia doar surplusul și le lasă albinelor rezerva pentru iarnă (ca în episodul bob-pszczoly-miod, m14–m15).",
-    "hu": "A méz a méhcsalád téli élelemtartaléka; a méhész csak a felesleget veszi el, és téli tartalékot hagy a méheknek (mint a bob-pszczoly-miod epizódban, m14–m15)."
+    "sk": "Med je zásoba potravy včelstva na zimu; včelár berie iba prebytok a včelám nechá zásobu na zimu.",
+    "ro": "Mierea este rezerva de hrană a familiei de albine pentru iarnă; apicultorul ia doar surplusul și le lasă albinelor rezerva pentru iarnă.",
+    "hu": "A méz a méhcsalád téli élelemtartaléka; a méhész csak a felesleget veszi el, és téli tartalékot hagy a méheknek."
    },
    "source": "https://www.in.gov/dnr/kids/animals/insects/honeybees"
   },
   {
    "claim": "Zbieraczki śpią w nocy (jak ludzie); śpiąca pszczoła ma rozluźnioną głowę i opuszczone, nieruchome czułki.",
    "claims": {
+    "en": "Foragers sleep at night (like people); a sleeping bee has a relaxed head and lowered, motionless antennae.",
     "de": "Sammlerinnen schlafen nachts (wie Menschen); bei einer schlafenden Biene ist der Kopf entspannt und die Fühler hängen bewegungslos herab.",
     "es": "Las pecoreadoras duermen por la noche (como las personas); una abeja dormida tiene la cabeza relajada y las antenas caídas e inmóviles.",
     "fr": "Les butineuses dorment la nuit (comme les humains) ; une abeille endormie a la tête relâchée et les antennes abaissées et immobiles.",
@@ -1673,6 +1682,7 @@
   {
    "claim": "Także nocą przy wylocie ula część pszczół wachluje skrzydłami i przewietrza ul.",
    "claims": {
+    "en": "At night too, some bees at the hive entrance fan their wings and air the hive.",
     "de": "Auch nachts fächeln einige Bienen am Flugloch mit den Flügeln und belüften den Bienenstock.",
     "es": "También por la noche, junto a la entrada de la colmena, algunas abejas abanican con las alas y ventilan la colmena.",
     "fr": "Même la nuit, à l'entrée de la ruche, une partie des abeilles bat des ailes pour aérer la ruche.",

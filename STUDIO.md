@@ -47,3 +47,5 @@ koniec „Dobranoc” i sprawdzone fakty (źródła za bramką). Przy pierwszym 
 ## Historia
 - 2026-12-17 - aplikacja założona (agent): sync 5 opublikowanych bajek × 17 języków, 34 obrazki; natywny czytnik (Skia), biblioteka, strefa dorosłych, wprowadzenie z bażantem Bobem; teksty sklepu pl/en. Repo publiczne github.com/tobob/bajki; EAS niepołączone, aplikacji nie ma jeszcze w ASC/Play.
 - 2026-12-17 - (agent) nowe wprowadzenie Boba (zbliżenia, potknięcie, ziewanie, ukłon, stałe drobne ruchy), nowy splash (Bob śpi w gnieździe), żywy czytnik (strona za palcem, sprężyny, haptyka, przejście dzień/noc), fakty tylko ze źródłem www, testy e2e (`npm run e2e`).
+- 2026-12-17 20:42 — 2026-12-17 - Bob approved the 3 new intro lines (hello/swipe/bye, pl/en, 3fd1c56).
+- 2026-12-17 21:41 — 2026-12-17 - Bob: Apple TV later, after the iPhone/iPad review. Submit tvOS without a video first (remote + gate described in review notes); record from a real Apple TV only if Apple asks.

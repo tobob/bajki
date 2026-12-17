@@ -1589,6 +1589,7 @@
   {
    "claim": "Jabłoń kwitnie wiosną (w Polsce zwykle koniec kwietnia–maj); kwiaty białe z różowym nalotem.",
    "claims": {
+    "en": "Apple trees blossom in spring (in Poland usually late April to May); the flowers are white with a pink blush.",
     "de": "Der Apfelbaum blüht im Frühling (in Polen meist Ende April bis Mai); die Blüten sind weiß mit einem rosa Hauch.",
     "es": "El manzano florece en primavera (en Polonia, normalmente de finales de abril a mayo); sus flores son blancas con un tono rosado.",
     "fr": "Le pommier fleurit au printemps (en Pologne, généralement de fin avril à mai) ; ses fleurs sont blanches teintées de rose.",
@@ -1610,6 +1611,7 @@
   {
    "claim": "Pszczoły odwiedzają kwiaty po nektar (słodki sok) i pyłek; przy okazji przenoszą pyłek między kwiatami. Kwiaty jabłoni zapylają pszczoły miodne, trzmiele i dzikie pszczoły.",
    "claims": {
+    "en": "Bees visit flowers for nectar (a sweet juice) and pollen; along the way they carry pollen from flower to flower. Apple blossoms are pollinated by honey bees, bumblebees and wild bees.",
     "de": "Bienen besuchen Blüten, um Nektar (süßen Saft) und Pollen zu sammeln; dabei tragen sie Pollen von Blüte zu Blüte. Apfelblüten werden von Honigbienen, Hummeln und Wildbienen bestäubt.",
     "es": "Las abejas visitan las flores para buscar néctar (un jugo dulce) y polen; al hacerlo, llevan polen de una flor a otra. Las flores del manzano las polinizan las abejas melíferas, los abejorros y las abejas silvestres.",
     "fr": "Les abeilles visitent les fleurs pour le nectar (un jus sucré) et le pollen ; ce faisant, elles transportent le pollen d'une fleur à l'autre. Les fleurs de pommier sont pollinisées par les abeilles domestiques, les bourdons et les abeilles sauvages.",
@@ -1631,6 +1633,7 @@
   {
    "claim": "Pyłek przykleja się do gęstych, rozgałęzionych włosków na ciele pszczoły (pomaga ładunek elektrostatyczny).",
    "claims": {
+    "en": "Pollen sticks to the dense, branched hairs on a bee's body (an electrostatic charge helps).",
     "de": "Pollen bleibt an den dichten, verzweigten Haaren am Körper der Biene haften (elektrostatische Ladung hilft dabei).",
     "es": "El polen se pega a los pelos densos y ramificados del cuerpo de la abeja (ayuda la carga electrostática).",
     "fr": "Le pollen se colle aux poils denses et ramifiés du corps de l'abeille (une charge électrostatique y contribue).",
@@ -1652,6 +1655,7 @@
   {
    "claim": "Jabłonie potrzebują pyłku z innej jabłoni (innej odmiany), dlatego owady latające „z jabłoni na jabłoń” są tak ważne.",
    "claims": {
+    "en": "Apple trees need pollen from another apple tree (of a different variety), which is why insects flying \"from apple tree to apple tree\" are so important.",
     "de": "Apfelbäume brauchen Pollen von einem anderen Apfelbaum (einer anderen Sorte), deshalb sind Insekten, die „von Apfelbaum zu Apfelbaum“ fliegen, so wichtig.",
     "es": "Los manzanos necesitan polen de otro manzano (de otra variedad), por eso son tan importantes los insectos que vuelan «de manzano en manzano».",
     "fr": "Les pommiers ont besoin du pollen d'un autre pommier (d'une autre variété) ; c'est pourquoi les insectes qui volent « de pommier en pommier » sont si importants.",
@@ -1673,6 +1677,7 @@
   {
    "claim": "Po zapyleniu płatki opadają, a z kwiatu zaczyna rosnąć małe jabłuszko; rośnie przez lato i dojrzewa jesienią (większość odmian sierpień–październik).",
    "claims": {
+    "en": "After pollination the petals fall and a small apple starts to grow from the flower; it grows through the summer and ripens in autumn (most varieties August to October).",
     "de": "Nach der Bestäubung fallen die Blütenblätter ab, und aus der Blüte beginnt ein kleiner Apfel zu wachsen; er wächst den Sommer über und reift im Herbst (die meisten Sorten August bis Oktober).",
     "es": "Después de la polinización, los pétalos caen y de la flor empieza a crecer una manzanita; crece durante el verano y madura en otoño (la mayoría de las variedades, de agosto a octubre).",
     "fr": "Après la pollinisation, les pétales tombent et une petite pomme commence à se former à partir de la fleur ; elle grossit pendant l'été et mûrit à l'automne (d'août à octobre pour la plupart des variétés).",
@@ -1694,6 +1699,7 @@
   {
    "claim": "Jabłko przekrojone w poprzek pokazuje gwiazdkę: zwykle pięć komór nasiennych z pestkami (w pełni zapylone jabłko ma do 10 pestek).",
    "claims": {
+    "en": "An apple cut crosswise shows a star: usually five seed chambers with pips (a fully pollinated apple has up to 10 pips).",
     "de": "Ein quer durchgeschnittener Apfel zeigt einen Stern: meist fünf Samenkammern mit Kernen (ein vollständig bestäubter Apfel hat bis zu 10 Kerne).",
     "es": "Una manzana cortada a lo ancho muestra una estrella: normalmente cinco cavidades con semillas (una manzana bien polinizada tiene hasta 10 semillas).",
     "fr": "Une pomme coupée en travers montre une étoile : en général cinq loges contenant les pépins (une pomme entièrement pollinisée a jusqu'à 10 pépins).",
@@ -1715,6 +1721,7 @@
   {
    "claim": "Pszczoły miodne zbierają pokarm za dnia, na noc zostają w ulu i śpią; podczas snu opuszczają czułki (badania W. Kaisera).",
    "claims": {
+    "en": "Honey bees gather food during the day; at night they stay in the hive and sleep; while asleep they lower their antennae (W. Kaiser's research).",
     "de": "Honigbienen sammeln tagsüber Nahrung, nachts bleiben sie im Bienenstock und schlafen; im Schlaf senken sie ihre Fühler (Forschung von W. Kaiser).",
     "es": "Las abejas melíferas recolectan alimento de día; por la noche se quedan en la colmena y duermen; mientras duermen, bajan las antenas (estudios de W. Kaiser).",
     "fr": "Les abeilles domestiques récoltent leur nourriture le jour ; la nuit, elles restent dans la ruche et dorment ; pendant leur sommeil, elles baissent leurs antennes (travaux de W. Kaiser).",
@@ -1736,6 +1743,7 @@
   {
    "claim": "Sowy (np. puszczyk) są aktywne nocą, więc „czuwają nocą”.",
    "claims": {
+    "en": "Owls (e.g. the tawny owl) are active at night, so they \"keep watch at night\".",
     "de": "Eulen (z. B. der Waldkauz) sind nachts aktiv, deshalb „wachen sie in der Nacht“.",
     "es": "Los búhos y otras aves rapaces nocturnas (por ejemplo, el cárabo) están activos de noche, por eso «vigilan de noche».",
     "fr": "Les chouettes et les hiboux (par exemple la chouette hulotte) sont actifs la nuit, c'est pourquoi ils « veillent la nuit ».",

@@ -1449,6 +1449,7 @@
   {
    "claim": "Młode pszczoły miodne rozwijają się w sześciokątnych komórkach z wosku w ulu; od jajeczka do robotnicy mija ok. 21 dni („około trzech tygodni”).",
    "claims": {
+    "en": "Young honey bees develop in six-sided wax cells in the hive; from egg to worker bee takes about 21 days (\"about three weeks\").",
     "de": "Junge Honigbienen entwickeln sich in sechseckigen Wachszellen im Bienenstock; vom Ei bis zur Arbeiterin vergehen etwa 21 Tage („ungefähr drei Wochen“).",
     "es": "Las abejas melíferas jóvenes se desarrollan en celdas hexagonales de cera dentro de la colmena; del huevo a la obrera pasan unos 21 días («unas tres semanas»).",
     "fr": "Les jeunes abeilles domestiques se développent dans des alvéoles hexagonales en cire, dans la ruche ; de l’œuf à l’ouvrière, il faut environ 21 jours (« environ trois semaines »).",
@@ -1470,6 +1471,7 @@
   {
    "claim": "Królowa składa po jednym jajeczku do komórki; jajeczko jest białe, podłużne, ok. 1–1,5 mm (mniejsze niż oko bażanta) i stoi na dnie komórki.",
    "claims": {
+    "en": "The queen lays one egg in each cell; the egg is white, oblong, about 1–1.5 mm (smaller than a pheasant's eye) and stands on the bottom of the cell.",
     "de": "Die Königin legt jeweils ein Ei in eine Zelle; das Ei ist weiß, länglich, etwa 1–1,5 mm groß (kleiner als das Auge eines Fasans) und steht aufrecht am Zellboden.",
     "es": "La reina pone un solo huevo en cada celda; el huevo es blanco, alargado, de unos 1–1,5 mm (más pequeño que el ojo de un faisán) y se mantiene de pie en el fondo de la celda.",
     "fr": "La reine pond un seul œuf par alvéole ; l’œuf est blanc, allongé, d’environ 1 à 1,5 mm (plus petit que l’œil d’un faisan) et se tient debout au fond de l’alvéole.",
@@ -1491,6 +1493,7 @@
   {
    "claim": "Z jajeczka po ok. 3 dniach wychodzi larwa.",
    "claims": {
+    "en": "A larva hatches from the egg after about 3 days.",
     "de": "Nach etwa 3 Tagen schlüpft aus dem Ei eine Larve.",
     "es": "A los 3 días aproximadamente, del huevo sale una larva.",
     "fr": "Une larve sort de l’œuf au bout d’environ 3 jours.",
@@ -1512,6 +1515,7 @@
   {
    "claim": "Larwa leży na dnie komórki zwinięta w kształt litery C („jak rogalik”).",
    "claims": {
+    "en": "The larva lies on the bottom of the cell, curled into the shape of the letter C (\"like a croissant\").",
     "de": "Die Larve liegt am Zellboden, zu einem C gekrümmt („wie ein Hörnchen“).",
     "es": "La larva se encuentra en el fondo de la celda, enroscada en forma de C («como un cruasán»).",
     "fr": "La larve est couchée au fond de l’alvéole, enroulée en forme de C (« comme un croissant »).",
@@ -1533,6 +1537,7 @@
   {
    "claim": "Larwy karmią młode robotnice (pszczoły nianie); larwa rośnie bardzo szybko (ok. 3,4 mg w 5. dniu → ok. 155 mg w 9. dniu).",
    "claims": {
+    "en": "The larvae are fed by young worker bees (nurse bees); a larva grows very fast (about 3.4 mg on day 5 → about 155 mg on day 9).",
     "de": "Die Larven werden von jungen Arbeiterinnen (Ammenbienen) gefüttert; die Larve wächst sehr schnell (etwa 3,4 mg am 5. Tag → etwa 155 mg am 9. Tag).",
     "es": "Las larvas son alimentadas por obreras jóvenes (abejas nodrizas); la larva crece muy rápido (unos 3,4 mg el 5.º día → unos 155 mg el 9.º día).",
     "fr": "Les larves sont nourries par de jeunes ouvrières (les abeilles nourrices) ; la larve grandit très vite (environ 3,4 mg au 5e jour → environ 155 mg au 9e jour).",
@@ -1554,6 +1559,7 @@
   {
    "claim": "Gdy larwa jest duża (ok. 8.–9. dzień), robotnice zasklepiają komórkę woskiem; pod wieczkiem larwa przeobraża się w poczwarkę. Uproszczenie: pomijamy kokon, który larwa przędzie pod wieczkiem.",
    "claims": {
+    "en": "When the larva is big (around day 8–9), the workers cap the cell with wax; under the cap the larva turns into a pupa. Simplification: we leave out the cocoon the larva spins under the cap.",
     "de": "Wenn die Larve groß ist (etwa am 8.–9. Tag), verdeckeln die Arbeiterinnen die Zelle mit Wachs; unter dem Deckel verwandelt sich die Larve in eine Puppe. Vereinfachung: Den Kokon, den die Larve unter dem Deckel spinnt, lassen wir weg.",
     "es": "Cuando la larva es grande (hacia el 8.º–9.º día), las obreras sellan la celda con cera; bajo el opérculo la larva se transforma en pupa. Simplificación: omitimos el capullo que la larva teje bajo el opérculo.",
     "fr": "Quand la larve est grande (vers le 8e-9e jour), les ouvrières operculent l’alvéole avec de la cire ; sous l’opercule, la larve se transforme en nymphe. Simplification : nous omettons le cocon que la larve tisse sous l’opercule.",
@@ -1575,6 +1581,7 @@
   {
    "claim": "W stadium poczwarki pszczoła nabiera cech dorosłej: oczy, nóżki, skrzydła (oczy pierwsze ciemnieją).",
    "claims": {
+    "en": "In the pupa stage the bee takes on the features of an adult: eyes, legs, wings (the eyes darken first).",
     "de": "Im Puppenstadium bekommt die Biene die Merkmale einer erwachsenen Biene: Augen, Beine, Flügel (die Augen färben sich zuerst dunkel).",
     "es": "En la fase de pupa, la abeja adquiere los rasgos del adulto: ojos, patas y alas (los ojos son lo primero en oscurecerse).",
     "fr": "Au stade de nymphe, l’abeille acquiert les traits de l’adulte : yeux, pattes, ailes (les yeux foncent en premier).",
@@ -1596,6 +1603,7 @@
   {
    "claim": "Dorosła młoda pszczoła sama przegryza woskowe wieczko i wychodzi z komórki.",
    "claims": {
+    "en": "The young adult bee chews through the wax cap on her own and comes out of the cell.",
     "de": "Die erwachsene junge Biene knabbert sich selbst durch den Wachsdeckel und verlässt die Zelle.",
     "es": "La abeja joven adulta roe por sí misma el opérculo de cera y sale de la celda.",
     "fr": "La jeune abeille adulte ronge elle-même l’opercule de cire et sort de l’alvéole.",
@@ -1617,6 +1625,7 @@
   {
    "claim": "Pierwsza praca młodej pszczoły: sprzątanie komórki (także własnej), żeby królowa mogła złożyć w niej nowe jajo.",
    "claims": {
+    "en": "A young bee's first job: cleaning cells (her own too), so that the queen can lay a new egg in them.",
     "de": "Die erste Aufgabe einer jungen Biene ist das Putzen von Zellen (auch der eigenen), damit die Königin dort ein neues Ei legen kann.",
     "es": "La primera tarea de una abeja joven es limpiar celdas (también la suya) para que la reina pueda poner en ellas un nuevo huevo.",
     "fr": "Le premier travail d’une jeune abeille : nettoyer les alvéoles (y compris la sienne), pour que la reine puisse y pondre un nouvel œuf.",
@@ -1638,6 +1647,7 @@
   {
    "claim": "Pszczoły wspólnie ogrzewają czerw (jaja, larwy, poczwarki) do ok. 33–36 °C, m.in. ciepłem mięśni skrzydeł.",
    "claims": {
+    "en": "The bees keep the brood (eggs, larvae, pupae) warm together, at about 33–36 °C, among other ways with heat from their wing muscles.",
     "de": "Die Bienen wärmen die Brut (Eier, Larven, Puppen) gemeinsam auf etwa 33–36 °C, unter anderem mit der Wärme ihrer Flugmuskeln.",
     "es": "Las abejas calientan juntas la cría (huevos, larvas y pupas) a unos 33–36 °C, entre otras cosas con el calor de los músculos de las alas.",
     "fr": "Les abeilles réchauffent ensemble le couvain (œufs, larves, nymphes) à environ 33-36 °C, notamment grâce à la chaleur des muscles de leurs ailes.",
@@ -1659,6 +1669,7 @@
   {
    "claim": "Pszczoły miodne śpią/odpoczywają w ulu, także nocą (na zmiany); śpiąca pszczoła przestaje ruszać czułkami, a czułki opadają.",
    "claims": {
+    "en": "Honey bees sleep or rest in the hive, at night too (in shifts); a sleeping bee stops moving her antennae, and the antennae droop.",
     "de": "Honigbienen schlafen bzw. ruhen im Bienenstock, auch nachts (abwechselnd); eine schlafende Biene bewegt ihre Fühler nicht mehr, und die Fühler sinken herab.",
     "es": "Las abejas melíferas duermen o descansan en la colmena, también de noche (por turnos); una abeja dormida deja de mover las antenas y las antenas le caen.",
     "fr": "Les abeilles domestiques dorment ou se reposent dans la ruche, y compris la nuit (à tour de rôle) ; une abeille endormie cesse de bouger ses antennes, et ses antennes s’abaissent.",
@@ -1680,6 +1691,7 @@
   {
    "claim": "Opadające czułki jako oznaka snu pszczoły (badania Kaisera).",
    "claims": {
+    "en": "Drooping antennae as a sign that a bee is asleep (Kaiser's research).",
     "de": "Herabhängende Fühler als Zeichen für den Schlaf einer Biene (Forschung von Kaiser).",
     "es": "Las antenas caídas como señal de sueño de la abeja (investigaciones de Kaiser).",
     "fr": "Les antennes abaissées comme signe de sommeil chez l’abeille (travaux de Kaiser).",
@@ -1697,27 +1709,6 @@
     "hu": "A lekonyuló csáp mint a méh alvásának jele (Kaiser kutatásai)."
    },
    "source": "https://www.discovermagazine.com/mind/what-crouching-cockroaches-tell-us-about-why-we-sleep"
-  },
-  {
-   "claim": "Rozmowa Boba z pszczółką, „mruczenie” ula jak kotek, „śpiące” jajeczko i larwa na str. 23 to bajkowa konwencja; Bob nie wchodzi do ula i pszczoły go nie dotykają (zasady serii). Bob śpi w gnieździe pod drzewem zgodnie z personas (prawdziwe bażanty nocują zwykle na gałęziach).",
-   "claims": {
-    "de": "Das Gespräch zwischen Bob und der Biene, das „Schnurren“ des Bienenstocks wie ein Kätzchen sowie das „schlafende“ Ei und die Larve auf Seite 23 sind märchenhafte Erzählweise; Bob betritt den Bienenstock nicht, und die Bienen berühren ihn nicht (Regeln der Reihe). Bob schläft laut Figurenbeschreibung in einem Nest unter einem Baum (echte Fasane übernachten meist auf Ästen).",
-    "es": "La conversación de Bob con la abejita, el «ronroneo» de la colmena como un gatito y el huevo y la larva «dormidos» en la página 23 son recursos de cuento; Bob no entra en la colmena y las abejas no lo tocan (reglas de la serie). Bob duerme en un nido bajo un árbol según su ficha de personaje (los faisanes reales suelen pasar la noche en las ramas).",
-    "fr": "La conversation de Bob avec la petite abeille, la ruche qui « ronronne » comme un chaton, l’œuf et la larve « endormis » à la p. 23 relèvent de la convention du conte ; Bob n’entre pas dans la ruche et les abeilles ne le touchent pas (règles de la série). Bob dort dans un nid au pied d’un arbre, conformément aux fiches des personnages (les vrais faisans passent généralement la nuit sur des branches).",
-    "it": "La conversazione di Bob con l'apetta, l'alveare che «fa le fusa» come un gattino, l'uovo e la larva «addormentati» a pagina 23 sono una convenzione da fiaba; Bob non entra nell'alveare e le api non lo toccano (regole della serie). Bob dorme in un nido sotto un albero, come previsto dalla sua scheda personaggio (i fagiani veri di solito passano la notte sui rami).",
-    "pt": "A conversa do Bob com a abelhinha, o «ronronar» da colmeia como um gatinho, o ovinho e a larva «a dormir» na pág. 23 são convenção de conto; o Bob não entra na colmeia e as abelhas não lhe tocam (regras da série). O Bob dorme num ninho debaixo de uma árvore, de acordo com as personas (os faisões verdadeiros costumam passar a noite nos ramos).",
-    "nl": "Het gesprek van Bob met het bijtje, het „spinnen” van de korf als een poesje en het „slapende” eitje en de larve op pagina 23 zijn sprookjesachtige vrijheden; Bob gaat de korf niet in en de bijen raken hem niet aan (regels van de serie). Bob slaapt in een nest onder een boom, zoals in de personages beschreven (echte fazanten overnachten meestal op takken).",
-    "sv": "Bobs samtal med biet, att kupan ”spinner” som en kattunge och det ”sovande” ägget och larven på sidan 23 är sagokonvention; Bob går inte in i kupan och bina rör honom inte (seriens regler). Bob sover i ett bo under ett träd enligt personbeskrivningen (riktiga fasaner övernattar oftast på grenar).",
-    "tr": "Bob'un minik arıyla konuşması, kovanın kedicik gibi \"mırlaması\" ve 23. sayfadaki \"uyuyan\" yumurta ve larva masalın anlatım biçimidir; Bob kovana girmez ve arılar ona dokunmaz (serinin kuralları). Bob, karakter tanımına uygun olarak bir ağacın altındaki yuvasında uyur (gerçek sülünler geceyi genellikle dallarda geçirir).",
-    "ja": "ボブとミツバチの会話、巣箱が子ねこのように「ゴロゴロ」いうこと、23ページの「眠っている」卵や幼虫はお話の中の表現です。ボブは巣箱に入らず、ハチもボブに触れません（シリーズの決まり）。ボブはキャラクター設定にしたがって木の下の巣で眠ります（実際のキジはふつう木の枝の上で夜を過ごします）。",
-    "zh": "鲍勃和小蜜蜂说话、蜂箱像小猫一样“打呼噜”、第23页“睡着”的卵和幼虫，都是童话里的写法；鲍勃不进蜂箱，蜜蜂也不碰他（本系列的规则）。按照角色设定，鲍勃睡在树下的窝里（真正的野鸡通常在树枝上过夜）。",
-    "uk": "Розмова Боба з бджілкою, «муркотіння» вулика, як у кошеняти, «сплячі» яєчко й личинка на с. 23 - казкова умовність; Боб не заходить у вулик, і бджоли його не торкаються (правила серії). Боб спить у гнізді під деревом згідно з personas (справжні фазани зазвичай ночують на гілках).",
-    "cs": "Rozhovor Boba se včelkou, úl, který „přede“ jako koťátko, a „spící“ vajíčko a larva na str. 23 jsou pohádková nadsázka; Bob do úlu nevstupuje a včely se ho nedotýkají (pravidla série). Bob spí v hnízdě pod stromem podle popisu postavy (skuteční bažanti obvykle nocují na větvích).",
-    "sk": "Rozhovor Boba s včielkou, „pradenie“ úľa ako mačiatko a „spiace“ vajíčko a larva na str. 23 sú rozprávková konvencia; Bob nevchádza do úľa a včely sa ho nedotýkajú (pravidlá série). Bob spí v hniezde pod stromom podľa opisu postavy (skutočné bažanty zvyčajne nocujú na konároch).",
-    "ro": "Discuția lui Bob cu albinuța, „torsul” stupului ca al unei pisicuțe, oul și larva care „dorm” la pag. 23 sunt convenție de poveste; Bob nu intră în stup, iar albinele nu îl ating (regulile seriei). Bob doarme în cuib sub copac, conform personas (fazanii adevărați înnoptează de obicei pe crengi).",
-    "hu": "Bob beszélgetése a méhecskével, a kaptár cicaszerű „dorombolása”, valamint az „alvó” pete és lárva a 23. oldalon mesei elem; Bob nem megy be a kaptárba, és a méhek nem érnek hozzá (a sorozat szabályai). Bob a personas szerint egy fa alatti fészekben alszik (a valódi fácánok általában ágakon éjszakáznak)."
-   },
-   "source": "personas/personas.json; channel/episodes/bob-pszczoly-jajeczko.json"
   }
  ]
 }
