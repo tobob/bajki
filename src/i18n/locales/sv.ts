@@ -30,6 +30,8 @@ export default {
     "gate.cancel": "Avbryt",
     "facts.open": "Öppna källan",
     "grownups.reading": "Läsinställningar",
+    "grownups.hapticsOn": "Mjuk vibration: på",
+    "grownups.hapticsOff": "Mjuk vibration: av",
   },
   numbers: ["noll", "ett", "två", "tre", "fyra", "fem", "sex", "sju", "åtta", "nio"],
 } satisfies Locale;

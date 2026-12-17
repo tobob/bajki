@@ -30,6 +30,8 @@ export default {
     "gate.cancel": "Zrušit",
     "facts.open": "Otevřít zdroj",
     "grownups.reading": "Nastavení čtení",
+    "grownups.hapticsOn": "Jemné vibrace: zapnuto",
+    "grownups.hapticsOff": "Jemné vibrace: vypnuto",
   },
   numbers: ["nula", "jedna", "dva", "tři", "čtyři", "pět", "šest", "sedm", "osm", "devět"],
 } satisfies Locale;

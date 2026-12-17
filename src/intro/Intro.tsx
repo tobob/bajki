@@ -8,12 +8,14 @@
  * by his bubble, still. Replay: the library's how-to card, or the grown-ups' corner.
  */
 import { useEffect, useMemo, useState } from 'react';
-import { Pressable, StyleSheet, View, useWindowDimensions } from 'react-native';
+import { StyleSheet, View, useWindowDimensions } from 'react-native';
 import Animated, { FadeIn, FadeOut, useReducedMotion } from 'react-native-reanimated';
 import { Canvas, FillType, PaintStyle, Picture, Skia } from 'react-native-skia';
 
 import { say, stopVoice } from '@/audio';
 import { AppText } from '@/components/app-text';
+import { Tap } from '@/components/tap';
+import { useReport } from '@/e2e/probe';
 import { useAppInsets } from '@/components/insets';
 import { ACCENTS, CREAM, INK, RADIUS } from '@/constants/ui';
 import { useLang, useUi } from '@/i18n';
@@ -69,7 +71,7 @@ export function Intro() {
     actor.face(faceRight);
     const ms = VOICE_MS[lang]?.[step.id];
     const talk = ms ? ms / 1000 - 0.3 : estimate(text, lang);
-    if (cameo) actor.cameo(cameo.moves, cameo.voice, talk);
+    if (cameo) actor.cameo(cameo.moves, cameo.voice, talk, cameo.done);
     else actor.act(step.act, 0, talk);
     if (!cameo?.voice) {
       say(VOICE[lang]?.[step.id]);
@@ -109,6 +111,7 @@ export function Intro() {
     { paused: !step, still: reduced || FREEZE != null, version: step ? `${n}-${step.id}-${lang}${reduced || FREEZE != null ? `-${panelY}` : ''}` : undefined },
   );
 
+  useReport('intro', { step: step?.id ?? null, n, total, cameo: !!cameo, reduced });
   if (!step) return null;
   const last = n === total - 1;
   const hole = rect ? grow(rect, PAD) : null;
@@ -137,13 +140,13 @@ export function Intro() {
           <AppText style={styles.name}>{words.name}</AppText>
           <AppText style={styles.line} testID="intro-line">{text}</AppText>
           <View style={styles.row}>
-            <Pressable onPress={endTour} accessibilityRole="button" testID="intro-skip" hitSlop={6} style={({ pressed }) => [styles.skip, pressed && styles.pressed]}>
+            <Tap onPress={endTour} testID="intro-skip" hitSlop={6} style={styles.skip}>
               <AppText style={styles.skipText}>{words.skip}</AppText>
-            </Pressable>
+            </Tap>
             <AppText style={styles.count}>{`${n + 1} / ${total}`}</AppText>
-            <Pressable onPress={last ? endTour : nextStep} accessibilityRole="button" testID="intro-next" hitSlop={6} style={({ pressed }) => [styles.next, pressed && styles.pressed]}>
+            <Tap onPress={last ? endTour : nextStep} testID="intro-next" hitSlop={6} style={styles.next}>
               <AppText style={styles.nextText}>{last ? words.done : words.next}</AppText>
-            </Pressable>
+            </Tap>
           </View>
         </View>
       </Animated.View>
@@ -204,5 +207,4 @@ const styles = StyleSheet.create({
   count: { fontSize: 13, fontWeight: '700', color: INK.faint, fontVariant: ['tabular-nums'] },
   next: { minHeight: 48, paddingHorizontal: 22, borderRadius: RADIUS.pill, justifyContent: 'center', backgroundColor: INK.DEFAULT },
   nextText: { fontSize: 17, fontWeight: '800', color: '#FFFFFF' },
-  pressed: { opacity: 0.7 },
 });

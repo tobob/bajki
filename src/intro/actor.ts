@@ -49,10 +49,30 @@ export class BobActor {
     this.layer.flip = right;
   }
 
+  /**
+   * His idle life between the acts, so he never stands like a still picture (Bob, 2026-12-17: "nie widzę, żeby się
+   * ruszał"): a deeper breath than the books' background characters, and every 2–3 s something small, in turn: a
+   * tail flick, a head tilt, a glance, a little hop, a blink. All slow and soft.
+   */
+  private idle(from: number, right: boolean): Anim[] {
+    const out: Anim[] = [anim('breathe', 0, 600, { period: 3.2, amount: 0.03 })];
+    const beat = [
+      (t: number) => anim('wag', t, 1.1, { hz: 1.4 }),
+      (t: number) => anim('nod', t, 1.4, { hz: 0.9 }),
+      (t: number) => anim('gaze', t, 1.6, { dx: right ? 1 : -1, dy: -0.3 }),
+      (t: number) => anim('lean', t, 1.8, { deg: 4, dir: right ? 1 : -1 }),
+      (t: number) => anim('hop', t, 0.8, { h: 0.05, n: 1 }),
+      (t: number) => anim('wag', t, 1.1, { hz: 1.4 }),
+      (t: number) => anim('gaze', t, 1.4, { dx: 0, dy: 0.2 }),
+    ];
+    for (let k = 0, t = from; t < from + 120; k++, t += 2.3 + ((k * 7) % 5) * 0.25) out.push(beat[k % beat.length]!(t));
+    return out;
+  }
+
   /** start an act at loop time t, talking for `talk` seconds */
   act(a: Act, t: number, talk: number): void {
-    const out: Anim[] = [...this.base];
-    if (talk > 0) out.push(anim('talk', t + 0.25, talk, { rate: 4, amount: 0.8 }));
+    const out: Anim[] = [...this.base, ...this.idle(t + Math.max(3, talk + 0.6), this.layer.flip)];
+    if (talk > 0) out.push(anim('talk', t + 0.25, talk, { rate: 4, amount: 1 }));
     switch (a) {
       case 'proud':
         out.push(anim('face', t, 2.6, { mood: MOOD.joy, amount: 1 }), anim('lean', t + 0.2, 2.2, { deg: 6, dir: -1 }));
@@ -90,9 +110,9 @@ export class BobActor {
    * A big moment (stage.ts): his moves in step time, and his beak talking from `voice` for `talk` seconds. The
    * moves are the engine's own (walk = the legs only: stage.ts moves him across the screen).
    */
-  cameo(moves: Move[], voice: number, talk: number): void {
-    const out: Anim[] = [...this.base];
-    if (talk > 0) out.push(anim('talk', voice + 0.25, talk, { rate: 4, amount: 0.8 }));
+  cameo(moves: Move[], voice: number, talk: number, done: number): void {
+    const out: Anim[] = [...this.base, ...this.idle(Math.max(done + 0.8, voice + talk + 0.6), this.layer.flip)];
+    if (talk > 0) out.push(anim('talk', voice + 0.25, talk, { rate: 4, amount: 1 }));
     for (const m of moves) {
       switch (m.type) {
         case 'walk':

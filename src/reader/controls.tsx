@@ -3,9 +3,10 @@
  * the title, night mode, music, hide the bar), a round button that brings the bar back, and the bottom bar with the
  * arrows and the page count. Every control is at least 48 pt (grown-ups' fingers; the child only looks).
  */
-import { Pressable, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
+import { StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
 
 import { AppText } from '@/components/app-text';
+import { Tap } from '@/components/tap';
 import { RADIUS, type ReaderLook } from '@/constants/ui';
 import { useTarget } from '@/intro/tour';
 import type { Target } from '@/intro/script';
@@ -24,21 +25,17 @@ export function IconButton({ glyph, label, onPress, look, active, target, style,
   const t = useTarget(target);
   return (
     <View {...t} style={style}>
-      <Pressable
+      <Tap
         onPress={onPress}
-        accessibilityRole="button"
         accessibilityLabel={label}
         accessibilityState={active === undefined ? undefined : { selected: active }}
         testID={testID}
         hitSlop={6}
-        style={({ pressed }) => [
-          styles.icon,
-          { width: size, height: size, borderRadius: size / 2, backgroundColor: active ? look.chip : 'transparent' },
-          pressed && styles.pressed,
-        ]}
+        scale={0.88}
+        style={[styles.icon, { width: size, height: size, borderRadius: size / 2, backgroundColor: active ? look.chip : 'transparent' }]}
       >
         <AppText style={[styles.glyph, { color: look.text, opacity: active === false ? 0.45 : 1 }]}>{glyph}</AppText>
-      </Pressable>
+      </Tap>
     </View>
   );
 }
@@ -58,10 +55,9 @@ export function TopBar({ title, look, night, music, onBack, onNight, onMusic, on
   return (
     <View style={styles.top}>
       <View {...home}>
-        <Pressable onPress={onBack} accessibilityRole="button" accessibilityLabel={labels.back} testID="reader-back" hitSlop={6}
-          style={({ pressed }) => [styles.back, { backgroundColor: look.chip }, pressed && styles.pressed]}>
+        <Tap onPress={onBack} accessibilityLabel={labels.back} testID="reader-back" hitSlop={6} style={[styles.back, { backgroundColor: look.chip }]}>
           <AppText style={[styles.backText, { color: look.text }]} numberOfLines={1}>‹ {labels.back}</AppText>
-        </Pressable>
+        </Tap>
       </View>
       <AppText style={[styles.title, { color: look.soft }]} numberOfLines={1}>{title}</AppText>
       <IconButton glyph="☾" label={night ? labels.day : labels.night} active={night} onPress={onNight} look={look} target="night" testID="reader-night" />
@@ -103,10 +99,9 @@ export function Button({ label, onPress, look, primary, target, testID }: {
   const t = useTarget(target);
   return (
     <View {...t} style={styles.buttonWrap}>
-      <Pressable onPress={onPress} accessibilityRole="button" testID={testID}
-        style={({ pressed }) => [styles.button, { backgroundColor: primary ? look.button : look.chip }, pressed && styles.pressed]}>
+      <Tap onPress={onPress} testID={testID} scale={0.97} style={[styles.button, { backgroundColor: primary ? look.button : look.chip }]}>
         <AppText style={[styles.buttonText, { color: primary ? look.buttonText : look.text }]}>{label}</AppText>
-      </Pressable>
+      </Tap>
     </View>
   );
 }
@@ -114,7 +109,6 @@ export function Button({ label, onPress, look, primary, target, testID }: {
 const styles = StyleSheet.create({
   icon: { alignItems: 'center', justifyContent: 'center' },
   glyph: { fontSize: 24, lineHeight: 30, fontWeight: '700' },
-  pressed: { opacity: 0.7, transform: [{ scale: 0.96 }] },
   top: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: 8, minHeight: 56 },
   back: { minHeight: 44, paddingHorizontal: 14, borderRadius: RADIUS.pill, justifyContent: 'center', maxWidth: 220 },
   backText: { fontSize: 16, fontWeight: '700' },

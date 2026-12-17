@@ -15,7 +15,17 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ScrollView, StyleSheet, View, useWindowDimensions } from 'react-native';
 import { GestureDetector, useExclusiveGestures, usePanGesture, useTapGesture } from 'react-native-gesture-handler';
-import Animated, { FadeIn, useReducedMotion } from 'react-native-reanimated';
+import Animated, {
+  FadeIn,
+  interpolateColor,
+  useAnimatedStyle,
+  useReducedMotion,
+  useSharedValue,
+  withSpring,
+  withTiming,
+  type SharedValue,
+} from 'react-native-reanimated';
+import { scheduleOnRN } from 'react-native-worklets';
 
 import { music, refreshMusic } from '@/audio';
 import { AppText } from '@/components/app-text';
@@ -29,9 +39,15 @@ import { Button, IconButton, NavBar, TopBar } from '@/reader/controls';
 import { FactsSheet } from '@/reader/FactsSheet';
 import { fitText, LINE_HEIGHT } from '@/reader/fit';
 import { StoryPicture } from '@/reader/StoryPicture';
+import { log, usePressable, useReport } from '@/e2e/probe';
+import { turn as turnFeel } from '@/feel';
 import { setSettings, useSettings } from '@/state/settings';
 
-const SWIPE = 50;
+/** a swipe turns the page past a quarter of the picture's width, or when flicked */
+const SWIPE_SHARE = 0.25;
+const FLICK = 650;
+/** the page settling back or arriving: soft, no bounce to speak of */
+const SETTLE = { damping: 22, stiffness: 180, mass: 0.9 };
 
 export default function Read() {
   const { slug, at } = useLocalSearchParams<{ slug: string; at?: string }>();
@@ -59,6 +75,7 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   const tourAt = step && step.at !== 'library' ? (step.at === 'cover' ? 0 : step.at === 'end' ? N + 1 : (step.page ?? 1)) : null;
   const screen = tourAt ?? own;
   const [facts, setFacts] = useState(false);
+  const [overflow, setOverflow] = useState<{ page: number; over: number } | null>(null);
   const started = useRef(false);
 
   const landscape = width > height;
@@ -92,6 +109,66 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
     return () => clearTimeout(id);
   }, [screen, width, height, barHidden, step]);
 
+  // ── the page follows the finger (UI thread): it slides with the swipe, the picture a little ahead of the text
+  // (parallax), fades as it leaves, and the next one springs in from the other side. Arrows and taps do the same.
+  const drag = useSharedValue(0);
+  const locked = useSharedValue(false);
+  const canPrevSv = useSharedValue(false);
+  const canNextSv = useSharedValue(false);
+  const widthSv = useSharedValue(width);
+  useEffect(() => {
+    locked.set(!!step);
+    canPrevSv.set(screen > 0);
+    canNextSv.set(screen <= N);
+    widthSv.set(width);
+  }, [step, screen, N, width, locked, canPrevSv, canNextSv, widthSv]);
+  const turnBy = useRef<(dir: number) => void>(() => {});
+  useEffect(() => {
+    turnBy.current = (dir: number) => {
+      if (dir > 0) next();
+      else prev();
+    };
+  });
+  const arrive = useCallback(
+    (dir: number) => {
+      turnBy.current(dir);
+      turnFeel();
+      log({ turn: dir });
+      if (reduced) return drag.set(0);
+      drag.set(dir * width * 0.22);
+      drag.set(withSpring(0, SETTLE));
+    },
+    [drag, reduced, width],
+  );
+  const flip = useCallback(
+    (dir: number) => {
+      if ((dir > 0 && screen > N) || (dir < 0 && screen <= 0)) return;
+      if (reduced) return arrive(dir);
+      drag.set(
+        withTiming(-dir * width * 0.32, { duration: 170 }, (done) => {
+          if (done) scheduleOnRN(arrive, dir);
+        }),
+      );
+    },
+    [arrive, drag, reduced, screen, N, width],
+  );
+  // night and day cross-fade (0.7 s) instead of flipping
+  const nightP = useSharedValue(night ? 1 : 0);
+  useEffect(() => {
+    nightP.set(reduced ? (night ? 1 : 0) : withTiming(night ? 1 : 0, { duration: 700 }));
+  }, [night, reduced, nightP]);
+  const rootStyle = useAnimatedStyle(() => ({ backgroundColor: interpolateColor(nightP.value, [0, 1], [READER.day.bg, READER.night.bg]) }));
+  const leave = (k: number) => {
+    'worklet';
+    const w = Math.max(1, widthSv.value);
+    return 1 - Math.min(1, Math.abs(drag.value) / (w * 0.45)) * 0.85 * k;
+  };
+  const picStyle = useAnimatedStyle(() => ({ transform: [{ translateX: drag.value }], opacity: leave(0.6) }));
+  const bodyStyle = useAnimatedStyle(() => ({ transform: [{ translateX: drag.value * 0.7 }], opacity: leave(1) }));
+  // e2e: the same turns a swipe makes
+  usePressable('reader-swipe-next', () => flip(1));
+  usePressable('reader-swipe-prev', () => flip(-1));
+
   const scene = useMemo(() => (screen === 0 ? book.cover : screen > N ? endScene(book) : book.pages[screen - 1]!), [screen, book, N]);
 
   // ── layout ──────────────────────────────────────────────────────────────────────────────────────────────────
@@ -101,7 +178,8 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   let col: { w: number; h: number };
   if (landscape) {
     const availH = height;
-    const w = Math.round(Math.min(width * 0.64, availH * 1.6));
+    // phones in landscape keep a readable text column (≥ 40 % of the width); tablets give the picture 64 %
+    const w = Math.round(Math.min((width - insets.left - insets.right) * (tablet ? 0.64 : 0.58), availH * 1.6));
     pic = { w: w + insets.left, h: availH };
     col = { w: width - pic.w - insets.right, h: height - insets.top - insets.bottom - barH - navH };
   } else {
@@ -115,21 +193,39 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
 
   // ── turning: swipe the picture, or tap its edges ────────────────────────────────────────────────────────────
   const pan = usePanGesture({
-    runOnJS: true,
     activeOffsetX: [-14, 14],
     failOffsetY: [-24, 24],
+    onUpdate: (e) => {
+      'worklet';
+      if (locked.value) return;
+      const x = e.translationX;
+      // no page that way: it only gives a little (rubber band)
+      const blocked = (x < 0 && !canNextSv.value) || (x > 0 && !canPrevSv.value);
+      drag.set(blocked ? x * 0.18 : x);
+    },
     onDeactivate: (e) => {
-      if (tourStep()) return;
-      if (e.translationX < -SWIPE) next();
-      else if (e.translationX > SWIPE) prev();
+      'worklet';
+      if (locked.value) return;
+      const w = Math.max(1, widthSv.value);
+      const dir = e.translationX < -w * SWIPE_SHARE || e.velocityX < -FLICK ? 1 : e.translationX > w * SWIPE_SHARE || e.velocityX > FLICK ? -1 : 0;
+      const ok = dir > 0 ? canNextSv.value : dir < 0 ? canPrevSv.value : false;
+      if (!ok) {
+        drag.set(withSpring(0, SETTLE));
+        return;
+      }
+      drag.set(
+        withTiming(-dir * w * 0.45, { duration: 160 }, (done) => {
+          if (done) scheduleOnRN(arrive, dir);
+        }),
+      );
     },
   });
   const tap = useTapGesture({
     runOnJS: true,
     onActivate: (e) => {
       if (tourStep()) return;
-      if (e.x > pic.w * 0.7) next();
-      else if (e.x < pic.w * 0.3) prev();
+      if (e.x > pic.w * 0.7) flip(1);
+      else if (e.x < pic.w * 0.3) flip(-1);
     },
   });
   const gesture = useExclusiveGestures(pan, tap);
@@ -166,7 +262,7 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
       );
     const text = textOf(book.pages[screen - 1]!.text, lang);
     const size = fitText(text, cardW - textPad * 2, cardH - textPad * 2, 14.5, maxSize);
-    return <PageText key={screen} text={text} size={size} look={look} reduced={reduced} />;
+    return <PageText key={screen} text={text} size={size} look={look} reduced={reduced} nightP={nightP} screen={screen} onFit={setOverflow} />;
   })();
 
   const top = !barHidden ? (
@@ -174,7 +270,7 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
       onMusic={toggleMusic} onHide={() => setBar(true)} labels={labels} />
   ) : null;
   const nav = navH ? (
-    <NavBar look={look} n={screen} total={N} canPrev={screen > 0} canNext={screen <= N} onPrev={prev} onNext={next}
+    <NavBar look={look} n={screen} total={N} canPrev={screen > 0} canNext={screen <= N} onPrev={() => flip(-1)} onNext={() => flip(1)}
       labels={{ prev: ui.prev, next: ui.next, page: fill(ui.page, { n: screen, total: N }) }} />
   ) : null;
   const showBar = barHidden ? (
@@ -184,20 +280,34 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
 
   const picture = (
     <GestureDetector gesture={gesture}>
-      <View {...picTarget} style={{ width: pic.w, height: pic.h }}>
-        <StoryPicture book={book.slug} scene={scene} seed={screen + 1} width={pic.w} height={pic.h} still={reduced} paused={facts} />
+      <View {...picTarget} style={{ width: pic.w, height: pic.h, overflow: 'hidden' }}>
+        <Animated.View style={picStyle}>
+          <StoryPicture book={book.slug} scene={scene} seed={screen + 1} width={pic.w} height={pic.h} still={reduced} paused={facts} />
+        </Animated.View>
       </View>
     </GestureDetector>
   );
 
+  useReport('reader', {
+    slug: book.slug,
+    screen,
+    pages: N,
+    night,
+    music: settings.music,
+    bar: !barHidden,
+    facts,
+    over: overflow?.page === screen ? overflow.over : 0,
+    landscape,
+  });
+
   return (
-    <View style={[styles.root, { backgroundColor: look.bg }]} testID="reader">
+    <Animated.View style={[styles.root, rootStyle]} testID="reader">
       {landscape ? (
         <View style={styles.row}>
           {picture}
           <View style={[styles.col, { width: col.w + insets.right, paddingTop: insets.top, paddingBottom: insets.bottom, paddingRight: insets.right }]}>
             {top}
-            <View style={styles.flex}>{body}</View>
+            <Animated.View style={[styles.flex, bodyStyle]}>{body}</Animated.View>
             {nav}
           </View>
         </View>
@@ -206,31 +316,48 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
           <View style={{ height: insets.top + barH, paddingTop: insets.top, paddingLeft: insets.left, paddingRight: insets.right, backgroundColor: look.bg }}>{top}</View>
           {picture}
           <View style={[styles.flex, { paddingLeft: insets.left, paddingRight: insets.right }]}>
-            {body}
+            <Animated.View style={[styles.flex, bodyStyle]}>{body}</Animated.View>
             {nav}
           </View>
         </View>
       )}
       {showBar}
       <FactsSheet open={facts} onClose={() => setFacts(false)} book={book} lang={lang} title={ui.facts} />
-    </View>
+    </Animated.View>
   );
 }
 
-function PageText({ text, size, look, reduced }: { text: string; size: number; look: ReaderLook; reduced: boolean }) {
+function PageText({ text, size, look, reduced, nightP, screen, onFit }: {
+  text: string;
+  screen: number;
+  size: number;
+  look: ReaderLook;
+  reduced: boolean;
+  nightP: SharedValue<number>;
+  /** how many points the text is taller than its card (0 = it fits without scrolling) */
+  onFit: (f: { page: number; over: number }) => void;
+}) {
   const t = useTarget('text');
+  const box = useRef({ h: 0, c: 0 });
+  const fit = () => {
+    if (box.current.h && box.current.c) onFit({ page: screen, over: Math.max(0, Math.round(box.current.c - box.current.h)) });
+  };
+  const card = useAnimatedStyle(() => ({ backgroundColor: interpolateColor(nightP.value, [0, 1], [READER.day.card, READER.night.card]) }));
+  const ink = useAnimatedStyle(() => ({ color: interpolateColor(nightP.value, [0, 1], [READER.day.text, READER.night.text]) }));
   return (
-    <View {...t} style={[styles.card, { backgroundColor: look.card, borderColor: look.ring }]}>
-      <ScrollView contentContainerStyle={styles.cardBody} showsVerticalScrollIndicator={false}>
+    <Animated.View {...t} style={[styles.card, { borderColor: look.ring }, card]}>
+      <ScrollView contentContainerStyle={styles.cardBody} showsVerticalScrollIndicator={false}
+        onLayout={(e) => { box.current.h = e.nativeEvent.layout.height; fit(); }}
+        onContentSizeChange={(_, h) => { box.current.c = h; fit(); }}>
         <Animated.Text
-          entering={reduced ? undefined : FadeIn.duration(600)}
-          style={[styles.text, { color: look.text, fontSize: size, lineHeight: size * LINE_HEIGHT }]}
+          entering={reduced ? undefined : FadeIn.duration(700)}
+          style={[styles.text, { fontSize: size, lineHeight: size * LINE_HEIGHT }, ink]}
           testID="reader-text"
         >
           {text}
         </Animated.Text>
       </ScrollView>
-    </View>
+    </Animated.View>
   );
 }
 

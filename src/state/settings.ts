@@ -17,10 +17,12 @@ export interface Settings {
   place: Record<string, number>;
   /** Bob the pheasant's intro was seen (or skipped) */
   introSeen: boolean;
+  /** soft haptics on buttons and page turns */
+  haptics: boolean;
 }
 
 const KEY = 'bajki.settings.v1';
-const DEFAULTS: Settings = { lang: 'auto', night: true, music: true, barHidden: null, place: {}, introSeen: false };
+const DEFAULTS: Settings = { lang: 'auto', night: true, music: true, barHidden: null, place: {}, introSeen: false, haptics: true };
 let current: Settings | null = null;
 const listeners = new Set<() => void>();
 
