@@ -30,6 +30,8 @@ export default {
     "gate.cancel": "Cancelar",
     "facts.open": "Abrir la fuente",
     "grownups.reading": "Ajustes de lectura",
+    "grownups.hapticsOn": "Vibración suave: activada",
+    "grownups.hapticsOff": "Vibración suave: desactivada",
   },
   numbers: ["cero", "uno", "dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho", "nueve"],
 } satisfies Locale;

@@ -4,13 +4,15 @@
  * a child, and Bob the pheasant's intro again. The grown-ups' corner (behind the gate) is the small button on top.
  * Follows night mode like the reader (night by default).
  * Apple TV: every card is one focusable tile (select = Read), the first one has the focus; the grown-ups' button and
- * Bob's replay take the focus too. The focus ring is calm and still (platform/tv.ts).
+ * Bob's replay take the focus too. The focus ring is calm and still (platform/tv.ts), the covers do not breathe.
  */
 import { router, useFocusEffect, type Href } from 'expo-router';
 import { useCallback, useEffect, useRef } from 'react';
-import { Pressable, ScrollView, StyleSheet, TVFocusGuideView, View, useWindowDimensions, type ScrollViewInstance } from 'react-native';
+import { ScrollView, StyleSheet, TVFocusGuideView, View, useWindowDimensions, type ScrollViewInstance } from 'react-native';
+import Animated, { Easing, FadeInDown, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withRepeat, withTiming } from 'react-native-reanimated';
 
 import { AppText } from '@/components/app-text';
+import { Tap } from '@/components/tap';
 import { useAppInsets } from '@/components/insets';
 import { READER, RADIUS, type ReaderLook } from '@/constants/ui';
 import { sections, textOf, type AppBook } from '@/content';
@@ -20,7 +22,8 @@ import { devOpen, devTourStep } from '@/state/dev';
 import { remeasure, startTour, TOUR_BOOK, useTarget, useTourStep } from '@/intro/tour';
 import { Button } from '@/reader/controls';
 import { StoryPicture } from '@/reader/StoryPicture';
-import { focusRing, tourFilter, TV } from '@/platform/tv';
+import { useReport } from '@/e2e/probe';
+import { tourFilter, TV } from '@/platform/tv';
 import { useSettings } from '@/state/settings';
 
 export default function Library() {
@@ -76,6 +79,8 @@ export default function Library() {
   const cardW = (inner - (cols - 1) * 14) / cols;
   const groups = sections(lang);
   const how = [ui.how[1], ui.how[3]].filter(Boolean) as string[];
+  useReport('library', { lang, night: settings.night, books: groups.flatMap((g) => g.books.map((b) => b.slug)), h: ui.h });
+  let order = 0;
 
   return (
     <View style={[styles.root, { backgroundColor: look.bg }]} testID="library">
@@ -87,10 +92,9 @@ export default function Library() {
             <AppText style={[styles.kicker, { color: look.soft }]}>{ui.kicker}</AppText>
             <AppText style={[styles.h1, { color: look.text }]} accessibilityRole="header">{ui.h}</AppText>
           </View>
-          <Pressable onPress={() => router.push('/grown-ups')} accessibilityRole="button" testID="library-grownups" hitSlop={6}
-            style={({ pressed, focused }) => [styles.grown, { backgroundColor: look.chip }, pressed && styles.pressed, focusRing(focused, settings.night)]}>
+          <Tap onPress={() => router.push('/grown-ups')} testID="library-grownups" hitSlop={6} style={[styles.grown, { backgroundColor: look.chip }]} night={settings.night}>
             <AppText style={[styles.grownText, { color: look.text }]}>{t('grownups.title')}</AppText>
-          </Pressable>
+          </Tap>
         </TVFocusGuideView>
         <AppText style={[styles.lead, { color: look.soft }]}>{ui.homeLead ?? ui.lead}</AppText>
         {groups.map((g, gi) => {
@@ -98,7 +102,7 @@ export default function Library() {
           return (
             <Section key={g.id} title={g.title} look={look} shelf={shelf}>
               {g.books.map((b, i) => (
-                <Card key={b.slug} book={b} width={cardW} look={look} lang={lang} ui={ui} target={shelf && i === 0}
+                <Card key={b.slug} book={b} width={cardW} look={look} lang={lang} ui={ui} target={shelf && i === 0} order={order++}
                   night={settings.night} first={TV && !step && shelf && i === 0} />
               ))}
             </Section>
@@ -127,24 +131,33 @@ function Section({ title, look, shelf, children }: { title: string | null; look:
   );
 }
 
-function Card({ book, width, look, lang, ui, target, night, first }: {
+function Card({ book, width, look, lang, ui, target, order, night, first }: {
   book: AppBook;
   width: number;
   look: ReaderLook;
   lang: string;
   ui: ReturnType<typeof useUi>;
   target: boolean;
+  order: number;
   night: boolean;
   first: boolean;
 }) {
+  const reduced = useReducedMotion() || TV;
+  // the cover breathes very gently (a 1 % swell over 7 s, each card in its own phase), on the UI thread
+  const breath = useSharedValue(0);
+  useEffect(() => {
+    if (reduced) return;
+    breath.set(withDelay(order * 900, withRepeat(withTiming(1, { duration: 3500, easing: Easing.inOut(Easing.sin) }), -1, true)));
+  }, [reduced, order, breath]);
+  const swell = useAnimatedStyle(() => ({ transform: [{ scale: 1.012 + 0.012 * breath.value }, { translateY: -2 * breath.value }] }));
   const h = Math.round(width / 1.6);
   const open = () => router.push(`/read/${book.slug}`);
   const meta = [book.minutes ? fill(ui.minutes, { n: book.minutes }) : null, fill(ui.pages, { n: book.pages.length })].filter(Boolean).join(' · ');
   if (TV) {
     // one tile for the remote: select opens the story; "Read" is its label
     return (
-      <Pressable onPress={open} hasTVPreferredFocus={first} accessibilityRole="button" accessibilityLabel={textOf(book.title, lang)} testID={`card-${book.slug}`}
-        style={({ focused }) => [styles.card, { width, backgroundColor: look.card, borderColor: look.ring }, focusRing(focused, night)]}>
+      <Tap onPress={open} hasTVPreferredFocus={first} accessibilityLabel={textOf(book.title, lang)} testID={`card-${book.slug}`} night={night}
+        style={[styles.card, { width, backgroundColor: look.card, borderColor: look.ring }]}>
         <StoryPicture book={book.slug} scene={book.cover} seed={1} width={width} height={h} still />
         <View style={styles.cardBody}>
           <AppText style={[styles.cardTitle, { color: look.text }]}>{textOf(book.title, lang)}</AppText>
@@ -152,21 +165,29 @@ function Card({ book, width, look, lang, ui, target, night, first }: {
           <AppText style={[styles.small, { color: look.soft }]}>{meta}</AppText>
           <Button label={ui.read} onPress={open} look={look} primary target={target ? 'read' : undefined} testID={`read-${book.slug}`} focusable={false} />
         </View>
-      </Pressable>
+      </Tap>
     );
   }
   return (
-    <View style={[styles.card, { width, backgroundColor: look.card, borderColor: look.ring }]} testID={`card-${book.slug}`}>
-      <Pressable onPress={open} accessibilityRole="imagebutton" accessibilityLabel={textOf(book.title, lang)}>
-        <StoryPicture book={book.slug} scene={book.cover} seed={1} width={width} height={h} still />
-      </Pressable>
+    <Animated.View
+      entering={reduced ? undefined : FadeInDown.delay(120 + order * 110).duration(600).easing(Easing.out(Easing.cubic))}
+      style={[styles.card, { width, backgroundColor: look.card, borderColor: look.ring }]}
+      testID={`card-${book.slug}`}
+    >
+      <Tap onPress={open} accessibilityRole="imagebutton" accessibilityLabel={textOf(book.title, lang)} scale={0.98} testID={`cover-${book.slug}`}>
+        <View style={{ width, height: h, overflow: 'hidden' }}>
+          <Animated.View style={swell}>
+            <StoryPicture book={book.slug} scene={book.cover} seed={1} width={width} height={h} still />
+          </Animated.View>
+        </View>
+      </Tap>
       <View style={styles.cardBody}>
         <AppText style={[styles.cardTitle, { color: look.text }]}>{textOf(book.title, lang)}</AppText>
         <AppText style={[styles.cardBlurb, { color: look.soft }]} numberOfLines={4}>{textOf(book.blurb, lang)}</AppText>
         <AppText style={[styles.small, { color: look.soft }]}>{meta}</AppText>
         <Button label={ui.read} onPress={open} look={look} primary target={target ? 'read' : undefined} testID={`read-${book.slug}`} />
       </View>
-    </View>
+    </Animated.View>
   );
 }
 
@@ -181,7 +202,6 @@ const styles = StyleSheet.create({
   small: { fontSize: 13, lineHeight: 18, fontWeight: '600' },
   grown: { minHeight: 44, paddingHorizontal: 14, borderRadius: RADIUS.pill, justifyContent: 'center' },
   grownText: { fontSize: 14, fontWeight: '700' },
-  pressed: { opacity: 0.7 },
   section: { gap: 12 },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 14 },
   card: { borderRadius: RADIUS.card, borderWidth: 1, overflow: 'hidden' },

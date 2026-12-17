@@ -12,6 +12,9 @@ import { Pressable, StyleSheet, View } from 'react-native';
 import Animated, { cancelAnimation, Easing, ReduceMotion, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 
 import { AppText } from '@/components/app-text';
+import { Tap } from '@/components/tap';
+import { log, usePressable } from '@/e2e/probe';
+import { unlock } from '@/feel';
 import { ACCENTS, NIGHT, RADIUS } from '@/constants/ui';
 import { numberWord, useLang, useT } from '@/i18n';
 import { focusRing } from '@/platform/tv';
@@ -57,11 +60,22 @@ export function ParentalGate({ onPass, onFail }: { onPass: () => void; onFail: (
     hold.set(withTiming(0, { duration: 300, reduceMotion: ReduceMotion.Never }));
   };
   const fillStyle = useAnimatedStyle(() => ({ width: `${hold.value * 100}%` }));
+  const answer = (n: number) => {
+    log({ gateAnswer: n === question.answer ? 'right' : 'wrong' });
+    if (n === question.answer) {
+      unlock();
+      onPass();
+    } else onFail();
+  };
+  // e2e: a full 3 s hold (the suites cannot hold a finger down)
+  usePressable(stage === 'hold' ? 'gate-hold' : undefined, () => setStage('question'));
+  usePressable(stage === 'question' ? 'gate-right' : undefined, () => answer(question.answer));
+  usePressable(stage === 'question' ? 'gate-wrong' : undefined, () => answer(question.options.find((n) => n !== question.answer) ?? -1));
 
   const cancel = (
-    <Pressable onPress={onFail} accessibilityRole="button" accessibilityLabel={t('gate.cancel')} testID="gate-cancel" style={({ focused }) => [styles.cancel, focusRing(focused)]}>
+    <Tap onPress={onFail} accessibilityLabel={t('gate.cancel')} testID="gate-cancel" style={styles.cancel}>
       <AppText style={styles.cancelText}>{t('gate.cancel')}</AppText>
-    </Pressable>
+    </Tap>
   );
 
   if (stage === 'hold') {
@@ -87,16 +101,9 @@ export function ParentalGate({ onPass, onFail }: { onPass: () => void; onFail: (
       <AppText style={styles.body} testID="gate-question">{t('gate.question', { a: numberWord(lang, question.a), b: numberWord(lang, question.b) })}</AppText>
       <View style={styles.options}>
         {question.options.map((n) => (
-          <Pressable
-            key={n}
-            testID={`gate-answer-${n}`}
-            onPress={() => (n === question.answer ? onPass() : onFail())}
-            accessibilityRole="button"
-            accessibilityLabel={String(n)}
-            style={({ pressed, focused }) => [styles.option, pressed && styles.pressed, focusRing(focused)]}
-          >
+          <Tap key={n} testID={`gate-answer-${n}`} onPress={() => answer(n)} accessibilityLabel={String(n)} haptic={false} scale={0.92} style={styles.option}>
             <AppText style={styles.optionText}>{n}</AppText>
-          </Pressable>
+          </Tap>
         ))}
       </View>
       {cancel}
@@ -138,6 +145,5 @@ const styles = StyleSheet.create({
   },
   cancel: { paddingHorizontal: 24, paddingVertical: 12, minHeight: 48, justifyContent: 'center' },
   cancelText: { fontSize: 18, fontWeight: '600', color: NIGHT.faint },
-  pressed: { transform: [{ scale: 0.96 }] },
   optionText: { fontSize: 34, fontWeight: '700', color: NIGHT.text },
 });

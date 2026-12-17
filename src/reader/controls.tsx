@@ -2,21 +2,22 @@
  * The reader's controls, as on the site's mobile reader (ReaderPage.tsx): a slim top bar (back to all stories,
  * the title, night mode, music, hide the bar), a round button that brings the bar back, and the bottom bar with the
  * arrows and the page count. Every control is at least 48 pt (grown-ups' fingers; the child only looks).
- * Apple TV: controls take the remote's focus (a calm ring, tv.ts), the page arrows are only a picture of the remote's
- * left/right (not focusable), there is no "hide the bar" (the bar is part of the TV layout), and `focusable` lets the
- * reader keep the top bar out of the way while pages are turned with left/right.
+ * Apple TV: controls take the remote's focus (Tap's calm ring), the page arrows are only a picture of the remote's
+ * left/right (not focusable), there is no "hide the bar" and no title (the narrow column keeps the room), and
+ * `onFocusChange` tells the reader when the focus is in the top bar (then left/right move along it).
  */
-import { Pressable, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
+import { StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
 
 import { AppText } from '@/components/app-text';
+import { Tap } from '@/components/tap';
 import { READER, RADIUS, type ReaderLook } from '@/constants/ui';
 import { useTarget } from '@/intro/tour';
 import type { Target } from '@/intro/script';
-import { focusRing, TV, tvSize } from '@/platform/tv';
+import { TV, tvSize } from '@/platform/tv';
 
 const nightOf = (look: ReaderLook) => look.bg === READER.night.bg;
 
-export function IconButton({ glyph, label, onPress, look, active, target, style, testID, size: phoneSize = 48, focusable, preferredFocus, onFocusChange }: {
+export function IconButton({ glyph, label, onPress, look, active, target, style, testID, size: phoneSize = 48, focusable, onFocusChange }: {
   glyph: string;
   label: string;
   onPress: () => void;
@@ -27,33 +28,27 @@ export function IconButton({ glyph, label, onPress, look, active, target, style,
   testID?: string;
   size?: number;
   focusable?: boolean;
-  preferredFocus?: boolean;
   onFocusChange?: (focused: boolean) => void;
 }) {
   const t = useTarget(target);
   const size = tvSize(phoneSize);
-  const focus = onFocusChange ? { onFocus: () => onFocusChange(true), onBlur: () => onFocusChange(false) } : {};
   return (
     <View {...t} style={style}>
-      <Pressable
+      <Tap
         onPress={onPress}
-        focusable={focusable}
-        hasTVPreferredFocus={preferredFocus}
-        {...focus}
-        accessibilityRole="button"
         accessibilityLabel={label}
         accessibilityState={active === undefined ? undefined : { selected: active }}
         testID={testID}
         hitSlop={6}
-        style={({ pressed, focused }) => [
-          styles.icon,
-          { width: size, height: size, borderRadius: size / 2, backgroundColor: active ? look.chip : 'transparent' },
-          pressed && styles.pressed,
-          focusRing(focused, nightOf(look)),
-        ]}
+        scale={0.88}
+        focusable={focusable}
+        night={nightOf(look)}
+        onFocus={onFocusChange && (() => onFocusChange(true))}
+        onBlur={onFocusChange && (() => onFocusChange(false))}
+        style={[styles.icon, { width: size, height: size, borderRadius: size / 2, backgroundColor: active ? look.chip : 'transparent' }]}
       >
         <AppText style={[styles.glyph, { color: look.text, opacity: active === false ? 0.45 : 1 }]}>{glyph}</AppText>
-      </Pressable>
+      </Tap>
     </View>
   );
 }
@@ -72,16 +67,14 @@ export function TopBar({ title, look, night, music, onBack, onNight, onMusic, on
   onFocusChange?: (focused: boolean) => void;
 }) {
   const home = useTarget('home');
-  const focus = onFocusChange ? { onFocus: () => onFocusChange(true), onBlur: () => onFocusChange(false) } : {};
   return (
     <View style={[styles.top, TV && styles.topTV]}>
       <View {...home}>
-        <Pressable onPress={onBack} accessibilityRole="button" accessibilityLabel={labels.back} testID="reader-back" hitSlop={6} {...focus}
-          style={({ pressed, focused }) => [styles.back, { backgroundColor: look.chip }, pressed && styles.pressed, focusRing(focused, nightOf(look))]}>
+        <Tap onPress={onBack} accessibilityLabel={labels.back} testID="reader-back" hitSlop={6} style={[styles.back, { backgroundColor: look.chip }]}
+          night={nightOf(look)} onFocus={onFocusChange && (() => onFocusChange(true))} onBlur={onFocusChange && (() => onFocusChange(false))}>
           <AppText style={[styles.backText, { color: look.text }]} numberOfLines={1}>‹ {labels.back}</AppText>
-        </Pressable>
+        </Tap>
       </View>
-      {/* TV: the narrow column keeps the room for the controls */}
       <AppText style={[styles.title, { color: look.soft }]} numberOfLines={1}>{TV ? '' : title}</AppText>
       <IconButton glyph="☾" label={night ? labels.day : labels.night} active={night} onPress={onNight} look={look} target="night" testID="reader-night"
         onFocusChange={onFocusChange} />
@@ -127,10 +120,9 @@ export function Button({ label, onPress, look, primary, target, testID, focusabl
   const t = useTarget(target);
   return (
     <View {...t} style={styles.buttonWrap}>
-      <Pressable onPress={onPress} accessibilityRole="button" testID={testID} focusable={focusable} hasTVPreferredFocus={preferredFocus}
-        style={({ pressed, focused }) => [styles.button, { backgroundColor: primary ? look.button : look.chip }, pressed && styles.pressed, focusRing(focused, nightOf(look))]}>
+      <Tap onPress={onPress} testID={testID} scale={0.97} focusable={focusable} hasTVPreferredFocus={preferredFocus} night={nightOf(look)} style={[styles.button, { backgroundColor: primary ? look.button : look.chip }]}>
         <AppText style={[styles.buttonText, { color: primary ? look.buttonText : look.text }]}>{label}</AppText>
-      </Pressable>
+      </Tap>
     </View>
   );
 }
@@ -138,7 +130,6 @@ export function Button({ label, onPress, look, primary, target, testID, focusabl
 const styles = StyleSheet.create({
   icon: { alignItems: 'center', justifyContent: 'center' },
   glyph: { fontSize: 24, lineHeight: 30, fontWeight: '700' },
-  pressed: { opacity: 0.7, transform: [{ scale: 0.96 }] },
   top: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: 8, minHeight: 56 },
   topTV: { gap: 16, minHeight: 90 },
   back: { minHeight: tvSize(44), paddingHorizontal: tvSize(14), borderRadius: RADIUS.pill, justifyContent: 'center', maxWidth: tvSize(220) },

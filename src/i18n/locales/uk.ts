@@ -30,6 +30,8 @@ export default {
     "gate.cancel": "Скасувати",
     "facts.open": "Відкрити джерело",
     "grownups.reading": "Налаштування читання",
+    "grownups.hapticsOn": "Легка вібрація: увімкнено",
+    "grownups.hapticsOff": "Легка вібрація: вимкнено",
   },
   numbers: ["нуль", "один", "два", "три", "чотири", "п'ять", "шість", "сім", "вісім", "дев'ять"],
 } satisfies Locale;

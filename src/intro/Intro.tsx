@@ -1,27 +1,36 @@
 /**
  * Bob the pheasant's intro on top of the app (root layout): the screen dims softly except for a lit, rounded hole
  * around the control of the step; Bob stands by his speech bubble on the other half of the screen, turned to the
- * control, and says the line (recorded voice in pl/en, the bubble in every language). "Next" goes on, "Skip" ends it;
- * nothing moves by itself, nothing flashes. Replay: the library's how-to card, or the grown-ups' corner.
+ * control, and says the line (recorded voice in pl/en, the bubble in every language). Now and then he leaves his spot
+ * for a big moment right in front of the camera (stage.ts: too close, a peeking eye, a slide, his tail, a huge yawn,
+ * a bow). Layers: the dim, then Bob on a full-screen canvas (he never takes a tap), then the bubble, so "Next" and
+ * "Skip" are always on top and reachable. Pages never turn by themselves; nothing flashes. Reduced motion: Bob stays
+ * by his bubble, still. Replay: the library's how-to card, or the grown-ups' corner.
  * Apple TV: "Next" takes the remote's focus and the focus stays in the bubble (Menu skips, RemoteRoot.tsx).
  */
-import { useEffect, useMemo, useRef } from 'react';
-import { Pressable, StyleSheet, TVFocusGuideView, View, useWindowDimensions } from 'react-native';
+import { useEffect, useMemo, useState } from 'react';
+import { StyleSheet, TVFocusGuideView, View, useWindowDimensions } from 'react-native';
 import Animated, { FadeIn, FadeOut, useReducedMotion } from 'react-native-reanimated';
 import { Canvas, FillType, PaintStyle, Picture, Skia } from 'react-native-skia';
 
 import { say, stopVoice } from '@/audio';
 import { AppText } from '@/components/app-text';
+import { Tap } from '@/components/tap';
+import { useReport } from '@/e2e/probe';
 import { useAppInsets } from '@/components/insets';
 import { ACCENTS, CREAM, INK, RADIUS } from '@/constants/ui';
 import { useLang, useUi } from '@/i18n';
-import { focusRing } from '@/platform/tv';
 import { useSkiaLoop } from '@/render/loop';
+import { devIntroT } from '@/state/dev';
 
 import { BobActor } from './actor';
 import { lineOf, tourUi } from './script';
-import { endTour, nextStep, remeasure, useTargetRect, useTourStep, type Rect } from './tour';
+import { boxAt, CAMEOS, darkAt, type StageCtx } from './stage';
+import { endTour, nextStep, rectOf, remeasure, useTargetRect, useTourStep, type Rect } from './tour';
 import { VOICE, VOICE_MS } from './voice';
+
+const FREEZE = devIntroT();
+const NIGHT_TINT = 'rgba(20, 17, 39, 1)';
 
 const BOB = 132;
 const PAD = 10;
@@ -35,12 +44,14 @@ export function Intro() {
   const reduced = useReducedMotion();
   const rect = useTargetRect(step && step.target !== 'none' ? step.target : undefined);
   const actor = useMemo(() => new BobActor(), []);
-  const clock = useRef(0);
+  const [laid, setLaid] = useState<{ key: string; y: number } | null>(null);
+  const cameo = step && !reduced ? CAMEOS[step.id] : undefined;
 
   const text = step ? lineOf(lang, step.id, { read: ui.read, start: ui.start, goodnight: ui.goodnight }) : '';
   const words = tourUi(lang);
 
-  // the bubble goes to the half of the screen away from the lit control
+  // the bubble goes to the half of the screen away from the lit control (no control: at the bottom, so Bob's big
+  // entrance has the screen)
   const targetMid = rect ? rect.y + rect.height / 2 : height / 2;
   const atTop = !!rect && targetMid > height * 0.5;
   const targetX = rect ? rect.x + rect.width / 2 : width / 2;
@@ -49,13 +60,26 @@ export function Intro() {
   const bobRight = targetX < width / 2; // Bob stands on the far side and looks at the control
   const bobX = bobRight ? panelLeft + panelW - BOB : panelLeft;
 
+  const faceRight = rect ? targetX > bobX + BOB / 2 : true;
+  // where Bob stands by the bubble (the empty square at the top of the panel, once the panel has laid out)
+  const stepKey = step ? `${n}-${step.id}` : '';
+  const panelY = laid?.key === stepKey ? laid.y : null;
+  const homeY = panelY ?? (!rect ? height - insets.bottom - 220 : atTop ? insets.top + 12 : height / 2);
+  const ctx: StageCtx = { W: width, H: height, home: { x: bobX + BOB / 2, y: homeY + BOB / 2, s: BOB, flip: faceRight }, picture: rectOf('picture'), target: rect };
+
   useEffect(() => {
     if (!step) return;
-    actor.face(rect ? targetX > bobX + BOB / 2 : true);
+    actor.face(faceRight);
     const ms = VOICE_MS[lang]?.[step.id];
     const talk = ms ? ms / 1000 - 0.3 : estimate(text, lang);
-    actor.act(step.act, clock.current, talk);
-    say(VOICE[lang]?.[step.id]);
+    if (cameo) actor.cameo(cameo.moves, cameo.voice, talk, cameo.done);
+    else actor.act(step.act, 0, talk);
+    if (!cameo?.voice) {
+      say(VOICE[lang]?.[step.id]);
+      return;
+    }
+    const id = setTimeout(() => say(VOICE[lang]?.[step.id]), cameo.voice * 1000);
+    return () => clearTimeout(id);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [step, lang]);
   useEffect(() => {
@@ -69,16 +93,26 @@ export function Intro() {
     return () => ids.forEach(clearTimeout);
   }, [step]);
 
-  const bob = useSkiaLoop(
+  // Bob on the whole screen: by his bubble, or right in front of the camera in a big moment; t = seconds of the step
+  const stage = useSkiaLoop(
     (c, t) => {
-      clock.current = Math.max(0, t);
-      actor.draw(c, t < 0 ? 1 : t, BOB);
+      const tt = FREEZE ?? (t < 0 ? 1 : t);
+      const dark = darkAt(cameo, tt);
+      if (dark > 0.001) {
+        const p = Skia.Paint();
+        p.setColor(Skia.Color(NIGHT_TINT));
+        p.setAlphaf(dark);
+        c.drawRect(Skia.XYWHRect(0, 0, ctx.W, ctx.H), p);
+      }
+      actor.drawAt(c, tt, boxAt(cameo, ctx, tt));
     },
-    BOB,
-    BOB,
-    { paused: !step, still: reduced, version: reduced ? step : undefined },
+    width,
+    height,
+    // a still frame is drawn again once the bubble has laid out (his spot is known then)
+    { paused: !step, still: reduced || FREEZE != null, version: step ? `${n}-${step.id}-${lang}${reduced || FREEZE != null ? `-${panelY}` : ''}` : undefined },
   );
 
+  useReport('intro', { step: step?.id ?? null, n, total, cameo: !!cameo, reduced });
   if (!step) return null;
   const last = n === total - 1;
   const hole = rect ? grow(rect, PAD) : null;
@@ -88,32 +122,32 @@ export function Intro() {
       <Animated.View key={`dim-${step.id}`} entering={reduced ? undefined : FadeIn.duration(400)} exiting={reduced ? undefined : FadeOut.duration(250)} style={StyleSheet.absoluteFill}>
         <Dim width={width} height={height} hole={hole} />
       </Animated.View>
+      <Canvas style={StyleSheet.absoluteFill} pointerEvents="none">
+        <Picture picture={stage} />
+      </Canvas>
       <Animated.View
         key={`panel-${step.id}`}
         entering={reduced ? undefined : FadeIn.duration(400)}
+        onLayout={(e) => setLaid({ key: stepKey, y: Math.round(e.nativeEvent.layout.y) })}
         style={[
           styles.panel,
           { width: panelW, left: panelLeft },
-          !rect ? { top: height / 2 - 140 } : atTop ? { top: insets.top + 12 } : { bottom: insets.bottom + 12 },
+          !rect && step.target !== 'none' ? { top: height / 2 - 140 } : atTop ? { top: insets.top + 12 } : { bottom: insets.bottom + 12 },
         ]}
       >
-        <View style={[styles.bob, { alignSelf: bobRight ? 'flex-end' : 'flex-start' }]}>
-          <Canvas style={{ width: BOB, height: BOB }} pointerEvents="none">
-            <Picture picture={bob} />
-          </Canvas>
-        </View>
+        {/* Bob's spot: he is drawn on the stage canvas behind the bubble, standing here */}
+        <View style={[styles.bob, { alignSelf: bobRight ? 'flex-end' : 'flex-start' }]} />
         <View style={styles.bubble} accessibilityLiveRegion="polite">
           <AppText style={styles.name}>{words.name}</AppText>
           <AppText style={styles.line} testID="intro-line">{text}</AppText>
           <TVFocusGuideView style={styles.row} autoFocus trapFocusUp trapFocusDown trapFocusLeft trapFocusRight>
-            <Pressable onPress={endTour} accessibilityRole="button" testID="intro-skip" hitSlop={6} style={({ pressed, focused }) => [styles.skip, pressed && styles.pressed, focusRing(focused, false)]}>
+            <Tap onPress={endTour} testID="intro-skip" hitSlop={6} style={styles.skip} night={false}>
               <AppText style={styles.skipText}>{words.skip}</AppText>
-            </Pressable>
+            </Tap>
             <AppText style={styles.count}>{`${n + 1} / ${total}`}</AppText>
-            <Pressable onPress={last ? endTour : nextStep} accessibilityRole="button" testID="intro-next" hitSlop={6} hasTVPreferredFocus
-              style={({ pressed, focused }) => [styles.next, pressed && styles.pressed, focusRing(focused, false)]}>
+            <Tap onPress={last ? endTour : nextStep} testID="intro-next" hitSlop={6} style={styles.next} night={false} hasTVPreferredFocus>
               <AppText style={styles.nextText}>{last ? words.done : words.next}</AppText>
-            </Pressable>
+            </Tap>
           </TVFocusGuideView>
         </View>
       </Animated.View>
@@ -164,7 +198,7 @@ function Dim({ width, height, hole }: { width: number; height: number; hole: Rec
 
 const styles = StyleSheet.create({
   panel: { position: 'absolute', gap: 0 },
-  bob: { width: BOB, height: BOB, marginBottom: -18, zIndex: 1 },
+  bob: { width: BOB, height: BOB, marginBottom: -18 },
   bubble: { backgroundColor: CREAM[50], borderRadius: RADIUS.card, padding: 18, gap: 10, boxShadow: '0px 6px 22px rgba(0, 0, 0, 0.28)' },
   name: { fontSize: 13, fontWeight: '800', color: ACCENTS.peach.deep, textTransform: 'uppercase', letterSpacing: 0.6 },
   line: { fontSize: 19, lineHeight: 27, color: INK.DEFAULT, fontWeight: '600' },
@@ -174,5 +208,4 @@ const styles = StyleSheet.create({
   count: { fontSize: 13, fontWeight: '700', color: INK.faint, fontVariant: ['tabular-nums'] },
   next: { minHeight: 48, paddingHorizontal: 22, borderRadius: RADIUS.pill, justifyContent: 'center', backgroundColor: INK.DEFAULT },
   nextText: { fontSize: 17, fontWeight: '800', color: '#FFFFFF' },
-  pressed: { opacity: 0.7 },
 });

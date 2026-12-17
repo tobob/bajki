@@ -30,6 +30,8 @@ export default {
     "gate.cancel": "İptal",
     "facts.open": "Kaynağı aç",
     "grownups.reading": "Okuma ayarları",
+    "grownups.hapticsOn": "Hafif titreşim: açık",
+    "grownups.hapticsOff": "Hafif titreşim: kapalı",
   },
   numbers: ["sıfır", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"],
 } satisfies Locale;

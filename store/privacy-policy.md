@@ -1,8 +1,8 @@
 # Polityka prywatności aplikacji (SZKIC dla Boba, 2026-12-17)
 
-Tekst do opublikowania na stronie aplikacji przed zgłoszeniem do sklepu (adresy z `store.config.json` →
-`privacyPolicyUrl`, dziś `https://tobob.github.io/bajki-site/privacy/`: strona do założenia, wzór
-`studio/sites/dobranoc-site`). Skrót tego tekstu jest w aplikacji: „Dla dorosłych” → „Polityka prywatności”.
+Opublikowany 2026-12-17 na pastelki.club: `https://pastelki.club/pl/apps/bajki/privacy` i `/en/apps/bajki/privacy`
+(adresy w `store.config.json` → `privacyPolicyUrl`; tekst na stronie: repo pastelki, `frontend/src/data/app-legal/bajki.json`,
+podgląd dla admina do zatwierdzenia przez Boba w „Do sprawdzenia”). Zmiana tego tekstu = zmiana tam. Skrót tego tekstu jest w aplikacji: „Dla dorosłych” → „Polityka prywatności”.
 
 Przed publikacją sprawdzić, czy nadal prawdziwe: brak sieci (aplikacja nie ma żadnego `fetch`; jedyne linki na
 zewnątrz to źródła faktów za bramką), brak uprawnień, klucze pamięci w `src/state/settings.ts`.
@@ -39,10 +39,10 @@ powiadomień. Dźwięk wycisza przełącznik wyciszenia i nie gra w tle.
 
 ## English
 
-**Privacy policy of Read-Aloud Bedtime Stories (Bajki do czytania)**
+**Privacy policy of Pastelki Bedtime Stories (Bajki do czytania)**
 Last updated: <publication date>
 
-Read-Aloud Bedtime Stories is an app of moving picture books to read aloud to children, made by tobob ("we").
+Pastelki Bedtime Stories is an app of moving picture books to read aloud to children, made by tobob ("we").
 
 **In short:** the app does not collect, send or share any data. It works completely offline.
 

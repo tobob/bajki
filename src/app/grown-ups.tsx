@@ -8,17 +8,19 @@
 import Constants from 'expo-constants';
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { Platform, Pressable, ScrollView, Settings as IOSSettings, StyleSheet, View } from 'react-native';
+import { Platform, ScrollView, Settings as IOSSettings, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { refreshMusic } from '@/audio';
 import { AppText } from '@/components/app-text';
+import { Tap } from '@/components/tap';
+import { useReport } from '@/e2e/probe';
 import { ParentalGate } from '@/components/parental-gate';
 import { ACCENTS, NIGHT, RADIUS } from '@/constants/ui';
 import { LANG_NAMES, LANGS, useLang, useT, useUi } from '@/i18n';
 import { tourUi } from '@/intro/script';
 import { startTour } from '@/intro/tour';
-import { focusRing, tourFilter } from '@/platform/tv';
+import { tourFilter, TV } from '@/platform/tv';
 import { setSettings, useSettings } from '@/state/settings';
 
 export default function GrownUps() {
@@ -29,12 +31,13 @@ export default function GrownUps() {
   // DEV screenshots: `-bajkiScreen grown-ups` skips the gate (never in release)
   const [open, setOpen] = useState(__DEV__ && Platform.OS === 'ios' && IOSSettings.get('bajkiScreen') === 'grown-ups');
   const version = Constants.expoConfig?.version ?? '';
+  useReport('grownups', { open, lang: settings.lang, music: settings.music, haptics: settings.haptics });
 
   return (
     <SafeAreaView style={styles.root} testID="grownups-screen">
-      <Pressable onPress={() => router.back()} accessibilityRole="button" testID="grownups-close" style={({ focused }) => [styles.back, focusRing(focused)]} hitSlop={6}>
+      <Tap onPress={() => router.back()} testID="grownups-close" style={styles.back} hitSlop={6}>
         <AppText style={styles.backText}>‹ {t('common.back')}</AppText>
-      </Pressable>
+      </Tap>
       <ScrollView contentContainerStyle={styles.body}>
         {open ? (
           <View style={styles.col}>
@@ -59,17 +62,26 @@ export default function GrownUps() {
                 testID="grownups-music"
               />
               <AppText style={styles.p}>{ui.musicCredit}</AppText>
-              <Pressable
+              {/* Apple TV has no haptics */}
+              {TV ? null : (
+                <Chip
+                  label={settings.haptics ? t('grownups.hapticsOn') : t('grownups.hapticsOff')}
+                  on={settings.haptics}
+                  onPress={() => setSettings((s) => ({ ...s, haptics: !s.haptics }))}
+                  testID="grownups-haptics"
+                />
+              )}
+              <Tap
                 onPress={() => {
                   router.back();
                   setTimeout(() => startTour(tourFilter), 500);
                 }}
-                accessibilityRole="button"
                 testID="grownups-intro"
-                style={({ pressed, focused }) => [styles.button, pressed && styles.pressed, focusRing(focused)]}
+                scale={0.97}
+                style={styles.button}
               >
                 <AppText style={styles.buttonText}>{tourUi(lang).replay}</AppText>
-              </Pressable>
+              </Tap>
             </View>
             <View style={styles.card}>
               <AppText style={styles.h2}>{t('about.title')}</AppText>
@@ -97,10 +109,9 @@ export default function GrownUps() {
 
 function Chip({ label, on, onPress, testID }: { label: string; on: boolean; onPress: () => void; testID: string }) {
   return (
-    <Pressable onPress={onPress} accessibilityRole="button" accessibilityState={{ selected: on }} testID={testID}
-      style={({ pressed, focused }) => [styles.chip, on && styles.chipOn, pressed && styles.pressed, focusRing(focused)]}>
+    <Tap onPress={onPress} accessibilityState={{ selected: on }} testID={testID} style={[styles.chip, on && styles.chipOn]}>
       <AppText style={[styles.chipText, on && styles.chipTextOn]}>{label}</AppText>
-    </Pressable>
+    </Tap>
   );
 }
 
@@ -121,5 +132,4 @@ const styles = StyleSheet.create({
   chipTextOn: { color: NIGHT.bg },
   button: { minHeight: 52, borderRadius: RADIUS.pill, alignItems: 'center', justifyContent: 'center', backgroundColor: ACCENTS.sun.DEFAULT, paddingHorizontal: 18 },
   buttonText: { color: NIGHT.bg, fontSize: 17, fontWeight: '800', textAlign: 'center' },
-  pressed: { opacity: 0.75 },
 });

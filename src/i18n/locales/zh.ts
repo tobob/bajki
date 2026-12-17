@@ -30,6 +30,8 @@ export default {
     "gate.cancel": "取消",
     "facts.open": "打开来源",
     "grownups.reading": "阅读设置",
+    "grownups.hapticsOn": "轻柔振动：开",
+    "grownups.hapticsOff": "轻柔振动：关",
   },
   numbers: ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"],
 } satisfies Locale;

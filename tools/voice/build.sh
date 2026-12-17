@@ -5,6 +5,11 @@
 # (Piper pl_PL darkman, CC0), exaggeration 0.75, cfg 0.4, no voice effect.
 #
 #   tools/voice/build.sh             # renders on the GPU machine (ssh $GPU_HOST, default jacek), copies the clips back
+#   KEYS=hello,bye LANGS=pl SEED=20000 TAKES=6 tools/voice/build.sh
+#                                    # only those lines get new takes (other seeds); unchanged lines keep their clips.
+#                                    # Every step is incremental: a line is rendered, trimmed and finished again only
+#                                    # when its files on the GPU host are gone, so delete the old ones first (FRESH=
+#                                    # "pl-night en-bye" does that for you).
 #
 # Steps on the GPU host (~/pastelki-voice: venv with Chatterbox, Whisper, the fx deps; env.sh):
 #   1. lines.ts (here)      the lines as JSON, the bubble text = the spoken text
@@ -20,10 +25,16 @@ GPU_HOST=${GPU_HOST:-jacek}
 TAKES=${TAKES:-4}
 CB_ARGS=${CB_ARGS:---exaggeration 0.75 --cfg-weight 0.4 --temperature 0.8}
 R=pastelki-voice/bajki
+SEED=${SEED:-1000}
+KEYS=${KEYS:-}
+FRESH=${FRESH:-}
 npx tsx tools/voice/lines.ts > tools/.out/bob-lines.json
 ssh "$GPU_HOST" "mkdir -p ~/$R/tools/voice ~/$R/work ~/$R/assets/voice/bob ~/$R/src/intro"
 scp -q tools/voice/*.py "$GPU_HOST:$R/tools/voice/"
 scp -q tools/.out/bob-lines.json "$GPU_HOST:$R/work/lines.json"
+for c in $FRESH; do
+  ssh "$GPU_HOST" "cd ~/$R && rm -f work/raw/$c.wav work/raw/$c.t*.wav work/trimmed/$c.wav assets/voice/bob/${c%%-*}/${c#*-}.m4a"
+done
 ssh "$GPU_HOST" "bash -s" <<REMOTE
 set -euo pipefail
 source ~/pastelki-voice/env.sh
@@ -34,7 +45,7 @@ export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 # running gpu_capped.py processes to see old-protocol jobs, and would wait for itself)
 cat > work/gpu.sh <<GPU
 set -e
-nice -n 15 \$PY ../gpu_capped.py 0.29 tools/voice/render_chatterbox.py work/lines.json work/raw pl,en --takes $TAKES $CB_ARGS --ref \$REF > work/render.log 2>&1
+nice -n 15 \$PY ../gpu_capped.py 0.29 tools/voice/render_chatterbox.py work/lines.json work/raw ${LANGS:-pl,en} --takes $TAKES --seed $SEED ${KEYS:+--keys $KEYS} $CB_ARGS --ref \$REF > work/render.log 2>&1
 nice -n 15 \$PY ../gpu_capped.py 0.29 tools/voice/trim_check.py work/lines.json work/raw work/trimmed > work/trim.log 2>&1
 GPU
 python3 ~/pastelki-voice/bin/gpu_lease.py run --name bajki-bob --prio 20 --wait-s 7200 -- bash work/gpu.sh

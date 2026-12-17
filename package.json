@@ -9,6 +9,8 @@
     "expo-build-properties": "~58.0.12",
     "expo-constants": "~58.0.16",
     "expo-font": "~58.0.12",
+    "expo-haptics": "~58.0.8",
+    "expo-image": "~58.0.19",
     "expo-keep-awake": "~58.0.4",
     "expo-linking": "~58.0.17",
     "expo-localization": "~58.0.5",
@@ -50,7 +52,9 @@
     "check": "npm run lint && npm run typecheck && npm test",
     "sync": "node tools/sync-stories.mjs",
     "sync-art": "node tools/sync-stories.mjs",
-    "sync:check": "node tools/sync-stories.mjs --check"
+    "sync:check": "node tools/sync-stories.mjs --check",
+    "e2e": "node tools/e2e/run.mjs",
+    "e2e:list": "node tools/e2e/run.mjs --list"
   },
   "private": true,
   "jest": {

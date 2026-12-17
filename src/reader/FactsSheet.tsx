@@ -5,15 +5,17 @@
  * no gate).
  */
 import { useState } from 'react';
-import { Linking, Modal, Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { Linking, Modal, ScrollView, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/app-text';
+import { Tap } from '@/components/tap';
+import { E2E, noteUrl } from '@/e2e/probe';
 import { useAppInsets } from '@/components/insets';
 import { ParentalGate } from '@/components/parental-gate';
 import { NIGHT, RADIUS } from '@/constants/ui';
 import { claimOf, type AppBook } from '@/content';
 import { useT } from '@/i18n';
-import { focusRing, TV } from '@/platform/tv';
+import { TV } from '@/platform/tv';
 
 const host = (url: string) => {
   const m = /^https?:\/\/([^/]+)/.exec(url);
@@ -44,7 +46,9 @@ export function FactsSheet({ open, onClose, book, lang, title }: {
                 onPass={() => {
                   const url = gateFor;
                   setGateFor(null);
-                  Linking.openURL(url).catch(() => {});
+                  // the e2e suites check the link would open, without leaving the app
+                  if (E2E) noteUrl(url);
+                  else Linking.openURL(url).catch(() => {});
                 }}
                 onFail={() => setGateFor(null)}
               />
@@ -53,10 +57,9 @@ export function FactsSheet({ open, onClose, book, lang, title }: {
             <>
               <View style={styles.head}>
                 <AppText style={styles.title} accessibilityRole="header">{title}</AppText>
-                <Pressable onPress={close} accessibilityRole="button" accessibilityLabel={t('facts.close')} testID="facts-close" hitSlop={8} hasTVPreferredFocus
-                  style={({ focused }) => [styles.close, focusRing(focused)]}>
+                <Tap onPress={close} accessibilityLabel={t('facts.close')} testID="facts-close" hitSlop={8} scale={0.88} style={styles.close} hasTVPreferredFocus>
                   <AppText style={styles.closeText}>✕</AppText>
-                </Pressable>
+                </Tap>
               </View>
               <ScrollView contentContainerStyle={styles.list}>
                 {(book.facts_checked ?? []).map((f, i) => (
@@ -65,9 +68,9 @@ export function FactsSheet({ open, onClose, book, lang, title }: {
                     {TV ? (
                       <AppText style={styles.source}>{t('facts.source', { host: host(f.source) })}</AppText>
                     ) : (
-                      <Pressable onPress={() => setGateFor(f.source)} accessibilityRole="link" accessibilityHint={t('facts.note')} hitSlop={4}>
-                        <AppText style={styles.source}>{t('facts.source', { host: host(f.source) })} ↗</AppText>
-                      </Pressable>
+                      <Tap onPress={() => setGateFor(f.source)} accessibilityRole="link" hitSlop={4} scale={0.98} testID={`fact-source-${i}`}>
+                        <AppText style={styles.source} accessibilityHint={t('facts.note')}>{t('facts.source', { host: host(f.source) })} ↗</AppText>
+                      </Tap>
                     )}
                   </FactRow>
                 ))}
@@ -84,7 +87,11 @@ export function FactsSheet({ open, onClose, book, lang, title }: {
 /** a fact; on Apple TV each one takes the remote's focus, so up/down move (and scroll) through the list */
 function FactRow({ children }: { children: React.ReactNode }) {
   if (!TV) return <View style={styles.fact}>{children}</View>;
-  return <Pressable style={({ focused }) => [styles.fact, styles.factTV, focusRing(focused)]}>{children}</Pressable>;
+  return (
+    <Tap style={[styles.fact, styles.factTV]} accessibilityRole="text" haptic={false} scale={1}>
+      {children}
+    </Tap>
+  );
 }
 
 const styles = StyleSheet.create({

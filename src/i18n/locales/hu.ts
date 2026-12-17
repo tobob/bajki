@@ -30,6 +30,8 @@ export default {
     "gate.cancel": "Mégse",
     "facts.open": "Forrás megnyitása",
     "grownups.reading": "Olvasási beállítások",
+    "grownups.hapticsOn": "Finom rezgés: be",
+    "grownups.hapticsOff": "Finom rezgés: ki",
   },
   numbers: ["nulla", "egy", "kettő", "három", "négy", "öt", "hat", "hét", "nyolc", "kilenc"],
 } satisfies Locale;

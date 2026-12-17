@@ -25,5 +25,5 @@ const img = (name, bytes) => fs.writeFileSync(path.join(root, 'assets/images', n
 img('icon.png', await m.icon(1024));
 img('android-icon-background.png', await m.icon(1024, { bobScale: 0.001 }));
 img('android-icon-foreground.png', await m.icon(1024, { layersOnly: true, bobScale: 0.82 }));
-img('splash-icon.png', await m.icon(1024, { layersOnly: true, bobScale: 0.9 }));
+img('splash-icon.png', await m.splash(1024));
 console.log('assets/images: icon, android-icon-background/-foreground, splash-icon');

@@ -1,7 +1,7 @@
 {
  "pl": {
   "kicker": "Bajki do czytania",
-  "h": "Pastelkowe bajki do czytania",
+  "h": "Bajki do czytania dla dzieci",
   "lead": "Ruchome książeczki na wieczór: na górze spokojny, lekko animowany obrazek, pod nim tekst, który czytasz dziecku na głos.",
   "homeLead": "Ruchome książeczki na wieczór: obrazek lekko się porusza, a Ty czytasz dziecku tekst na głos. Działają też bez internetu.",
   "homeCta": "Wszystkie bajki do czytania",
@@ -103,7 +103,7 @@
  },
  "en": {
   "kicker": "Read-aloud stories",
-  "h": "Pastelki read-aloud stories",
+  "h": "Read-aloud stories for children",
   "lead": "Moving picture books for the evening: a calm, gently animated picture on top and, below it, the text you read aloud to your child.",
   "homeLead": "Moving picture books for bedtime: the picture moves gently while you read the text aloud. They work offline too.",
   "homeCta": "All read-aloud stories",
@@ -205,7 +205,7 @@
  },
  "de": {
   "kicker": "Geschichten zum Vorlesen",
-  "h": "Pastelki-Geschichten zum Vorlesen",
+  "h": "Vorlesegeschichten für Kinder",
   "lead": "Bewegte Bilderbücher für den Abend: oben ein ruhiges, sanft animiertes Bild, darunter der Text, den du deinem Kind vorliest.",
   "homeLead": "Bewegte Bilderbücher für den Abend: Das Bild bewegt sich sanft, und du liest deinem Kind den Text vor. Sie funktionieren auch ohne Internet.",
   "homeCta": "Alle Geschichten zum Vorlesen",
@@ -307,7 +307,7 @@
  },
  "es": {
   "kicker": "Cuentos para leer",
-  "h": "Cuentos de Pastelki para leer en voz alta",
+  "h": "Cuentos para leer en voz alta a los niños",
   "lead": "Libros animados para la noche: arriba, una imagen tranquila que se mueve suavemente; debajo, el texto que le lees en voz alta a tu hijo.",
   "homeLead": "Libros animados para la hora de dormir: la imagen se mueve suavemente mientras tú lees el texto en voz alta. También funcionan sin internet.",
   "homeCta": "Todos los cuentos para leer",
@@ -409,7 +409,7 @@
  },
  "fr": {
   "kicker": "Histoires à lire",
-  "h": "Les histoires Pastelki à lire à voix haute",
+  "h": "Histoires à lire à voix haute aux enfants",
   "lead": "Des livres animés pour le soir : en haut, une image calme qui bouge doucement, et en dessous, le texte que vous lisez à voix haute à votre enfant.",
   "homeLead": "Des livres animés pour le soir : l'image bouge doucement pendant que vous lisez le texte à voix haute à votre enfant. Ils fonctionnent aussi sans internet.",
   "homeCta": "Toutes les histoires à lire",
@@ -511,7 +511,7 @@
  },
  "it": {
   "kicker": "Storie da leggere",
-  "h": "Le storie di Pastelki da leggere ad alta voce",
+  "h": "Storie da leggere ad alta voce ai bambini",
   "lead": "Libri animati per la sera: in alto un'immagine calma che si muove piano, sotto il testo che leggi ad alta voce al tuo bambino.",
   "homeLead": "Libri animati per la buonanotte: l'immagine si muove piano e tu leggi il testo ad alta voce al tuo bambino. Funzionano anche senza internet.",
   "homeCta": "Tutte le storie da leggere",
@@ -613,7 +613,7 @@
  },
  "pt": {
   "kicker": "Histórias para ler",
-  "h": "Histórias Pastelki para ler em voz alta",
+  "h": "Histórias para ler em voz alta às crianças",
   "lead": "Livros animados para a noite: em cima, uma imagem calma que se mexe devagarinho; por baixo, o texto que lês em voz alta à criança.",
   "homeLead": "Livros animados para a hora de dormir: a imagem mexe-se devagarinho e tu lês o texto em voz alta à criança. Também funcionam sem internet.",
   "homeCta": "Todas as histórias para ler",
@@ -715,7 +715,7 @@
  },
  "nl": {
   "kicker": "Voorleesverhalen",
-  "h": "Pastelki-voorleesverhalen",
+  "h": "Voorleesverhalen voor kinderen",
   "lead": "Bewegende prentenboekjes voor de avond: bovenaan een rustig, zacht bewegend plaatje en daaronder de tekst die je je kind voorleest.",
   "homeLead": "Bewegende prentenboekjes voor het slapengaan: het plaatje beweegt zachtjes terwijl jij de tekst voorleest. Ze werken ook zonder internet.",
   "homeCta": "Alle voorleesverhalen",
@@ -817,7 +817,7 @@
  },
  "sv": {
   "kicker": "Sagor att läsa högt",
-  "h": "Pastelkis sagor att läsa högt",
+  "h": "Sagor att läsa högt för barn",
   "lead": "Rörliga bilderböcker för kvällen: överst en lugn, lätt animerad bild och under den texten som du läser högt för ditt barn.",
   "homeLead": "Rörliga bilderböcker för läggdags: bilden rör sig sakta medan du läser texten högt. De fungerar också utan internet.",
   "homeCta": "Alla sagor att läsa högt",
@@ -919,7 +919,7 @@
  },
  "tr": {
   "kicker": "Sesli okunacak masallar",
-  "h": "Pastelki sesli okunacak masallar",
+  "h": "Çocuklar için sesli okunacak masallar",
   "lead": "Akşamlar için hareketli resimli kitaplar: üstte sakin, hafifçe hareket eden bir resim, altında çocuğunuza sesli okuyacağınız metin.",
   "homeLead": "Uyku vakti için hareketli resimli kitaplar: resim hafifçe hareket eder, siz de metni çocuğunuza sesli okursunuz. İnternet olmadan da çalışır.",
   "homeCta": "Tüm sesli okunacak masallar",
@@ -1021,7 +1021,7 @@
  },
  "ja": {
   "kicker": "読み聞かせ絵本",
-  "h": "パステルキの読み聞かせ絵本",
+  "h": "こどものための読み聞かせ絵本",
   "lead": "夜のための動く絵本です。上には静かにゆっくり動く絵、その下にはお子さんに声に出して読んであげる文章があります。",
   "homeLead": "寝る前のための動く絵本です。絵がゆっくり動き、あなたは文章を声に出して読んであげます。インターネットがなくても読めます。",
   "homeCta": "読み聞かせ絵本をすべて見る",
@@ -1123,7 +1123,7 @@
  },
  "zh": {
   "kicker": "朗读故事",
-  "h": "Pastelki 睡前朗读故事",
+  "h": "给孩子的朗读故事",
   "lead": "晚上读的会动的绘本：上面是一幅安静、轻轻动着的图画，下面是你念给孩子听的文字。",
   "homeLead": "睡前读的会动的绘本：图画轻轻地动，你把文字念给孩子听。没有网络也能读。",
   "homeCta": "全部朗读故事",
@@ -1225,7 +1225,7 @@
  },
  "uk": {
   "kicker": "Казки для читання",
-  "h": "Казки Pastelki для читання вголос",
+  "h": "Казки для читання вголос дітям",
   "lead": "Рухомі книжечки на вечір: угорі спокійна, ледь анімована картинка, а під нею текст, який ви читаєте дитині вголос.",
   "homeLead": "Рухомі книжечки на вечір: картинка тихенько рухається, а ви читаєте дитині текст уголос. Працюють і без інтернету.",
   "homeCta": "Усі казки для читання",
@@ -1327,7 +1327,7 @@
  },
  "cs": {
   "kicker": "Pohádky ke čtení",
-  "h": "Pastelkové pohádky ke čtení",
+  "h": "Pohádky ke čtení pro děti",
   "lead": "Pohyblivé knížky na večer: nahoře klidný, jemně animovaný obrázek, pod ním text, který dítěti čtete nahlas.",
   "homeLead": "Pohyblivé knížky na dobrou noc: obrázek se jemně hýbe a vy dítěti čtete text nahlas. Fungují i bez internetu.",
   "homeCta": "Všechny pohádky ke čtení",
@@ -1429,7 +1429,7 @@
  },
  "sk": {
   "kicker": "Rozprávky na čítanie",
-  "h": "Pastelkové rozprávky na čítanie",
+  "h": "Rozprávky na čítanie pre deti",
   "lead": "Pohyblivé knižky na večer: hore pokojný, jemne animovaný obrázok a pod ním text, ktorý dieťaťu čítaš nahlas.",
   "homeLead": "Pohyblivé knižky na dobrú noc: obrázok sa jemne hýbe a ty dieťaťu čítaš text nahlas. Fungujú aj bez internetu.",
   "homeCta": "Všetky rozprávky na čítanie",
@@ -1531,7 +1531,7 @@
  },
  "ro": {
   "kicker": "Povești de citit",
-  "h": "Poveștile Pastelki de citit cu voce tare",
+  "h": "Povești de citit cu voce tare pentru copii",
   "lead": "Cărticele animate pentru seară: sus, o imagine liniștită care se mișcă ușor, iar dedesubt, textul pe care i-l citești copilului cu voce tare.",
   "homeLead": "Cărticele animate pentru seară: imaginea se mișcă ușor, iar tu îi citești copilului textul cu voce tare. Merg și fără internet.",
   "homeCta": "Toate poveștile de citit",
@@ -1633,7 +1633,7 @@
  },
  "hu": {
   "kicker": "Felolvasós mesék",
-  "h": "Pastelki felolvasós mesék",
+  "h": "Felolvasós mesék gyerekeknek",
   "lead": "Mozgó képeskönyvek estére: felül egy nyugodt, finoman mozgó kép, alatta a szöveg, amit hangosan felolvasol a gyermekednek.",
   "homeLead": "Mozgó képeskönyvek estére: a kép finoman mozog, te pedig hangosan felolvasod a szöveget a gyermekednek. Internet nélkül is működnek.",
   "homeCta": "Az összes felolvasós mese",

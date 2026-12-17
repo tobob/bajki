@@ -53,3 +53,59 @@ export function icon(px: number, opts: { layersOnly?: boolean; bobScale?: number
   surface.flush();
   return surface.makeImageSnapshot().encodeToBytes();
 }
+
+/**
+ * The splash image (tools/brand/icons.mjs, Bob 2026-12-17): Bob asleep in his nest under a crescent moon and a few
+ * soft stars, on a transparent square that sits on the splash's night colour (app.json). Everything stays inside the
+ * middle circle (Android 12+ masks the splash icon to a circle of 2/3 of its side).
+ */
+export function splash(px: number): Promise<Uint8Array> | Uint8Array {
+  const surface = Skia.Surface.MakeOffscreen(px, px)!;
+  const c = surface.getCanvas();
+  c.clear(Skia.Color('transparent'));
+  const u = px / 100;
+  const paint = (color: string, a = 1) => {
+    const p = Skia.Paint();
+    p.setAntiAlias(true);
+    p.setColor(Skia.Color(color));
+    p.setAlphaf(a);
+    return p;
+  };
+  // a soft glow round the moon, then the crescent (a disc minus a disc)
+  const mx = 62 * u, my = 31 * u, mr = 5.6 * u;
+  const glow = paint('#FFF6D6');
+  glow.setShader(Skia.Shader.MakeRadialGradient({ x: mx, y: my }, mr * 2.6, [Skia.Color('rgba(255, 246, 214, 0.22)'), Skia.Color('rgba(255, 246, 214, 0)')], [0, 1], 0));
+  c.drawCircle(mx, my, mr * 2.6, glow);
+  const moon = Skia.PathBuilder.Make();
+  moon.addCircle(mx, my, mr);
+  const bite = Skia.PathBuilder.Make();
+  bite.addCircle(mx + mr * 0.55, my - mr * 0.32, mr * 0.86);
+  const crescent = Skia.Path.MakeFromOp(moon.detach(), bite.detach(), 0 /* difference */);
+  if (crescent) c.drawPath(crescent, paint('#FFF6D6'));
+  // a few stars: four-point sparkles and dots, soft
+  const stars: [number, number, number][] = [[37, 28, 1.3], [48, 21, 0.9], [29, 40, 0.7], [73, 44, 0.9], [51, 32, 0.6], [42, 35, 0.5]];
+  for (const [x, y, r] of stars) {
+    const b = Skia.PathBuilder.Make();
+    const cx = x * u, cy = y * u, R = r * 1.6 * u, w = r * 0.35 * u;
+    b.moveTo(cx, cy - R).quadTo(cx + w, cy - w, cx + R, cy).quadTo(cx + w, cy + w, cx, cy + R).quadTo(cx - w, cy + w, cx - R, cy).quadTo(cx - w, cy - w, cx, cy - R).close();
+    c.drawPath(b.detach(), paint('#F3EEFF', 0.85));
+  }
+  // Bob asleep in his nest, as on the icon and the „Dobranoc” page
+  const nest = { picture: NEST, x: 0.5, y: 0.59, k: 1 };
+  const scene = {
+    background: 'meadow-night',
+    sparkles: 'none',
+    layers: [nest, { picture: 'bazant', x: 0.5, y: 0.54, k: 0.85, anim: ['sleep'] }, { ...nest, front: 60 }],
+  } as never;
+  const page = new PageRenderer(scene, bookArt('bob-i-jajeczko'), 3);
+  // Bob in his nest (stage 800, 575) at 50 % across, 60 % down; the nest about 42 % of the side wide
+  const k = (px * 0.42) / 380;
+  c.save();
+  c.translate(px * 0.5, px * 0.6);
+  c.scale(k, k);
+  c.translate(-800, -575);
+  page.layers(c, 2);
+  c.restore();
+  surface.flush();
+  return surface.makeImageSnapshot().encodeToBytes();
+}

@@ -30,6 +30,8 @@ export default {
     "gate.cancel": "Anulează",
     "facts.open": "Deschide sursa",
     "grownups.reading": "Setări de citire",
+    "grownups.hapticsOn": "Vibrații discrete: pornite",
+    "grownups.hapticsOff": "Vibrații discrete: oprite",
   },
   numbers: ["zero", "unu", "doi", "trei", "patru", "cinci", "șase", "șapte", "opt", "nouă"],
 } satisfies Locale;

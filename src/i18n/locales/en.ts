@@ -30,6 +30,8 @@ export default {
     "gate.cancel": "Cancel",
     "facts.open": "Open the source",
     "grownups.reading": "Reading settings",
+    "grownups.hapticsOn": "Gentle haptics: on",
+    "grownups.hapticsOff": "Gentle haptics: off",
   },
   numbers: ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"],
 } satisfies Locale;

@@ -30,6 +30,8 @@ export default {
     "gate.cancel": "Annuleren",
     "facts.open": "Bron openen",
     "grownups.reading": "Leesinstellingen",
+    "grownups.hapticsOn": "Zachte trillingen: aan",
+    "grownups.hapticsOff": "Zachte trillingen: uit",
   },
   numbers: ["nul", "een", "twee", "drie", "vier", "vijf", "zes", "zeven", "acht", "negen"],
 } satisfies Locale;

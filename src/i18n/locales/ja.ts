@@ -30,6 +30,8 @@ export default {
     "gate.cancel": "キャンセル",
     "facts.open": "出典を開く",
     "grownups.reading": "読み方の設定",
+    "grownups.hapticsOn": "やさしい振動：オン",
+    "grownups.hapticsOff": "やさしい振動：オフ",
   },
   numbers: ["ゼロ", "いち", "に", "さん", "よん", "ご", "ろく", "なな", "はち", "きゅう"],
 } satisfies Locale;

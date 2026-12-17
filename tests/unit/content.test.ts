@@ -55,3 +55,13 @@ describe('pictures', () => {
     expect(bad).toEqual([]);
   });
 });
+
+describe('facts', () => {
+  it('shows only facts with a web source, each in Polish and English', () => {
+    for (const b of BOOK_LIST)
+      for (const f of b.facts_checked ?? []) {
+        expect([b.slug, /^https?:\/\//.test(f.source)]).toEqual([b.slug, true]);
+        expect([b.slug, !!(f.claims?.en ?? f.claim)]).toEqual([b.slug, true]);
+      }
+  });
+});

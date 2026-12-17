@@ -91,6 +91,7 @@ build), `production-tv` (App Store, local tvOS credentials).
 
 ```bash
 npm run check   # expo lint + tsc --noEmit + jest (content, pictures, intro script, locales, text fitting)
+npm run e2e     # end-to-end suites on an iOS simulator (DEV build + Metro), see docs/E2E.md
 ```
 
 ## Structure

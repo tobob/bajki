@@ -15,7 +15,15 @@ export type UiTexts = {
     | 'night' | 'day' | 'back' | 'goodnight' | 'again' | 'more' | 'facts' | 'musicOn' | 'musicOff' | 'musicCredit' | 'hideBar' | 'hideBarLabel'
     | 'showBar' | 'offline' | 'privacy']: string } & { how: string[] };
 
-export const BOOKS: Record<string, AppBook> = BOOK_JSON as Record<string, AppBook>;
+/**
+ * A fact is shown to the grown-ups only with a web source (a link out, behind the gate). The site's books also carry
+ * editorial notes in `facts_checked` (a source like "personas/personas.json", Polish only): those are for the authors,
+ * not facts, and their "source" could not open; the app leaves them out.
+ */
+const isWebFact = (f: { source?: string }) => /^https?:\/\/[^\s]+$/.test(f.source ?? '');
+export const BOOKS: Record<string, AppBook> = Object.fromEntries(
+  Object.entries(BOOK_JSON as Record<string, AppBook>).map(([k, b]) => [k, { ...b, facts_checked: b.facts_checked?.filter(isWebFact) }]),
+);
 export const PICTURES: Record<string, Picture> = PICTURE_JSON as Record<string, Picture>;
 export const FILMS: Record<string, FilmFile> = FILM_JSON as Record<string, FilmFile>;
 export const UI: Record<string, UiTexts> = UI_JSON as Record<string, UiTexts>;
