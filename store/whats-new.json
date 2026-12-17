@@ -1,5 +1,11 @@
 {
-  "_doc": "Store \"What's New\" per store locale (keys = apple.info locales in store.config.json). Edit 'unreleased'; studio build/release moves it to versions[x.y.z] and into store.config.json releaseNotes. Short, friendly, for parents; max 500 characters (Google Play), 4000 (Apple). The first version has no What's New (Apple).",
+  "_doc": "Store \"What's New\" per store locale (keys = apple.info locales in store.config.json). Edit 'unreleased'; studio build/release moves it to versions[x.y.z] and into store.config.json releaseNotes. Short, friendly, for parents; max 500 characters (Google Play), 4000 (Apple).",
   "unreleased": {},
-  "versions": {}
+  "versions": {
+    "1.0.1": {
+      "pl": "Odświeżone obrazki i drobne ulepszenia.",
+      "en-US": "Refreshed pictures and small improvements.",
+      "en-GB": "Refreshed pictures and small improvements."
+    }
+  }
 }
