@@ -7,8 +7,10 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { NIGHT, READER } from '@/constants/ui';
 import { Intro } from '@/intro/Intro';
+import { applyDevArgs } from '@/state/dev';
 import { useSettings } from '@/state/settings';
 
+applyDevArgs();
 SplashScreen.preventAutoHideAsync().catch(() => {});
 SplashScreen.setOptions({ duration: 500, fade: true });
 

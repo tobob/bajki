@@ -34,13 +34,13 @@ import { setSettings, useSettings } from '@/state/settings';
 const SWIPE = 50;
 
 export default function Read() {
-  const { slug } = useLocalSearchParams<{ slug: string }>();
+  const { slug, at } = useLocalSearchParams<{ slug: string; at?: string }>();
   const book = BOOKS[slug ?? ''];
   if (!book) return null;
-  return <Reader book={book} />;
+  return <Reader key={`${slug}-${at ?? ''}`} book={book} at={at != null ? Number(at) : undefined} />;
 }
 
-function Reader({ book }: { book: AppBook }) {
+function Reader({ book, at }: { book: AppBook; at?: number }) {
   useKeepAwake();
   const lang = useLang();
   const ui = useUi();
@@ -51,8 +51,10 @@ function Reader({ book }: { book: AppBook }) {
   const { step } = useTourStep();
   const N = book.pages.length;
   const [own, setScreen] = useState(() => {
-    const at = settings.place[book.slug] ?? 0;
-    return at > 0 && at <= N ? at : 0;
+    // a link may name the screen (0 = cover … N + 1 = the end); else where this book was left
+    if (at != null && Number.isFinite(at)) return Math.max(0, Math.min(N + 1, at));
+    const left = settings.place[book.slug] ?? 0;
+    return left > 0 && left <= N ? left : 0;
   });
   const tourAt = step && step.at !== 'library' ? (step.at === 'cover' ? 0 : step.at === 'end' ? N + 1 : (step.page ?? 1)) : null;
   const screen = tourAt ?? own;

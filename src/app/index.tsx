@@ -4,7 +4,7 @@
  * a child, and Bob the pheasant's intro again. The grown-ups' corner (behind the gate) is the small button on top.
  * Follows night mode like the reader (night by default).
  */
-import { router, useFocusEffect } from 'expo-router';
+import { router, useFocusEffect, type Href } from 'expo-router';
 import { useCallback, useEffect, useRef } from 'react';
 import { Pressable, ScrollView, StyleSheet, View, useWindowDimensions, type ScrollViewInstance } from 'react-native';
 
@@ -14,6 +14,7 @@ import { READER, RADIUS, type ReaderLook } from '@/constants/ui';
 import { sections, textOf, type AppBook } from '@/content';
 import { fill, useLang, useT, useUi } from '@/i18n';
 import { tourUi } from '@/intro/script';
+import { devOpen, devTourStep } from '@/state/dev';
 import { remeasure, startTour, TOUR_BOOK, useTarget, useTourStep } from '@/intro/tour';
 import { Button } from '@/reader/controls';
 import { StoryPicture } from '@/reader/StoryPicture';
@@ -43,8 +44,14 @@ export default function Library() {
   );
   // the first launch: Bob introduces himself
   useEffect(() => {
-    if (!settings.introSeen && !step) {
-      const id = setTimeout(() => startTour(), 900);
+    const open = devOpen();
+    if (open) {
+      const id = setTimeout(() => router.push(open as Href), 300);
+      return () => clearTimeout(id);
+    }
+    const at = devTourStep();
+    if ((!settings.introSeen || at != null) && !step) {
+      const id = setTimeout(() => startTour(undefined, at ?? 0), 900);
       return () => clearTimeout(id);
     }
     // only on launch

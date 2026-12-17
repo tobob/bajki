@@ -27,9 +27,9 @@ const subscribe = (l: () => void) => {
   return () => void listeners.delete(l);
 };
 
-export function startTour(only?: (s: Step) => boolean): void {
+export function startTour(only?: (s: Step) => boolean, at = 0): void {
   steps = only ? STEPS.filter(only) : STEPS;
-  index = 0;
+  index = Math.max(0, Math.min(steps.length - 1, at));
   emit();
 }
 
@@ -53,15 +53,15 @@ export function useTourStep(): { step: Step | null; n: number; total: number } {
 }
 export const tourStep = () => (index >= 0 ? steps[index]! : null);
 
-let rectVersion = 0;
-const rectSnap = () => rectVersion;
 /** the current target's rectangle in window coordinates (null = not on screen yet) */
 export function useTargetRect(t: Target | undefined): Rect | null {
-  useSyncExternalStore(subscribe, rectSnap, rectSnap);
+  // the rect is the store's snapshot (a new object on every change), so React (and its compiler) sees each move
+  const snap = useCallback(() => (t ? rects.get(t) ?? null : null), [t]);
+  const rect = useSyncExternalStore(subscribe, snap, snap);
   useEffect(() => {
     if (t) measurers.get(t)?.();
   }, [t]);
-  return t ? rects.get(t) ?? null : null;
+  return rect;
 }
 
 /** Mark a control as a tour target: spread the result on the View (`ref`, `onLayout`, `collapsable`). */
@@ -74,7 +74,6 @@ export function useTarget(t: Target | undefined) {
       const old = rects.get(t);
       if (old && old.x === x && old.y === y && old.width === width && old.height === height) return;
       rects.set(t, { x, y, width, height });
-      rectVersion++;
       emit();
     });
   }, [t]);
@@ -85,7 +84,6 @@ export function useTarget(t: Target | undefined) {
       if (measurers.get(t) === measure) {
         measurers.delete(t);
         rects.delete(t);
-        rectVersion++;
       }
     };
   }, [t, measure]);

@@ -18,7 +18,7 @@ import { useSkiaLoop } from '@/render/loop';
 
 import { BobActor } from './actor';
 import { lineOf, tourUi } from './script';
-import { endTour, nextStep, useTargetRect, useTourStep, type Rect } from './tour';
+import { endTour, nextStep, remeasure, useTargetRect, useTourStep, type Rect } from './tour';
 import { VOICE, VOICE_MS } from './voice';
 
 const BOB = 132;
@@ -60,6 +60,12 @@ export function Intro() {
     if (!step) stopVoice();
   }, [step]);
   useEffect(() => () => stopVoice(), []);
+  // screens slide in (navigation, scrolling): measure the target again until it has settled
+  useEffect(() => {
+    if (!step) return;
+    const ids = [150, 450, 900, 1500].map((ms) => setTimeout(remeasure, ms));
+    return () => ids.forEach(clearTimeout);
+  }, [step]);
 
   const bob = useSkiaLoop(
     (c, t) => {
