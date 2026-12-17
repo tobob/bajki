@@ -108,17 +108,14 @@
         {
           "backgroundColor": "#141127",
           "image": "./assets/images/splash-icon.png",
-          "imageWidth": 260,
+          "imageWidth": 360,
           "resizeMode": "contain",
-          "dark": {
-            "backgroundColor": "#141127",
-            "image": "./assets/images/splash-icon.png"
-          },
           "ios": {
-            "imageWidth": 260
+            "imageWidth": 360
           },
           "android": {
-            "imageWidth": 240
+            "imageWidth": 288,
+            "image": "./assets/images/splash-icon-android.png"
           }
         }
       ],

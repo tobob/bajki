@@ -43,7 +43,7 @@ export function icon(px: number, opts: { layersOnly?: boolean; bobScale?: number
   c.clear(opts.layersOnly ? Skia.Color('transparent') : Skia.Color('#141127'));
   if (opts.layersOnly) {
     // the stage square around Bob (x 800, the middle of his body)
-    const size = 1000 / 1.0;
+    const size = 820 / Math.sqrt(k); // bigger k = Bob bigger in the adaptive icon (Bob 2026-12-17)
     c.save();
     c.scale(px / size, px / size);
     c.translate(-(800 - size / 2), -(500 - size / 2) - 115);
@@ -59,7 +59,9 @@ export function icon(px: number, opts: { layersOnly?: boolean; bobScale?: number
  * soft stars, on a transparent square that sits on the splash's night colour (app.json). Everything stays inside the
  * middle circle (Android 12+ masks the splash icon to a circle of 2/3 of its side).
  */
-export function splash(px: number): Promise<Uint8Array> | Uint8Array {
+export function splash(px: number, opts: { nest?: number; sky?: number } = {}): Promise<Uint8Array> | Uint8Array {
+  // nest = the nest's width as a share of the side (Bob 2026-12-17: Bob fills most of the splash); sky = moon and stars scale
+  const nestW = opts.nest ?? 0.42, sky = opts.sky ?? 1;
   const surface = Skia.Surface.MakeOffscreen(px, px)!;
   const c = surface.getCanvas();
   c.clear(Skia.Color('transparent'));
@@ -72,7 +74,7 @@ export function splash(px: number): Promise<Uint8Array> | Uint8Array {
     return p;
   };
   // a soft glow round the moon, then the crescent (a disc minus a disc)
-  const mx = 62 * u, my = 31 * u, mr = 5.6 * u;
+  const mx = (50 + 12 * sky) * u, my = (50 - 19 * sky - (nestW - 0.42) * 25) * u, mr = 5.6 * u * Math.min(sky, 1.2);
   const glow = paint('#FFF6D6');
   glow.setShader(Skia.Shader.MakeRadialGradient({ x: mx, y: my }, mr * 2.6, [Skia.Color('rgba(255, 246, 214, 0.22)'), Skia.Color('rgba(255, 246, 214, 0)')], [0, 1], 0));
   c.drawCircle(mx, my, mr * 2.6, glow);
@@ -84,7 +86,8 @@ export function splash(px: number): Promise<Uint8Array> | Uint8Array {
   if (crescent) c.drawPath(crescent, paint('#FFF6D6'));
   // a few stars: four-point sparkles and dots, soft
   const stars: [number, number, number][] = [[37, 28, 1.3], [48, 21, 0.9], [29, 40, 0.7], [73, 44, 0.9], [51, 32, 0.6], [42, 35, 0.5]];
-  for (const [x, y, r] of stars) {
+  for (const [x0, y0, r] of stars) {
+    const x = 50 + (x0 - 50) * sky, y = 50 + (y0 - 50) * sky - (nestW - 0.42) * 25;
     const b = Skia.PathBuilder.Make();
     const cx = x * u, cy = y * u, R = r * 1.6 * u, w = r * 0.35 * u;
     b.moveTo(cx, cy - R).quadTo(cx + w, cy - w, cx + R, cy).quadTo(cx + w, cy + w, cx, cy + R).quadTo(cx - w, cy + w, cx - R, cy).quadTo(cx - w, cy - w, cx, cy - R).close();
@@ -99,9 +102,9 @@ export function splash(px: number): Promise<Uint8Array> | Uint8Array {
   } as never;
   const page = new PageRenderer(scene, bookArt('bob-i-jajeczko'), 3);
   // Bob in his nest (stage 800, 575) at 50 % across, 60 % down; the nest about 42 % of the side wide
-  const k = (px * 0.42) / 380;
+  const k = (px * nestW) / 380;
   c.save();
-  c.translate(px * 0.5, px * 0.6);
+  c.translate(px * 0.5, px * (0.6 + (nestW - 0.42) * 0.05));
   c.scale(k, k);
   c.translate(-800, -575);
   page.layers(c, 2);

@@ -22,8 +22,9 @@ await build({
 });
 const m = await import(pathToFileURL(bundle).href);
 const img = (name, bytes) => fs.writeFileSync(path.join(root, 'assets/images', name), bytes);
-img('icon.png', await m.icon(1024));
+img('icon.png', await m.icon(1024, { bobScale: 1.95 }));
 img('android-icon-background.png', await m.icon(1024, { bobScale: 0.001 }));
-img('android-icon-foreground.png', await m.icon(1024, { layersOnly: true, bobScale: 0.82 }));
-img('splash-icon.png', await m.splash(1024));
+img('android-icon-foreground.png', await m.icon(1024, { layersOnly: true, bobScale: 1.1 }));
+img('splash-icon.png', await m.splash(1024, { nest: 0.8, sky: 1.5 }));
+img('splash-icon-android.png', await m.splash(1024, { nest: 0.56, sky: 0.85 }));
 console.log('assets/images: icon, android-icon-background/-foreground, splash-icon');
