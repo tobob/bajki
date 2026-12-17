@@ -32,6 +32,9 @@ koniec „Dobranoc” i sprawdzone fakty (źródła za bramką). Przy pierwszym 
 - **Wprowadzenie z Bobem:** cały tekst w `src/intro/script.ts` (SZKIC do akceptacji Boba). Głos pl/en:
   `tools/voice/build.sh` (Chatterbox na Jacku przez ssh, kolejka `gpu_lease.py`, barwa `darkman` z arkusza person).
   Zmiana tekstu pl/en = ponowne nagranie. Brak nagrania = sam dymek.
+- **Testy e2e:** `npm run e2e` (`docs/E2E.md`): aplikacja DEV sama przechodzi zestaw (`-bajkiE2E`), runner czyta
+  jej historię z SQLite symulatora. Symulatory „Bajki iPhone” i „Bajki iPad” (nigdy „Dobranoc E2E”). Maestro wymaga
+  wersji 2 (1.30 nie umie stukać).
 - **Pułapki:** CocoaPods wymaga `LANG=en_US.UTF-8` (inaczej expo „nie widzi” poda). Symulator w DEV jest wyciszony
   (`-bajkiSound 1`). `gpu_lease.py` szuka procesów `gpu_capped.py` po linii poleceń, więc kroki GPU idą przez plik
   skryptu (inaczej dzierżawa czeka sama na siebie).
@@ -43,3 +46,4 @@ koniec „Dobranoc” i sprawdzone fakty (źródła za bramką). Przy pierwszym 
 
 ## Historia
 - 2026-12-17 - aplikacja założona (agent): sync 5 opublikowanych bajek × 17 języków, 34 obrazki; natywny czytnik (Skia), biblioteka, strefa dorosłych, wprowadzenie z bażantem Bobem; teksty sklepu pl/en. Repo publiczne github.com/tobob/bajki; EAS niepołączone, aplikacji nie ma jeszcze w ASC/Play.
+- 2026-12-17 - (agent) nowe wprowadzenie Boba (zbliżenia, potknięcie, ziewanie, ukłon, stałe drobne ruchy), nowy splash (Bob śpi w gnieździe), żywy czytnik (strona za palcem, sprężyny, haptyka, przejście dzień/noc), fakty tylko ze źródłem www, testy e2e (`npm run e2e`).
