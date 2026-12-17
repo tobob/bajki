@@ -1,5 +1,6 @@
 /**
  * DEV-only launch arguments for simulator screenshots and checks (never in release builds):
+ *   -bajkiReset 1       forget everything at launch (a first launch: intro not seen, night, music, no places)
  *   -bajkiNight 0|1     night mode off/on
  *   -bajkiIntro 0       skip Bob's intro          -bajkiBar 1   show the reader's bar
  *   -bajkiTour <n>      start the intro at step n (0-based)
@@ -17,12 +18,17 @@ export function applyDevArgs(): void {
     const night = IOSSettings.get('bajkiNight');
     const intro = IOSSettings.get('bajkiIntro');
     const bar = IOSSettings.get('bajkiBar');
-    setSettings((s) => ({
+    // -bajkiReset 1: forget everything first (a first launch)
+    const reset = String(IOSSettings.get('bajkiReset') ?? '') === '1';
+    setSettings((old) => {
+      const s = reset ? { ...old, lang: 'auto', night: true, music: true, barHidden: null, place: {}, introSeen: false, haptics: true } : old;
+      return {
       ...s,
       ...(night != null ? { night: String(night) === '1' } : {}),
       ...(String(intro) === '0' ? { introSeen: true } : {}),
       ...(bar != null ? { barHidden: String(bar) !== '1' } : {}),
-    }));
+      };
+    });
   } catch {
     // not on a simulator with arguments
   }

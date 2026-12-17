@@ -7,10 +7,14 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { NIGHT, READER } from '@/constants/ui';
 import { Intro } from '@/intro/Intro';
+import { E2E, startLog } from '@/e2e/probe';
+import { runSuite } from '@/e2e/suites';
 import { applyDevArgs } from '@/state/dev';
 import { useSettings } from '@/state/settings';
 
 applyDevArgs();
+startLog();
+let suiteStarted = false;
 SplashScreen.preventAutoHideAsync().catch(() => {});
 SplashScreen.setOptions({ duration: 500, fade: true });
 
@@ -20,6 +24,11 @@ export default function RootLayout() {
   // everything is bundled: the splash goes as soon as the first screen has laid out
   const ready = useCallback(() => {
     SplashScreen.hideAsync().catch(() => {});
+    // DEV e2e: run the launch's suite once the first screen is up
+    if (E2E && !suiteStarted) {
+      suiteStarted = true;
+      void runSuite(E2E);
+    }
   }, []);
   return (
     <GestureHandlerRootView style={[styles.root, { backgroundColor: bg }]} onLayout={ready}>

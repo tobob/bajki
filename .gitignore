@@ -42,3 +42,4 @@ example
 /ios
 /android
 tools/.out/
+tools/e2e/.out/

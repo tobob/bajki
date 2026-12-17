@@ -51,7 +51,9 @@
     "check": "npm run lint && npm run typecheck && npm test",
     "sync": "node tools/sync-stories.mjs",
     "sync-art": "node tools/sync-stories.mjs",
-    "sync:check": "node tools/sync-stories.mjs --check"
+    "sync:check": "node tools/sync-stories.mjs --check",
+    "e2e": "node tools/e2e/run.mjs",
+    "e2e:list": "node tools/e2e/run.mjs --list"
   },
   "private": true,
   "jest": {
