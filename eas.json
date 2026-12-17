@@ -45,6 +45,9 @@
         "serviceAccountKeyPath": "/Users/bob/.secrets/google-play/eas-play-submit.json",
         "track": "alpha",
         "releaseStatus": "completed"
+      },
+      "ios": {
+        "ascAppId": "6848754363"
       }
     }
   }
