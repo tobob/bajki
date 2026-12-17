@@ -106,7 +106,9 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
     col = { w: width - pic.w - insets.right, h: height - insets.top - insets.bottom - barH - navH };
   } else {
     const w = width;
-    const h = Math.round(Math.min(w * 0.75, (height - insets.top) * (tablet ? 0.56 : 0.5)));
+    // the end card (three buttons) needs room on short screens (the iPhone Duo's outer display is 678 pt tall)
+    const room = screen > N ? END_CARD : 0;
+    const h = Math.round(Math.max(120, Math.min(w * 0.75, (height - insets.top) * (tablet ? 0.56 : 0.5), height - insets.top - insets.bottom - barH - navH - room)));
     pic = { w, h };
     col = { w: width - insets.left - insets.right, h: height - insets.top - h - barH - navH - insets.bottom };
   }
@@ -201,10 +203,12 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
         </View>
       ) : (
         <View style={[styles.flex, { paddingBottom: insets.bottom }]}>
-          <View style={{ height: insets.top + barH, paddingTop: insets.top, backgroundColor: look.bg }}>{top}</View>
+          <View style={{ height: insets.top + barH, paddingTop: insets.top, paddingLeft: insets.left, paddingRight: insets.right, backgroundColor: look.bg }}>{top}</View>
           {picture}
-          <View style={[styles.flex, { paddingHorizontal: insets.left }]}>{body}</View>
-          {nav}
+          <View style={[styles.flex, { paddingLeft: insets.left, paddingRight: insets.right }]}>
+            {body}
+            {nav}
+          </View>
         </View>
       )}
       {showBar}
@@ -272,6 +276,9 @@ function End({ book, look, ui, lang, onAgain, onMore, onFacts }: {
     </View>
   );
 }
+
+/** the height the end card needs: the title, the goodnight line and three buttons */
+const END_CARD = 360;
 
 const styles = StyleSheet.create({
   root: { flex: 1 },
