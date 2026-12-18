@@ -1,0 +1,1331 @@
+{
+ "slug": "kot-w-zimowym-ogrodzie",
+ "episode": "bob-pszczoly-kot",
+ "status": "published",
+ "langs": [
+  "pl",
+  "en",
+  "de",
+  "es",
+  "fr",
+  "it",
+  "pt",
+  "nl",
+  "sv",
+  "tr",
+  "ja",
+  "zh",
+  "uk",
+  "cs",
+  "sk",
+  "ro",
+  "hu"
+ ],
+ "title": {
+  "pl": "Kot w zimowym ogrodzie",
+  "en": "The cat in the winter garden",
+  "de": "Das Kätzchen im winterlichen Garten",
+  "es": "El gato en el jardín de invierno",
+  "fr": "Le chat dans le jardin d'hiver",
+  "it": "Il gatto nel giardino innevato",
+  "pt": "O gato no jardim de inverno",
+  "nl": "De kat in de wintertuin",
+  "sv": "Katten i vinterträdgården",
+  "tr": "Kış bahçesindeki kedi",
+  "ja": "冬のおにわのねこ",
+  "zh": "冬日花园里的小猫",
+  "uk": "Кіт у зимовому саду",
+  "cs": "Kocourek v zimní zahradě",
+  "sk": "Mačka v zimnej záhrade",
+  "ro": "Pisicuța în grădina de iarnă",
+  "hu": "A cica a téli kertben"
+ },
+ "blurb": {
+  "pl": "Rano na śniegu są malutkie, okrągłe ślady bez pazurków. Kto tu dreptał? Bażant Bob i Pan Sowa poznają rudego kotka, który kocha ciepełko.",
+  "en": "In the morning there are tiny, round prints in the snow, without claws. Who pitter-pattered here? Bob the pheasant and Mr Owl meet a ginger cat who loves to be warm.",
+  "de": "Am Morgen sind im Schnee winzige, runde Spuren, ganz ohne Krallen. Wer ist hier herumgetapst? Fasan Bob und Herr Eule lernen ein rotes Kätzchen kennen, das die Wärme liebt.",
+  "es": "Por la mañana hay en la nieve unas huellas diminutas y redondas, sin uñas. ¿Quién anduvo por aquí? El faisán Bob y el señor Búho conocen a un gatito pelirrojo al que le encanta estar calentito.",
+  "fr": "Le matin, il y a dans la neige de toutes petites traces rondes, sans griffes. Qui est passé par ici à petits pas ? Bob le faisan et Monsieur Hibou rencontrent un petit chat roux qui adore la chaleur.",
+  "it": "Al mattino sulla neve ci sono impronte piccine e rotonde, senza unghiette. Chi è passato di qui? Il fagiano Bob e il signor Gufo conoscono un gattino rosso che ama il calduccio.",
+  "pt": "De manhã, há na neve pegadas pequeninas e redondas, sem unhas. Quem terá andado por aqui? O faisão Bob e o Senhor Mocho conhecem um gatinho ruivo que adora estar quentinho.",
+  "nl": "'s Ochtends liggen er piepkleine, ronde pootafdrukjes in de sneeuw, zonder nageltjes. Wie heeft hier rondgetrippeld? Fazant Bob en meneer Uil maken kennis met een rood katje dat dol is op warmte.",
+  "sv": "På morgonen finns det pyttesmå, runda spår i snön, utan klor. Vem har tassat här? Fasanen Bob och Herr Uggla träffar en rödbrun katt som älskar att ha det varmt.",
+  "tr": "Sabah karın üstünde minicik, yuvarlak, tırnaksız izler var. Burada kim tıpış tıpış yürüdü? Sülün Bob ile Baykuş Bey, sıcacık yerleri seven sarman bir kedicikle tanışıyor.",
+  "ja": "朝、雪の上に、小さくてまるい足あとがありました。つめのあとはありません。ここをとことこ歩いたのは、だあれ？キジのボブとフクロウさんが、あったかいのが大すきな茶トラのねこと出会います。",
+  "zh": "早上，雪地上有小小的、圆圆的脚印，看不到爪子。是谁在这里轻轻走过？野鸡鲍勃和猫头鹰先生认识了一只喜欢暖和的橘色小猫。",
+  "uk": "Уранці на снігу видно малесенькі круглі сліди, і на них немає кігтиків. Хто ж тут тупцяв? Фазан Боб і пан Сова знайомляться з рудим котиком, який дуже любить тепло.",
+  "cs": "Ráno jsou na sněhu malinkaté, kulaté stopy bez drápků. Kdo tu cupital? Bažant Bob a pan Sova poznají rezavého kocourka, který má moc rád teploučko.",
+  "sk": "Ráno sú na snehu maličké, okrúhle stopy bez pazúrikov. Kto tu cupkal? Bažant Bob a pán Sova spoznávajú ryšavú mačičku, ktorá má rada teplúčko.",
+  "ro": "Dimineața, pe zăpadă sunt niște urme mititele și rotunde, fără gheruțe. Cine a trecut pe aici? Fazanul Bob și Domnul Bufniță cunosc o pisicuță roșcată care iubește căldura.",
+  "hu": "Reggel apró, kerek nyomok vannak a hóban, karmok nélkül. Ki tipegett itt? Bob, a fácán és Bagoly úr megismerkednek egy vörös cicával, aki imádja a meleget."
+ },
+ "age": "2–6",
+ "minutes": 7,
+ "cover": {
+  "background": "winter-snow",
+  "layers": [],
+  "sparkles": "none",
+  "film": {
+   "t": 30,
+   "z": 1.08,
+   "quiet": true,
+   "use": [
+    "bazant",
+    "cloud",
+    "owl",
+    "sun"
+   ],
+   "stroll": "cat"
+  }
+ },
+ "pages": [
+  {
+   "text": {
+    "pl": "Tej nocy w ogrodzie spadł świeży śnieg. Rano wszystko było białe, puchate i cichutkie, jak pod miękką kołderką.",
+    "en": "Fresh snow fell in the garden that night. In the morning everything was white, fluffy and quiet, as if under a soft blanket.",
+    "de": "In dieser Nacht fiel im Garten frischer Schnee. Am Morgen war alles weiß, flauschig und ganz still, wie unter einer weichen Bettdecke.",
+    "es": "Esa noche cayó nieve fresca en el jardín. Por la mañana todo estaba blanco, esponjoso y en silencio, como bajo una manta suave.",
+    "fr": "Cette nuit-là, de la neige toute fraîche est tombée sur le jardin. Le matin, tout était blanc, doux et silencieux, comme sous une couverture moelleuse.",
+    "it": "Quella notte nel giardino era caduta neve fresca. Al mattino tutto era bianco, soffice e silenzioso, come sotto una morbida copertina.",
+    "pt": "Nessa noite caiu neve fresquinha no jardim. De manhã, estava tudo branco, fofinho e muito silencioso, como debaixo de um edredão macio.",
+    "nl": "Die nacht viel er verse sneeuw in de tuin. 's Ochtends was alles wit, zacht en heel stil, alsof het onder een zacht dekentje lag.",
+    "sv": "Den natten föll det ny snö i trädgården. På morgonen var allt vitt, mjukt och alldeles tyst, som under ett mjukt litet täcke.",
+    "tr": "O gece bahçeye taze kar yağdı. Sabah her yer bembeyaz, yumuşacık ve sessizdi, sanki yumuşak bir yorganın altındaymış gibi.",
+    "ja": "その夜、おにわに新しい雪がふりました。朝になると、どこもかしこも白くて、ふわふわで、しーんと静かでした。まるで、やわらかいおふとんをかけたみたいに。",
+    "zh": "那天夜里，花园里下了一场新雪。早上，到处都是白白的、软软的、静悄悄的，好像盖上了一床软软的小被子。",
+    "uk": "Тієї ночі в саду випав свіжий сніг. Уранці все стало біле, пухнасте й тихе-тихе, ніби вкрите м’якою ковдрочкою.",
+    "cs": "Té noci napadl na zahradě čerstvý sníh. Ráno bylo všechno bílé, načechrané a tichoučké, jako pod měkkou peřinkou.",
+    "sk": "V tú noc napadol v záhrade čerstvý sneh. Ráno bolo všetko biele, páperové a tichučké, ako pod mäkkou perinkou.",
+    "ro": "În noaptea aceea, în grădină a căzut zăpadă proaspătă. Dimineața totul era alb, pufos și liniștit, ca sub o plăpumioară moale.",
+    "hu": "Aznap éjjel friss hó esett a kertben. Reggel minden fehér volt, pihe-puha és csendes, mintha egy puha paplan alatt aludna."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 0,
+    "quiet": true,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Bażant Bob wyszedł na śnieg. Chrup, chrup, chrup. I nagle stanął. Ojej, na śniegu były malutkie, śliczne ślady!",
+    "en": "Bob the pheasant stepped out onto the snow. Crunch, crunch, crunch. Then he stopped. Oh my, there were tiny, lovely prints in the snow!",
+    "de": "Fasan Bob ging hinaus in den Schnee. Knirsch, knirsch, knirsch. Und plötzlich blieb er stehen. Oh, im Schnee waren winzige, hübsche Spuren!",
+    "es": "El faisán Bob salió a la nieve. Cruj, cruj, cruj. Y de pronto se detuvo. ¡Ay, en la nieve había unas huellas diminutas y preciosas!",
+    "fr": "Bob le faisan est sorti dans la neige. Crac, crac, crac. Et soudain, il s'est arrêté. Oh là là, il y avait dans la neige de toutes petites traces, si jolies !",
+    "it": "Il fagiano Bob uscì sulla neve. Cranch, cranch, cranch. E all'improvviso si fermò. Oh, sulla neve c'erano delle impronte piccine piccine, bellissime!",
+    "pt": "O faisão Bob saiu para a neve. Cranch, cranch, cranch. E, de repente, parou. Oh, na neve havia pegadas pequeninas e lindas!",
+    "nl": "Fazant Bob stapte de sneeuw in. Knerp, knerp, knerp. En ineens bleef hij staan. Oh, in de sneeuw stonden piepkleine, mooie pootafdrukjes!",
+    "sv": "Fasanen Bob gick ut i snön. Knarr, knarr, knarr. Plötsligt stannade han. Oj, i snön fanns det pyttesmå, söta spår!",
+    "tr": "Sülün Bob karın üstüne çıktı. Kırt, kırt, kırt. Sonra birden durdu. Aaa, karın üstünde minicik, şirin izler vardı!",
+    "ja": "キジのボブは、雪の上に出てみました。ざく、ざく、ざく。すると、ボブはぴたりと止まりました。あらまあ、雪の上に、小さくてかわいい足あとがありました！",
+    "zh": "野鸡鲍勃走到雪地上。咯吱，咯吱，咯吱。忽然，他停了下来。哎呀，雪地上有一串小小的、可爱的脚印！",
+    "uk": "Фазан Боб вийшов на сніг. Хруп, хруп, хруп. І раптом зупинився. Ой, на снігу були малесенькі гарненькі сліди!",
+    "cs": "Bažant Bob vyšel do sněhu. Křup, křup, křup. A najednou se zastavil. Jejda, ve sněhu byly malinkaté, krásné stopy!",
+    "sk": "Bažant Bob vykročil na sneh. Chrum, chrum, chrum. A zrazu zastal. Ojoj, na snehu boli maličké, krásne stopy!",
+    "ro": "Fazanul Bob a ieșit pe zăpadă. Scârț, scârț, scârț. Și deodată s-a oprit. Vai, pe zăpadă erau niște urme mititele și drăguțe!",
+    "hu": "Bob, a fácán kilépett a hóra. Ropp, ropp, ropp. Aztán hirtelen megállt. Nahát, a hóban apró, szép nyomok voltak!"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 11.9,
+    "z": 1.08,
+    "quiet": true,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Dzień dobry, Panie Sowo! - zawołał Bob. - Ktoś w nocy dreptał po naszym ogrodzie!",
+    "en": "\"Good morning, Mr Owl!\" called Bob. \"Somebody pitter-pattered across our garden last night!\"",
+    "de": "„Guten Morgen, Herr Eule!“, rief Bob. „Heute Nacht ist jemand durch unseren Garten getapst!“",
+    "es": "-¡Buenos días, señor Búho! -llamó Bob-. ¡Alguien anduvo anoche por nuestro jardín!",
+    "fr": "« Bonjour, Monsieur Hibou ! » a appelé Bob. « Quelqu'un est passé à petits pas dans notre jardin cette nuit ! »",
+    "it": "«Buongiorno, signor Gufo!» chiamò Bob. «Stanotte qualcuno ha zampettato nel nostro giardino!»",
+    "pt": "- Bom dia, Senhor Mocho! - chamou o Bob. - Esta noite alguém andou de mansinho pelo nosso jardim!",
+    "nl": "'Goedemorgen, meneer Uil!' riep Bob. 'Er heeft vannacht iemand door onze tuin getrippeld!'",
+    "sv": "– God morgon, Herr Uggla! ropade Bob. – Någon har tassat runt i vår trädgård i natt!",
+    "tr": "- Günaydın, Baykuş Bey! - diye seslendi Bob. - Gece biri bahçemizde tıpış tıpış dolaşmış!",
+    "ja": "「おはようございます、フクロウさん！」とボブはよびかけました。「夜のあいだに、だれかがぼくたちのおにわを、とことこ歩いていったんです！」",
+    "zh": "“早上好，猫头鹰先生！”鲍勃喊道，“昨天夜里，有谁在我们的花园里轻轻走过！”",
+    "uk": "- Доброго ранку, пане Сово! - гукнув Боб. - Хтось уночі тупцяв по нашому саду!",
+    "cs": "„Dobré ráno, pane Sovo!“ zavolal Bob. „Někdo v noci cupital po naší zahradě!“",
+    "sk": "„Dobré ráno, pán Sova!“ zavolal Bob. „Niekto v noci cupkal po našej záhrade!“",
+    "ro": "- Bună dimineața, domnule Bufniță! a strigat Bob. - Cineva s-a plimbat noaptea prin grădina noastră!",
+    "hu": "– Jó reggelt, Bagoly úr! – kiáltotta Bob. – Valaki éjjel a kertünkben tipegett!"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 1.2,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ],
+    "z": 1.45,
+    "x": 0.3,
+    "y": 0.68
+   }
+  },
+  {
+   "text": {
+    "pl": "- Dzień dobry, Bobie. Popatrz uważnie - powiedział Pan Sowa. - Ślady są małe i okrągłe, jak guziczki.",
+    "en": "\"Good morning, Bob. Look carefully,\" said Mr Owl. \"The prints are small and round, like little buttons.\"",
+    "de": "„Guten Morgen, Bob. Schau genau hin“, sagte Herr Eule. „Die Spuren sind klein und rund, wie kleine Knöpfe.“",
+    "es": "-Buenos días, Bob. Mira con atención -dijo el señor Búho-. Las huellas son pequeñas y redondas, como botoncitos.",
+    "fr": "« Bonjour, Bob. Regarde bien », a dit Monsieur Hibou. « Les traces sont petites et rondes, comme des petits boutons. »",
+    "it": "«Buongiorno, Bob. Guarda bene» disse il signor Gufo. «Le impronte sono piccole e rotonde, come bottoncini.»",
+    "pt": "- Bom dia, Bob. Olha com atenção - disse o Senhor Mocho. - As pegadas são pequenas e redondas, como botõezinhos.",
+    "nl": "'Goedemorgen, Bob. Kijk maar goed,' zei meneer Uil. 'De afdrukjes zijn klein en rond, net knoopjes.'",
+    "sv": "– God morgon, Bob. Titta noga, sa Herr Uggla. – Spåren är små och runda, som små knappar.",
+    "tr": "- Günaydın, Bob. Dikkatlice bak - dedi Baykuş Bey. - İzler küçük ve yuvarlak, düğmecikler gibi.",
+    "ja": "「おはよう、ボブ。よく見てごらん」とフクロウさんは言いました。「足あとは小さくて、まるいね。ちいさなボタンみたいだ」",
+    "zh": "“早上好，鲍勃。仔细看看。”猫头鹰先生说，“这些脚印小小的，圆圆的，像一颗颗小扣子。”",
+    "uk": "- Доброго ранку, Бобе. Придивися уважно, - сказав пан Сова. - Сліди маленькі й круглі, як ґудзички.",
+    "cs": "„Dobré ráno, Bobe. Podívej se pozorně,“ řekl pan Sova. „Stopy jsou malé a kulaté, jako knoflíčky.“",
+    "sk": "„Dobré ráno, Bob. Pozri sa pozorne,“ povedal pán Sova. „Stopy sú malé a okrúhle ako gombíky.“",
+    "ro": "- Bună dimineața, Bob. Uită-te cu atenție, a spus Domnul Bufniță. - Urmele sunt mici și rotunde, ca niște năsturași.",
+    "hu": "– Jó reggelt, Bob. Nézd meg jól – mondta Bagoly úr. – A nyomok kicsik és kerekek, mint a gombocskák."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 12.2,
+    "z": 1.08,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Mają cztery paluszki i ani jednego pazurka. Jak myślisz, kto tu chodził?",
+    "en": "\"They have four toes and not a single claw. Who do you think walked here?\"",
+    "de": "„Sie haben vier Zehen und keine einzige Kralle. Was meinst du, wer ist hier gelaufen?“",
+    "es": "-Tienen cuatro deditos y ni una sola uña. ¿Quién crees que pasó por aquí?",
+    "fr": "« Elles ont quatre doigts et pas une seule griffe. À ton avis, qui est passé par ici ? »",
+    "it": "«Hanno quattro ditini e nemmeno un'unghietta. Secondo te, chi è passato di qui?»",
+    "pt": "- Têm quatro dedinhos e nem uma unha. Quem achas que andou por aqui?",
+    "nl": "'Ze hebben vier teentjes en geen enkel nageltje. Wie denk jij dat hier gelopen heeft?'",
+    "sv": "– De har fyra tår och inte en enda klo. Vem tror du har gått här?",
+    "tr": "- Dört parmakları var ama tek bir tırnakları bile yok. Sence burada kim yürümüş?",
+    "ja": "「ゆびは四本。つめのあとは、ひとつもない。さあ、ここを歩いたのはだれだと思う？」",
+    "zh": "“每个脚印有四个小脚趾，一个爪子印也没有。你猜猜，是谁从这里走过？”",
+    "uk": "- На них чотири пальчики і жодного кігтика. Як ти думаєш, хто тут ходив?",
+    "cs": "„Mají čtyři prstíky a ani jeden drápek. Co myslíš, kdo tudy chodil?“",
+    "sk": "„Majú štyri pršteky a ani jeden pazúrik. Čo myslíš, kto tu chodil?“",
+    "ro": "- Au patru degețele și nicio gheruță. Ce crezi, cine a umblat pe aici?",
+    "hu": "– Négy kis ujjuk van, és egyetlen karom sincs rajtuk. Mit gondolsz, ki járt itt?"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 18,
+    "z": 1.3,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Pamiętam! - ucieszył się Bob. - To kotek! Kotek chowa pazurki w łapkach, kiedy chodzi.",
+    "en": "\"I remember!\" said Bob happily. \"It's a cat! A cat tucks his claws into his paws when he walks.\"",
+    "de": "„Ich weiß es noch!“, freute sich Bob. „Das ist ein Kätzchen! Ein Kätzchen versteckt beim Laufen seine Krallen in den Pfoten.“",
+    "es": "-¡Ya me acuerdo! -se alegró Bob-. ¡Es un gatito! El gatito esconde las uñas en las patitas cuando camina.",
+    "fr": "« Je me souviens ! » s'est réjoui Bob. « C'est un chat ! Le chat rentre ses griffes dans ses pattes quand il marche. »",
+    "it": "«Mi ricordo!» esclamò Bob tutto contento. «È un gattino! Il gattino nasconde le unghiette nelle zampe quando cammina.»",
+    "pt": "- Já me lembro! - disse o Bob, todo contente. - É um gatinho! O gatinho esconde as unhas nas patinhas quando anda.",
+    "nl": "'Ik weet het nog!' zei Bob blij. 'Het is een katje! Een katje trekt zijn nageltjes in als hij loopt.'",
+    "sv": "– Jag kommer ihåg! sa Bob glatt. – Det är en katt! En katt drar in klorna i tassarna när den går.",
+    "tr": "- Hatırladım! - diye sevindi Bob. - Bu bir kedicik! Kedicik yürürken tırnaklarını patilerinin içine saklar.",
+    "ja": "「おぼえてます！」とボブはうれしそうに言いました。「ねこです！ねこは歩くとき、つめを足のなかにしまうんです」",
+    "zh": "“我记得！”鲍勃高兴地说，“是小猫！小猫走路的时候，会把爪子藏进脚掌里。”",
+    "uk": "- Я пам’ятаю! - зрадів Боб. - Це котик! Коли котик ходить, він ховає кігтики в лапки.",
+    "cs": "„Já si vzpomínám!“ zaradoval se Bob. „To je kocourek! Kocourek schovává drápky v tlapkách, když chodí.“",
+    "sk": "„Pamätám si!“ potešil sa Bob. „To je mačička! Mačička si pri chôdzi schováva pazúriky do labiek.“",
+    "ro": "- Îmi amintesc! s-a bucurat Bob. - E o pisicuță! Pisicuța își ascunde gheruțele în lăbuțe când merge.",
+    "hu": "– Emlékszem! – örült meg Bob. – Ez egy cica! A cica járás közben behúzza a karmait a mancsába."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 30.1,
+    "z": 1.08,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ],
+    "stroll": "cat"
+   }
+  },
+  {
+   "text": {
+    "pl": "- Brawo, Bobie - pohukał Pan Sowa. - Siedemnastego lutego jest Dzień Kota. Opowiem ci dziś o kotku w zimowym ogrodzie.",
+    "en": "\"Well done, Bob,\" hooted Mr Owl. \"The seventeenth of February is Cat Day. Today I'll tell you about a little cat in the winter garden.\"",
+    "de": "„Gut gemacht, Bob“, schuhute Herr Eule. „Am siebzehnten Februar ist der Tag der Katze. Heute erzähle ich dir von einem Kätzchen im winterlichen Garten.“",
+    "es": "-Muy bien, Bob -ululó el señor Búho-. El diecisiete de febrero es el Día del Gato. Hoy te contaré algo sobre un gatito en el jardín de invierno.",
+    "fr": "« Bravo, Bob », a hululé Monsieur Hibou. « Le dix-sept février, c'est la Journée du chat. Aujourd'hui, je vais te raconter l'histoire d'un petit chat dans le jardin d'hiver. »",
+    "it": "«Bravo, Bob» disse il signor Gufo con un dolce uh-uh. «Il diciassette febbraio è la Festa del Gatto. Oggi ti racconto di un gattino nel giardino innevato.»",
+    "pt": "- Muito bem, Bob - piou o Senhor Mocho. - No dia dezassete de fevereiro é o Dia do Gato. Hoje vou contar-te a história de um gatinho no jardim de inverno.",
+    "nl": "'Goed zo, Bob,' oehoede meneer Uil. 'Op zeventien februari is het de Dag van de Kat. Vandaag vertel ik je over een katje in de wintertuin.'",
+    "sv": "– Bra, Bob, hoade Herr Uggla. – Den sjuttonde februari är det Kattens dag. I dag ska jag berätta om en liten katt i vinterträdgården.",
+    "tr": "- Aferin sana, Bob - dedi Baykuş Bey, huu, huu. - Şubat'ın on yedisi Kedi Günü'dür. Bugün sana kış bahçesindeki bir kedicikten bahsedeyim.",
+    "ja": "「よくできました、ボブ」と、フクロウさんはホーホーと鳴きました。「2月17日は、ねこの日なんだよ。きょうは、冬のおにわのねこちゃんのお話をしてあげよう」",
+    "zh": "“真棒，鲍勃。”猫头鹰先生咕咕地说，“二月十七日是猫咪日。今天，我给你讲讲冬日花园里的小猫。”",
+    "uk": "- Молодець, Бобе, - угукнув пан Сова. - Сімнадцятого лютого - День кота. Сьогодні я розповім тобі про котика в зимовому саду.",
+    "cs": "„Výborně, Bobe,“ zahoukal pan Sova. „Sedmnáctého února je Den koček. Dnes ti povím o kocourkovi v zimní zahradě.“",
+    "sk": "„Výborne, Bob,“ zahúkal pán Sova. „Sedemnásteho februára je Deň mačiek. Dnes ti porozprávam o mačičke v zimnej záhrade.“",
+    "ro": "- Bravo, Bob, a huhuit Domnul Bufniță. - Pe șaptesprezece februarie este Ziua Pisicii. Azi îți povestesc despre o pisicuță în grădina de iarnă.",
+    "hu": "– Ügyes vagy, Bob – huhogta Bagoly úr. – Február tizenhetedike a Macskák napja. Ma egy kiscicáról mesélek neked, aki a téli kertben sétál."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 65.6,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ],
+    "z": 1.45,
+    "x": 0.7,
+    "y": 0.68
+   }
+  },
+  {
+   "text": {
+    "pl": "Kot chodzi na paluszkach. Cichutko, mięciutko, łapka za łapką. Tup, tup, tup.",
+    "en": "A cat walks on his toes. Softly, gently, paw after paw. Pad, pad, pad.",
+    "de": "Eine Katze läuft auf den Zehen. Ganz leise, ganz weich, Pfote für Pfote. Tapp, tapp, tapp.",
+    "es": "El gato camina de puntillas. Despacito, suavecito, patita tras patita. Tap, tap, tap.",
+    "fr": "Le chat marche sur la pointe des doigts. Tout doux, tout léger, une patte après l'autre. Pas, pas, pas.",
+    "it": "Il gatto cammina sulle punte delle dita. Piano piano, morbido morbido, una zampetta dopo l'altra. Tip, tip, tip.",
+    "pt": "O gato anda na pontinha dos dedos. Devagarinho, de mansinho, patinha atrás de patinha. Tap, tap, tap.",
+    "nl": "Een kat loopt op zijn tenen. Stil, zacht, pootje voor pootje. Tip, tip, tip.",
+    "sv": "En katt går på tårna. Tyst och mjukt, tass efter tass. Tass, tass, tass.",
+    "tr": "Kedi parmaklarının ucunda yürür. Sessizce, yumuşacık, bir pati, bir pati daha. Pıt, pıt, pıt.",
+    "ja": "ねこは、つまさきで歩きます。そうっと、やわらかく、ひとあし、またひとあし。とん、とん、とん。",
+    "zh": "小猫用脚趾走路。轻轻的，软软的，一步又一步。嗒，嗒，嗒。",
+    "uk": "Кіт ходить навшпиньки. Тихенько, м’якенько, лапка за лапкою. Туп, туп, туп.",
+    "cs": "Kocourek chodí po prstících. Potichoučku, měkoučce, tlapka za tlapkou. Cup, cup, cup.",
+    "sk": "Mačička chodí po prštekoch. Potichučky, mäkučko, labka za labkou. Cup, cup, cup.",
+    "ro": "Pisica merge pe vârfurile degetelor. Încetișor, moale, lăbuță după lăbuță. Tup, tup, tup.",
+    "hu": "A cica lábujjhegyen jár. Halkan, puhán, mancsot mancs után. Tipp, tipp, tipp."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 61,
+    "z": 1.4,
+    "y": 0.6,
+    "quiet": true,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ],
+    "stroll": "cat"
+   }
+  },
+  {
+   "text": {
+    "pl": "Tylną łapkę stawia prawie dokładnie tam, gdzie stała przednia. Dlatego ślady idą równo, jeden za drugim.",
+    "en": "He puts his back paw down almost exactly where his front paw was. That's why the prints go neatly, one after another.",
+    "de": "Die Hinterpfote setzt sie fast genau dorthin, wo die Vorderpfote stand. Darum laufen die Spuren schön gerade, eine hinter der anderen.",
+    "es": "Pone la pata de atrás casi justo donde estaba la de delante. Por eso las huellas van en fila, una detrás de otra.",
+    "fr": "Il pose sa patte arrière presque exactement là où était sa patte avant. C'est pour ça que ses traces sont bien alignées, l'une après l'autre.",
+    "it": "Mette la zampa di dietro quasi proprio dove era la zampa davanti. Per questo le impronte vanno dritte, una dopo l'altra.",
+    "pt": "Põe a pata de trás quase exatamente onde estava a pata da frente. Por isso, as pegadas ficam certinhas, uma atrás da outra.",
+    "nl": "Zijn achterpootje zet hij bijna precies op de plek waar zijn voorpootje stond. Daarom lopen de afdrukjes netjes achter elkaar.",
+    "sv": "Den sätter ner bakfoten nästan exakt där framfoten stod. Därför går spåren i en prydlig rad, det ena efter det andra.",
+    "tr": "Arka patisini neredeyse tam ön patisinin durduğu yere basar. Bu yüzden izler düzgünce, birbiri ardına sıralanır.",
+    "ja": "うしろ足を、前足があったところに、ほとんどぴったりおきます。だから足あとは、ひとつ、またひとつと、きれいにならんでいるのです。",
+    "zh": "它的后脚几乎正好踩在前脚踩过的地方。所以，它的脚印排得整整齐齐，一个接着一个。",
+    "uk": "Задню лапку він ставить майже точно туди, де стояла передня. Тому сліди йдуть рівненько, один за одним.",
+    "cs": "Zadní tlapku pokládá skoro přesně tam, kde stála přední. Proto jdou stopy hezky rovně, jedna za druhou.",
+    "sk": "Zadnú labku kladie skoro presne tam, kde stála predná. Preto idú stopy pekne rovno, jedna za druhou.",
+    "ro": "Lăbuța din spate o pune aproape exact acolo unde a stat cea din față. De aceea urmele merg drept, una după alta.",
+    "hu": "A hátsó mancsát majdnem pontosan oda teszi, ahol az első állt. Ezért a nyomok szép egyenesen sorakoznak, egyik a másik után."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 29.9,
+    "z": 2,
+    "y": 0.66,
+    "quiet": true,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ],
+    "stroll": "cat",
+    "range": [
+     0.44,
+     0.56
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Ja też tak umiem! - zawołał Bob. Postawił nóżkę prosto w swój ślad. Chwiej, chwiej... klap! Siedział w śniegu miękkim jak puchowa poduszka.",
+    "en": "\"I can do that too!\" called Bob. He put his foot right into his own print. Wobble, wobble... plop! He was sitting in snow as soft as a feather pillow.",
+    "de": "„Das kann ich auch!“, rief Bob. Er setzte seinen Fuß genau in seine eigene Spur. Wackel, wackel ... plumps! Da saß er im Schnee, weich wie ein Federkissen.",
+    "es": "-¡Yo también sé hacerlo! -exclamó Bob. Puso la patita justo en su propia huella. Tambaleo, tambaleo... ¡plof! Quedó sentado en la nieve, blanda como una almohada de plumas.",
+    "fr": "« Moi aussi, je sais faire ça ! » s'est écrié Bob. Il a posé sa patte juste dans sa propre trace. Il a vacillé, vacillé… et plouf ! Il était assis dans la neige, douce comme un oreiller de plumes.",
+    "it": "«Anch'io lo so fare!» esclamò Bob. Mise la zampetta proprio nella sua impronta. Dondola, dondola... plaf! Era seduto nella neve, morbida come un cuscino di piume.",
+    "pt": "- Eu também sei fazer isso! - exclamou o Bob. Pôs a patinha mesmo em cima da sua pegada. Abana, abana... pumba! Ficou sentado na neve, macia como uma almofada de penas.",
+    "nl": "'Dat kan ik ook!' riep Bob. Hij zette zijn pootje precies in zijn eigen afdruk. Wiebel, wiebel... plof! Daar zat hij in de sneeuw, zo zacht als een donzen kussen.",
+    "sv": "– Det kan jag också! ropade Bob. Han satte foten rakt ner i sitt eget spår. Vingel, vingel ... plopp! Där satt han i snö som var mjuk som en dunkudde.",
+    "tr": "- Ben de yapabilirim! - diye seslendi Bob. Ayağını tam kendi izinin içine bastı. Yalpa, yalpa... pat! Kuş tüyü yastık kadar yumuşak karın içinde oturuyordu.",
+    "ja": "「ぼくにもできるよ！」とボブは言いました。ボブは自分の足あとに、まっすぐ足をのせました。ぐらぐら、ぐらぐら……ぽすん！ボブは、羽まくらみたいにやわらかい雪の上に、すわっていました。",
+    "zh": "“我也会！”鲍勃喊道。他把小脚正正地踩进自己的脚印里。摇呀，摇呀……扑通！他一屁股坐进了雪里，雪软得像羽毛枕头。",
+    "uk": "- Я теж так умію! - гукнув Боб. Він поставив ніжку просто у свій слід. Хить, хить... гоп! І вже сидів у снігу, м’якому, як пухова подушка.",
+    "cs": "„To umím taky!“ zavolal Bob. Postavil nožičku přesně do své stopy. Houpy, houpy... žuch! Seděl ve sněhu měkkém jako péřový polštář.",
+    "sk": "„Aj ja to viem!“ zavolal Bob. Položil nôžku presne do svojej stopy. Hojdy, hojdy... bác! Sedel v snehu mäkkom ako páperový vankúš.",
+    "ro": "- Și eu știu să fac așa! a strigat Bob. Și-a pus piciorușul drept în urma lui. Clătinel, clătinel... pac! Stătea în zăpada moale ca o pernă de puf.",
+    "hu": "– Én is tudok ilyet! – kiáltotta Bob. A lábát pont a saját nyomába tette. Billeg, billeg... huppsz! Már ült is a hóban, ami puha volt, mint egy pehelypárna."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 71,
+    "z": 1.7,
+    "x": 0.26,
+    "y": 0.68,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Bażanty chodzą po swojemu - zachichotał Bob i otrzepał piórka. - A gdzie jest teraz ten kotek?",
+    "en": "\"Pheasants walk their own way,\" giggled Bob, shaking the snow off his feathers. \"So where is that cat now?\"",
+    "de": "„Fasane laufen eben auf ihre eigene Art“, kicherte Bob und schüttelte seine Federn aus. „Und wo ist das Kätzchen jetzt?“",
+    "es": "-Los faisanes caminamos a nuestra manera -se rió Bob, y se sacudió las plumas-. ¿Y dónde está ahora ese gatito?",
+    "fr": "« Les faisans marchent à leur façon », a gloussé Bob en secouant ses plumes. « Et où est ce petit chat maintenant ? »",
+    "it": "«I fagiani camminano a modo loro» ridacchiò Bob, e si scosse la neve dalle piume. «E adesso dov'è quel gattino?»",
+    "pt": "- Os faisões andam à sua maneira - riu-se o Bob, sacudindo a neve das penas. - E onde está agora esse gatinho?",
+    "nl": "'Fazanten lopen op hun eigen manier,' giechelde Bob, en hij schudde de sneeuw van zijn veertjes. 'Maar waar is dat katje nu?'",
+    "sv": "– Fasaner går på sitt eget sätt, fnissade Bob och skakade snön av fjädrarna. – Men var är katten nu då?",
+    "tr": "- Sülünler kendi bildikleri gibi yürür - diye kıkırdadı Bob ve tüylerindeki karı silkeledi. - Peki o kedicik şimdi nerede?",
+    "ja": "「キジには、キジの歩きかたがあるんだね」とボブはくすくすわらって、羽についた雪をはらいました。「それで、そのねこちゃんは、いまどこにいるの？」",
+    "zh": "“野鸡有野鸡的走法。”鲍勃咯咯地笑着，抖掉羽毛上的雪，“那只小猫现在在哪儿呢？”",
+    "uk": "- Фазани ходять по-своєму, - захихотів Боб і обтрусив пір’ячко. - А де ж тепер той котик?",
+    "cs": "„Bažanti chodí po svém,“ zachichotal se Bob a otřepal si pírka. „A kde je teď ten kocourek?“",
+    "sk": "„Bažanty chodia po svojom,“ zachichotal sa Bob a striasol si sneh z pierok. „A kde je teraz tá mačička?“",
+    "ro": "- Fazanii merg în felul lor, a chicotit Bob și și-a scuturat penele. - Dar unde e acum pisicuța?",
+    "hu": "– A fácánok a maguk módján járnak – kuncogott Bob, és lerázta a havat a tollairól. – És hol van most az a cica?"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 71.1,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ],
+    "z": 1.7,
+    "x": 0.26,
+    "y": 0.7
+   }
+  },
+  {
+   "text": {
+    "pl": "- Popatrz, tam, przy ścianie domu - powiedział Pan Sowa. Rudy kotek zwinął się w puchaty kłębuszek i wygrzewał w słoneczku.",
+    "en": "\"Look, over there, by the wall of the house,\" said Mr Owl. A ginger cat was curled up in a fluffy little ball, warming himself in the sunshine.",
+    "de": "„Schau, dort drüben, an der Hauswand“, sagte Herr Eule. Ein rotes Kätzchen hatte sich zu einem flauschigen Knäuel zusammengerollt und wärmte sich in der Sonne.",
+    "es": "-Mira, allí, junto a la pared de la casa -dijo el señor Búho. Un gatito pelirrojo se había hecho un ovillo esponjoso y se calentaba al solecito.",
+    "fr": "« Regarde, là-bas, contre le mur de la maison », a dit Monsieur Hibou. Un petit chat roux s'était roulé en boule toute douce et se chauffait au soleil.",
+    "it": "«Guarda, laggiù, vicino al muro della casa» disse il signor Gufo. Un gattino rosso si era acciambellato come un soffice gomitolo e si scaldava al sole.",
+    "pt": "- Olha, ali, junto à parede da casa - disse o Senhor Mocho. Um gatinho ruivo estava enroscado numa bolinha fofa, a aquecer-se ao sol.",
+    "nl": "'Kijk, daar, bij de muur van het huis,' zei meneer Uil. Een rood katje lag opgerold als een donzig bolletje en warmde zich in het zonnetje.",
+    "sv": "– Titta, där borta, vid husväggen, sa Herr Uggla. En rödbrun katt låg ihoprullad som en mjuk liten boll och värmde sig i solen.",
+    "tr": "- Bak, şurada, evin duvarının yanında - dedi Baykuş Bey. Sarman bir kedicik, tüylü bir yumak gibi kıvrılmış, güneşte ısınıyordu.",
+    "ja": "「ほら、あそこ。おうちのかべのそばだよ」とフクロウさんは言いました。茶トラのねこちゃんが、ふわふわのまあるいボールみたいにまるくなって、おひさまでぬくぬくあたたまっていました。",
+    "zh": "“看，在那边，房子的墙边。”猫头鹰先生说。一只橘色的小猫蜷成毛茸茸的一小团，正在晒太阳取暖。",
+    "uk": "- Подивися, он там, біля стіни будинку, - сказав пан Сова. Рудий котик згорнувся пухнастим клубочком і грівся на сонечку.",
+    "cs": "„Podívej, tamhle, u zdi domu,“ řekl pan Sova. Rezavý kocourek se stočil do chlupatého klubíčka a vyhříval se na sluníčku.",
+    "sk": "„Pozri, tamto, pri stene domu,“ povedal pán Sova. Ryšavá mačička sa stočila do chlpatého klbôčka a vyhrievala sa na slniečku.",
+    "ro": "- Uite, acolo, lângă peretele casei, a spus Domnul Bufniță. O pisicuță roșcată se făcuse un ghemotoc pufos și se încălzea la soare.",
+    "hu": "– Nézd, ott, a ház falánál – mondta Bagoly úr. Egy vörös cica pihe-puha gombóccá gömbölyödve sütkérezett a napon."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 76.4,
+    "z": 1.08,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Dlaczego koty tak lubią ciepłe miejsca? - szepnął Bob najciszej, jak umiał, żeby nie obudzić kotka.",
+    "en": "\"Why do cats like warm places so much?\" whispered Bob, as quietly as he could, so as not to wake the cat.",
+    "de": "„Warum mögen Katzen warme Plätze so gern?“, flüsterte Bob, so leise er nur konnte, damit das Kätzchen nicht aufwachte.",
+    "es": "-¿Por qué a los gatos les gustan tanto los sitios calentitos? -susurró Bob, lo más bajito que pudo, para no despertar al gatito.",
+    "fr": "« Pourquoi les chats aiment-ils tant les endroits chauds ? » a chuchoté Bob, tout doucement, pour ne pas réveiller le petit chat.",
+    "it": "«Perché ai gatti piacciono tanto i posti caldi?» sussurrò Bob, più piano che poteva, per non svegliare il gattino.",
+    "pt": "- Porque é que os gatos gostam tanto de sítios quentinhos? - sussurrou o Bob, o mais baixinho que conseguiu, para não acordar o gatinho.",
+    "nl": "'Waarom houden katten zo van warme plekjes?' fluisterde Bob, zo zachtjes als hij kon, om het katje niet wakker te maken.",
+    "sv": "– Varför tycker katter så mycket om varma ställen? viskade Bob så tyst han kunde, för att inte väcka katten.",
+    "tr": "- Kediler sıcak yerleri neden bu kadar sever? - diye fısıldadı Bob, kediciği uyandırmamak için olabildiğince sessizce.",
+    "ja": "「どうしてねこは、あったかいところがそんなに好きなの？」ボブは、ねこちゃんを起こさないように、できるだけ小さな声でささやきました。",
+    "zh": "“小猫为什么这么喜欢暖和的地方呀？”鲍勃用最小最小的声音悄悄问，怕吵醒小猫。",
+    "uk": "- Чому коти так люблять теплі місця? - прошепотів Боб якомога тихіше, щоб не розбудити котика.",
+    "cs": "„Proč mají kočky tak rády teplá místa?“ zašeptal Bob co nejtišeji, aby kocourka nevzbudil.",
+    "sk": "„Prečo majú mačky tak rady teplé miesta?“ zašepkal Bob čo najtichšie, aby mačičku nezobudil.",
+    "ro": "- De ce le plac pisicilor atât de mult locurile calde? a șoptit Bob cât de încet a putut, ca să n-o trezească pe pisicuță.",
+    "hu": "– Miért szeretik a cicák annyira a meleg helyeket? – suttogta Bob olyan halkan, ahogy csak tudta, hogy fel ne ébressze a cicát."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 85.9,
+    "z": 1.08,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Kotom najlepiej jest wtedy, kiedy jest naprawdę ciepło. Cieplej niż nam - powiedział Pan Sowa. - Dlatego szukają ciepłego słoneczka.",
+    "en": "\"Cats feel best when it's really warm. Warmer than we like it,\" said Mr Owl. \"That's why they look for warm, sunny spots.\"",
+    "de": "„Katzen geht es am besten, wenn es richtig warm ist. Wärmer, als wir es mögen“, sagte Herr Eule. „Darum suchen sie sich warme Sonnenplätzchen.“",
+    "es": "-Los gatos están más a gusto cuando hace calor de verdad. Más calor del que nos gusta a nosotros -dijo el señor Búho-. Por eso buscan el solecito.",
+    "fr": "« Les chats se sentent le mieux quand il fait vraiment chaud. Plus chaud que ce que nous aimons », a dit Monsieur Hibou. « C'est pour ça qu'ils cherchent les coins de soleil bien chauds. »",
+    "it": "«I gatti stanno meglio quando fa proprio caldo. Più caldo di quanto piace a noi» disse il signor Gufo. «Per questo cercano il sole tiepido.»",
+    "pt": "- Os gatos sentem-se melhor quando está mesmo quentinho. Mais quente do que nós gostamos - disse o Senhor Mocho. - Por isso procuram os sítios com sol quentinho.",
+    "nl": "'Katten voelen zich het fijnst als het echt warm is. Warmer dan wij het graag hebben,' zei meneer Uil. 'Daarom zoeken ze een warm zonnetje op.'",
+    "sv": "– Katter mår bäst när det är riktigt varmt. Varmare än vi tycker om, sa Herr Uggla. – Därför letar de upp varma, soliga ställen.",
+    "tr": "- Kediler ortalık gerçekten sıcak olunca kendini en iyi hisseder. Bizim sevdiğimizden de sıcak olunca - dedi Baykuş Bey. - Bu yüzden güneşli, sıcacık yerler ararlar.",
+    "ja": "「ねこは、ほんとうにあたたかいときが、いちばんきもちいいんだよ。わたしたちよりも、もっとあたたかいのが好きなんだ」とフクロウさんは言いました。「だから、ぽかぽかのおひさまをさがすんだね」",
+    "zh": "“天气真的很暖和的时候，小猫最舒服。它们喜欢的温度比我们高。”猫头鹰先生说，“所以它们会去找暖暖的太阳。”",
+    "uk": "- Котам найкраще тоді, коли по-справжньому тепло. Тепліше, ніж нам, - сказав пан Сова. - Тому вони шукають тепле сонечко.",
+    "cs": "„Kočkám je nejlépe, když je opravdu teplo. Tepleji, než máme rádi my,“ řekl pan Sova. „Proto hledají teplé sluníčko.“",
+    "sk": "„Mačkám je najlepšie, keď je naozaj teplo. Teplejšie, ako máme radi my,“ povedal pán Sova. „Preto hľadajú teplé slniečko.“",
+    "ro": "- Pisicilor le e cel mai bine când e cu adevărat cald. Mai cald decât ne place nouă, a spus Domnul Bufniță. - De aceea caută locurile cu soare cald.",
+    "hu": "– A cicák akkor érzik magukat a legjobban, amikor igazán meleg van. Melegebb, mint ami nekünk jó – mondta Bagoly úr. – Ezért keresik a meleg napsütést."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 92,
+    "z": 1.4,
+    "y": 0.6,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- A w domu kotek lubi ciepły kocyk, miejsce przy kaloryferze albo czyjeś kolana.",
+    "en": "\"And at home a cat likes a warm blanket, a spot by the radiator, or somebody's lap.\"",
+    "de": "„Und im Haus mag ein Kätzchen eine warme Decke, einen Platz an der Heizung oder einen Schoß.“",
+    "es": "-Y en casa al gatito le gusta una mantita calentita, un rincón junto al radiador o el regazo de alguien.",
+    "fr": "« Et à la maison, le petit chat aime une couverture bien chaude, une place près du radiateur ou les genoux de quelqu'un. »",
+    "it": "«E in casa al gattino piacciono una copertina calda, un posticino vicino al termosifone o stare in braccio a qualcuno.»",
+    "pt": "- E em casa, o gatinho gosta de uma mantinha quente, de um cantinho ao pé do aquecedor ou do colo de alguém.",
+    "nl": "'En in huis houdt een katje van een warm dekentje, een plekje bij de verwarming of iemands schoot.'",
+    "sv": "– Och inne i huset tycker katten om en varm filt, en plats vid elementet eller någons knä.",
+    "tr": "- Evde de kedicik sıcak bir battaniyeyi, kaloriferin yanını ya da birinin kucağını sever.",
+    "ja": "「それから、おうちでは、あったかい毛布や、ヒーターのそばや、だれかのおひざが好きなんだよ」",
+    "zh": "“在家里，小猫喜欢暖和的小毯子、暖气片旁边，或者谁的腿上。”",
+    "uk": "- А вдома котик любить теплий плед, місце біля батареї або чиїсь коліна.",
+    "cs": "„A doma má kocourek rád teplou dečku, místečko u topení nebo něčí klín.“",
+    "sk": "„A doma má mačička rada teplú dečku, miestečko pri radiátore alebo niečie kolená.“",
+    "ro": "- Iar acasă, pisicuței îi place o păturică caldă, un loc lângă calorifer sau genunchii cuiva.",
+    "hu": "– Otthon pedig a cica szereti a meleg takarót, a radiátor melletti helyet vagy valakinek az ölét."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 104.1,
+    "z": 1.08,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Kotek otworzył jedno oczko. Przeciągnął się powolutku, ziewnął szeroko, aż zadrżały mu wąsiki... i mruknął cichutko: mrrr.",
+    "en": "The cat opened one eye. He stretched ever so slowly and gave a big yawn that made his whiskers wiggle... and purred softly: purrr.",
+    "de": "Das Kätzchen öffnete ein Auge. Es streckte sich ganz langsam, gähnte so weit, dass seine Schnurrhaare zitterten ... und schnurrte leise: Mrrr.",
+    "es": "El gatito abrió un ojito. Se estiró muy despacito, bostezó tan grande que le temblaron los bigotes... y ronroneó bajito: rrrr.",
+    "fr": "Le petit chat a ouvert un œil. Il s'est étiré tout doucement, il a bâillé si grand que ses moustaches ont frémi… et il a ronronné tout bas : rrrr.",
+    "it": "Il gattino aprì un occhietto. Si stiracchiò piano piano, fece un grande sbadiglio che gli fece tremare i baffetti... e fece le fusa, piano piano: mrrr.",
+    "pt": "O gatinho abriu um olho. Espreguiçou-se devagarinho, deu um grande bocejo que lhe fez tremer os bigodes... e ronronou baixinho: rrrr.",
+    "nl": "Het katje deed één oogje open. Het rekte zich heel langzaam uit, gaapte zo wijd dat zijn snorharen trilden... en spinde zachtjes: mrrr.",
+    "sv": "Katten öppnade ena ögat. Den sträckte på sig så långsamt, gäspade stort så att morrhåren darrade ... och spann lite tyst: mrrr.",
+    "tr": "Kedicik bir gözünü açtı. Ağır ağır gerindi, bıyıkları titreyene kadar kocaman esnedi... ve usulca mırladı: mırrr.",
+    "ja": "ねこちゃんは、かた目をあけました。ゆっくり、ゆっくりのびをして、ひげがふるえるほど大きなあくびをして……小さな声でのどを鳴らしました。ごろごろ。",
+    "zh": "小猫睁开一只眼睛。它慢慢地伸了个懒腰，张大嘴打了个哈欠，胡须都抖了起来……然后轻轻地咕噜了一声：咕噜噜。",
+    "uk": "Котик розплющив одне оченя. Повільно-повільно потягнувся, широко позіхнув, аж затремтіли вусики... і тихенько замуркотів: мрррр.",
+    "cs": "Kocourek otevřel jedno očko. Pomaloučku se protáhl a zívl tak široce, až se mu zachvěly vousky... a tiše zapředl: mrrr.",
+    "sk": "Mačička otvorila jedno očko. Pomaličky sa natiahla, široko zívla, až sa jej zatriasli fúziky... a potichučky zapriadla: mrrr.",
+    "ro": "Pisicuța a deschis un ochișor. S-a întins agale, a căscat larg, de i-au tremurat mustățile... și a tors încetișor: mrrr.",
+    "hu": "A cica kinyitotta az egyik szemét. Lassan, lassacskán nyújtózkodott, és nagyot ásított, hogy még a bajsza is megremegett... aztán halkan dorombolt: mrrr."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 97,
+    "z": 2.2,
+    "x": 0.46,
+    "y": 0.72,
+    "quiet": true,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ],
+    "to": 103
+   }
+  },
+  {
+   "text": {
+    "pl": "- A nie jest mu zimno na śniegu? - zmartwił się troszkę Bob.",
+    "en": "\"But isn't he cold on the snow?\" Bob wondered, a little worried.",
+    "de": "„Ist ihm im Schnee denn nicht kalt?“, sorgte sich Bob ein kleines bisschen.",
+    "es": "-¿Y no tiene frío en la nieve? -se preocupó un poquito Bob.",
+    "fr": "« Mais il n'a pas froid, sur la neige ? » s'est un peu inquiété Bob.",
+    "it": "«Ma non ha freddo sulla neve?» chiese Bob, un pochino preoccupato.",
+    "pt": "- Mas ele não tem frio na neve? - perguntou o Bob, um bocadinho preocupado.",
+    "nl": "'Heeft hij het niet koud op de sneeuw?' vroeg Bob, een klein beetje bezorgd.",
+    "sv": "– Men fryser den inte i snön? undrade Bob, lite orolig.",
+    "tr": "- Karın üstünde üşümüyor mu? - diye biraz endişelendi Bob.",
+    "ja": "「でも、雪の上でさむくないのかな？」と、ボブはちょっぴりしんぱいになりました。",
+    "zh": "“它在雪地上不冷吗？”鲍勃有一点儿担心。",
+    "uk": "- А йому не холодно на снігу? - трохи занепокоївся Боб.",
+    "cs": "„A není mu na sněhu zima?“ dělal si trošku starosti Bob.",
+    "sk": "„A nie je jej na snehu zima?“ trošku sa znepokojil Bob.",
+    "ro": "- Dar nu-i e frig pe zăpadă? s-a îngrijorat puțin Bob.",
+    "hu": "– És nem fázik a hóban? – aggódott egy kicsit Bob."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 117,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ],
+    "z": 1.45,
+    "x": 0.3,
+    "y": 0.68
+   }
+  },
+  {
+   "text": {
+    "pl": "- Na zimę kotu wyrasta gęstsze futerko - powiedział Pan Sowa. - Pod długimi włoskami ma puszysty podszerstek, jak ciepły sweterek.",
+    "en": "\"For the winter a cat grows a thicker coat,\" said Mr Owl. \"Under the long hairs there's a soft, fluffy undercoat, like a warm little sweater.\"",
+    "de": "„Für den Winter wächst einer Katze ein dichteres Fell“, sagte Herr Eule. „Unter den langen Haaren hat sie eine flauschige Unterwolle, wie einen warmen kleinen Pullover.“",
+    "es": "-Para el invierno al gato le crece un pelaje más espeso -dijo el señor Búho-. Debajo del pelo largo tiene una capa de pelusa suave, como un jersey calentito.",
+    "fr": "« Pour l'hiver, le chat se fait un pelage plus épais », a dit Monsieur Hibou. « Sous ses longs poils, il a un sous-poil tout doux, comme un petit pull bien chaud. »",
+    "it": "«Per l'inverno al gatto cresce un pelo più folto» disse il signor Gufo. «Sotto i peli lunghi ha un sottopelo morbido, come un maglioncino caldo.»",
+    "pt": "- No inverno, o pelo do gato fica mais farto - disse o Senhor Mocho. - Por baixo dos pelos compridos tem um subpelo fofinho, como uma camisolinha quente.",
+    "nl": "'Voor de winter krijgt een kat een dikkere vacht,' zei meneer Uil. 'Onder de lange haren zit een zachte, donzige ondervacht, net een warm truitje.'",
+    "sv": "– Till vintern växer kattens päls sig tjockare, sa Herr Uggla. – Under de långa håren har den en mjuk, fluffig underull, som en varm liten tröja.",
+    "tr": "- Kışın kedinin tüyleri sıklaşır - dedi Baykuş Bey. - Uzun kılların altında, sıcak bir kazakçık gibi yumuşacık, kabarık bir alt tüyü olur.",
+    "ja": "「冬になると、ねこの毛は、もっとふさふさになるんだよ」とフクロウさんは言いました。「長い毛の下に、ふわふわのやわらかい毛があってね。あったかいセーターみたいなんだ」",
+    "zh": "“到了冬天，猫咪会长出更厚的毛。”猫头鹰先生说，“长长的毛下面，还有一层蓬松的底绒，就像一件暖和的小毛衣。”",
+    "uk": "- На зиму в кота виростає густіше хутро, - сказав пан Сова. - Під довгими волосинками в нього пухнастий підшерсток, наче теплий светрик.",
+    "cs": "„Na zimu kocourkovi naroste hustší kožíšek,“ řekl pan Sova. „Pod dlouhými chloupky má heboučkou podsadu, jako teplý svetřík.“",
+    "sk": "„Na zimu mačke narastie hustejšia srsť,“ povedal pán Sova. „Pod dlhými chlpmi má páperovú podsrsť, ako teplý svetrík.“",
+    "ro": "- Pentru iarnă, pisicii îi crește o blăniță mai deasă, a spus Domnul Bufniță. - Sub firele lungi are un strat de puf moale, ca un puloveraș cald.",
+    "hu": "– Télre a cicának sűrűbb bundája nő – mondta Bagoly úr. – A hosszú szőrszálak alatt puha, pihés aljszőrzete van, olyan, mint egy meleg kis pulóver."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 121,
+    "z": 1.08,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- A wiosną kotek gubi zimowe futerko. Wtedy w domu wszędzie są kocie kłaczki, jak malutkie chmurki.",
+    "en": "\"And in spring the cat loses his winter coat. Then there are little tufts of cat fur all over the house, like tiny clouds.\"",
+    "de": "„Und im Frühling verliert das Kätzchen sein Winterfell. Dann liegen überall im Haus kleine Katzenhaarbüschel, wie winzige Wölkchen.“",
+    "es": "-Y en primavera el gatito pierde el pelaje de invierno. Entonces hay pelitos de gato por toda la casa, como nubecitas.",
+    "fr": "« Et au printemps, le chat perd son pelage d'hiver. Alors il y a des petites touffes de poils partout dans la maison, comme de minuscules nuages. »",
+    "it": "«E in primavera il gattino perde il pelo d'inverno. Allora in casa ci sono ciuffetti di pelo dappertutto, come piccole nuvolette.»",
+    "pt": "- E na primavera o gatinho perde o pelo de inverno. Então, há tufinhos de pelo de gato por toda a casa, como nuvenzinhas.",
+    "nl": "'En in de lente verliest het katje zijn wintervacht. Dan liggen er overal in huis plukjes kattenhaar, als piepkleine wolkjes.'",
+    "sv": "– Och på våren tappar katten sin vinterpäls. Då ligger det små kattullstussar överallt i huset, som pyttesmå moln.",
+    "tr": "- İlkbaharda da kedicik kış tüylerini döker. O zaman evin her yerinde minik bulutlar gibi kedi tüyü topakları olur.",
+    "ja": "「そして春になると、ねこは冬の毛をおとすんだ。すると、おうちのあちこちに、ねこの毛がふわふわ。まるで、ちっちゃなくもみたいにね」",
+    "zh": "“到了春天，小猫会掉下冬天的毛。那时候，家里到处都是一小团一小团的猫毛，像小小的云朵。”",
+    "uk": "- А навесні котик скидає зимове хутро. Тоді вдома всюди котячі пушинки, наче малесенькі хмаринки.",
+    "cs": "„A na jaře kocourek zimní kožíšek ztrácí. Pak jsou doma všude kočičí chomáčky, jako malinkaté obláčky.“",
+    "sk": "„A na jar mačička zimnú srsť stratí. Vtedy sú doma všade mačacie chumáčiky, ako maličké obláčiky.“",
+    "ro": "- Iar primăvara pisicuța își pierde blănița de iarnă. Atunci prin toată casa sunt smocuri de blăniță, ca niște norișori mititei.",
+    "hu": "– Tavasszal pedig a cica elhullajtja a téli bundáját. Ilyenkor a házban mindenhol kis szőrpamacsok vannak, mint apró felhőcskék."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 135.3,
+    "z": 1.08,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ],
+    "hide": [
+     "k-brush"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Kotek ma zimowy sweterek - zaśmiał się Bob - a ja mam puchowe piórka! Obaj jesteśmy ciepłymi puchatkami!",
+    "en": "\"The cat has a winter sweater,\" laughed Bob, \"and I have fluffy feathers! We're both warm little fluffballs!\"",
+    "de": "„Das Kätzchen hat einen Winterpullover“, lachte Bob, „und ich habe flauschige Federn! Wir sind beide warme kleine Flauschknäuel!“",
+    "es": "-El gatito tiene un jersey de invierno -se rió Bob- ¡y yo tengo plumas suavecitas! ¡Los dos somos bolitas de pelusa calentitas!",
+    "fr": "« Le petit chat a un pull d'hiver », a ri Bob, « et moi, j'ai des plumes toutes douces ! Nous sommes tous les deux de petites boules de duvet bien au chaud ! »",
+    "it": "«Il gattino ha un maglioncino d'inverno» rise Bob «e io ho le piume soffici! Siamo tutti e due dei batuffoli caldi!»",
+    "pt": "- O gatinho tem uma camisola de inverno - riu-se o Bob - e eu tenho penas fofinhas! Somos os dois bolinhas fofas e quentinhas!",
+    "nl": "'Het katje heeft een wintertruitje,' lachte Bob, 'en ik heb donzige veertjes! We zijn allebei warme pluizenbolletjes!'",
+    "sv": "– Katten har en vintertröja, skrattade Bob, – och jag har mjuka dunfjädrar! Vi är båda två varma små dunbollar!",
+    "tr": "- Kediciğin kışlık kazağı var - diye güldü Bob - benim de kabarık tüylerim! İkimiz de sıcacık tüy toplarıyız!",
+    "ja": "「ねこちゃんは冬のセーター、ぼくはふわふわの羽！」とボブはわらいました。「ぼくたち、どっちもあったかいふわふわさんだね！」",
+    "zh": "“小猫有冬天的小毛衣，”鲍勃笑着说，“我有软软的羽毛！我们都是暖乎乎的小毛球！”",
+    "uk": "- У котика зимовий светрик, - засміявся Боб, - а в мене пухове пір’ячко! Ми обидва теплі пухнастики!",
+    "cs": "„Kocourek má zimní svetřík,“ zasmál se Bob, „a já mám načechraná pírka! Oba jsme teploučcí chlupáčci!“",
+    "sk": "„Mačička má zimný svetrík,“ zasmial sa Bob, „a ja mám páperové pierka! Obaja sme ako teplé páperové guľôčky!“",
+    "ro": "- Pisicuța are un puloveraș de iarnă, a râs Bob, iar eu am pene pufoase! Amândoi suntem niște ghemotoace pufoase și calde!",
+    "hu": "– A cicának téli pulóvere van – nevetett Bob –, nekem pedig pihe-puha tollaim! Mindketten meleg kis pihegombócok vagyunk!"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 148.5,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ],
+    "z": 1.7,
+    "x": 0.26,
+    "y": 0.7
+   }
+  },
+  {
+   "text": {
+    "pl": "- Panie Sowo, a jak dbamy o ptaszki przy karmniku, kiedy w ogrodzie jest kotek?",
+    "en": "\"Mr Owl, how do we look after the birds at the feeder when there's a cat in the garden?\"",
+    "de": "„Herr Eule, wie passen wir auf die Vögel am Futterhäuschen auf, wenn ein Kätzchen im Garten ist?“",
+    "es": "-Señor Búho, ¿y cómo cuidamos a los pajaritos del comedero cuando hay un gatito en el jardín?",
+    "fr": "« Monsieur Hibou, comment protège-t-on les oiseaux à la mangeoire quand il y a un chat dans le jardin ? »",
+    "it": "«Signor Gufo, come proteggiamo gli uccellini alla mangiatoia quando in giardino c'è un gattino?»",
+    "pt": "- Senhor Mocho, e como cuidamos dos passarinhos no comedouro quando há um gatinho no jardim?",
+    "nl": "'Meneer Uil, hoe zorgen we voor de vogeltjes bij het voederhuisje als er een katje in de tuin is?'",
+    "sv": "– Herr Uggla, hur tar vi hand om fåglarna vid fågelbordet när det finns en katt i trädgården?",
+    "tr": "- Baykuş Bey, bahçede bir kedicik varken yemlikteki kuşçuklara nasıl göz kulak oluruz?",
+    "ja": "「フクロウさん、おにわにねこがいるとき、えさ台の小鳥たちを、どうやってまもればいいの？」",
+    "zh": "“猫头鹰先生，花园里有小猫的时候，我们怎么照顾喂食器旁边的小鸟呢？”",
+    "uk": "- Пане Сово, а як нам подбати про пташок біля годівнички, коли в саду є котик?",
+    "cs": "„Pane Sovo, a jak se staráme o ptáčky u krmítka, když je na zahradě kocourek?“",
+    "sk": "„Pán Sova, a ako sa staráme o vtáčiky pri kŕmidle, keď je v záhrade mačička?“",
+    "ro": "- Domnule Bufniță, cum avem grijă de păsărele la hrănitoare, când în grădină e o pisicuță?",
+    "hu": "– Bagoly úr, hogyan vigyázunk a madárkákra az etetőnél, amikor cica van a kertben?"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 157.8,
+    "z": 1.08,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Karmnik wieszamy wysoko i z dala od krzaków. Wtedy ptaszki jedzą bezpiecznie, a kotek spokojnie drzemie w słoneczku.",
+    "en": "\"We hang the feeder up high and away from bushes. Then the birds can eat safely, and the cat has a quiet nap in the sunshine.\"",
+    "de": "„Wir hängen das Futterhäuschen hoch auf und weit weg von den Büschen. Dann fressen die Vögel in Sicherheit, und das Kätzchen döst in Ruhe in der Sonne.“",
+    "es": "-Colgamos el comedero bien alto y lejos de los arbustos. Así los pajaritos comen tranquilos y el gatito duerme la siesta en paz al solecito.",
+    "fr": "« On accroche la mangeoire bien haut, loin des buissons. Comme ça, les oiseaux mangent en sécurité, et le petit chat fait tranquillement la sieste au soleil. »",
+    "it": "«Appendiamo la mangiatoia in alto e lontano dai cespugli. Così gli uccellini mangiano al sicuro e il gattino sonnecchia tranquillo al sole.»",
+    "pt": "- Penduramos o comedouro bem alto e longe dos arbustos. Assim, os passarinhos comem em segurança e o gatinho dorme a sesta sossegado ao sol.",
+    "nl": "'We hangen het voederhuisje hoog op en ver van de struiken. Dan kunnen de vogeltjes veilig eten, en doet het katje rustig een dutje in het zonnetje.'",
+    "sv": "– Vi hänger fågelbordet högt upp och en bit från buskarna. Då kan fåglarna äta i lugn och ro, och katten kan ta en stilla tupplur i solen.",
+    "tr": "- Yemliği yükseğe ve çalılardan uzağa asarız. O zaman kuşçuklar güvenle yem yer, kedicik de güneşte rahatça kestirir.",
+    "ja": "「えさ台は高いところに、しげみからはなしてつるすんだよ。そうすれば、小鳥たちは安心してごはんを食べられるし、ねこちゃんはおひさまのなかで、のんびりおひるねできるからね」",
+    "zh": "“我们把喂食器挂得高高的，离灌木丛远一点。这样，小鸟可以安心吃东西，小猫也可以在阳光下安静地打个盹儿。”",
+    "uk": "- Годівничку вішаємо високо й подалі від кущів. Тоді пташки їдять у безпеці, а котик спокійно дрімає на сонечку.",
+    "cs": "„Krmítko věšíme vysoko a dál od keřů. Pak ptáčci jedí v bezpečí a kocourek si klidně podřimuje na sluníčku.“",
+    "sk": "„Kŕmidlo vešiame vysoko a ďaleko od kríkov. Vtedy vtáčiky jedia v bezpečí a mačička si pokojne driemkne na slniečku.“",
+    "ro": "- Hrănitoarea o agățăm sus și departe de tufișuri. Așa păsărelele mănâncă în siguranță, iar pisicuța moțăie liniștită la soare.",
+    "hu": "– Az etetőt magasra akasztjuk, távol a bokroktól. Így a madárkák biztonságban ehetnek, a cica pedig nyugodtan szundikál a napon."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 168.3,
+    "z": 1.08,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Słoneczko schowało się za drzewami. Zrobiło się chłodniej. - A kiedy kotek zmarznie, to dokąd idzie? - zapytał Bob.",
+    "en": "The sun slipped behind the trees and it grew chilly. \"And when the cat gets cold, where does he go?\" asked Bob.",
+    "de": "Die Sonne verschwand hinter den Bäumen. Es wurde kühler. „Und wenn das Kätzchen friert, wohin geht es dann?“, fragte Bob.",
+    "es": "El sol se escondió detrás de los árboles. Empezó a hacer fresco. -¿Y cuando el gatito tiene frío, adónde va? -preguntó Bob.",
+    "fr": "Le soleil s'est caché derrière les arbres. Il a commencé à faire plus frais. « Et quand le petit chat a froid, où va-t-il ? » a demandé Bob.",
+    "it": "Il sole si nascose dietro gli alberi. Cominciò a fare più fresco. «E quando il gattino ha freddo, dove va?» chiese Bob.",
+    "pt": "O sol escondeu-se atrás das árvores. Ficou mais fresco. - E quando o gatinho tem frio, para onde vai? - perguntou o Bob.",
+    "nl": "Het zonnetje verdween achter de bomen. Het werd wat kouder. 'En als het katje het koud krijgt, waar gaat hij dan heen?' vroeg Bob.",
+    "sv": "Solen gled ner bakom träden och det blev kyligare. – Och när katten blir kall, vart går den då? frågade Bob.",
+    "tr": "Güneş ağaçların arkasına saklandı. Hava serinledi. - Peki kedicik üşüyünce nereye gider? - diye sordu Bob.",
+    "ja": "おひさまが、木のうしろにかくれました。すこし、ひんやりしてきました。「ねこちゃんは、さむくなったら、どこへ行くの？」とボブはききました。",
+    "zh": "太阳躲到了树后面，天变凉了。“小猫冷了的时候，会去哪儿呢？”鲍勃问。",
+    "uk": "Сонечко сховалося за деревами. Стало прохолодніше. - А коли котик змерзне, куди він іде? - спитав Боб.",
+    "cs": "Sluníčko se schovalo za stromy. Ochladilo se. „A když je kocourkovi zima, kam jde?“ zeptal se Bob.",
+    "sk": "Slniečko sa schovalo za stromy. Ochladilo sa. „A keď je mačičke zima, kam ide?“ spýtal sa Bob.",
+    "ro": "Soarele s-a ascuns după copaci. S-a făcut mai răcoare. - Și când pisicuței i se face frig, unde se duce? a întrebat Bob.",
+    "hu": "A nap elbújt a fák mögött. Hűvösebb lett. – És ha a cica fázni kezd, hová megy? – kérdezte Bob."
+   },
+   "background": "winter-dusk",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 184.5,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Wraca do domu, do swoich ludzi - powiedział Pan Sowa. - Zimą kot najchętniej śpi w cieple, zwinięty w kłębuszek.",
+    "en": "\"He goes back home, to his people,\" said Mr Owl. \"In winter a cat likes best to sleep somewhere warm, curled up in a little ball.\"",
+    "de": "„Es geht nach Hause, zu seinen Menschen“, sagte Herr Eule. „Im Winter schläft eine Katze am liebsten im Warmen, zu einem Knäuel zusammengerollt.“",
+    "es": "-Vuelve a casa, con su familia -dijo el señor Búho-. En invierno lo que más le gusta al gato es dormir en un sitio calentito, hecho un ovillo.",
+    "fr": "« Il rentre à la maison, auprès de ses humains », a dit Monsieur Hibou. « En hiver, le chat préfère dormir au chaud, roulé en boule. »",
+    "it": "«Torna a casa, dalla sua famiglia» disse il signor Gufo. «D'inverno al gatto piace soprattutto dormire al caldo, acciambellato come un gomitolo.»",
+    "pt": "- Volta para casa, para a sua família - disse o Senhor Mocho. - No inverno, o gato gosta mais de dormir num sítio quentinho, enroscado numa bolinha.",
+    "nl": "'Dan gaat hij terug naar huis, naar zijn mensen,' zei meneer Uil. 'In de winter slaapt een kat het liefst ergens warm, opgerold als een bolletje.'",
+    "sv": "– Den går hem till sitt hus, till sina människor, sa Herr Uggla. – På vintern sover en katt helst någonstans där det är varmt, ihoprullad som en liten boll.",
+    "tr": "- Evine, insanlarının yanına döner - dedi Baykuş Bey. - Kışın kedi en çok sıcak bir yerde, yumak gibi kıvrılıp uyumayı sever.",
+    "ja": "「おうちに帰るんだよ。かぞくのところにね」とフクロウさんは言いました。「冬のねこは、あったかいところで、まるくなってねるのがいちばん好きなんだ」",
+    "zh": "“它会回家，回到它的家人身边。”猫头鹰先生说，“冬天，猫咪最喜欢睡在暖和的地方，蜷成一个小团。”",
+    "uk": "- Він повертається додому, до своїх людей, - сказав пан Сова. - Узимку кіт найохочіше спить у теплі, згорнувшись клубочком.",
+    "cs": "„Vrací se domů, ke svým lidem,“ řekl pan Sova. „V zimě kocourek nejraději spí v teple, stočený do klubíčka.“",
+    "sk": "„Vráti sa domov, k svojim ľuďom,“ povedal pán Sova. „V zime mačka najradšej spí v teple, stočená do klbôčka.“",
+    "ro": "- Se întoarce acasă, la oamenii ei, a spus Domnul Bufniță. - Iarna, pisicii îi place cel mai mult să doarmă la căldură, făcută ghem.",
+    "hu": "– Hazamegy, az embereihez – mondta Bagoly úr. – Télen a cica legszívesebben melegben alszik, gombócba gömbölyödve."
+   },
+   "background": "winter-dusk",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 189.6,
+    "z": 1.08,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- A jeśli chcesz pogłaskać kotka, najpierw zapytaj dorosłego. I poczekaj, aż kotek sam do ciebie przyjdzie.",
+    "en": "\"And if you want to stroke a cat, ask a grown-up first. Then wait until the cat comes to you by himself.\"",
+    "de": "„Und wenn du ein Kätzchen streicheln möchtest, frag zuerst einen Erwachsenen. Und warte, bis das Kätzchen von selbst zu dir kommt.“",
+    "es": "-Y si quieres acariciar a un gatito, primero pregúntale a un adulto. Y espera a que el gatito venga a ti por sí solo.",
+    "fr": "« Et si tu veux caresser un chat, demande d'abord à un adulte. Puis attends que le chat vienne vers toi tout seul. »",
+    "it": "«E se vuoi accarezzare un gattino, prima chiedi a un adulto. E aspetta che il gattino venga da te da solo.»",
+    "pt": "- E se quiseres fazer festinhas a um gato, pergunta primeiro a um adulto. Depois espera que o gatinho venha ter contigo sozinho.",
+    "nl": "'En als je een katje wilt aaien, vraag het dan eerst aan een grote mens. En wacht tot het katje zelf naar je toe komt.'",
+    "sv": "– Och om du vill klappa en katt, fråga en vuxen först. Vänta sedan tills katten själv kommer fram till dig.",
+    "tr": "- Bir kediciği okşamak istersen önce bir büyüğe sor. Sonra kedicik kendiliğinden yanına gelene kadar bekle.",
+    "ja": "「それからね、ねこをなでたいときは、まず大人にきいてね。そして、ねこのほうから来てくれるまで、まっていようね」",
+    "zh": "“如果你想摸摸小猫，要先问问大人。然后等一等，等小猫自己走到你身边来。”",
+    "uk": "- А якщо хочеш погладити котика, спершу запитай дорослого. І зачекай, поки котик сам до тебе підійде.",
+    "cs": "„A jestli chceš kocourka pohladit, nejdřív se zeptej dospělého. A počkej, až k tobě kocourek přijde sám.“",
+    "sk": "„A ak chceš mačičku pohladkať, najprv sa spýtaj dospelého. A počkaj, kým mačička sama príde k tebe.“",
+    "ro": "- Iar dacă vrei să mângâi o pisicuță, întreabă mai întâi un om mare. Și așteaptă până vine pisicuța singură la tine.",
+    "hu": "– Ha pedig meg szeretnél simogatni egy cicát, előbb kérdezz meg egy felnőttet. És várd meg, amíg a cica magától odajön hozzád."
+   },
+   "background": "winter-dusk",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 200.4,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ],
+    "z": 1.45,
+    "x": 0.7,
+    "y": 0.68
+   }
+  },
+  {
+   "text": {
+    "pl": "- A ty pamiętasz, Bobie? Czy na kocich śladach widać pazurki?",
+    "en": "\"Do you remember, Bob? Can you see claws in a cat's prints?\"",
+    "de": "„Weißt du es noch, Bob? Sieht man in Katzenspuren die Krallen?“",
+    "es": "-¿Y tú te acuerdas, Bob? ¿Se ven uñas en las huellas del gato?",
+    "fr": "« Et toi, Bob, tu te souviens ? Est-ce qu'on voit des griffes dans les traces du chat ? »",
+    "it": "«Ti ricordi, Bob? Nelle impronte del gatto si vedono le unghiette?»",
+    "pt": "- E tu, lembras-te, Bob? Nas pegadas de gato veem-se as unhas?",
+    "nl": "'Weet jij het nog, Bob? Zie je nageltjes in de afdrukjes van een kat?'",
+    "sv": "– Kommer du ihåg, Bob? Syns det klor i kattens spår?",
+    "tr": "- Peki sen hatırlıyor musun, Bob? Kedi izlerinde tırnak görünür mü?",
+    "ja": "「ボブ、おぼえているかな？ねこの足あとに、つめのあとは見えるかな？」",
+    "zh": "“你还记得吗，鲍勃？猫咪的脚印里能看到爪子吗？”",
+    "uk": "- А ти пам’ятаєш, Бобе? Чи видно кігтики на котячих слідах?",
+    "cs": "„A pamatuješ si, Bobe? Jsou v kočičích stopách vidět drápky?“",
+    "sk": "„A pamätáš si, Bob? Vidno na mačacích stopách pazúriky?“",
+    "ro": "- Tu îți amintești, Bob? Se văd gheruțe în urmele de pisică?",
+    "hu": "– És te emlékszel, Bob? Látszanak a karmok a cicanyomokon?"
+   },
+   "background": "winter-dusk",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 216,
+    "z": 1.08,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Nie! - szepnął radośnie Bob. - Kotek chowa pazurki! Jego ślady są okrągłe jak guziczki!",
+    "en": "\"No!\" whispered Bob happily. \"A cat tucks his claws away! His prints are round like little buttons!\"",
+    "de": "„Nein!“, flüsterte Bob fröhlich. „Das Kätzchen versteckt seine Krallen! Seine Spuren sind rund wie kleine Knöpfe!“",
+    "es": "-¡No! -susurró Bob con alegría-. ¡El gatito esconde las uñas! ¡Sus huellas son redondas como botoncitos!",
+    "fr": "« Non ! » a chuchoté Bob, tout joyeux. « Le chat rentre ses griffes ! Ses traces sont rondes comme des petits boutons ! »",
+    "it": "«No!» sussurrò Bob felice. «Il gattino nasconde le unghiette! Le sue impronte sono rotonde come bottoncini!»",
+    "pt": "- Não! - sussurrou o Bob, todo contente. - O gatinho esconde as unhas! As pegadas dele são redondas como botõezinhos!",
+    "nl": "'Nee!' fluisterde Bob blij. 'Een katje trekt zijn nageltjes in! Zijn afdrukjes zijn rond, net knoopjes!'",
+    "sv": "– Nej! viskade Bob glatt. – Katten drar in klorna! Dess spår är runda som små knappar!",
+    "tr": "- Hayır! - diye sevinçle fısıldadı Bob. - Kedicik tırnaklarını saklar! Onun izleri düğmecikler gibi yuvarlaktır!",
+    "ja": "「見えません！」とボブはうれしそうにささやきました。「ねこはつめをしまうんです！足あとは、ボタンみたいにまるいんです！」",
+    "zh": "“看不到！”鲍勃开心地小声说，“小猫把爪子藏起来了！它的脚印圆圆的，像小扣子！”",
+    "uk": "- Ні! - радісно прошепотів Боб. - Котик ховає кігтики! Його сліди круглі, як ґудзички!",
+    "cs": "„Nejsou!“ zašeptal radostně Bob. „Kocourek drápky schovává! Jeho stopy jsou kulaté jako knoflíčky!“",
+    "sk": "„Nie!“ zašepkal radostne Bob. „Mačička si pazúriky schováva! Jej stopy sú okrúhle ako gombíky!“",
+    "ro": "- Nu! a șoptit Bob bucuros. - Pisicuța își ascunde gheruțele! Urmele ei sunt rotunde ca niște năsturași!",
+    "hu": "– Nem! – suttogta vidáman Bob. – A cica behúzza a karmait! A nyomai kerekek, mint a gombocskák!"
+   },
+   "background": "winter-dusk",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 226.6,
+    "z": 1.08,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ],
+    "stroll": "cat"
+   }
+  },
+  {
+   "text": {
+    "pl": "Bob ukłonił się w stronę domu. - Miłej drzemki w cieple, kotku. Wszystkiego mruczącego w Dniu Kota!",
+    "en": "Bob bowed towards the house. \"Have a lovely warm nap, little cat. Happy purr-fect Cat Day!\"",
+    "de": "Bob verbeugte sich in Richtung Haus. „Schlaf schön warm, Kätzchen. Alles Schnurrige zum Tag der Katze!“",
+    "es": "Bob hizo una reverencia hacia la casa. -Que tengas una siesta calentita, gatito. ¡Feliz y ronroneante Día del Gato!",
+    "fr": "Bob s'est incliné vers la maison. « Fais une bonne sieste au chaud, petit chat. Joyeuse Journée du chat, pleine de ronrons ! »",
+    "it": "Bob fece un inchino verso la casa. «Buon pisolino al calduccio, gattino. Tante fusa per la Festa del Gatto!»",
+    "pt": "O Bob fez uma vénia na direção da casa. - Boa sesta quentinha, gatinho. Um feliz e ronronante Dia do Gato!",
+    "nl": "Bob boog naar het huis. 'Fijn warm dutje, katje. Een spinnende Dag van de Kat!'",
+    "sv": "Bob bugade sig mot huset. – Ha en skön, varm tupplur, lilla katt. Mjau och grattis på Kattens dag!",
+    "tr": "Bob eve doğru eğilip selam verdi. - Sıcacık bir uyku çek, kedicik. Kedi Günün mırıl mırıl kutlu olsun!",
+    "ja": "ボブはおうちのほうに、ぺこりとおじぎをしました。「あったかいおひるねをしてね、ねこちゃん。ごろごろすてきな、ねこの日を！」",
+    "zh": "鲍勃朝着房子鞠了个躬。“小猫，祝你在暖和的地方睡个好觉。猫咪日快乐，咕噜咕噜！”",
+    "uk": "Боб уклонився в бік будинку. - Приємної дрімоти в теплі, котику. Мурчального тобі Дня кота!",
+    "cs": "Bob se uklonil směrem k domu. „Hezky si zdřímni v teple, kocourku. Ať máš krásný, předoucí Den koček!“",
+    "sk": "Bob sa uklonil smerom k domu. „Príjemné driemanie v teple, mačička. Prajem ti krásny, pradúci Deň mačiek!“",
+    "ro": "Bob s-a înclinat spre casă. - Somn plăcut la căldurică, pisicuțo. Multe torsuri de Ziua Pisicii!",
+    "hu": "Bob meghajolt a ház felé. – Jó meleg szundikálást, kiscica! Boldog, dorombolós Macskák napját!"
+   },
+   "background": "winter-dusk",
+   "layers": [],
+   "sparkles": "none",
+   "film": {
+    "t": 245.1,
+    "use": [
+     "bazant",
+     "cloud",
+     "owl",
+     "sun"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Zrobiło się ciemno. Bob wtulił się w gniazdko i nastroszył puchowe piórka, ciepłe jak sweterek. Pomyślał o kotku na miękkim kocyku.",
+    "en": "It grew dark. Bob snuggled into his nest and fluffed up his soft feathers, warm as a sweater. He thought of the cat on his cosy blanket.",
+    "de": "Es wurde dunkel. Bob kuschelte sich in sein Nest und plusterte seine flauschigen Federn auf, warm wie ein Pullover. Er dachte an das Kätzchen auf seiner weichen Decke.",
+    "es": "Se hizo de noche. Bob se acurrucó en su nidito y ahuecó sus plumas suaves, calentitas como un jersey. Pensó en el gatito sobre su mantita blandita.",
+    "fr": "La nuit est tombée. Bob s'est blotti dans son nid et a gonflé ses plumes toutes douces, chaudes comme un pull. Il a pensé au petit chat sur sa couverture moelleuse.",
+    "it": "Si fece buio. Bob si accoccolò nel suo nido e gonfiò le piume soffici, calde come un maglioncino. Pensò al gattino sulla sua morbida copertina.",
+    "pt": "Ficou escuro. O Bob aconchegou-se no ninho e afofou as penas macias, quentinhas como uma camisola. Pensou no gatinho na sua mantinha macia.",
+    "nl": "Het werd donker. Bob kroop in zijn nestje en zette zijn donzige veertjes op, warm als een truitje. Hij dacht aan het katje op zijn zachte dekentje.",
+    "sv": "Det blev mörkt. Bob kröp ner i sitt bo och burrade upp sina mjuka fjädrar, varma som en tröja. Han tänkte på katten på den mjuka filten.",
+    "tr": "Hava karardı. Bob yuvasına sokuldu ve kazak gibi sıcacık, yumuşak tüylerini kabarttı. Yumuşacık battaniyesindeki kediciği düşündü.",
+    "ja": "あたりが暗くなりました。ボブは巣にもぐりこんで、セーターみたいにあったかい、ふわふわの羽をふくらませました。そして、やわらかい毛布の上のねこちゃんのことを思いました。",
+    "zh": "天黑了。鲍勃钻进自己的小窝，蓬起软软的羽毛，暖和得像一件小毛衣。他想起了躺在软毯子上的小猫。",
+    "uk": "Стало темно. Боб угніздився в гніздечку й настовбурчив пухове пір’ячко, тепле, як светрик. Він подумав про котика на м’якому пледі.",
+    "cs": "Setmělo se. Bob se schoulil v hnízdečku a načechral si měkká pírka, teplá jako svetřík. Pomyslel na kocourka na měkké dečce.",
+    "sk": "Zotmelo sa. Bob sa pritúlil do hniezdočka a načechral si páperové pierka, teplé ako svetrík. Myslel na mačičku na mäkkej dečke.",
+    "ro": "S-a întunecat. Bob s-a ghemuit în cuibușor și și-a înfoiat penele pufoase, calde ca un puloveraș. S-a gândit la pisicuța de pe păturica moale.",
+    "hu": "Besötétedett. Bob befészkelte magát a fészkébe, és felborzolta pihe-puha tollait, amelyek melegek voltak, mint egy pulóver. A puha takarón szundító cicára gondolt."
+   },
+   "background": "winter-night",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.7,
+     "y": 0.53,
+     "k": 0.85
+    },
+    {
+     "picture": "owl",
+     "x": 0.7,
+     "y": 0.44,
+     "k": 0.3,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.4,
+     "y": 0.73,
+     "k": 1
+    },
+    {
+     "picture": "bazant",
+     "x": 0.4,
+     "y": 0.68,
+     "k": 0.85,
+     "anim": [
+      "breathe",
+      "sleepy"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.4,
+     "y": 0.73,
+     "k": 1,
+     "front": 60
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "Śnieg padał cicho, cichutko. Mrr, mrr, mruczał kotek w ciepłym domu. A Bob zamknął oczy i zasnął.",
+    "en": "The snow fell quiet, so quiet. Purr, purr, went the cat in his warm house. And Bob closed his eyes and fell asleep.",
+    "de": "Der Schnee fiel leise, ganz leise. Mrr, mrr, schnurrte das Kätzchen im warmen Haus. Und Bob schloss die Augen und schlief ein.",
+    "es": "La nieve caía en silencio, muy en silencio. Rrr, rrr, ronroneaba el gatito en su casa calentita. Y Bob cerró los ojos y se quedó dormido.",
+    "fr": "La neige tombait doucement, tout doucement. Ronron, ronron, faisait le petit chat dans sa maison bien chaude. Et Bob a fermé les yeux et s'est endormi.",
+    "it": "La neve cadeva piano, pianissimo. Mrr, mrr, faceva le fusa il gattino nella sua casa calda. E Bob chiuse gli occhi e si addormentò.",
+    "pt": "A neve caía devagar, devagarinho. Rrr, rrr, ronronava o gatinho na sua casa quentinha. E o Bob fechou os olhos e adormeceu.",
+    "nl": "De sneeuw viel stil, heel stil. Mrr, mrr, spinde het katje in zijn warme huis. En Bob deed zijn ogen dicht en viel in slaap.",
+    "sv": "Snön föll tyst, så tyst. Mrr, mrr, spann katten i sitt varma hus. Och Bob slöt ögonen och somnade.",
+    "tr": "Kar sessizce, usulca yağıyordu. Sıcacık evde kedicik mırr, mırr diye mırlıyordu. Bob da gözlerini kapadı ve uykuya daldı.",
+    "ja": "雪が、しずかに、しずかにふっていました。ごろごろ、ごろごろ。あったかいおうちで、ねこちゃんがのどを鳴らしていました。そしてボブは目をとじて、ねむりました。",
+    "zh": "雪轻轻地下着，静悄悄的。咕噜，咕噜，小猫在温暖的家里打着呼噜。鲍勃闭上眼睛，睡着了。",
+    "uk": "Сніг падав тихо, тихесенько. Мрр, мрр, муркотів котик у теплому будинку. А Боб заплющив очі й заснув.",
+    "cs": "Sníh padal tiše, potichoučku. Mrr, mrr, předl kocourek v teplém domě. A Bob zavřel oči a usnul.",
+    "sk": "Sneh padal ticho, tichučko. Mrr, mrr, priadla mačička v teplom domčeku. A Bob zavrel očká a zaspal.",
+    "ro": "Zăpada cădea încet, încetișor. Mrr, mrr, torcea pisicuța în casa ei caldă. Iar Bob a închis ochii și a adormit.",
+    "hu": "A hó csendesen, nagyon csendesen hullott. Mrr, mrr, dorombolt a cica a meleg házban. Bob pedig lehunyta a szemét, és elaludt."
+   },
+   "background": "sky-stars",
+   "layers": [
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.5,
+     "y": 0.73,
+     "k": 1
+    },
+    {
+     "picture": "bazant",
+     "x": 0.5,
+     "y": 0.68,
+     "k": 0.85,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.5,
+     "y": 0.73,
+     "k": 1,
+     "front": 60
+    }
+   ],
+   "sparkles": "snow"
+  }
+ ],
+ "end": {
+  "pl": "Mrr, mrr. Dobranoc, kotku. Dobranoc, Bobie. Śpijcie słodko.",
+  "en": "Purr, purr. Good night, little cat. Good night, Bob. Sweet dreams.",
+  "de": "Mrr, mrr. Gute Nacht, Kätzchen. Gute Nacht, Bob. Schlaft schön.",
+  "es": "Rrr, rrr. Buenas noches, gatito. Buenas noches, Bob. Dulces sueños.",
+  "fr": "Ronron, ronron. Bonne nuit, petit chat. Bonne nuit, Bob. Faites de beaux rêves.",
+  "it": "Mrr, mrr. Buonanotte, gattino. Buonanotte, Bob. Sogni d'oro.",
+  "pt": "Rrr, rrr. Boa noite, gatinho. Boa noite, Bob. Durmam bem e bons sonhos.",
+  "nl": "Mrr, mrr. Welterusten, katje. Welterusten, Bob. Slaap lekker.",
+  "sv": "Mrr, mrr. God natt, lilla katt. God natt, Bob. Sov så gott.",
+  "tr": "Mırr, mırr. İyi geceler, kedicik. İyi geceler, Bob. Tatlı rüyalar.",
+  "ja": "ごろごろ、ごろごろ。おやすみ、ねこちゃん。おやすみ、ボブ。ぐっすりおやすみなさい。",
+  "zh": "咕噜，咕噜。晚安，小猫。晚安，鲍勃。做个好梦。",
+  "uk": "Мрр, мрр. На добраніч, котику. На добраніч, Бобе. Солодких снів.",
+  "cs": "Mrr, mrr. Dobrou noc, kocourku. Dobrou noc, Bobe. Sladce spěte.",
+  "sk": "Mrr, mrr. Dobrú noc, mačička. Dobrú noc, Bob. Sladko spinkajte.",
+  "ro": "Mrr, mrr. Noapte bună, pisicuțo. Noapte bună, Bob. Somn ușor.",
+  "hu": "Mrr, mrr. Jó éjszakát, kiscica. Jó éjszakát, Bob. Aludjatok szépen."
+ },
+ "facts_checked": [
+  {
+   "claim": "Kocie ślady są małe i okrągłe, z czterema palcami i bez śladów pazurów, bo kot chowa pazury, kiedy chodzi (strony 4-6, 26-27).",
+   "claims": {
+    "en": "Cat prints are small and round, with four toes and no claw marks, because a cat keeps its claws tucked in while walking (pages 4-6, 26-27).",
+    "de": "Katzenspuren sind klein und rund, mit vier Zehen und ohne Krallenabdrücke, weil die Katze beim Laufen ihre Krallen einzieht (Seiten 4–6, 26–27).",
+    "es": "Las huellas de gato son pequeñas y redondas, con cuatro dedos y sin marcas de uñas, porque el gato esconde las uñas al caminar (páginas 4-6, 26-27).",
+    "fr": "Les traces de chat sont petites et rondes, avec quatre doigts et sans marques de griffes, car le chat rentre ses griffes quand il marche (pages 4-6, 26-27).",
+    "it": "Le impronte del gatto sono piccole e rotonde, con quattro dita e senza segni di unghie, perché il gatto ritrae le unghie quando cammina (pagine 4-6, 26-27).",
+    "pt": "As pegadas de gato são pequenas e redondas, com quatro dedos e sem marcas de unhas, porque o gato recolhe as unhas quando anda (páginas 4-6, 26-27).",
+    "nl": "Kattensporen zijn klein en rond, met vier tenen en zonder afdrukken van nagels, omdat een kat zijn nagels intrekt als hij loopt (pagina's 4-6, 26-27).",
+    "sv": "Kattspår är små och runda, med fyra tår och utan spår av klor, eftersom katten drar in klorna när den går (sidorna 4–6, 26–27).",
+    "tr": "Kedi izleri küçük ve yuvarlaktır; dört parmak izi vardır ve tırnak izi görünmez, çünkü kedi yürürken tırnaklarını içeri çeker (sayfa 4-6, 26-27).",
+    "ja": "猫の足跡は小さくて丸く、指は4本で、爪の跡はありません。猫は歩くときに爪をしまうからです（4〜6ページ、26〜27ページ）。",
+    "zh": "猫的脚印小而圆，有四个脚趾，看不到爪子的痕迹，因为猫走路时会把爪子收起来（第4-6页、第26-27页）。",
+    "uk": "Котячі сліди маленькі й круглі, з чотирма пальцями і без слідів кігтів, бо під час ходьби кіт ховає кігті (сторінки 4–6, 26–27).",
+    "cs": "Kočičí stopy jsou malé a kulaté, se čtyřmi prsty a bez otisků drápů, protože kočka při chůzi drápy zatahuje (strany 4–6, 26–27).",
+    "sk": "Mačacie stopy sú malé a okrúhle, so štyrmi prstami a bez odtlačkov pazúrov, pretože mačka pri chôdzi pazúry zaťahuje (strany 4-6, 26-27).",
+    "ro": "Urmele de pisică sunt mici și rotunde, cu patru degete și fără urme de gheare, pentru că pisica își ascunde ghearele când merge (paginile 4-6, 26-27).",
+    "hu": "A macskanyomok kicsik és kerekek, négy ujjal és karomnyomok nélkül, mert a macska járás közben behúzza a karmait (4–6. és 26–27. oldal)."
+   },
+   "source": "https://www.woodlandtrust.org.uk/blog/2022/01/animal-tracks-snow-print-identification/"
+  },
+  {
+   "claim": "Kot chodzi na palcach i stawia tylną łapę prawie dokładnie w odcisku przedniej, więc trop to równa linia śladów (strony 8-9).",
+   "claims": {
+    "en": "A cat walks on its toes and puts its hind paw almost exactly into the print of its front paw, so its trail is a neat line of single prints (pages 8-9).",
+    "de": "Die Katze läuft auf den Zehen und setzt die Hinterpfote fast genau in den Abdruck der Vorderpfote, deshalb bildet ihre Fährte eine gerade Spurenlinie (Seiten 8–9).",
+    "es": "El gato camina de puntillas y pone la pata trasera casi exactamente en la huella de la delantera, así que su rastro es una línea ordenada de huellas (páginas 8-9).",
+    "fr": "Le chat marche sur la pointe des doigts et pose sa patte arrière presque exactement dans l'empreinte de sa patte avant, si bien que sa piste forme une ligne régulière (pages 8-9).",
+    "it": "Il gatto cammina sulle dita e mette la zampa posteriore quasi esattamente nell'impronta di quella anteriore, quindi la pista è una fila ordinata di impronte (pagine 8-9).",
+    "pt": "O gato anda na ponta dos dedos e pousa a pata de trás quase exatamente na marca da pata da frente, por isso o rasto é uma linha regular de pegadas (páginas 8-9).",
+    "nl": "Een kat loopt op zijn tenen en zet zijn achterpoot bijna precies in de afdruk van zijn voorpoot, zodat het spoor een nette lijn van afdrukken is (pagina's 8-9).",
+    "sv": "Katten går på tårna och sätter bakfoten nästan exakt i framfotens avtryck, så spåren bildar en jämn rad (sidorna 8–9).",
+    "tr": "Kedi parmaklarının üzerinde yürür ve arka patisini neredeyse tam ön patisinin izine basar, bu yüzden izler düzgün bir çizgi oluşturur (sayfa 8-9).",
+    "ja": "猫はつま先で歩き、後ろ足を前足の跡のほぼ同じ場所に置くので、足跡はきれいな一列になります（8〜9ページ）。",
+    "zh": "猫用脚趾走路，后脚几乎正好落在前脚的脚印里，所以足迹是一条整齐的线（第8-9页）。",
+    "uk": "Кіт ходить на пальцях і ставить задню лапу майже точно у відбиток передньої, тож слід виглядає як рівна лінія відбитків (сторінки 8–9).",
+    "cs": "Kočka chodí po prstech a zadní tlapu klade téměř přesně do otisku přední, takže stopa tvoří rovnou řadu otisků (strany 8–9).",
+    "sk": "Mačka chodí po prstoch a zadnú labu kladie takmer presne do odtlačku prednej, takže stopa tvorí rovnú líniu (strany 8-9).",
+    "ro": "Pisica merge pe vârfurile degetelor și pune laba din spate aproape exact în urma celei din față, așa că urmele formează o linie regulată (paginile 8-9).",
+    "hu": "A macska lábujjhegyen jár, és a hátsó mancsát majdnem pontosan az első mancs lenyomatába teszi, így a nyomok egyenes vonalban sorakoznak (8–9. oldal)."
+   },
+   "source": "https://www.bear-tracker.com/domcat.html"
+  },
+  {
+   "claim": "Dzień Kota w Polsce obchodzimy 17 lutego (strona 7; w innych krajach bywa inna data, np. 8 sierpnia).",
+   "claims": {
+    "en": "In Poland Cat Day is celebrated on 17 February (page 7; other countries use other dates, e.g. 8 August).",
+    "de": "In Polen wird der Tag der Katze am 17. Februar gefeiert (Seite 7; in anderen Ländern gibt es teils ein anderes Datum, z. B. den 8. August).",
+    "es": "En Polonia el Día del Gato se celebra el 17 de febrero (página 7; en otros países la fecha puede ser otra, por ejemplo el 8 de agosto).",
+    "fr": "En Pologne, la Journée du chat est célébrée le 17 février (page 7 ; dans d'autres pays, la date peut être différente, par exemple le 8 août).",
+    "it": "In Polonia la Festa del Gatto si celebra il 17 febbraio (pagina 7; in altri paesi la data può essere diversa, per esempio l'8 agosto).",
+    "pt": "Na Polónia, o Dia do Gato celebra-se a 17 de fevereiro (página 7; noutros países a data pode ser outra, por exemplo 8 de agosto).",
+    "nl": "In Polen is de Dag van de Kat op 17 februari (pagina 7; in andere landen is het soms een andere datum, bijvoorbeeld 8 augustus).",
+    "sv": "I Polen firas Kattens dag den 17 februari (sidan 7; i andra länder kan datumet vara ett annat, till exempel den 8 augusti).",
+    "tr": "Polonya'da Kedi Günü 17 Şubat'ta kutlanır (sayfa 7; başka ülkelerde tarih farklı olabilir, örneğin 8 Ağustos).",
+    "ja": "ポーランドの猫の日は2月17日です（7ページ。国によって日付は異なり、日本では2月22日、8月8日の国もあります）。",
+    "zh": "在波兰，猫咪日是2月17日（第7页；其他国家的日期可能不同，例如8月8日）。",
+    "uk": "У Польщі День кота відзначають 17 лютого (сторінка 7; в інших країнах дата буває інша, наприклад 8 серпня).",
+    "cs": "Den koček se v Polsku slaví 17. února (strana 7; v jiných zemích bývá jiné datum, např. 8. srpna).",
+    "sk": "Deň mačiek sa v Poľsku oslavuje 17. februára (strana 7; v iných krajinách býva iný dátum, napr. 8. augusta).",
+    "ro": "În Polonia, Ziua Pisicii se sărbătorește pe 17 februarie (pagina 7; în alte țări data poate fi alta, de exemplu 8 august).",
+    "hu": "Lengyelországban február 17-én ünneplik a Macskák napját (7. oldal; más országokban más lehet a dátum, például augusztus 8.)."
+   },
+   "source": "https://pl.wikipedia.org/wiki/Dzie%C5%84_Kota"
+  },
+  {
+   "claim": "Na zimę kotu gęstnieje futro: miękki podszerstek pod dłuższymi włosami grzeje, a wiosną kot linieje i gubi zimowy podszerstek (strony 18-19).",
+   "claims": {
+    "en": "For winter a cat's coat grows thicker: a soft undercoat under the longer guard hairs keeps it warm, and in spring the cat moults its winter undercoat (pages 18-19).",
+    "de": "Im Winter wird das Fell der Katze dichter: Eine weiche Unterwolle unter den längeren Haaren hält warm, und im Frühling haart die Katze und verliert die Winterunterwolle (Seiten 18–19).",
+    "es": "En invierno el pelaje del gato se vuelve más espeso: una capa interna suave bajo el pelo más largo le da calor, y en primavera el gato muda y pierde esa capa de invierno (páginas 18-19).",
+    "fr": "En hiver, le pelage du chat s'épaissit : un sous-poil doux sous les poils plus longs lui tient chaud, et au printemps le chat mue et perd son sous-poil d'hiver (pages 18-19).",
+    "it": "Per l'inverno il pelo del gatto diventa più folto: il morbido sottopelo sotto i peli più lunghi tiene caldo, e in primavera il gatto fa la muta e perde il sottopelo invernale (pagine 18-19).",
+    "pt": "No inverno, a pelagem do gato fica mais densa: o subpelo macio por baixo dos pelos mais compridos aquece, e na primavera o gato muda o pelo e perde o subpelo de inverno (páginas 18-19).",
+    "nl": "Voor de winter wordt de vacht van een kat dikker: een zachte ondervacht onder de langere haren houdt hem warm, en in de lente verhaart de kat en verliest hij zijn winterondervacht (pagina's 18-19).",
+    "sv": "Till vintern blir kattens päls tätare: den mjuka underullen under de längre håren värmer, och på våren fäller katten och tappar sin vinterunderull (sidorna 18–19).",
+    "tr": "Kışın kedinin tüyü sıklaşır: uzun kılların altındaki yumuşak alt tüy ısıtır; ilkbaharda kedi tüy döker ve kışlık alt tüyünü kaybeder (sayfa 18-19).",
+    "ja": "冬になると猫の毛は密になり、長い毛の下のやわらかい下毛が体を温めます。春には毛が生え替わり、冬の下毛が抜けます（18〜19ページ）。",
+    "zh": "冬天猫的毛会变厚：长毛下面柔软的底绒能保暖，到了春天猫会换毛，脱掉冬天的底绒（第18-19页）。",
+    "uk": "На зиму хутро кота густішає: м’який підшерсток під довшою шерстю зігріває, а навесні кіт линяє і скидає зимовий підшерсток (сторінки 18–19).",
+    "cs": "Na zimu kočce zhoustne srst: měkká podsada pod delšími chlupy hřeje a na jaře kočka líná a zimní podsadu ztrácí (strany 18–19).",
+    "sk": "Na zimu mačke zhustne srsť: mäkká podsrsť pod dlhšími chlpmi hreje a na jar mačka línia a zimnú podsrsť stráca (strany 18-19).",
+    "ro": "Pentru iarnă, blana pisicii se îndesește: subpărul moale de sub firele mai lungi ține de cald, iar primăvara pisica năpârlește și pierde subpărul de iarnă (paginile 18-19).",
+    "hu": "Télre a macska bundája sűrűbb lesz: a hosszabb szőr alatti puha aljszőrzet melegít, tavasszal pedig a macska vedlik, és elhullajtja a téli aljszőrzetét (18–19. oldal)."
+   },
+   "source": "https://www.cats.org.uk/cats-blog/why-do-cats-shed-their-fur"
+  },
+  {
+   "claim": "Karmnik wieszamy wysoko i z dala od gęstych krzaków, żeby kot nie mógł się przy nim ukryć; ptaki są wtedy bezpieczniejsze (strony 21-22; kot w bajce nigdy nie poluje).",
+   "claims": {
+    "en": "Hang the feeder up high and away from dense bushes where a cat could hide; the birds are then safer (pages 21-22; the cat in the story never hunts).",
+    "de": "Das Futterhäuschen hängt man hoch und weit weg von dichten Büschen auf, damit sich keine Katze daneben verstecken kann; so sind die Vögel sicherer (Seiten 21–22; die Katze in der Geschichte jagt nie).",
+    "es": "El comedero se cuelga alto y lejos de arbustos densos, para que el gato no pueda esconderse cerca; así los pájaros están más seguros (páginas 21-22; el gato del cuento nunca caza).",
+    "fr": "On accroche la mangeoire en hauteur et loin des buissons épais, pour que le chat ne puisse pas s'y cacher ; les oiseaux sont alors plus en sécurité (pages 21-22 ; dans l'histoire, le chat ne chasse jamais).",
+    "it": "La mangiatoia si appende in alto e lontano da cespugli fitti, così il gatto non può nascondersi lì vicino e gli uccelli sono più al sicuro (pagine 21-22; nella storia il gatto non caccia mai).",
+    "pt": "O comedouro pendura-se alto e longe de arbustos densos, para que o gato não se possa esconder perto dele; assim, as aves ficam mais seguras (páginas 21-22; na história, o gato nunca caça).",
+    "nl": "Een voederhuisje hangen we hoog op en ver van dichte struiken, zodat een kat zich er niet bij kan verstoppen; dan zijn de vogels veiliger (pagina's 21-22; de kat in het verhaal jaagt nooit).",
+    "sv": "Vi hänger fågelbordet högt upp och en bit från täta buskar, så att katten inte kan gömma sig vid det; då är fåglarna säkrare (sidorna 21–22; katten i sagan jagar aldrig).",
+    "tr": "Yemlik, kedi yanında saklanamasın diye yükseğe ve sık çalılardan uzağa asılır; böylece kuşlar daha güvende olur (sayfa 21-22; masaldaki kedi hiç avlanmaz).",
+    "ja": "えさ台は高い場所に、茂みから離して吊るします。猫が近くに隠れられないので、鳥がより安全です（21〜22ページ。お話の中の猫は狩りをしません）。",
+    "zh": "喂鸟器要挂得高一些，远离茂密的灌木丛，这样猫就没法躲在旁边，小鸟会更安全（第21-22页；故事里的猫从不捕猎）。",
+    "uk": "Годівничку вішають високо й подалі від густих кущів, щоб кіт не міг біля неї сховатися; так птахам безпечніше (сторінки 21–22; кіт у казці ніколи не полює).",
+    "cs": "Krmítko věšíme vysoko a dál od hustých keřů, aby se u něj kočka nemohla schovat; ptáci jsou pak ve větším bezpečí (strany 21–22; kočka v pohádce nikdy neloví).",
+    "sk": "Kŕmidlo vešiame vysoko a ďaleko od hustých kríkov, aby sa pri ňom mačka nemohla skryť; vtáky sú tak vo väčšom bezpečí (strany 21-22; mačka v rozprávke nikdy neloví).",
+    "ro": "Hrănitoarea se agață sus și departe de tufișurile dese, ca pisica să nu se poată ascunde lângă ea; așa păsările sunt mai în siguranță (paginile 21-22; pisica din poveste nu vânează niciodată).",
+    "hu": "Az etetőt magasra és a sűrű bokroktól távol akasztjuk, hogy a macska ne tudjon elbújni mellette; így a madarak nagyobb biztonságban vannak (21–22. oldal; a mesében a macska soha nem vadászik)."
+   },
+   "source": "https://www.rspb.org.uk/helping-nature/what-you-can-do/activities/open-a-bird-cafe"
+  },
+  {
+   "claim": "Kota głaszczemy, gdy sam do nas przyjdzie, a dziecko zawsze razem z dorosłym (strona 25).",
+   "claims": {
+    "en": "Stroke a cat only when it comes to you by itself, and a child always together with a grown-up (page 25).",
+    "de": "Eine Katze streichelt man, wenn sie von selbst zu einem kommt, und ein Kind immer gemeinsam mit einem Erwachsenen (Seite 25).",
+    "es": "Al gato se le acaricia cuando viene a nosotros por sí solo, y los niños siempre junto a un adulto (página 25).",
+    "fr": "On caresse un chat quand il vient de lui-même vers nous, et l'enfant le fait toujours avec un adulte (page 25).",
+    "it": "Il gatto si accarezza quando viene da noi da solo, e il bambino sempre insieme a un adulto (pagina 25).",
+    "pt": "Só se faz festas a um gato quando ele vem ter connosco por si, e a criança faz sempre isso acompanhada por um adulto (página 25).",
+    "nl": "We aaien een kat pas als hij zelf naar ons toe komt, en een kind doet dat altijd samen met een volwassene (pagina 25).",
+    "sv": "Vi klappar en katt när den själv kommer fram till oss, och ett barn gör det alltid tillsammans med en vuxen (sidan 25).",
+    "tr": "Kediyi, kendisi yanımıza geldiğinde okşarız; çocuk bunu her zaman bir yetişkinle birlikte yapar (sayfa 25).",
+    "ja": "猫をなでるのは、猫が自分から近づいてきたときにします。子どもは必ず大人と一緒に（25ページ）。",
+    "zh": "等猫自己走过来时再摸它，孩子摸猫时一定要有大人在身边（第25页）。",
+    "uk": "Кота гладять тоді, коли він сам підходить, а дитина - завжди разом із дорослим (сторінка 25).",
+    "cs": "Kočku hladíme, až když k nám sama přijde, a dítě vždy spolu s dospělým (strana 25).",
+    "sk": "Mačku hladkáme, až keď k nám sama príde, a dieťa vždy spolu s dospelým (strana 25).",
+    "ro": "Mângâiem pisica atunci când vine singură la noi, iar copilul o face mereu împreună cu un adult (pagina 25).",
+    "hu": "A macskát akkor simogatjuk, amikor magától odajön hozzánk, a gyerek pedig mindig egy felnőttel együtt (25. oldal)."
+   },
+   "source": "https://www.cats.org.uk/cats-blog/how-to-pet-a-cat"
+  }
+ ]
+}

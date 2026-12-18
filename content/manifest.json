@@ -7,6 +7,36 @@
    "langs": 17,
    "hash": "264320f99554"
   },
+  "gdzie-mieszkaja-dzikie-pszczoly": {
+   "pages": 28,
+   "langs": 17,
+   "hash": "c00e1b343137"
+  },
+  "jak-owady-przezywaja-zime": {
+   "pages": 29,
+   "langs": 17,
+   "hash": "fe863a602d84"
+  },
+  "jak-widza-owady": {
+   "pages": 29,
+   "langs": 17,
+   "hash": "59fd17c2395a"
+  },
+  "jak-zyja-pszczoly": {
+   "pages": 29,
+   "langs": 17,
+   "hash": "9eae23c62284"
+  },
+  "jakie-kwiaty-lubia-pszczoly": {
+   "pages": 30,
+   "langs": 17,
+   "hash": "1aa9f0720381"
+  },
+  "kot-w-zimowym-ogrodzie": {
+   "pages": 30,
+   "langs": 17,
+   "hash": "2080235d6253"
+  },
   "pszczolki-zima": {
    "pages": 28,
    "langs": 17,
@@ -17,10 +47,25 @@
    "langs": 17,
    "hash": "d1223fe0e5b1"
   },
+  "skad-sie-bierze-snieg": {
+   "pages": 28,
+   "langs": 17,
+   "hash": "4d4af270d3ce"
+  },
+  "skad-sie-bierze-szron": {
+   "pages": 29,
+   "langs": 17,
+   "hash": "7caa16caaffc"
+  },
   "skad-sie-biora-jablka": {
    "pages": 29,
    "langs": 17,
    "hash": "e7b0f5107364"
+  },
+  "skad-sie-biora-motyle": {
+   "pages": 29,
+   "langs": 17,
+   "hash": "40bce2429672"
   },
   "taniec-pszczolek": {
    "pages": 29,
@@ -30,9 +75,39 @@
  },
  "pictures": {
   "apple": 3,
+  "barn": 1,
   "bazant": 4,
+  "bear": 5,
   "bee": 4,
   "beehive": 1,
+  "bird": 6,
+  "cloud": 3,
+  "dmuchawiec": 1,
+  "domek-dla-owadow": 1,
+  "film-ekran-biedronki": 0,
+  "film-ekran-cytrynek": 0,
+  "film-ekran-komary": 0,
+  "film-ekran-kwiat": 0,
+  "film-ekran-kwiat-pszczoly": 0,
+  "film-ekran-kwiat-sciezki": 0,
+  "film-ekran-laka": 0,
+  "film-ekran-laka-pszczoly": 0,
+  "film-ekran-muchy": 0,
+  "film-ekran-nozki": 0,
+  "film-ekran-pajak": 0,
+  "film-ekran-pajak-osiem": 0,
+  "film-ekran-pajak-spi": 0,
+  "film-ekran-pawik": 0,
+  "film-ekran-pawik-zlozony": 0,
+  "film-ekran-poczwarki": 0,
+  "film-ekran-sciezki": 0,
+  "film-ekran-tulipan": 0,
+  "film-ekran-tulipan-pszczoly": 0,
+  "film-ekran-woreczek": 0,
+  "film-facelia": 0,
+  "film-kropla": 0,
+  "film-lawenda": 0,
+  "film-pszczola": 0,
   "flower": 1,
   "gniazdo-bazanta": 1,
   "hedgehog": 4,
@@ -53,16 +128,39 @@
   "kupka-lisci": 1,
   "kwiat-jabloni": 1,
   "kwiat-jabloni-z-jabluszkiem": 1,
+  "lamb": 3,
   "lisc-jesienny": 2,
+  "mala-pszczolka-w-ulu": 1,
+  "miseczka-z-woda": 1,
+  "moon": 3,
+  "murarka": 1,
+  "osa": 1,
   "owl": 6,
   "plaster": 1,
+  "plaster-miodu-widok": 1,
+  "pokrzywa": 1,
   "pszczolka-na-kwiatku": 2,
+  "raindrop": 3,
+  "sheep": 3,
   "slady-ptaszka": 1,
+  "sloj-z-miodem-roslina": 1,
   "slonecznik": 3,
+  "slonecznik-w-doniczce": 1,
+  "snowflake": 1,
   "stokrotka": 3,
+  "strawberry": 3,
+  "sun": 3,
   "tree": 3,
   "trzmiel": 4,
+  "tulipan": 1,
   "ul-w-sniegu": 1
  },
- "films": []
+ "films": [
+  "gdzie-mieszkaja-dzikie-pszczoly",
+  "jak-widza-owady",
+  "kot-w-zimowym-ogrodzie",
+  "skad-sie-bierze-snieg",
+  "skad-sie-bierze-szron",
+  "skad-sie-biora-motyle"
+ ]
 }

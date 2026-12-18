@@ -1,0 +1,1387 @@
+{
+ "slug": "skad-sie-bierze-snieg",
+ "episode": "edyta-pogoda-snieg",
+ "status": "published",
+ "langs": [
+  "pl",
+  "en",
+  "de",
+  "es",
+  "fr",
+  "it",
+  "pt",
+  "nl",
+  "sv",
+  "tr",
+  "ja",
+  "zh",
+  "uk",
+  "cs",
+  "sk",
+  "ro",
+  "hu"
+ ],
+ "title": {
+  "pl": "Skąd się bierze śnieg?",
+  "en": "Where does snow come from?",
+  "de": "Woher kommt der Schnee?",
+  "es": "¿De dónde viene la nieve?",
+  "fr": "D'où vient la neige ?",
+  "it": "Da dove viene la neve?",
+  "pt": "De onde vem a neve?",
+  "nl": "Waar komt sneeuw vandaan?",
+  "sv": "Var kommer snön ifrån?",
+  "tr": "Kar nereden gelir?",
+  "ja": "雪はどこからくるの？",
+  "zh": "雪是从哪里来的？",
+  "uk": "Звідки береться сніг?",
+  "cs": "Odkud se bere sníh?",
+  "sk": "Odkiaľ sa berie sneh?",
+  "ro": "De unde vine zăpada?",
+  "hu": "Honnan jön a hó?"
+ },
+ "blurb": {
+  "pl": "Owca Edyta myśli, że z nieba leci biała wełna. Pan Sowa pokazuje jej, skąd się bierze śnieg i ile ramion ma płatek śniegu.",
+  "en": "Edyta the sheep thinks white wool is falling from the sky. Mr Owl shows her where snow comes from and how many arms a snowflake has.",
+  "de": "Das Schaf Edyta glaubt, dass weiße Wolle vom Himmel fällt. Herr Eule zeigt ihr, woher der Schnee kommt und wie viele Arme eine Schneeflocke hat.",
+  "es": "La oveja Edyta cree que del cielo cae lana blanca. El señor Búho le enseña de dónde viene la nieve y cuántos brazos tiene un copo de nieve.",
+  "fr": "Edyta la brebis croit que de la laine blanche tombe du ciel. Monsieur Hibou lui montre d'où vient la neige et combien de branches a un flocon.",
+  "it": "La pecora Edyta pensa che dal cielo scenda lana bianca. Il Signor Gufo le mostra da dove viene la neve e quante punte ha un fiocco di neve.",
+  "pt": "A ovelha Edyta pensa que está a cair lã branca do céu. O Senhor Mocho mostra-lhe de onde vem a neve e quantos braços tem um floco de neve.",
+  "nl": "Schaap Edyta denkt dat er witte wol uit de lucht valt. Meneer Uil laat haar zien waar sneeuw vandaan komt en hoeveel armen een sneeuwvlok heeft.",
+  "sv": "Fåret Edyta tror att vit ull faller från himlen. Herr Uggla visar henne var snön kommer ifrån och hur många armar en snöflinga har.",
+  "tr": "Koyun Edyta gökten beyaz yün yağdığını sanıyor. Baykuş Bey ona karın nereden geldiğini ve bir kar tanesinin kaç kolu olduğunu gösteriyor.",
+  "ja": "ひつじのエディタは、空から白い毛がふってきたと思っています。フクロウさんは、雪がどこからくるのか、雪のけっしょうにはうでがいくつあるのかを教えてくれます。",
+  "zh": "绵羊伊迪塔以为天上飘下来的是白色的羊毛。猫头鹰先生告诉她，雪是从哪里来的，雪花又有几个角。",
+  "uk": "Вівця Едита думає, що з неба падає біла вовна. Пан Сова показує їй, звідки береться сніг і скільки променів має сніжинка.",
+  "cs": "Ovce Edyta si myslí, že z nebe padá bílá vlna. Pan Sova jí ukáže, odkud se bere sníh a kolik ramen má sněhová vločka.",
+  "sk": "Ovca Edyta si myslí, že z neba padá biela vlna. Pán Sova jej ukáže, odkiaľ sa berie sneh a koľko ramien má snehová vločka.",
+  "ro": "Oaia Edyta crede că din cer cade lână albă. Domnul Bufniță îi arată de unde vine zăpada și câte brațe are un fulg de zăpadă.",
+  "hu": "Edyta, a birka azt hiszi, hogy fehér gyapjú hull az égből. Bagoly úr megmutatja neki, honnan jön a hó, és hány ága van egy hópehelynek."
+ },
+ "age": "2–6",
+ "minutes": 7,
+ "cover": {
+  "background": "winter-snow",
+  "layers": [],
+  "film": {
+   "t": 3,
+   "quiet": true,
+   "use": [
+    "cloud",
+    "owl",
+    "sheep",
+    "snowflake"
+   ]
+  },
+  "sparkles": "snow"
+ },
+ "pages": [
+  {
+   "text": {
+    "pl": "Pewnego zimowego ranka owca Edyta wyszła na łąkę. Niebo było szare i bardzo ciche.",
+    "en": "One winter morning, Edyta the sheep stepped out onto the meadow. The sky was grey and very quiet.",
+    "de": "An einem Wintermorgen ging das Schaf Edyta hinaus auf die Wiese. Der Himmel war grau und ganz still.",
+    "es": "Una mañana de invierno, la oveja Edyta salió al prado. El cielo estaba gris y muy silencioso.",
+    "fr": "Un matin d'hiver, Edyta la brebis sortit dans le pré. Le ciel était gris et très silencieux.",
+    "it": "Una mattina d'inverno, la pecora Edyta uscì sul prato. Il cielo era grigio e molto silenzioso.",
+    "pt": "Numa manhã de inverno, a ovelha Edyta saiu para o prado. O céu estava cinzento e muito silencioso.",
+    "nl": "Op een winterochtend stapte schaap Edyta de wei in. De lucht was grijs en heel stil.",
+    "sv": "En vintermorgon gick fåret Edyta ut på ängen. Himlen var grå och alldeles tyst.",
+    "tr": "Bir kış sabahı Koyun Edyta çayıra çıktı. Gökyüzü griydi ve çok sessizdi.",
+    "ja": "ある冬の朝、ひつじのエディタは野原に出ました。空ははいいろで、とてもしずかでした。",
+    "zh": "一个冬天的早晨，绵羊伊迪塔走到草地上。天空灰灰的，非常安静。",
+    "uk": "Одного зимового ранку вівця Едита вийшла на луг. Небо було сіре й дуже тихе.",
+    "cs": "Jednoho zimního rána vyšla ovce Edyta na louku. Nebe bylo šedé a moc tiché.",
+    "sk": "Jedného zimného rána vyšla ovca Edyta na lúku. Obloha bola sivá a veľmi tichá.",
+    "ro": "Într-o dimineață de iarnă, oaia Edyta a ieșit pe pajiște. Cerul era cenușiu și foarte liniștit.",
+    "hu": "Egy téli reggelen Edyta, a birka kiment a rétre. Az ég szürke volt, és nagyon csendes."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 0,
+    "quiet": true,
+    "use": [
+     "cloud",
+     "owl",
+     "sheep",
+     "snowflake"
+    ]
+   },
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "Nagle z nieba zaczęło coś lecieć. Coś białego, lekkiego i puszystego.",
+    "en": "Suddenly something began to fall from the sky. Something white, light and fluffy.",
+    "de": "Plötzlich fiel etwas vom Himmel. Etwas Weißes, Leichtes und Flauschiges.",
+    "es": "De pronto, algo empezó a caer del cielo. Algo blanco, ligero y esponjoso.",
+    "fr": "Soudain, quelque chose se mit à tomber du ciel. Quelque chose de blanc, de léger et de tout doux.",
+    "it": "All'improvviso dal cielo cominciò a scendere qualcosa. Qualcosa di bianco, leggero e soffice.",
+    "pt": "De repente, começou a cair qualquer coisa do céu. Uma coisa branca, leve e fofinha.",
+    "nl": "Opeens begon er iets uit de lucht te vallen. Iets wits, iets lichts en iets pluizigs.",
+    "sv": "Plötsligt började något falla från himlen. Något vitt, lätt och fluffigt.",
+    "tr": "Birden gökten bir şey düşmeye başladı. Beyaz, hafif ve yumuşacık bir şey.",
+    "ja": "とつぜん、空から何かがふってきました。白くて、かるくて、ふわふわしたものです。",
+    "zh": "忽然，天上飘下来一些东西。白白的，轻轻的，软软的。",
+    "uk": "Раптом із неба щось почало падати. Щось біле, легке й пухнасте.",
+    "cs": "Najednou z nebe něco začalo padat. Něco bílého, lehkého a nadýchaného.",
+    "sk": "Zrazu začalo z neba niečo padať. Niečo biele, ľahké a nadýchané.",
+    "ro": "Deodată, din cer a început să cadă ceva. Ceva alb, ușor și pufos.",
+    "hu": "Egyszer csak hullani kezdett valami az égből. Valami fehér, könnyű és pihe-puha."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 1,
+    "quiet": true,
+    "use": [
+     "cloud",
+     "owl",
+     "sheep",
+     "snowflake"
+    ]
+   },
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Beee! Dzień dobry! - zawołała Edyta. - Z nieba leci biała wełna!",
+    "en": "\"Baaa! Good morning!\" called Edyta. \"White wool is falling from the sky!\"",
+    "de": "„Määäh! Guten Morgen!“, rief Edyta. „Vom Himmel fällt weiße Wolle!“",
+    "es": "-¡Beee! ¡Buenos días! -exclamó Edyta-. ¡Del cielo cae lana blanca!",
+    "fr": "« Bêêê ! Bonjour ! » s'écria Edyta. « De la laine blanche tombe du ciel ! »",
+    "it": "«Beee! Buongiorno!» esclamò Edyta. «Dal cielo scende lana bianca!»",
+    "pt": "- Méé! Bom dia! - chamou a Edyta. - Está a cair lã branca do céu!",
+    "nl": "\"Bèèè! Goedemorgen!\" riep Edyta. \"Er valt witte wol uit de lucht!\"",
+    "sv": "”Bää! God morgon!” ropade Edyta. ”Det faller vit ull från himlen!”",
+    "tr": "- Meee! Günaydın! - diye seslendi Edyta. - Gökten beyaz yün yağıyor!",
+    "ja": "「メェー！おはよう！」とエディタがよびました。「空から白い毛がふってくるよ！」",
+    "zh": "“咩--早上好！”伊迪塔叫道，“天上飘下来白色的羊毛啦！”",
+    "uk": "- Бе-е-е! Доброго ранку! - гукнула Едита. - З неба падає біла вовна!",
+    "cs": "„Bééé! Dobré ráno!“ zavolala Edyta. „Z nebe padá bílá vlna!“",
+    "sk": "„Bééé! Dobré ráno!“ zvolala Edyta. „Z neba padá biela vlna!“",
+    "ro": "- Beee! Bună dimineața! - a strigat Edyta. - Din cer cade lână albă!",
+    "hu": "– Bee! Jó reggelt! – kiáltotta Edyta. – Fehér gyapjú hull az égből!"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 1.5,
+    "use": [
+     "cloud",
+     "owl",
+     "sheep",
+     "snowflake"
+    ],
+    "z": 1.45,
+    "x": 0.32,
+    "y": 0.68
+   },
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "Obok, na śniegu, drzemał Pan Sowa. Otworzył jedno oko, potem drugie.",
+    "en": "Close by, on the snow, Mr Owl was dozing. He opened one eye, then the other.",
+    "de": "Gleich daneben, im Schnee, döste Herr Eule. Er öffnete ein Auge, dann das andere.",
+    "es": "Cerca de allí, sobre la nieve, dormitaba el señor Búho. Abrió un ojo y luego el otro.",
+    "fr": "Tout près, sur la neige, Monsieur Hibou somnolait. Il ouvrit un œil, puis l'autre.",
+    "it": "Lì vicino, sulla neve, sonnecchiava il Signor Gufo. Aprì un occhio, poi l'altro.",
+    "pt": "Ali perto, na neve, o Senhor Mocho dormitava. Abriu um olho, depois o outro.",
+    "nl": "Vlakbij, in de sneeuw, lag meneer Uil te doezelen. Hij deed één oog open, en toen het andere.",
+    "sv": "Alldeles bredvid, i snön, slumrade herr Uggla. Han öppnade ena ögat och sedan det andra.",
+    "tr": "Yakında, karların üstünde Baykuş Bey uyukluyordu. Önce bir gözünü açtı, sonra öbürünü.",
+    "ja": "すぐそばの雪の上で、フクロウさんがうとうとしていました。フクロウさんは片目をあけて、それからもう片方の目もあけました。",
+    "zh": "旁边的雪地上，猫头鹰先生正在打盹。他睁开一只眼睛，又睁开另一只。",
+    "uk": "Поруч, на снігу, дрімав пан Сова. Він розплющив одне око, потім друге.",
+    "cs": "Kousek vedle, na sněhu, podřimoval pan Sova. Otevřel jedno oko, potom druhé.",
+    "sk": "Neďaleko na snehu driemal pán Sova. Otvoril jedno oko, potom druhé.",
+    "ro": "Alături, pe zăpadă, moțăia Domnul Bufniță. A deschis un ochi, apoi pe celălalt.",
+    "hu": "A közelben, a havon Bagoly úr szundikált. Kinyitotta az egyik szemét, aztán a másikat."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 6,
+    "quiet": true,
+    "use": [
+     "cloud",
+     "owl",
+     "sheep",
+     "snowflake"
+    ]
+   },
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Dzień dobry, Edyto - powiedział Pan Sowa. - To nie wełna. To śnieg.",
+    "en": "\"Good morning, Edyta,\" said Mr Owl. \"That isn't wool. It's snow.\"",
+    "de": "„Guten Morgen, Edyta“, sagte Herr Eule. „Das ist keine Wolle. Das ist Schnee.“",
+    "es": "-Buenos días, Edyta -dijo el señor Búho-. No es lana. Es nieve.",
+    "fr": "« Bonjour, Edyta, dit Monsieur Hibou. Ce n'est pas de la laine. C'est de la neige. »",
+    "it": "«Buongiorno, Edyta» disse il Signor Gufo. «Non è lana. È neve.»",
+    "pt": "- Bom dia, Edyta - disse o Senhor Mocho. - Isso não é lã. É neve.",
+    "nl": "\"Goedemorgen, Edyta,\" zei meneer Uil. \"Dat is geen wol. Dat is sneeuw.\"",
+    "sv": "”God morgon, Edyta”, sa herr Uggla. ”Det är inte ull. Det är snö.”",
+    "tr": "- Günaydın Edyta - dedi Baykuş Bey. - Bu yün değil. Bu kar.",
+    "ja": "「おはよう、エディタ」とフクロウさんが言いました。「それは毛ではありませんよ。雪です」",
+    "zh": "“早上好，伊迪塔。”猫头鹰先生说，“这不是羊毛，这是雪。”",
+    "uk": "- Доброго ранку, Едито, - сказав пан Сова. - Це не вовна. Це сніг.",
+    "cs": "„Dobré ráno, Edyto,“ řekl pan Sova. „To není vlna. To je sníh.“",
+    "sk": "„Dobré ráno, Edyta,“ povedal pán Sova. „To nie je vlna. To je sneh.“",
+    "ro": "- Bună dimineața, Edyta - a spus Domnul Bufniță. - Nu e lână. E zăpadă.",
+    "hu": "– Jó reggelt, Edyta – mondta Bagoly úr. – Ez nem gyapjú. Ez hó."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 6.5,
+    "use": [
+     "cloud",
+     "owl",
+     "sheep",
+     "snowflake"
+    ],
+    "z": 1.45,
+    "x": 0.68,
+    "y": 0.68
+   },
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Śnieg! Pierwszy śnieg! - ucieszyła się Edyta. - A gdzie jest jeżyk? Chcę mu go pokazać!",
+    "en": "\"Snow! The first snow!\" Edyta cheered. \"Where is the little hedgehog? I want to show him!\"",
+    "de": "„Schnee! Der erste Schnee!“, freute sich Edyta. „Wo ist denn der kleine Igel? Ich will ihm den Schnee zeigen!“",
+    "es": "-¡Nieve! ¡La primera nieve! -se alegró Edyta-. ¿Y dónde está el erizo? ¡Quiero enseñársela!",
+    "fr": "« De la neige ! La première neige ! » se réjouit Edyta. « Où est le petit hérisson ? Je veux la lui montrer ! »",
+    "it": "«Neve! La prima neve!» si rallegrò Edyta. «E dov'è il riccetto? Gliela voglio far vedere!»",
+    "pt": "- Neve! A primeira neve! - alegrou-se a Edyta. - E onde está o ouriço? Quero mostrar-lhe a neve!",
+    "nl": "\"Sneeuw! De eerste sneeuw!\" juichte Edyta. \"Waar is het egeltje? Ik wil het hem laten zien!\"",
+    "sv": "”Snö! Första snön!” sa Edyta glatt. ”Var är lilla igelkotten? Jag vill visa honom!”",
+    "tr": "- Kar! İlk kar! - diye sevindi Edyta. - Kirpicik nerede? Ona göstermek istiyorum!",
+    "ja": "「雪！はじめての雪だ！」とエディタは大よろこび。「ハリネズミくんはどこ？見せてあげたいな！」",
+    "zh": "“雪！第一场雪！”伊迪塔高兴极了，“小刺猬在哪儿呢？我想让他看看！”",
+    "uk": "- Сніг! Перший сніг! - зраділа Едита. - А де їжачок? Хочу йому показати!",
+    "cs": "„Sníh! První sníh!“ zaradovala se Edyta. „A kde je ježeček? Chci mu ho ukázat!“",
+    "sk": "„Sneh! Prvý sneh!“ potešila sa Edyta. „A kde je ježko? Chcem mu ho ukázať!“",
+    "ro": "- Zăpadă! Prima zăpadă! - s-a bucurat Edyta. - Dar unde e ariciul? Vreau să i-o arăt!",
+    "hu": "– Hó! Az első hó! – örült Edyta. – És hol van sünike? Meg akarom mutatni neki!"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 10.5,
+    "use": [
+     "cloud",
+     "owl",
+     "sheep"
+    ],
+    "z": 1.9,
+    "x": 0.22,
+    "y": 0.75
+   },
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "Edyta rozejrzała się po łące. Na śniegu leżała kupka liści. A w liściach ktoś cichutko pochrapywał.",
+    "en": "Edyta looked around the meadow. On the snow lay a pile of leaves. And in the leaves, someone was softly snoring.",
+    "de": "Edyta schaute sich auf der Wiese um. Im Schnee lag ein Haufen Blätter. Und in den Blättern schnarchte jemand ganz leise.",
+    "es": "Edyta miró por todo el prado. Sobre la nieve había un montoncito de hojas. Y entre las hojas, alguien roncaba bajito.",
+    "fr": "Edyta regarda tout autour du pré. Sur la neige, il y avait un tas de feuilles. Et dans les feuilles, quelqu'un ronflait tout doucement.",
+    "it": "Edyta si guardò intorno sul prato. Sulla neve c'era un mucchietto di foglie. E tra le foglie qualcuno russava piano piano.",
+    "pt": "A Edyta olhou à volta do prado. Na neve havia um montinho de folhas. E nas folhas alguém ressonava baixinho.",
+    "nl": "Edyta keek rond in de wei. In de sneeuw lag een hoopje bladeren. En in de bladeren lag iemand zachtjes te snurken.",
+    "sv": "Edyta tittade sig omkring på ängen. I snön låg en hög med löv. Och inne bland löven var det någon som snarkade tyst.",
+    "tr": "Edyta çayırda etrafına bakındı. Karın üstünde bir yığın yaprak duruyordu. Yaprakların içinde de biri usulca horluyordu.",
+    "ja": "エディタは野原を見まわしました。雪の上に、葉っぱの山がありました。そして葉っぱの中で、だれかが小さないびきをかいていました。",
+    "zh": "伊迪塔在草地上看了看。雪地上有一堆树叶。树叶里，有谁在轻轻地打呼噜。",
+    "uk": "Едита роззирнулася по лугу. На снігу лежала купка листя. А в листі хтось тихенько похропував.",
+    "cs": "Edyta se rozhlédla po louce. Na sněhu ležela hromádka listí. A v listí někdo potichoučku pochrupoval.",
+    "sk": "Edyta sa rozhliadla po lúke. Na snehu ležala kôpka lístia. A v lístí ktosi potichučky pochrapkával.",
+    "ro": "Edyta s-a uitat în jur pe pajiște. Pe zăpadă era o grămăjoară de frunze. Iar în frunze cineva sforăia încetișor.",
+    "hu": "Edyta körülnézett a réten. A havon egy kupac falevél feküdt. A levelek között pedig valaki halkan horkolgatott."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 14,
+    "quiet": true,
+    "use": [
+     "cloud",
+     "owl",
+     "sheep"
+    ]
+   },
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Jeżyk śpi - powiedział Pan Sowa. - Jeże przesypiają zimę w ciepłym gniazdku z liści.",
+    "en": "\"The little hedgehog is asleep,\" said Mr Owl. \"Hedgehogs sleep through the winter in a warm nest of leaves.\"",
+    "de": "„Der kleine Igel schläft“, sagte Herr Eule. „Igel verschlafen den Winter in einem warmen Nest aus Blättern.“",
+    "es": "-El erizo está durmiendo -dijo el señor Búho-. Los erizos pasan el invierno durmiendo en un nido calentito de hojas.",
+    "fr": "« Le petit hérisson dort, dit Monsieur Hibou. Les hérissons dorment tout l'hiver dans un nid de feuilles bien chaud. »",
+    "it": "«Il riccetto dorme» disse il Signor Gufo. «I ricci dormono per tutto l'inverno in un nido caldo di foglie.»",
+    "pt": "- O ouriço está a dormir - disse o Senhor Mocho. - Os ouriços passam o inverno a dormir, num ninho quentinho de folhas.",
+    "nl": "\"Het egeltje slaapt,\" zei meneer Uil. \"Egels slapen de hele winter in een warm nestje van bladeren.\"",
+    "sv": "”Lilla igelkotten sover”, sa herr Uggla. ”Igelkottar sover hela vintern i ett varmt bo av löv.”",
+    "tr": "- Kirpicik uyuyor - dedi Baykuş Bey. - Kirpiler kışı yapraklardan yapılmış sıcacık bir yuvada uyuyarak geçirir.",
+    "ja": "「ハリネズミくんはねむっていますよ」とフクロウさんが言いました。「ハリネズミは、葉っぱでつくったあたたかいおうちで、冬のあいだずっとねむるのです」",
+    "zh": "“小刺猬在睡觉呢。”猫头鹰先生说，“刺猬会在暖暖的树叶窝里，睡过整个冬天。”",
+    "uk": "- Їжачок спить, - сказав пан Сова. - Їжаки просипають зиму в теплому гніздечку з листя.",
+    "cs": "„Ježeček spí,“ řekl pan Sova. „Ježci prospí zimu v teplém hnízdečku z listí.“",
+    "sk": "„Ježko spí,“ povedal pán Sova. „Ježe prespia zimu v teplom hniezdočku z lístia.“",
+    "ro": "- Ariciul doarme - a spus Domnul Bufniță. - Aricii dorm toată iarna într-un culcuș cald din frunze.",
+    "hu": "– Sünike alszik – mondta Bagoly úr. – A sünök átalusszák a telet egy meleg levélfészekben."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 15,
+    "use": [
+     "cloud",
+     "owl",
+     "sheep"
+    ],
+    "z": 1.9,
+    "x": 0.78,
+    "y": 0.75
+   },
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Cichutko, niech sobie śpi - szepnęła Edyta. - Śpij, jeżyku. Do zobaczenia wiosną.",
+    "en": "\"Shh, let him sleep,\" Edyta whispered. \"Sleep tight, little hedgehog. See you in spring.\"",
+    "de": "„Pssst, lass ihn schlafen“, flüsterte Edyta. „Schlaf schön, kleiner Igel. Bis zum Frühling.“",
+    "es": "-Chis, que siga durmiendo -susurró Edyta-. Duerme, erizo. Hasta la primavera.",
+    "fr": "« Chut, laissons-le dormir », chuchota Edyta. « Dors bien, petit hérisson. À bientôt, au printemps. »",
+    "it": "«Piano piano, lasciamolo dormire» sussurrò Edyta. «Dormi, riccetto. Ci vediamo a primavera.»",
+    "pt": "- Chiu, deixa-o dormir - sussurrou a Edyta. - Dorme, ouricinho. Até à primavera.",
+    "nl": "\"Sst, laat hem maar slapen,\" fluisterde Edyta. \"Slaap lekker, egeltje. Tot in de lente.\"",
+    "sv": "”Tyst, låt honom sova”, viskade Edyta. ”Sov gott, lilla igelkott. Vi ses i vår.”",
+    "tr": "- Şşş, bırakalım uyusun - diye fısıldadı Edyta. - Uyu, kirpicik. Baharda görüşürüz.",
+    "ja": "「しーっ、そっとねかせてあげよう」とエディタはささやきました。「おやすみ、ハリネズミくん。また春にね」",
+    "zh": "“嘘，让他睡吧。”伊迪塔小声说，“睡吧，小刺猬。春天见。”",
+    "uk": "- Тихенько, нехай собі спить, - прошепотіла Едита. - Спи, їжачку. Побачимося навесні.",
+    "cs": "„Potichoučku, ať si spí,“ zašeptala Edyta. „Spinkej, ježečku. Uvidíme se na jaře.“",
+    "sk": "„Potichučky, nech si spinká,“ zašepkala Edyta. „Spi, ježko. Uvidíme sa na jar.“",
+    "ro": "- Încetișor, lasă-l să doarmă - a șoptit Edyta. - Somn ușor, ariciule. Ne vedem la primăvară.",
+    "hu": "– Csitt, hadd aludjon – suttogta Edyta. – Aludj jól, sünike. Tavasszal találkozunk."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 19,
+    "use": [
+     "cloud",
+     "owl",
+     "sheep"
+    ],
+    "z": 1.12,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "Płatki padały i padały. Edyta zadarła głowę wysoko. - Panie Sowo, a skąd się bierze śnieg?",
+    "en": "The flakes kept falling and falling. Edyta tipped her head up high. \"Mr Owl, where does snow come from?\"",
+    "de": "Die Flocken fielen und fielen. Edyta hob den Kopf ganz hoch. „Herr Eule, woher kommt der Schnee?“",
+    "es": "Los copos caían y caían. Edyta levantó la cabeza bien alto. -Señor Búho, ¿de dónde viene la nieve?",
+    "fr": "Les flocons tombaient et tombaient. Edyta leva la tête bien haut. « Monsieur Hibou, d'où vient la neige ? »",
+    "it": "I fiocchi cadevano e cadevano. Edyta alzò la testa in alto. «Signor Gufo, da dove viene la neve?»",
+    "pt": "Os flocos caíam e caíam. A Edyta levantou bem a cabeça. - Senhor Mocho, de onde vem a neve?",
+    "nl": "De vlokken vielen en vielen. Edyta keek hoog omhoog. \"Meneer Uil, waar komt sneeuw vandaan?\"",
+    "sv": "Flingorna föll och föll. Edyta sträckte upp huvudet högt. ”Herr Uggla, var kommer snön ifrån?”",
+    "tr": "Kar taneleri yağdı da yağdı. Edyta başını yukarı kaldırdı. - Baykuş Bey, kar nereden gelir?",
+    "ja": "雪はふって、ふって、ふりつづけました。エディタは頭を高く上げました。「フクロウさん、雪はどこからくるの？」",
+    "zh": "雪花飘呀飘，飘个不停。伊迪塔高高地抬起头。“猫头鹰先生，雪是从哪里来的呢？”",
+    "uk": "Сніжинки падали й падали. Едита високо задерла голову. - Пане Сово, а звідки береться сніг?",
+    "cs": "Vločky padaly a padaly. Edyta zvedla hlavu vysoko. „Pane Sovo, a odkud se bere sníh?“",
+    "sk": "Vločky padali a padali. Edyta zdvihla hlavu vysoko. „Pán Sova, a odkiaľ sa berie sneh?“",
+    "ro": "Fulgii cădeau și tot cădeau. Edyta și-a ridicat capul sus de tot. - Domnule Bufniță, de unde vine zăpada?",
+    "hu": "A pelyhek csak hullottak és hullottak. Edyta magasra emelte a fejét. – Bagoly úr, honnan jön a hó?"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 22,
+    "use": [
+     "cloud",
+     "owl",
+     "raindrop",
+     "sheep",
+     "snowflake"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Z chmur - odpowiedział Pan Sowa. - Kiedy w chmurze jest bardzo zimno, woda zamarza.",
+    "en": "\"From the clouds,\" said Mr Owl. \"When it is very cold in a cloud, the water freezes.\"",
+    "de": "„Aus den Wolken“, antwortete Herr Eule. „Wenn es in einer Wolke sehr kalt ist, gefriert das Wasser.“",
+    "es": "-De las nubes -respondió el señor Búho-. Cuando en una nube hace mucho frío, el agua se congela.",
+    "fr": "« Des nuages, répondit Monsieur Hibou. Quand il fait très froid dans un nuage, l'eau gèle. »",
+    "it": "«Dalle nuvole» rispose il Signor Gufo. «Quando in una nuvola fa molto freddo, l'acqua gela.»",
+    "pt": "- Das nuvens - respondeu o Senhor Mocho. - Quando está muito frio numa nuvem, a água congela.",
+    "nl": "\"Uit de wolken,\" zei meneer Uil. \"Als het in een wolk heel koud is, bevriest het water.\"",
+    "sv": "”Från molnen”, svarade herr Uggla. ”När det är väldigt kallt i ett moln fryser vattnet.”",
+    "tr": "- Bulutlardan - diye cevap verdi Baykuş Bey. - Bulutun içi çok soğuk olunca su donar.",
+    "ja": "「雲からですよ」とフクロウさんがこたえました。「雲の中がとてもさむくなると、水がこおるのです」",
+    "zh": "“从云里来。”猫头鹰先生回答，“云里很冷很冷的时候，水就会结冰。”",
+    "uk": "- З хмар, - відповів пан Сова. - Коли в хмарі дуже холодно, вода замерзає.",
+    "cs": "„Z mraků,“ odpověděl pan Sova. „Když je v mraku velká zima, voda zmrzne.“",
+    "sk": "„Z oblakov,“ odpovedal pán Sova. „Keď je v oblaku veľmi zima, voda zamrzne.“",
+    "ro": "- Din nori - a răspuns Domnul Bufniță. - Când în nor e foarte frig, apa îngheață.",
+    "hu": "– A felhőkből – felelte Bagoly úr. – Amikor a felhőben nagyon hideg van, a víz megfagy."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 23,
+    "use": [
+     "cloud",
+     "owl",
+     "raindrop",
+     "sheep",
+     "snowflake"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Robią się z niej malutkie lodowe gwiazdki - dodał Pan Sowa. - To są płatki śniegu.",
+    "en": "\"It turns into tiny stars of ice,\" adds Mr Owl. \"Those are snowflakes.\"",
+    "de": "„Daraus werden winzige Sterne aus Eis“, sagte Herr Eule noch. „Das sind Schneeflocken.“",
+    "es": "-Se convierte en estrellitas de hielo diminutas -añadió el señor Búho-. Esos son los copos de nieve.",
+    "fr": "« Elle devient de toutes petites étoiles de glace, ajouta Monsieur Hibou. Ce sont les flocons de neige. »",
+    "it": "«Diventa tante minuscole stelline di ghiaccio» aggiunse il Signor Gufo. «Sono i fiocchi di neve.»",
+    "pt": "- Transforma-se em estrelinhas de gelo pequeninas - acrescentou o Senhor Mocho. - São os flocos de neve.",
+    "nl": "\"Er worden piepkleine ijssterretjes van,\" zei meneer Uil erbij. \"Dat zijn sneeuwvlokken.\"",
+    "sv": "”Det blir små, små stjärnor av is”, sa herr Uggla. ”Det är snöflingor.”",
+    "tr": "- Minicik buz yıldızlarına dönüşür - diye ekledi Baykuş Bey. - İşte bunlar kar taneleridir.",
+    "ja": "「水は、ちいさな氷のお星さまになります」とフクロウさんはつづけました。「それが雪のけっしょうですよ」",
+    "zh": "“水会变成小小的冰星星。”猫头鹰先生又说，“那就是雪花。”",
+    "uk": "- З неї виходять крихітні крижані зірочки, - додав пан Сова. - Це і є сніжинки.",
+    "cs": "„Vzniknou z ní malinkaté ledové hvězdičky,“ dodal pan Sova. „To jsou sněhové vločky.“",
+    "sk": "„Vzniknú z nej maličké ľadové hviezdičky,“ dodal pán Sova. „To sú snehové vločky.“",
+    "ro": "- Din ea se fac steluțe mici de gheață - a adăugat Domnul Bufniță. - Aceștia sunt fulgii de zăpadă.",
+    "hu": "– Apró jégcsillagocskák lesznek belőle – tette hozzá Bagoly úr. – Ezek a hópelyhek."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 27.5,
+    "use": [
+     "cloud",
+     "owl",
+     "sheep",
+     "snowflake"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Płatki spadały powolutku, wirując w powietrzu. A jeden malutki płatek wylądował prosto na nosku Edyty.",
+    "en": "The flakes drifted slowly down, twirling in the air. And one tiny flake landed right on Edyta's nose.",
+    "de": "Die Flocken schwebten langsam herab und tanzten durch die Luft. Und eine winzige Flocke landete genau auf Edytas Näschen.",
+    "es": "Los copos bajaban despacito, girando en el aire. Y un copo chiquitito aterrizó justo en la nariz de Edyta.",
+    "fr": "Les flocons descendaient tout doucement, en tournoyant dans l'air. Et un tout petit flocon se posa juste sur le nez d'Edyta.",
+    "it": "I fiocchi scendevano piano piano, volteggiando nell'aria. E un fiocchetto minuscolo atterrò proprio sul nasino di Edyta.",
+    "pt": "Os flocos desciam devagarinho, a rodopiar no ar. E um floco pequenino pousou mesmo no narizinho da Edyta.",
+    "nl": "De vlokken dwarrelden langzaam naar beneden, draaiend door de lucht. En één piepklein vlokje landde precies op Edyta's neusje.",
+    "sv": "Flingorna föll sakta ner och virvlade i luften. Och en liten, liten flinga landade rakt på Edytas nos.",
+    "tr": "Kar taneleri havada döne döne, yavaş yavaş iniyordu. Minicik bir kar tanesi de tam Edyta'nın burnuna kondu.",
+    "ja": "雪はゆっくり、くるくるまいながらおりてきました。そして、ちいさな雪がひとつ、エディタのお鼻にちょこんとのりました。",
+    "zh": "雪花慢慢地飘下来，在空中转呀转。有一片小小的雪花，正好落在伊迪塔的小鼻子上。",
+    "uk": "Сніжинки падали повільно-повільно, кружляючи в повітрі. А одна крихітна сніжинка сіла просто Едиті на носик.",
+    "cs": "Vločky padaly pomaloučku a vířily ve vzduchu. A jedna malinkatá vločka přistála Edytě přímo na nosíku.",
+    "sk": "Vločky padali pomaličky a vírili vo vzduchu. A jedna maličká vločka pristála Edyte priamo na nošteku.",
+    "ro": "Fulgii coborau încet, încetișor, rotindu-se prin aer. Iar un fulg mititel a aterizat drept pe năsucul Edytei.",
+    "hu": "A pelyhek lassan szálltak lefelé, és pörögtek a levegőben. Egy apró pehely pedig egyenesen Edyta orrocskájára szállt."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 32,
+    "quiet": true,
+    "use": [
+     "cloud",
+     "owl",
+     "raindrop",
+     "sheep",
+     "snowflake"
+    ],
+    "z": 1.9,
+    "x": 0.3,
+    "y": 0.7
+   }
+  },
+  {
+   "text": {
+    "pl": "- Ooo! - zawołała Edyta. - Jeden płatek usiadł mi na nosku!",
+    "en": "\"Ooh!\" cried Edyta. \"A snowflake sat down on my nose!\"",
+    "de": "„Oh!“, rief Edyta. „Eine Flocke hat sich auf mein Näschen gesetzt!“",
+    "es": "-¡Oooh! -exclamó Edyta-. ¡Un copo se sentó en mi nariz!",
+    "fr": "« Oh ! » s'écria Edyta. « Un flocon s'est assis sur mon nez ! »",
+    "it": "«Ooh!» esclamò Edyta. «Un fiocco si è seduto sul mio nasino!»",
+    "pt": "- Ooh! - exclamou a Edyta. - Um floco sentou-se no meu narizinho!",
+    "nl": "\"Ooo!\" riep Edyta. \"Er is een vlokje op mijn neusje gaan zitten!\"",
+    "sv": "”Åh!” ropade Edyta. ”En snöflinga satte sig på min nos!”",
+    "tr": "- Ooo! - diye seslendi Edyta. - Bir kar tanesi burnuma kondu!",
+    "ja": "「わあ！」とエディタが声をあげました。「雪がひとつ、お鼻にすわったよ！」",
+    "zh": "“哦！”伊迪塔叫道，“一片雪花坐在我的小鼻子上啦！”",
+    "uk": "- О-о-о! - гукнула Едита. - Одна сніжинка сіла мені на носик!",
+    "cs": "„Óóó!“ zvolala Edyta. „Jedna vločka mi sedla na nosík!“",
+    "sk": "„Óóó!“ zvolala Edyta. „Jedna vločka si mi sadla na noštek!“",
+    "ro": "- Ooo! - a strigat Edyta. - Un fulg mi s-a așezat pe năsuc!",
+    "hu": "– Óóó! – kiáltotta Edyta. – Egy hópehely leült az orromra!"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 32.5,
+    "use": [
+     "cloud",
+     "owl",
+     "raindrop",
+     "sheep",
+     "snowflake"
+    ],
+    "z": 1.45,
+    "x": 0.32,
+    "y": 0.68
+   },
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "Edyta zerknęła na swój nosek. - Ojej... gdzie on jest? Zniknął!",
+    "en": "Edyta peeked down at her nose. \"Oh dear... where did it go? It's gone!\"",
+    "de": "Edyta schielte auf ihr Näschen. „Oje ... wo ist sie denn? Sie ist weg!“",
+    "es": "Edyta se miró la naricita. -¡Ay!... ¿Dónde está? ¡Desapareció!",
+    "fr": "Edyta regarda son petit nez. « Oh là là... où est-il ? Il a disparu ! »",
+    "it": "Edyta sbirciò il suo nasino. «Oh, oh... dov'è finito? È sparito!»",
+    "pt": "A Edyta espreitou para o narizinho. - Ai... onde está ele? Desapareceu!",
+    "nl": "Edyta keek naar haar neusje. \"Oei... waar is het? Het is weg!\"",
+    "sv": "Edyta kikade ner på sin nos. ”Oj då … var är den? Den är borta!”",
+    "tr": "Edyta burnuna bir göz attı. - Aaa... nerede o? Kayboldu!",
+    "ja": "エディタは自分のお鼻をのぞきこみました。「あれれ……どこにいったの？きえちゃった！」",
+    "zh": "伊迪塔低头看看自己的小鼻子。“哎呀……它去哪儿了？不见了！”",
+    "uk": "Едита глянула на свій носик. - Ой-ой... де ж вона? Зникла!",
+    "cs": "Edyta mrkla na svůj nosík. „Jejda... kde je? Zmizela!“",
+    "sk": "Edyta pozrela na svoj noštek. „Ojoj... kde je? Zmizla!“",
+    "ro": "Edyta s-a uitat la năsucul ei. - Vai... unde e? A dispărut!",
+    "hu": "Edyta lesandított az orrocskájára. – Jaj... hová lett? Eltűnt!"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 36,
+    "use": [
+     "cloud",
+     "owl",
+     "raindrop",
+     "sheep",
+     "snowflake"
+    ],
+    "z": 1.9,
+    "x": 0.22,
+    "y": 0.75
+   },
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Twój nosek jest ciepły - powiedział Pan Sowa. - Płatek się roztopił i zrobiła się z niego kropelka wody.",
+    "en": "\"Your nose is warm,\" said Mr Owl. \"The snowflake melted and turned into a little drop of water.\"",
+    "de": "„Dein Näschen ist warm“, sagte Herr Eule. „Die Flocke ist geschmolzen und zu einem kleinen Wassertröpfchen geworden.“",
+    "es": "-Tu nariz está calentita -dijo el señor Búho-. El copo se derritió y se convirtió en una gotita de agua.",
+    "fr": "« Ton nez est chaud, dit Monsieur Hibou. Le flocon a fondu et il est devenu une petite goutte d'eau. »",
+    "it": "«Il tuo nasino è caldo» disse il Signor Gufo. «Il fiocco si è sciolto ed è diventato una gocciolina d'acqua.»",
+    "pt": "- O teu narizinho é quente - disse o Senhor Mocho. - O floco derreteu e transformou-se numa gotinha de água.",
+    "nl": "\"Jouw neusje is warm,\" zei meneer Uil. \"Het vlokje is gesmolten en er is een druppeltje water van gemaakt.\"",
+    "sv": "”Din nos är varm”, sa herr Uggla. ”Snöflingan smälte och blev till en liten vattendroppe.”",
+    "tr": "- Burnun sıcacık - dedi Baykuş Bey. - Kar tanesi eridi ve minik bir su damlasına dönüştü.",
+    "ja": "「あなたのお鼻はあたたかいからね」とフクロウさんが言いました。「雪がとけて、ちいさな水のしずくになったのです」",
+    "zh": "“你的小鼻子是暖暖的。”猫头鹰先生说，“雪花融化了，变成了一小滴水。”",
+    "uk": "- Твій носик теплий, - сказав пан Сова. - Сніжинка розтанула й стала крапелькою води.",
+    "cs": "„Tvůj nosík je teplý,“ řekl pan Sova. „Vločka roztála a udělala se z ní kapička vody.“",
+    "sk": "„Tvoj noštek je teplý,“ povedal pán Sova. „Vločka sa roztopila a vznikla z nej kvapôčka vody.“",
+    "ro": "- Năsucul tău e cald - a spus Domnul Bufniță. - Fulgul s-a topit și s-a făcut o picăturică de apă.",
+    "hu": "– Meleg az orrocskád – mondta Bagoly úr. – A hópehely elolvadt, és egy kis vízcsepp lett belőle."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 40,
+    "use": [
+     "cloud",
+     "owl",
+     "raindrop",
+     "sheep"
+    ],
+    "z": 1.12,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Śnieg to zamarznięta woda! - zawołała Edyta. - Zimowa woda!",
+    "en": "\"Snow is frozen water!\" Edyta exclaimed. \"Winter water!\"",
+    "de": "„Schnee ist gefrorenes Wasser!“, rief Edyta. „Winterwasser!“",
+    "es": "-¡La nieve es agua congelada! -exclamó Edyta-. ¡Agua de invierno!",
+    "fr": "« La neige, c'est de l'eau gelée ! » s'écria Edyta. « De l'eau d'hiver ! »",
+    "it": "«La neve è acqua ghiacciata!» esclamò Edyta. «Acqua d'inverno!»",
+    "pt": "- A neve é água congelada! - exclamou a Edyta. - Água de inverno!",
+    "nl": "\"Sneeuw is bevroren water!\" riep Edyta. \"Winterwater!\"",
+    "sv": "”Snö är fruset vatten!” ropade Edyta. ”Vintervatten!”",
+    "tr": "- Kar donmuş sudur! - dedi Edyta heyecanla. - Kış suyu!",
+    "ja": "「雪はこおった水なんだね！」とエディタが言いました。「冬の水だ！」",
+    "zh": "“雪是冻住的水！”伊迪塔叫道，“是冬天的水！”",
+    "uk": "- Сніг - це замерзла вода! - вигукнула Едита. - Зимова вода!",
+    "cs": "„Sníh je zmrzlá voda!“ zvolala Edyta. „Zimní voda!“",
+    "sk": "„Sneh je zamrznutá voda!“ zvolala Edyta. „Zimná voda!“",
+    "ro": "- Zăpada e apă înghețată! - a strigat Edyta. - Apă de iarnă!",
+    "hu": "– A hó megfagyott víz! – kiáltotta Edyta. – Téli víz!"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 46,
+    "use": [
+     "cloud",
+     "owl",
+     "raindrop",
+     "sheep"
+    ],
+    "z": 1.12,
+    "x": 0.5,
+    "y": 0.62
+   },
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Właśnie tak - powiedział Pan Sowa. - A teraz popatrz na ten duży płatek śniegu.",
+    "en": "\"That's right,\" said Mr Owl. \"Now look at this big snowflake.\"",
+    "de": "„Ganz genau“, sagte Herr Eule. „Und jetzt schau dir diese große Schneeflocke an.“",
+    "es": "-Así es -dijo el señor Búho-. Y ahora mira este copo de nieve grande.",
+    "fr": "« Exactement, dit Monsieur Hibou. Et maintenant, regarde ce grand flocon de neige. »",
+    "it": "«Proprio così» disse il Signor Gufo. «E adesso guarda questo grande fiocco di neve.»",
+    "pt": "- Isso mesmo - disse o Senhor Mocho. - E agora olha para este floco de neve grande.",
+    "nl": "\"Precies,\" zei meneer Uil. \"Kijk nu eens naar deze grote sneeuwvlok.\"",
+    "sv": "”Precis så”, sa herr Uggla. ”Titta nu på den här stora snöflingan.”",
+    "tr": "- Aynen öyle - dedi Baykuş Bey. - Şimdi şu büyük kar tanesine bak.",
+    "ja": "「そのとおり」とフクロウさんが言いました。「では、この大きな雪のけっしょうを見てごらん」",
+    "zh": "“说得对。”猫头鹰先生说，“现在，看看这片大雪花。”",
+    "uk": "- Саме так, - сказав пан Сова. - А тепер подивися на цю велику сніжинку.",
+    "cs": "„Přesně tak,“ řekl pan Sova. „A teď se podívej na tuhle velkou sněhovou vločku.“",
+    "sk": "„Presne tak,“ povedal pán Sova. „A teraz sa pozri na túto veľkú snehovú vločku.“",
+    "ro": "- Exact așa - a spus Domnul Bufniță. - Iar acum uită-te la fulgul acesta mare de zăpadă.",
+    "hu": "– Pontosan így van – mondta Bagoly úr. – Most pedig nézd meg ezt a nagy hópelyhet."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 49.5,
+    "use": [
+     "cloud",
+     "owl",
+     "sheep",
+     "snowflake"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Policz razem z Edytą: ile ramion ma ten płatek śniegu?",
+    "en": "Count along with Edyta: how many arms does this snowflake have?",
+    "de": "Zähl mit Edyta: Wie viele Arme hat diese Schneeflocke?",
+    "es": "Cuenta con Edyta: ¿cuántos brazos tiene este copo de nieve?",
+    "fr": "Compte avec Edyta : combien de branches a ce flocon de neige ?",
+    "it": "Conta insieme a Edyta: quante punte ha questo fiocco di neve?",
+    "pt": "Conta com a Edyta: quantos braços tem este floco de neve?",
+    "nl": "Tel mee met Edyta: hoeveel armen heeft deze sneeuwvlok?",
+    "sv": "Räkna tillsammans med Edyta: hur många armar har den här snöflingan?",
+    "tr": "Edyta ile birlikte say: Bu kar tanesinin kaç kolu var?",
+    "ja": "エディタといっしょにかぞえてみよう。この雪のけっしょうには、うでがいくつあるかな？",
+    "zh": "和伊迪塔一起数一数：这片雪花有几个角？",
+    "uk": "Порахуй разом з Едитою: скільки променів у цієї сніжинки?",
+    "cs": "Počítej spolu s Edytou: kolik ramen má tahle sněhová vločka?",
+    "sk": "Spočítaj spolu s Edytou: koľko ramien má táto snehová vločka?",
+    "ro": "Numără împreună cu Edyta: câte brațe are acest fulg de zăpadă?",
+    "hu": "Számold meg Edytával együtt: hány ága van ennek a hópehelynek?"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 54,
+    "use": [
+     "cloud",
+     "owl",
+     "sheep",
+     "snowflake"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Jeden, dwa, trzy, cztery, pięć, sześć! - liczy Edyta. - Sześć ramion!",
+    "en": "\"One, two, three, four, five, six!\" Edyta counts. \"Six arms!\"",
+    "de": "„Eins, zwei, drei, vier, fünf, sechs!“, zählt Edyta. „Sechs Arme!“",
+    "es": "-¡Uno, dos, tres, cuatro, cinco, seis! -cuenta Edyta-. ¡Seis brazos!",
+    "fr": "« Un, deux, trois, quatre, cinq, six ! » compte Edyta. « Six branches ! »",
+    "it": "«Una, due, tre, quattro, cinque, sei!» conta Edyta. «Sei punte!»",
+    "pt": "- Um, dois, três, quatro, cinco, seis! - conta a Edyta. - Seis braços!",
+    "nl": "\"Eén, twee, drie, vier, vijf, zes!\" telt Edyta. \"Zes armen!\"",
+    "sv": "”Ett, två, tre, fyra, fem, sex!” räknar Edyta. ”Sex armar!”",
+    "tr": "- Bir, iki, üç, dört, beş, altı! - diye sayıyor Edyta. - Altı kol!",
+    "ja": "「いち、に、さん、し、ご、ろく！」とエディタがかぞえます。「うでが六つ！」",
+    "zh": "“一、二、三、四、五、六！”伊迪塔数着，“六个角！”",
+    "uk": "- Один, два, три, чотири, п’ять, шість! - рахує Едита. - Шість променів!",
+    "cs": "„Jedna, dvě, tři, čtyři, pět, šest!“ počítá Edyta. „Šest ramen!“",
+    "sk": "„Jeden, dva, tri, štyri, päť, šesť!“ počíta Edyta. „Šesť ramien!“",
+    "ro": "- Unu, doi, trei, patru, cinci, șase! - numără Edyta. - Șase brațe!",
+    "hu": "– Egy, kettő, három, négy, öt, hat! – számol Edyta. – Hat ága van!"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 59,
+    "use": [
+     "cloud",
+     "owl",
+     "sheep",
+     "snowflake"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Brawo - powiedział Pan Sowa. - Płatki śniegu mają sześć ramion. I każdy jest trochę inny.",
+    "en": "\"Well done,\" said Mr Owl. \"Snowflakes have six arms. And each one is a little bit different.\"",
+    "de": "„Prima“, sagte Herr Eule. „Schneeflocken haben sechs Arme. Und jede ist ein bisschen anders.“",
+    "es": "-¡Muy bien! -dijo el señor Búho-. Los copos de nieve tienen seis brazos. Y cada uno es un poquito diferente.",
+    "fr": "« Bravo, dit Monsieur Hibou. Les flocons de neige ont six branches. Et chacun est un peu différent. »",
+    "it": "«Brava» disse il Signor Gufo. «I fiocchi di neve hanno sei punte. E ognuno è un po' diverso.»",
+    "pt": "- Muito bem - disse o Senhor Mocho. - Os flocos de neve têm seis braços. E cada um é um bocadinho diferente.",
+    "nl": "\"Goed zo,\" zei meneer Uil. \"Sneeuwvlokken hebben zes armen. En elke vlok is een beetje anders.\"",
+    "sv": "”Bra gjort”, sa herr Uggla. ”Snöflingor har sex armar. Och varenda en är lite olik de andra.”",
+    "tr": "- Aferin - dedi Baykuş Bey. - Kar tanelerinin altı kolu vardır. Ve her biri birbirinden biraz farklıdır.",
+    "ja": "「よくできました」とフクロウさんが言いました。「雪のけっしょうには、うでが六つあります。そして、ひとつひとつ、すこしずつちがうのですよ」",
+    "zh": "“真棒。”猫头鹰先生说，“雪花有六个角。每一片都有一点点不一样。”",
+    "uk": "- Молодець, - сказав пан Сова. - У сніжинок шість променів. І кожна трошки інша.",
+    "cs": "„Výborně,“ řekl pan Sova. „Sněhové vločky mají šest ramen. A každá je trošku jiná.“",
+    "sk": "„Výborne,“ povedal pán Sova. „Snehové vločky majú šesť ramien. A každá je trošku iná.“",
+    "ro": "- Bravo - a spus Domnul Bufniță. - Fulgii de zăpadă au șase brațe. Și fiecare e puțin altfel.",
+    "hu": "– Ügyes vagy – mondta Bagoly úr. – A hópelyheknek hat ága van. És mindegyik egy kicsit más."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 65,
+    "use": [
+     "cloud",
+     "owl",
+     "sheep",
+     "snowflake"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Sześć ramion i zimny nosek! - zaśmiała się Edyta. - Dziękuję, Panie Sowo! Beee!",
+    "en": "\"Six arms and a cold nose!\" Edyta laughed. \"Thank you, Mr Owl! Baaa!\"",
+    "de": "„Sechs Arme und ein kaltes Näschen!“, lachte Edyta. „Danke, Herr Eule! Määäh!“",
+    "es": "-¡Seis brazos y la nariz fría! -se rio Edyta-. ¡Gracias, señor Búho! ¡Beee!",
+    "fr": "« Six branches et un nez tout froid ! » rit Edyta. « Merci, Monsieur Hibou ! Bêêê ! »",
+    "it": "«Sei punte e un nasino freddo!» rise Edyta. «Grazie, Signor Gufo! Beee!»",
+    "pt": "- Seis braços e um narizinho frio! - riu-se a Edyta. - Obrigada, Senhor Mocho! Méé!",
+    "nl": "\"Zes armen en een koud neusje!\" lachte Edyta. \"Dank je wel, meneer Uil! Bèèè!\"",
+    "sv": "”Sex armar och en kall nos!” skrattade Edyta. ”Tack, herr Uggla! Bää!”",
+    "tr": "- Altı kol ve üşümüş bir burun! - diye güldü Edyta. - Teşekkürler, Baykuş Bey! Meee!",
+    "ja": "「うでが六つと、つめたいお鼻！」とエディタはわらいました。「ありがとう、フクロウさん！メェー！」",
+    "zh": "“六个角，还有冰冰的小鼻子！”伊迪塔笑了，“谢谢你，猫头鹰先生！咩--”",
+    "uk": "- Шість променів і холодний носик! - засміялася Едита. - Дякую, пане Сово! Бе-е-е!",
+    "cs": "„Šest ramen a studený nosík!“ zasmála se Edyta. „Děkuju, pane Sovo! Bééé!“",
+    "sk": "„Šesť ramien a studený noštek!“ zasmiala sa Edyta. „Ďakujem, pán Sova! Bééé!“",
+    "ro": "- Șase brațe și un năsuc rece! - a râs Edyta. - Mulțumesc, Domnule Bufniță! Beee!",
+    "hu": "– Hat ág és egy hideg orrocska! – nevetett Edyta. – Köszönöm, Bagoly úr! Bee!"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 70,
+    "use": [
+     "cloud",
+     "owl",
+     "sheep",
+     "snowflake"
+    ],
+    "z": 1.45,
+    "x": 0.32,
+    "y": 0.68
+   },
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "Edyta patrzyła na płatki przez cały dzień. Aż niebo zrobiło się różowe, a potem granatowe.",
+    "en": "Edyta watched the snowflakes all day long. Until the sky turned pink, and then dark blue.",
+    "de": "Edyta schaute den ganzen Tag den Flocken zu. Bis der Himmel rosa wurde und dann dunkelblau.",
+    "es": "Edyta miró los copos durante todo el día. Hasta que el cielo se puso rosa y luego azul oscuro.",
+    "fr": "Edyta regarda les flocons toute la journée. Jusqu'à ce que le ciel devienne rose, puis bleu nuit.",
+    "it": "Edyta guardò i fiocchi per tutto il giorno. Finché il cielo diventò rosa, e poi blu scuro.",
+    "pt": "A Edyta ficou a olhar para os flocos o dia inteiro. Até o céu ficar cor-de-rosa e depois azul-escuro.",
+    "nl": "Edyta keek de hele dag naar de vlokken. Tot de lucht roze werd, en daarna donkerblauw.",
+    "sv": "Edyta tittade på snöflingorna hela dagen. Tills himlen blev rosa och sedan mörkblå.",
+    "tr": "Edyta bütün gün kar tanelerini izledi. Ta ki gökyüzü önce pembeleşip sonra lacivert olana kadar.",
+    "ja": "エディタは一日じゅう、雪をながめていました。やがて空はピンク色になり、それからこい青色になりました。",
+    "zh": "伊迪塔看了一整天的雪花。直到天空变成粉红色，又变成深蓝色。",
+    "uk": "Едита дивилася на сніжинки цілий день. Аж поки небо не стало рожевим, а потім темно-синім.",
+    "cs": "Edyta se dívala na vločky celý den. Až se nebe zbarvilo do růžova a potom do tmavě modra.",
+    "sk": "Edyta pozorovala vločky celý deň. Až kým sa obloha nesfarbila do ružova a potom do tmavomodra.",
+    "ro": "Edyta s-a uitat la fulgi toată ziua. Până când cerul s-a făcut roz, apoi albastru-închis.",
+    "hu": "Edyta egész nap a hópelyheket nézte. Egészen addig, amíg az ég rózsaszín nem lett, aztán sötétkék."
+   },
+   "background": "winter-dusk",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.74,
+     "y": 0.52,
+     "k": 1.1,
+     "anim": []
+    },
+    {
+     "picture": "owl",
+     "x": 0.81,
+     "y": 0.34,
+     "k": 0.42,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "sheep",
+     "x": 0.32,
+     "y": 0.64,
+     "k": 0.95,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:up"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "Edyta poszła do swojej stodoły. Śnieg skrzypiał pod kopytkami: skrzyp, skrzyp.",
+    "en": "Edyta walked to her barn. The snow crunched under her hooves: crunch, crunch.",
+    "de": "Edyta ging zu ihrem Stall. Der Schnee knirschte unter ihren Hufen: knirsch, knirsch.",
+    "es": "Edyta caminó hacia su establo. La nieve crujía bajo sus pezuñas: cruj, cruj.",
+    "fr": "Edyta rentra dans sa grange. La neige craquait sous ses sabots : cric, crac.",
+    "it": "Edyta andò verso il suo fienile. La neve scricchiolava sotto i suoi zoccoli: cric, cric.",
+    "pt": "A Edyta foi para o seu curral. A neve rangia debaixo dos casquinhos: crec, crec.",
+    "nl": "Edyta liep naar haar stal. De sneeuw knerpte onder haar hoefjes: knerp, knerp.",
+    "sv": "Edyta gick hem till sin lada. Snön knarrade under hennes klövar: knarr, knarr.",
+    "tr": "Edyta ahırına yürüdü. Kar, toynaklarının altında gıcırdıyordu: gıcır, gıcır.",
+    "ja": "エディタは自分のなやへ歩いていきました。ひづめの下で、雪がぎゅっ、ぎゅっと鳴りました。",
+    "zh": "伊迪塔走回她的谷仓。雪在小蹄子下面响：咯吱，咯吱。",
+    "uk": "Едита пішла до свого хліва. Сніг рипів під копитцями: рип, рип.",
+    "cs": "Edyta šla do své stodoly. Sníh jí křupal pod kopýtky: křup, křup.",
+    "sk": "Edyta išla do svojej stodoly. Sneh jej škrípal pod kopýtkami: škrip, škrip.",
+    "ro": "Edyta a mers spre grajdul ei. Zăpada scârțâia sub copitele ei: scârț, scârț.",
+    "hu": "Edyta hazaballagott az aklába. A hó ropogott a patái alatt: ropp, ropp."
+   },
+   "background": "winter-dusk",
+   "layers": [
+    {
+     "picture": "barn",
+     "x": 0.7,
+     "y": 0.56,
+     "k": 1.05,
+     "anim": []
+    },
+    {
+     "picture": "sheep",
+     "x": 0.4,
+     "y": 0.64,
+     "k": 0.95,
+     "anim": [
+      "walk:to-right",
+      "blink"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "Pan Sowa nie spał. Sowy nie przesypiają zimy jak jeże. - Hu-hu - szepnął. - Dobranoc, Edyto.",
+    "en": "Mr Owl stayed awake. Owls don't sleep through the winter like hedgehogs. \"Hoo-hoo,\" he whispered. \"Good night, Edyta.\"",
+    "de": "Herr Eule blieb wach. Eulen verschlafen den Winter nicht wie Igel. „Hu-hu“, flüsterte er. „Gute Nacht, Edyta.“",
+    "es": "El señor Búho no dormía. Los búhos no pasan el invierno durmiendo como los erizos. -Uh-uh -susurró-. Buenas noches, Edyta.",
+    "fr": "Monsieur Hibou ne dormait pas. Les hiboux ne dorment pas tout l'hiver comme les hérissons. « Hou-hou, chuchota-t-il. Bonne nuit, Edyta. »",
+    "it": "Il Signor Gufo non dormiva. I gufi non dormono tutto l'inverno come i ricci. «Uh-uh» sussurrò. «Buonanotte, Edyta.»",
+    "pt": "O Senhor Mocho não dormiu. Os mochos não passam o inverno a dormir como os ouriços. - Uh-uh - sussurrou ele. - Boa noite, Edyta.",
+    "nl": "Meneer Uil sliep niet. Uilen slapen niet de hele winter, zoals egels. \"Oehoe,\" fluisterde hij. \"Welterusten, Edyta.\"",
+    "sv": "Herr Uggla var vaken. Ugglor sover inte hela vintern som igelkottar. ”Hu-hu”, viskade han. ”God natt, Edyta.”",
+    "tr": "Baykuş Bey uyumadı. Baykuşlar kirpiler gibi kışı uyuyarak geçirmez. - Hu-hu - diye fısıldadı. - İyi geceler, Edyta.",
+    "ja": "フクロウさんはおきていました。フクロウは、ハリネズミのように冬のあいだねむったりしません。「ホー、ホー」とフクロウさんはささやきました。「おやすみ、エディタ」",
+    "zh": "猫头鹰先生没有睡。猫头鹰不像刺猬那样睡过整个冬天。“咕--咕--”他轻声说，“晚安，伊迪塔。”",
+    "uk": "Пан Сова не спав. Сови не просипають зиму, як їжаки. - Ух-ух, - прошепотів він. - На добраніч, Едито.",
+    "cs": "Pan Sova nespal. Sovy zimu neprospí jako ježci. „Hu-hu,“ zašeptal. „Dobrou noc, Edyto.“",
+    "sk": "Pán Sova nespal. Sovy neprespávajú zimu ako ježe. „Hú-hú,“ zašepkal. „Dobrú noc, Edyta.“",
+    "ro": "Domnul Bufniță nu dormea. Bufnițele nu dorm toată iarna ca aricii. - Hu-hu - a șoptit el. - Noapte bună, Edyta.",
+    "hu": "Bagoly úr nem aludt. A baglyok nem alusszák át a telet, mint a sünök. – Hu-hu – suttogta. – Jó éjszakát, Edyta."
+   },
+   "background": "winter-night",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.74,
+     "y": 0.52,
+     "k": 1.1,
+     "anim": []
+    },
+    {
+     "picture": "owl",
+     "x": 0.81,
+     "y": 0.34,
+     "k": 0.42,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "barn",
+     "x": 0.2,
+     "y": 0.56,
+     "k": 0.9,
+     "anim": []
+    },
+    {
+     "picture": "sheep",
+     "x": 0.38,
+     "y": 0.64,
+     "k": 0.95,
+     "anim": [
+      "breathe",
+      "sleepy",
+      "look:right"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "W ciepłej stodole Edyta wtuliła się w inne owce. Wełna przy wełnie. Ciepło, cieplutko.",
+    "en": "In the warm barn, Edyta snuggled up to the other sheep. Wool against wool. Warm, so warm.",
+    "de": "Im warmen Stall kuschelte sich Edyta an die anderen Schafe. Wolle an Wolle. Warm, mollig warm.",
+    "es": "En el establo calentito, Edyta se acurrucó junto a las otras ovejas. Lana con lana. Calentito, muy calentito.",
+    "fr": "Dans la grange bien chaude, Edyta se blottit contre les autres brebis. Laine contre laine. Au chaud, tout au chaud.",
+    "it": "Nel fienile caldo, Edyta si accoccolò vicino alle altre pecore. Lana contro lana. Al caldo, al calduccio.",
+    "pt": "No curral quentinho, a Edyta aninhou-se junto das outras ovelhas. Lã com lã. Quente, quentinho.",
+    "nl": "In de warme stal kroop Edyta dicht tegen de andere schapen aan. Wol tegen wol. Warm, lekker warm.",
+    "sv": "I den varma ladan kröp Edyta tätt intill de andra fåren. Ull mot ull. Varmt, så varmt.",
+    "tr": "Sıcak ahırda Edyta öteki koyunlara sokuldu. Yün yüne değdi. Sıcacık, sımsıcak.",
+    "ja": "あたたかいなやの中で、エディタはほかのひつじたちにぴったりくっつきました。毛と毛をよせあって。ぽかぽか、ぬくぬく。",
+    "zh": "在暖和的谷仓里，伊迪塔和别的绵羊依偎在一起。羊毛挨着羊毛。暖和，暖洋洋的。",
+    "uk": "У теплому хліві Едита пригорнулася до інших овечок. Вовна до вовни. Тепло, тепленько.",
+    "cs": "V teplé stodole se Edyta přitulila k ostatním ovečkám. Vlna u vlny. Teplo, teploučko.",
+    "sk": "V teplej stodole sa Edyta pritúlila k ostatným ovečkám. Vlna pri vlne. Teplo, teplučko.",
+    "ro": "În grajdul cald, Edyta s-a cuibărit lângă celelalte oi. Lână lângă lână. Cald, călduț.",
+    "hu": "A meleg akolban Edyta odabújt a többi birkához. Gyapjú a gyapjúhoz. Meleg, jó meleg."
+   },
+   "background": "winter-night",
+   "indoors": "barn",
+   "layers": [
+    {
+     "picture": "sheep",
+     "x": 0.29,
+     "y": 0.6,
+     "k": 0.82,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "sheep",
+     "x": 0.69,
+     "y": 0.6,
+     "k": 0.82,
+     "face": -1,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "sheep",
+     "x": 0.33,
+     "y": 0.69,
+     "k": 0.95,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "sheep",
+     "x": 0.65,
+     "y": 0.69,
+     "k": 0.95,
+     "face": -1,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "sheep",
+     "x": 0.49,
+     "y": 0.66,
+     "k": 1.12,
+     "anim": [
+      "breathe",
+      "sleepy"
+     ]
+    },
+    {
+     "picture": "lamb",
+     "x": 0.57,
+     "y": 0.75,
+     "k": 0.6,
+     "anim": [
+      "sleep"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Edyta pomyślała o jeżyku w liściach. I o płatkach z sześcioma ramionami. Oczka zrobiły się jej ciężkie.",
+    "en": "Edyta thought about the little hedgehog in his leaves. And about the snowflakes with six arms. Her eyes grew heavy.",
+    "de": "Edyta dachte an den kleinen Igel in seinen Blättern. Und an die Flocken mit den sechs Armen. Ihre Augen wurden schwer.",
+    "es": "Edyta pensó en el erizo entre sus hojas. Y en los copos con seis brazos. Los ojitos se le pusieron pesados.",
+    "fr": "Edyta pensa au petit hérisson dans ses feuilles. Et aux flocons à six branches. Ses yeux devinrent lourds.",
+    "it": "Edyta pensò al riccetto tra le foglie. E ai fiocchi con sei punte. Gli occhietti le diventarono pesanti.",
+    "pt": "A Edyta pensou no ouriço nas suas folhas. E nos flocos com seis braços. Os olhinhos ficaram-lhe pesados.",
+    "nl": "Edyta dacht aan het egeltje in de bladeren. En aan de vlokken met zes armen. Haar oogjes werden zwaar.",
+    "sv": "Edyta tänkte på lilla igelkotten bland löven. Och på snöflingorna med sex armar. Hennes ögon blev tunga.",
+    "tr": "Edyta yaprakların içindeki kirpiciği düşündü. Bir de altı kollu kar tanelerini. Gözleri ağırlaştı.",
+    "ja": "エディタは、葉っぱの中のハリネズミくんのことを思いました。それから、うでが六つある雪のけっしょうのことも。だんだん、まぶたがおもくなってきました。",
+    "zh": "伊迪塔想着树叶里的小刺猬，还想着有六个角的雪花。她的眼皮变得沉沉的。",
+    "uk": "Едита подумала про їжачка в листі. І про сніжинки з шістьма променями. Оченята в неї стали важкі.",
+    "cs": "Edyta myslela na ježečka v listí. A na vločky se šesti rameny. Očka jí ztěžkla.",
+    "sk": "Edyta myslela na ježka v lístí. A na vločky so šiestimi ramenami. Očká jej oťaželi.",
+    "ro": "Edyta s-a gândit la ariciul din frunze. Și la fulgii cu șase brațe. Ochișorii i s-au făcut grei.",
+    "hu": "Edyta sünikére gondolt a levelek között. És a hatágú hópelyhekre. A szemecskéi elnehezedtek."
+   },
+   "background": "winter-night",
+   "indoors": "barn",
+   "layers": [
+    {
+     "picture": "sheep",
+     "x": 0.3,
+     "y": 0.68,
+     "k": 0.98,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "sheep",
+     "x": 0.68,
+     "y": 0.68,
+     "k": 0.98,
+     "face": -1,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "sheep",
+     "x": 0.49,
+     "y": 0.66,
+     "k": 1.12,
+     "anim": [
+      "breathe",
+      "sleepy"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Śnieg padał cicho, cichutko. Płatek za płatkiem. A owca Edyta zamknęła oczy i zasnęła.",
+    "en": "The snow fell quietly, so quietly. Flake by flake. And Edyta the sheep closed her eyes and fell asleep.",
+    "de": "Der Schnee fiel leise, ganz leise. Flocke um Flocke. Und das Schaf Edyta schloss die Augen und schlief ein.",
+    "es": "La nieve caía en silencio, muy calladito. Copo a copo. Y la oveja Edyta cerró los ojos y se durmió.",
+    "fr": "La neige tombait doucement, tout doucement. Flocon après flocon. Et Edyta la brebis ferma les yeux et s'endormit.",
+    "it": "La neve cadeva piano, pianissimo. Fiocco dopo fiocco. E la pecora Edyta chiuse gli occhi e si addormentò.",
+    "pt": "A neve caía baixinho, tão baixinho. Floco a floco. E a ovelha Edyta fechou os olhos e adormeceu.",
+    "nl": "De sneeuw viel stil, heel stil. Vlok na vlok. En schaap Edyta deed haar ogen dicht en viel in slaap.",
+    "sv": "Snön föll tyst, alldeles tyst. Flinga för flinga. Och fåret Edyta slöt ögonen och somnade.",
+    "tr": "Kar sessizce, usulcacık yağıyordu. Tane tane. Koyun Edyta da gözlerini kapadı ve uyudu.",
+    "ja": "雪はしずかに、しんしんとふっていました。ひとつ、またひとつ。そして、ひつじのエディタは目をとじて、ねむりました。",
+    "zh": "雪静静地下着，静悄悄的。一片又一片。绵羊伊迪塔闭上眼睛，睡着了。",
+    "uk": "Сніг падав тихо, тихесенько. Сніжинка за сніжинкою. А вівця Едита заплющила очі й заснула.",
+    "cs": "Sníh padal tiše, potichoučku. Vločka za vločkou. A ovce Edyta zavřela oči a usnula.",
+    "sk": "Sneh padal ticho, potichučky. Vločka za vločkou. A ovca Edyta zavrela oči a zaspala.",
+    "ro": "Zăpada cădea încet, încetișor. Fulg după fulg. Iar oaia Edyta a închis ochii și a adormit.",
+    "hu": "A hó csendesen, csendesen hullott. Pehely pehely után. Edyta, a birka pedig lehunyta a szemét, és elaludt."
+   },
+   "background": "winter-night",
+   "indoors": "barn",
+   "layers": [
+    {
+     "picture": "sheep",
+     "x": 0.29,
+     "y": 0.6,
+     "k": 0.82,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "sheep",
+     "x": 0.69,
+     "y": 0.6,
+     "k": 0.82,
+     "face": -1,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "sheep",
+     "x": 0.33,
+     "y": 0.69,
+     "k": 0.95,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "sheep",
+     "x": 0.65,
+     "y": 0.69,
+     "k": 0.95,
+     "face": -1,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "sheep",
+     "x": 0.49,
+     "y": 0.66,
+     "k": 1.12,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "lamb",
+     "x": 0.42,
+     "y": 0.75,
+     "k": 0.6,
+     "anim": [
+      "sleep"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  }
+ ],
+ "sleep": {
+  "background": "winter-night",
+  "indoors": "barn",
+  "layers": [
+   {
+    "picture": "sheep",
+    "x": 0.31,
+    "y": 0.69,
+    "k": 0.95,
+    "anim": [
+     "sleep"
+    ]
+   },
+   {
+    "picture": "sheep",
+    "x": 0.67,
+    "y": 0.69,
+    "k": 0.95,
+    "face": -1,
+    "anim": [
+     "sleep"
+    ]
+   },
+   {
+    "picture": "sheep",
+    "x": 0.49,
+    "y": 0.66,
+    "k": 1.12,
+    "anim": [
+     "sleep"
+    ]
+   },
+   {
+    "picture": "lamb",
+    "x": 0.57,
+    "y": 0.75,
+    "k": 0.6,
+    "anim": [
+     "sleep"
+    ]
+   }
+  ],
+  "sparkles": "none"
+ },
+ "end": {
+  "pl": "Cicho, cichutko. Płatek za płatkiem. Dobranoc, Edyto.",
+  "en": "Quiet, so quiet. Flake by flake. Good night, Edyta.",
+  "de": "Leise, ganz leise. Flocke um Flocke. Gute Nacht, Edyta.",
+  "es": "En silencio, muy calladito. Copo a copo. Buenas noches, Edyta.",
+  "fr": "Doucement, tout doucement. Flocon après flocon. Bonne nuit, Edyta.",
+  "it": "Piano, pianissimo. Fiocco dopo fiocco. Buonanotte, Edyta.",
+  "pt": "Baixinho, tão baixinho. Floco a floco. Boa noite, Edyta.",
+  "nl": "Stil, heel stil. Vlok na vlok. Welterusten, Edyta.",
+  "sv": "Tyst, alldeles tyst. Flinga för flinga. God natt, Edyta.",
+  "tr": "Sessizce, usulcacık. Tane tane. İyi geceler, Edyta.",
+  "ja": "しずかに、しんしんと。ひとつ、またひとつ。おやすみ、エディタ。",
+  "zh": "静悄悄的，静悄悄的。一片又一片。晚安，伊迪塔。",
+  "uk": "Тихо, тихесенько. Сніжинка за сніжинкою. На добраніч, Едито.",
+  "cs": "Tiše, potichoučku. Vločka za vločkou. Dobrou noc, Edyto.",
+  "sk": "Ticho, potichučky. Vločka za vločkou. Dobrú noc, Edyta.",
+  "ro": "Încet, încetișor. Fulg după fulg. Noapte bună, Edyta.",
+  "hu": "Csendesen, csendesen. Pehely pehely után. Jó éjszakát, Edyta."
+ },
+ "facts_checked": [
+  {
+   "claim": "Śnieg powstaje w chmurach, gdy jest w nich bardzo zimno (poniżej 0°C): z pary wodnej rosną kryształki lodu, które łączą się w płatki (strony 11-12; „woda zamarza” i „lodowe gwiazdki” to uproszczenie).",
+   "claims": {
+    "en": "Snow forms in clouds when it is very cold there (below 0°C): ice crystals grow from water vapour and join into flakes (pages 11-12; \"the water freezes\" and \"stars of ice\" are simplifications).",
+    "de": "Schnee entsteht in Wolken, wenn es dort sehr kalt ist (unter 0 °C): Aus Wasserdampf wachsen Eiskristalle, die sich zu Flocken verbinden (Seiten 11-12; „das Wasser gefriert“ und „Sterne aus Eis“ sind eine Vereinfachung).",
+    "es": "La nieve se forma en las nubes cuando en ellas hace mucho frío (por debajo de 0 °C): a partir del vapor de agua crecen cristales de hielo que se unen en copos (páginas 11-12; «el agua se congela» y «estrellitas de hielo» son una simplificación).",
+    "fr": "La neige se forme dans les nuages quand il y fait très froid (sous 0 °C) : à partir de la vapeur d'eau poussent des cristaux de glace qui s'assemblent en flocons (pages 11-12 ; « l'eau gèle » et « petites étoiles de glace » sont une simplification).",
+    "it": "La neve si forma nelle nuvole quando al loro interno fa molto freddo (sotto 0 °C): dal vapore acqueo crescono cristalli di ghiaccio che si uniscono in fiocchi (pagine 11-12; «l'acqua gela» e «stelline di ghiaccio» sono una semplificazione).",
+    "pt": "A neve forma-se nas nuvens quando lá está muito frio (abaixo de 0 °C): a partir do vapor de água crescem cristais de gelo, que se juntam em flocos (páginas 11-12; «a água congela» e «estrelinhas de gelo» são uma simplificação).",
+    "nl": "Sneeuw ontstaat in wolken als het daar heel koud is (onder 0 °C): uit waterdamp groeien ijskristallen, die samen vlokken vormen (pagina's 11-12; 'het water bevriest' en 'ijssterretjes' zijn een vereenvoudiging).",
+    "sv": "Snö bildas i molnen när det är mycket kallt där (under 0 °C): av vattenånga växer iskristaller som slår sig samman till flingor (sidorna 11–12; ”vattnet fryser” och ”stjärnor av is” är en förenkling).",
+    "tr": "Kar, bulutların içi çok soğuk olduğunda (0°C'nin altında) bulutlarda oluşur: su buharından buz kristalleri büyür ve bunlar birleşerek kar tanelerini oluşturur (sayfa 11-12; \"su donar\" ve \"buz yıldızları\" ifadeleri basitleştirmedir).",
+    "ja": "雪は、とても冷たい（0℃以下の）雲の中でできます。水蒸気から氷の結晶が育ち、それが集まって雪片になります（11〜12ページ。「水がこおる」「氷のお星さま」は子ども向けの簡単な説明です）。",
+    "zh": "雪在云里形成：云里很冷（低于0°C）时，水蒸气会长成小冰晶，冰晶再连成雪花（第11-12页；“水会结冰”和“冰星星”是简化的说法）。",
+    "uk": "Сніг утворюється в хмарах, коли в них дуже холодно (нижче 0°C): з водяної пари ростуть кристалики льоду, які з’єднуються в сніжинки (сторінки 11-12; «вода замерзає» і «крижані зірочки» - це спрощення).",
+    "cs": "Sníh vzniká v mracích, když je v nich velká zima (pod 0 °C): z vodní páry rostou ledové krystalky, které se spojují ve vločky (strany 11-12; „voda zmrzne“ a „ledové hvězdičky“ jsou zjednodušení).",
+    "sk": "Sneh vzniká v oblakoch, keď je v nich veľmi zima (pod 0 °C): z vodnej pary rastú ľadové kryštáliky, ktoré sa spájajú do vločiek (strany 11-12; „voda zamrzne“ a „ľadové hviezdičky“ sú zjednodušenie).",
+    "ro": "Zăpada se formează în nori atunci când în ei este foarte frig (sub 0°C): din vaporii de apă cresc cristale de gheață care se unesc în fulgi (paginile 11-12; „apa îngheață” și „steluțe de gheață” sunt o simplificare).",
+    "hu": "A hó a felhőkben keletkezik, amikor ott nagyon hideg van (0 °C alatt): a vízgőzből jégkristályok nőnek, amelyek pelyhekké állnak össze (11–12. oldal; a „víz megfagy” és a „jégcsillagocskák” egyszerűsítés)."
+   },
+   "source": "https://www.snowcrystals.com/"
+  },
+  {
+   "claim": "Płatek śniegu na ciepłym nosie topnieje i zamienia się w kropelkę wody, bo śnieg to zamarznięta woda (strony 13-17).",
+   "claims": {
+    "en": "A snowflake on a warm nose melts into a drop of water, because snow is frozen water (pages 13-17).",
+    "de": "Eine Schneeflocke auf einer warmen Nase schmilzt und wird zu einem Wassertröpfchen, denn Schnee ist gefrorenes Wasser (Seiten 13-17).",
+    "es": "Un copo de nieve sobre una nariz caliente se derrite y se convierte en una gotita de agua, porque la nieve es agua congelada (páginas 13-17).",
+    "fr": "Un flocon de neige posé sur un nez chaud fond et devient une goutte d'eau, car la neige est de l'eau gelée (pages 13-17).",
+    "it": "Un fiocco di neve su un naso caldo si scioglie e diventa una gocciolina d'acqua, perché la neve è acqua ghiacciata (pagine 13-17).",
+    "pt": "Um floco de neve num nariz quente derrete e transforma-se numa gotinha de água, porque a neve é água congelada (páginas 13-17).",
+    "nl": "Een sneeuwvlok op een warme neus smelt en wordt een druppeltje water, want sneeuw is bevroren water (pagina's 13-17).",
+    "sv": "En snöflinga på en varm nos smälter och blir till en vattendroppe, eftersom snö är fruset vatten (sidorna 13–17).",
+    "tr": "Sıcak bir burna konan kar tanesi erir ve bir su damlasına dönüşür, çünkü kar donmuş sudur (sayfa 13-17).",
+    "ja": "暖かい鼻の上に落ちた雪は溶けて水滴になります。雪は凍った水だからです（13〜17ページ）。",
+    "zh": "雪花落在暖暖的鼻子上会融化，变成一小滴水，因为雪就是冻住的水（第13-17页）。",
+    "uk": "Сніжинка на теплому носі тане й перетворюється на крапельку води, бо сніг - це замерзла вода (сторінки 13-17).",
+    "cs": "Sněhová vločka na teplém nosíku roztaje a změní se v kapičku vody, protože sníh je zmrzlá voda (strany 13-17).",
+    "sk": "Snehová vločka sa na teplom nose roztopí a premení na kvapôčku vody, pretože sneh je zamrznutá voda (strany 13-17).",
+    "ro": "Un fulg de zăpadă se topește pe un nas cald și se transformă într-o picătură de apă, pentru că zăpada este apă înghețată (paginile 13-17).",
+    "hu": "A meleg orron a hópehely elolvad, és vízcseppé válik, mert a hó megfagyott víz (13–17. oldal)."
+   },
+   "source": "https://pl.wikipedia.org/wiki/%C5%9Anieg"
+  },
+  {
+   "claim": "Płatki śniegu mają sześć ramion (sześciokrotna symetria), bo tak układają się cząsteczki wody w lodzie (strony 18-21).",
+   "claims": {
+    "en": "Snowflakes have six arms (sixfold symmetry) because of how water molecules arrange themselves in ice (pages 18-21).",
+    "de": "Schneeflocken haben sechs Arme (sechszählige Symmetrie), weil sich die Wassermoleküle im Eis so anordnen (Seiten 18-21).",
+    "es": "Los copos de nieve tienen seis brazos (simetría hexagonal), porque así se ordenan las moléculas de agua en el hielo (páginas 18-21).",
+    "fr": "Les flocons de neige ont six branches (symétrie d'ordre six), car c'est ainsi que s'organisent les molécules d'eau dans la glace (pages 18-21).",
+    "it": "I fiocchi di neve hanno sei punte (simmetria esagonale), perché così si dispongono le molecole d'acqua nel ghiaccio (pagine 18-21).",
+    "pt": "Os flocos de neve têm seis braços (simetria hexagonal), porque é assim que as moléculas de água se organizam no gelo (páginas 18-21).",
+    "nl": "Sneeuwvlokken hebben zes armen (zesvoudige symmetrie), omdat watermoleculen in ijs zo gerangschikt zijn (pagina's 18-21).",
+    "sv": "Snöflingor har sex armar (sexfaldig symmetri), eftersom vattenmolekylerna ordnar sig så i isen (sidorna 18–21).",
+    "tr": "Kar tanelerinin altı kolu vardır (altılı simetri), çünkü su molekülleri buzun içinde bu şekilde dizilir (sayfa 18-21).",
+    "ja": "雪の結晶には腕が6本あります（六回対称）。氷の中で水の分子がそのように並ぶためです（18〜21ページ）。",
+    "zh": "雪花有六个角（六重对称），这是因为水分子在冰里就是这样排列的（第18-21页）。",
+    "uk": "Сніжинки мають шість променів (шестикратна симетрія), бо так розташовуються молекули води в льоду (сторінки 18-21).",
+    "cs": "Sněhové vločky mají šest ramen (šestičetná souměrnost), protože tak se v ledu skládají molekuly vody (strany 18-21).",
+    "sk": "Snehové vločky majú šesť ramien (šesťnásobná súmernosť), pretože tak sa v ľade usporadúvajú molekuly vody (strany 18-21).",
+    "ro": "Fulgii de zăpadă au șase brațe (simetrie de ordinul șase), pentru că așa se așază moleculele de apă în gheață (paginile 18-21).",
+    "hu": "A hópelyheknek hat águk van (hatszoros szimmetria), mert a jégben így rendeződnek el a vízmolekulák (18–21. oldal)."
+   },
+   "source": "https://www.snowcrystals.com/"
+  },
+  {
+   "claim": "Rozgałęzione płatki rosną w nieco innych warunkach, więc każdy jest trochę inny (strona 21).",
+   "claims": {
+    "en": "Branched snowflakes grow in slightly different conditions, so each one is a little different (page 21).",
+    "de": "Verzweigte Schneeflocken wachsen unter jeweils etwas anderen Bedingungen, deshalb ist jede ein bisschen anders (Seite 21).",
+    "es": "Los copos ramificados crecen en condiciones un poco distintas, por eso cada uno es un poco diferente (página 21).",
+    "fr": "Les flocons ramifiés grandissent dans des conditions un peu différentes, donc chacun est un peu différent (page 21).",
+    "it": "I fiocchi ramificati crescono in condizioni leggermente diverse, quindi ognuno è un po' diverso (pagina 21).",
+    "pt": "Os flocos ramificados crescem em condições um pouco diferentes, por isso cada um é um bocadinho diferente (página 21).",
+    "nl": "Vertakte sneeuwvlokken groeien onder net iets andere omstandigheden, dus elke vlok is een beetje anders (pagina 21).",
+    "sv": "Grenade snöflingor växer under lite olika förhållanden, så varenda en är lite olik de andra (sidan 21).",
+    "tr": "Dallı kar taneleri birbirinden biraz farklı koşullarda büyür, bu yüzden her biri biraz farklıdır (sayfa 21).",
+    "ja": "枝分かれした結晶はそれぞれ少しずつ違う条件で育つため、一つひとつが少しずつ違います（21ページ）。",
+    "zh": "分枝的雪花生长时的条件各不相同，所以每一片都有一点点不一样（第21页）。",
+    "uk": "Розгалужені сніжинки ростуть у трохи різних умовах, тому кожна трошки інша (сторінка 21).",
+    "cs": "Rozvětvené vločky rostou v trochu jiných podmínkách, a tak je každá trošku jiná (strana 21).",
+    "sk": "Rozvetvené vločky rastú v trochu odlišných podmienkach, a preto je každá trošku iná (strana 21).",
+    "ro": "Fulgii ramificați cresc în condiții puțin diferite, de aceea fiecare este puțin altfel (pagina 21).",
+    "hu": "Az elágazó hópelyhek kicsit eltérő körülmények között nőnek, ezért mindegyik egy kicsit más (21. oldal)."
+   },
+   "source": "https://www.snowcrystals.com/"
+  },
+  {
+   "claim": "Jeże zimą zapadają w sen zimowy (hibernację), zwykle od listopada do marca-kwietnia, w gnieździe z liści i traw (strony 7-9).",
+   "claims": {
+    "en": "Hedgehogs hibernate in winter, usually from November to March or April, in a nest of leaves and grass (pages 7-9).",
+    "de": "Igel halten im Winter Winterschlaf, meist von November bis März oder April, in einem Nest aus Blättern und Gras (Seiten 7-9).",
+    "es": "En invierno los erizos hibernan, normalmente de noviembre a marzo o abril, en un nido de hojas y hierba (páginas 7-9).",
+    "fr": "En hiver, les hérissons hibernent, généralement de novembre à mars-avril, dans un nid de feuilles et d'herbes (pages 7-9).",
+    "it": "D'inverno i ricci vanno in letargo (ibernazione), di solito da novembre a marzo-aprile, in un nido di foglie ed erba (pagine 7-9).",
+    "pt": "No inverno, os ouriços hibernam, normalmente de novembro até março ou abril, num ninho de folhas e ervas (páginas 7-9).",
+    "nl": "Egels houden in de winter een winterslaap, meestal van november tot maart-april, in een nest van bladeren en gras (pagina's 7-9).",
+    "sv": "Igelkottar går i ide (vinterdvala) på vintern, oftast från november till mars–april, i ett bo av löv och gräs (sidorna 7–9).",
+    "tr": "Kirpiler kışın kış uykusuna yatar; genellikle kasımdan mart-nisana kadar yapraklardan ve otlardan yapılmış bir yuvada uyurlar (sayfa 7-9).",
+    "ja": "ハリネズミは冬になると冬眠し、ふつう11月から3〜4月ごろまで、落ち葉や草でつくった巣で眠ります（7〜9ページ）。",
+    "zh": "刺猬在冬天会冬眠，通常从11月一直睡到第二年3-4月，睡在用树叶和草做的窝里（第7-9页）。",
+    "uk": "Їжаки взимку впадають у зимову сплячку (гібернацію), зазвичай з листопада до березня-квітня, у гнізді з листя й трави (сторінки 7-9).",
+    "cs": "Ježci v zimě upadají do zimního spánku (hibernace), obvykle od listopadu do března až dubna, v hnízdě z listí a trávy (strany 7-9).",
+    "sk": "Ježe v zime upadajú do zimného spánku (hibernácie), zvyčajne od novembra do marca až apríla, v hniezde z lístia a tráv (strany 7-9).",
+    "ro": "Iarna, aricii intră în somnul de iarnă (hibernare), de obicei din noiembrie până în martie-aprilie, într-un cuib din frunze și iarbă (paginile 7-9).",
+    "hu": "A sünök télen téli álmot alszanak (hibernálódnak), általában novembertől márciusig-áprilisig, levelekből és fűből készült fészekben (7–9. oldal)."
+   },
+   "source": "https://www.britishhedgehogs.org.uk/hibernation/"
+  }
+ ]
+}

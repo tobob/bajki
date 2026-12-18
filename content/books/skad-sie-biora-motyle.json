@@ -1,0 +1,1368 @@
+{
+ "slug": "skad-sie-biora-motyle",
+ "episode": "bob-pszczoly-motyle",
+ "status": "published",
+ "langs": [
+  "pl",
+  "en",
+  "de",
+  "es",
+  "fr",
+  "it",
+  "pt",
+  "nl",
+  "sv",
+  "tr",
+  "ja",
+  "zh",
+  "uk",
+  "cs",
+  "sk",
+  "ro",
+  "hu"
+ ],
+ "title": {
+  "pl": "Skąd się biorą motyle?",
+  "en": "Where do butterflies come from?",
+  "de": "Woher kommen Schmetterlinge?",
+  "es": "¿De dónde vienen las mariposas?",
+  "fr": "D'où viennent les papillons ?",
+  "it": "Da dove vengono le farfalle?",
+  "pt": "De onde vêm as borboletas?",
+  "nl": "Waar komen vlinders vandaan?",
+  "sv": "Var kommer fjärilar ifrån?",
+  "tr": "Kelebekler nereden gelir?",
+  "ja": "ちょうちょは、どこからくるの？",
+  "zh": "蝴蝶是从哪里来的？",
+  "uk": "Звідки беруться метелики?",
+  "cs": "Odkud se berou motýli?",
+  "sk": "Odkiaľ sa berú motýle?",
+  "ro": "De unde vin fluturii?",
+  "hu": "Honnan lesznek a lepkék?"
+ },
+ "blurb": {
+  "pl": "Jeżyk pokazuje Bobowi, jak z malutkiego jajeczka na pokrzywie wyrasta kolorowy motyl. A wieczorem łąka cichutko zasypia.",
+  "en": "The little hedgehog shows Bob how a colourful butterfly grows from a tiny egg on a nettle. And in the evening, the meadow quietly falls asleep.",
+  "de": "Der kleine Igel zeigt Fasan Bob, wie aus einem winzigen Ei auf einer Brennnessel ein bunter Schmetterling wird. Und am Abend schläft die Wiese ganz leise ein.",
+  "es": "El erizo le enseña a Bob cómo de un huevito diminuto sobre una ortiga sale una mariposa de colores. Y por la noche, el prado se queda dormido en silencio.",
+  "fr": "Le petit hérisson montre à Bob comment un tout petit œuf, sur une ortie, devient un papillon coloré. Et le soir, la prairie s'endort tout doucement.",
+  "it": "Il riccetto mostra al fagiano Bob come da un minuscolo ovetto su un'ortica nasce una farfalla colorata. E la sera il prato si addormenta piano piano.",
+  "pt": "O ouriço mostra ao faisão Bob como, de um ovinho pequenino numa urtiga, nasce uma borboleta colorida. E, à noite, o prado adormece devagarinho.",
+  "nl": "Het egeltje laat fazant Bob zien hoe uit een piepklein eitje op een brandnetel een kleurige vlinder groeit. En 's avonds valt de wei heel stilletjes in slaap.",
+  "sv": "Lilla igelkotten visar fasanen Bob hur en färgglad fjäril växer fram ur ett pyttelitet ägg på en brännässla. Och på kvällen somnar ängen alldeles tyst.",
+  "tr": "Kirpicik, Sülün Bob'a ısırgan otunun üstündeki minicik bir yumurtadan rengârenk bir kelebeğin nasıl çıktığını gösterir. Akşam olunca da çayır usulca uykuya dalar.",
+  "ja": "ハリネズミくんがキジのボブに、イラクサの上の小さなたまごから、きれいなちょうちょがうまれるまでをおしえてくれます。そして夜になると、のはらはしずかにねむります。",
+  "zh": "小刺猬告诉野鸡鲍勃，荨麻上一颗小小的卵，是怎样长成一只五颜六色的蝴蝶的。到了晚上，草地静静地睡着了。",
+  "uk": "Їжачок показує фазану Бобу, як із крихітного яєчка на кропиві виростає барвистий метелик. А ввечері лука тихенько засинає.",
+  "cs": "Ježeček ukazuje Bobovi, jak z maličkého vajíčka na kopřivě vyroste barevný motýl. A večer louka potichoučku usíná.",
+  "sk": "Ježko ukazuje bažantovi Bobovi, ako z maličkého vajíčka na pŕhľave vyrastie farebný motýľ. A večer lúka potichučky zaspáva.",
+  "ro": "Ariciul îi arată fazanului Bob cum dintr-un ou mititel de pe o urzică crește un fluture colorat. Iar seara, pajiștea adoarme în liniște.",
+  "hu": "Sünike megmutatja Bobnak, hogyan lesz egy csalánlevélen lévő apró petécskéből színes lepke. Este pedig a rét csendben elalszik."
+ },
+ "age": "2–6",
+ "minutes": 8,
+ "cover": {
+  "background": "meadow-dusk",
+  "layers": [],
+  "film": {
+   "t": 3,
+   "quiet": true,
+   "use": [
+    "bazant",
+    "cloud",
+    "flower",
+    "hedgehog",
+    "stokrotka",
+    "sun",
+    "tree",
+    "tulipan"
+   ]
+  }
+ },
+ "pages": [
+  {
+   "text": {
+    "pl": "Rano jest ciepło i słonecznie. - Uwaga, uwaga! - woła bażant Bob. - Na łące jest pełno motyli!",
+    "en": "In the morning, it is warm and sunny. \"Attention, everyone!\" calls Bob the pheasant. \"The meadow is full of butterflies!\"",
+    "de": "Am Morgen ist es warm und sonnig. „Hört mal, hört mal!“, ruft Fasan Bob. „Die Wiese ist voller Schmetterlinge!“",
+    "es": "Por la mañana hace calor y sol. -¡Atención, atención! -exclama el faisán Bob-. ¡El prado está lleno de mariposas!",
+    "fr": "Le matin, il fait chaud et il y a du soleil. « Attention, attention ! » appelle Bob le faisan. « La prairie est pleine de papillons ! »",
+    "it": "Al mattino fa caldo e c'è il sole. «Attenzione, attenzione!» chiama il fagiano Bob. «Il prato è pieno di farfalle!»",
+    "pt": "De manhã está calor e sol. - Atenção, atenção! - chama o faisão Bob. - O prado está cheio de borboletas!",
+    "nl": "'s Ochtends is het warm en zonnig. ‘Opgelet, opgelet!’ roept fazant Bob. ‘De wei staat vol vlinders!’",
+    "sv": "På morgonen är det varmt och soligt. – Hör upp, hör upp! ropar fasanen Bob. – Ängen är full av fjärilar!",
+    "tr": "Sabah hava sıcak ve güneşli. - Dikkat, dikkat! - diye seslenir Sülün Bob. - Çayır kelebeklerle dolu!",
+    "ja": "朝です。ぽかぽかして、いいおてんきです。「みんな、きいて、きいて！」と、キジのボブがよびます。「のはらに、ちょうちょがいっぱいいますよ！」",
+    "zh": "早上，天气暖暖的，阳光明媚。“大家注意啦！”野鸡鲍勃喊道，“草地上到处都是蝴蝶！”",
+    "uk": "Вранці тепло й сонячно. - Увага, увага! - гукає фазан Боб. - На лузі повно метеликів!",
+    "cs": "Ráno je teplo a slunečno. „Pozor, pozor!“ volá bažant Bob. „Louka je plná motýlů!“",
+    "sk": "Ráno je teplo a slnečno. „Pozor, pozor!“ volá bažant Bob. „Na lúke je plno motýľov!“",
+    "ro": "Dimineața e cald și însorit. – Atenție, atenție! – strigă fazanul Bob. – Pe pajiște sunt o mulțime de fluturi!",
+    "hu": "Reggel meleg van, és süt a nap. – Figyelem, figyelem! – kiált Bob, a fácán. – A rét tele van lepkékkel!"
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 1.3,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.45,
+    "x": 0.32,
+    "y": 0.68
+   }
+  },
+  {
+   "text": {
+    "pl": "Przydreptuje jeżyk. - Dzień dobry, Bobie. Motyle są bardzo ważne dla łąki.",
+    "en": "The little hedgehog comes pattering over. \"Good morning, Bob. Butterflies are very important for the meadow.\"",
+    "de": "Der kleine Igel kommt herbeigetrippelt. „Guten Morgen, Bob. Schmetterlinge sind sehr wichtig für die Wiese.“",
+    "es": "Llega el erizo con pasitos cortos. -Buenos días, Bob. Las mariposas son muy importantes para el prado.",
+    "fr": "Le petit hérisson arrive à petits pas. « Bonjour, Bob. Les papillons sont très importants pour la prairie. »",
+    "it": "Arriva il riccetto, a passettini. «Buongiorno, Bob. Le farfalle sono molto importanti per il prato.»",
+    "pt": "O ouriço chega a passinhos. - Bom dia, Bob. As borboletas são muito importantes para o prado.",
+    "nl": "Het egeltje komt aangetrippeld. ‘Goedemorgen, Bob. Vlinders zijn heel belangrijk voor de wei.’",
+    "sv": "Lilla igelkotten kommer tassande. – God morgon, Bob. Fjärilar är väldigt viktiga för ängen.",
+    "tr": "Kirpicik tıpış tıpış gelir. - Günaydın, Bob. Kelebekler çayır için çok önemlidir.",
+    "ja": "ハリネズミくんが、とことこやってきました。「おはよう、ボブ。ちょうちょはね、のはらにとって、とてもだいじなんですよ。」",
+    "zh": "小刺猬啪嗒啪嗒地走过来。“早上好，鲍勃。蝴蝶对草地非常重要。”",
+    "uk": "Дрібненько тупотить їжачок. - Доброго ранку, Бобе. Метелики дуже важливі для луки.",
+    "cs": "Přicupitá ježeček. „Dobré ráno, Bobe. Motýli jsou pro louku moc důležití.“",
+    "sk": "Pricupká ježko. „Dobré ráno, Bob. Motýle sú pre lúku veľmi dôležité.“",
+    "ro": "Vine tropăind ariciul. – Bună dimineața, Bob. Fluturii sunt foarte importanți pentru pajiște.",
+    "hu": "Odatipeg sünike. – Jó reggelt, Bob! A lepkék nagyon fontosak a rétnek."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 7.1,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.45,
+    "x": 0.68,
+    "y": 0.68
+   }
+  },
+  {
+   "text": {
+    "pl": "- Ważne? - dziwi się Bob. - Przecież one tylko fruwają z kwiatka na kwiatek.",
+    "en": "\"Important?\" Bob wonders. \"But they just flutter from flower to flower.\"",
+    "de": "„Wichtig?“, wundert sich Bob. „Die flattern doch nur von Blüte zu Blüte.“",
+    "es": "-¿Importantes? -se extraña Bob-. Pero si solo vuelan de flor en flor.",
+    "fr": "« Importants ? » s'étonne Bob. « Mais ils ne font que voleter de fleur en fleur. »",
+    "it": "«Importanti?» si stupisce Bob. «Ma volano soltanto da un fiore all'altro.»",
+    "pt": "- Importantes? - admira-se o Bob. - Mas elas só voam de flor em flor.",
+    "nl": "‘Belangrijk?’ vraagt Bob zich af. ‘Ze fladderen toch alleen maar van bloem naar bloem.’",
+    "sv": "– Viktiga? undrar Bob. – Men de fladdrar ju bara från blomma till blomma.",
+    "tr": "- Önemli mi? - diye şaşırır Bob. - Ama onlar sadece çiçekten çiçeğe uçuyorlar.",
+    "ja": "「だいじ？」と、ボブはふしぎそうです。「だって、花から花へ、ひらひらとんでいるだけでしょう？」",
+    "zh": "“重要？”鲍勃觉得很奇怪，“可它们只是从这朵花飞到那朵花呀。”",
+    "uk": "- Важливі? - дивується Боб. - Вони ж тільки пурхають з квіточки на квіточку.",
+    "cs": "„Důležití?“ diví se Bob. „Vždyť jenom poletují z kytičky na kytičku.“",
+    "sk": "„Dôležité?“ čuduje sa Bob. „Veď iba poletujú z kvietka na kvietok.“",
+    "ro": "– Importanți? – se miră Bob. – Dar ei doar zboară din floare în floare.",
+    "hu": "– Fontosak? – csodálkozik Bob. – Hiszen csak repkednek virágról virágra."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 14,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.9,
+    "x": 0.22,
+    "y": 0.75
+   }
+  },
+  {
+   "text": {
+    "pl": "Motyl siada na kwiatku i pije słodki nektar. A do jego nóżek przykleja się pyłek.",
+    "en": "A butterfly lands on a flower and drinks sweet nectar. And pollen sticks to its legs.",
+    "de": "Ein Schmetterling setzt sich auf eine Blüte und trinkt süßen Nektar. Und an seinen Beinchen bleibt Blütenstaub hängen.",
+    "es": "Una mariposa se posa en una flor y bebe néctar dulce. Y en sus patitas se queda pegado el polen.",
+    "fr": "Un papillon se pose sur une fleur et boit le nectar sucré. Et du pollen se colle à ses pattes.",
+    "it": "La farfalla si posa su un fiore e beve il nettare dolce. E alle sue zampette si attacca il polline.",
+    "pt": "A borboleta pousa numa flor e bebe o néctar doce. E o pólen fica-lhe agarrado às patinhas.",
+    "nl": "Een vlinder gaat op een bloem zitten en drinkt zoete nectar. En aan zijn pootjes blijft stuifmeel plakken.",
+    "sv": "En fjäril sätter sig på en blomma och dricker söt nektar. Och pollen fastnar på fjärilens små ben.",
+    "tr": "Kelebek bir çiçeğe konar ve tatlı nektarı içer. Bacaklarına da polen yapışır.",
+    "ja": "ちょうちょは花にとまって、あまいみつをのみます。すると、あしにかふんがくっつきます。",
+    "zh": "蝴蝶落在花上，喝甜甜的花蜜。花粉就粘在了它的小脚上。",
+    "uk": "Метелик сідає на квіточку й п'є солодкий нектар. А до його лапок прилипає пилок.",
+    "cs": "Motýl si sedne na kytičku a pije sladký nektar. A na nožičky se mu nalepí pyl.",
+    "sk": "Motýľ si sadne na kvietok a pije sladký nektár. A na nôžky sa mu prilepí peľ.",
+    "ro": "Fluturele se așază pe o floare și bea nectar dulce. Iar de piciorușele lui se lipește polen.",
+    "hu": "A lepke leszáll egy virágra, és édes nektárt iszik. A lábacskájára pedig virágpor ragad."
+   },
+   "background": "garden-flowers",
+   "layers": [],
+   "film": {
+    "t": 20,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Potem motyl zanosi pyłek na następny kwiatek. Dzięki temu kwiaty mogą zrobić nasionka.",
+    "en": "Then the butterfly carries the pollen to the next flower. That way, the flowers can make seeds.",
+    "de": "Dann trägt der Schmetterling den Blütenstaub zur nächsten Blüte. So können die Blumen Samen machen.",
+    "es": "Luego la mariposa lleva el polen a la flor siguiente. Así las flores pueden hacer semillas.",
+    "fr": "Ensuite, le papillon emporte le pollen jusqu'à la fleur suivante. Grâce à cela, les fleurs peuvent faire des graines.",
+    "it": "Poi la farfalla porta il polline sul fiore successivo. Così i fiori possono fare i semini.",
+    "pt": "Depois, a borboleta leva o pólen para a flor seguinte. Assim, as flores podem fazer sementinhas.",
+    "nl": "Daarna brengt de vlinder het stuifmeel naar de volgende bloem. Zo kunnen de bloemen zaadjes maken.",
+    "sv": "Sedan bär fjärilen pollenet till nästa blomma. Tack vare det kan blommorna göra frön.",
+    "tr": "Sonra kelebek poleni bir sonraki çiçeğe taşır. Böylece çiçekler tohum yapabilir.",
+    "ja": "それから、ちょうちょはかふんを、つぎの花へはこびます。だから、花はたねをつくることができるのです。",
+    "zh": "然后，蝴蝶把花粉带到下一朵花上。这样，花儿就能结出种子了。",
+    "uk": "Потім метелик переносить пилок на наступну квіточку. Завдяки цьому квіти можуть зробити насіннячко.",
+    "cs": "Potom motýl odnese pyl na další kytičku. Díky tomu můžou kytičky udělat semínka.",
+    "sk": "Potom motýľ odnesie peľ na ďalší kvietok. Vďaka tomu môžu kvety urobiť semienka.",
+    "ro": "Apoi fluturele duce polenul la floarea următoare. Așa, florile pot face semințe.",
+    "hu": "Aztán a lepke elviszi a virágport a következő virágra. Így a virágok magokat tudnak hozni."
+   },
+   "background": "garden-flowers",
+   "layers": [],
+   "film": {
+    "t": 29,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- A gąsienice to ważne jedzenie dla ptaków - mówi jeżyk. - Sikorki karmią nimi swoje pisklęta.",
+    "en": "\"And caterpillars are important food for birds,\" says the little hedgehog. \"Tits feed them to their chicks.\"",
+    "de": "„Und Raupen sind wichtiges Futter für Vögel“, sagt der kleine Igel. „Meisen füttern ihre Küken damit.“",
+    "es": "-Y las orugas son un alimento importante para los pájaros -dice el erizo-. Los carboneros se las dan de comer a sus polluelos.",
+    "fr": "« Et les chenilles sont une nourriture importante pour les oiseaux, dit le petit hérisson. Les mésanges en nourrissent leurs petits. »",
+    "it": "«E i bruchi sono un cibo importante per gli uccelli» dice il riccetto. «Le cinciallegre li danno da mangiare ai loro pulcini.»",
+    "pt": "- E as lagartas são uma comida importante para os pássaros - diz o ouriço. - Os chapins alimentam as suas crias com elas.",
+    "nl": "‘En rupsen zijn belangrijk eten voor vogels,’ zegt het egeltje. ‘Mezen voeren ze aan hun jongen.’",
+    "sv": "– Och larver är viktig mat för fåglar, säger lilla igelkotten. – Mesarna matar sina ungar med dem.",
+    "tr": "- Tırtıllar da kuşlar için önemli bir besindir - der kirpicik. - Baştankaralar yavrularını tırtıllarla besler.",
+    "ja": "「それに、いもむしは、とりたちのだいじなごはんなんです」とハリネズミくん。「シジュウカラは、いもむしをひなにたべさせるんですよ。」",
+    "zh": "“还有，毛毛虫是小鸟的重要食物，”小刺猬说，“山雀就用毛毛虫喂自己的宝宝。”",
+    "uk": "- А гусениці - важлива їжа для птахів, - каже їжачок. - Синички годують ними своїх пташенят.",
+    "cs": "„A housenky jsou důležité jídlo pro ptáčky,“ říká ježeček. „Sýkorky jimi krmí svoje mláďátka.“",
+    "sk": "„A húsenice sú pre vtáky dôležitá potrava,“ hovorí ježko. „Sýkorky nimi kŕmia svoje mláďatká.“",
+    "ro": "– Iar omizile sunt hrană importantă pentru păsări – spune ariciul. – Pițigoii își hrănesc puii cu ele.",
+    "hu": "– A hernyók pedig fontos eleség a madaraknak – mondja sünike. – A cinegék hernyókkal etetik a fiókáikat."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 40.5,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.9,
+    "x": 0.78,
+    "y": 0.75
+   }
+  },
+  {
+   "text": {
+    "pl": "- A skąd się biorą gąsienice? - pyta Bob.",
+    "en": "\"And where do caterpillars come from?\" asks Bob.",
+    "de": "„Und woher kommen die Raupen?“, fragt Bob.",
+    "es": "-¿Y de dónde vienen las orugas? -pregunta Bob.",
+    "fr": "« Et d'où viennent les chenilles ? » demande Bob.",
+    "it": "«E da dove vengono i bruchi?» chiede Bob.",
+    "pt": "- E de onde vêm as lagartas? - pergunta o Bob.",
+    "nl": "‘En waar komen rupsen vandaan?’ vraagt Bob.",
+    "sv": "– Men var kommer larverna ifrån? frågar Bob.",
+    "tr": "- Peki tırtıllar nereden gelir? - diye sorar Bob.",
+    "ja": "「じゃあ、いもむしはどこからくるの？」と、ボブがききます。",
+    "zh": "“那毛毛虫是从哪儿来的呢？”鲍勃问。",
+    "uk": "- А звідки беруться гусениці? - питає Боб.",
+    "cs": "„A odkud se berou housenky?“ ptá se Bob.",
+    "sk": "„A odkiaľ sa berú húsenice?“ pýta sa Bob.",
+    "ro": "– Și de unde vin omizile? – întreabă Bob.",
+    "hu": "– És honnan lesznek a hernyók? – kérdezi Bob."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 50,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.12,
+    "x": 0.5,
+    "y": 0.62
+   }
+  },
+  {
+   "text": {
+    "pl": "- Popatrz - mówi jeżyk. - Mama motyla składa na listku malutkie jajeczka. Rusałka pawik składa je na pokrzywie.",
+    "en": "\"Look,\" says the little hedgehog. \"A mummy butterfly lays tiny eggs on a leaf. The peacock butterfly lays them on a nettle.\"",
+    "de": "„Schau mal“, sagt der kleine Igel. „Die Schmetterlingsmama legt winzige Eier auf ein Blatt. Das Tagpfauenauge legt sie auf eine Brennnessel.“",
+    "es": "-Mira -dice el erizo-. La mamá mariposa pone huevitos diminutos en una hoja. La mariposa pavo real los pone en una ortiga.",
+    "fr": "« Regarde, dit le petit hérisson. Maman papillon pond de tout petits œufs sur une feuille. Le paon-du-jour les pond sur une ortie. »",
+    "it": "«Guarda» dice il riccetto. «La mamma farfalla depone su una foglia delle uova piccine piccine. La farfalla occhio di pavone le depone sull'ortica.»",
+    "pt": "- Olha - diz o ouriço. - A mamã borboleta põe ovinhos pequeninos numa folha. A borboleta pavão-diurno põe-nos numa urtiga.",
+    "nl": "‘Kijk,’ zegt het egeltje. ‘Een vlindermama legt piepkleine eitjes op een blaadje. De dagpauwoog legt ze op een brandnetel.’",
+    "sv": "– Titta, säger lilla igelkotten. – En fjärilsmamma lägger pyttesmå ägg på ett blad. Påfågelögat lägger dem på en brännässla.",
+    "tr": "- Bak - der kirpicik. - Anne kelebek bir yaprağın üstüne minicik yumurtalar bırakır. Tavus kelebeği yumurtalarını ısırgan otuna bırakır.",
+    "ja": "「みてごらん」とハリネズミくん。「ちょうちょのおかあさんは、はっぱに小さな小さなたまごをうみます。クジャクチョウは、イラクサにうむんですよ。」",
+    "zh": "“你看，”小刺猬说，“蝴蝶妈妈在叶子上产下小小的卵。孔雀蛱蝶把卵产在荨麻上。”",
+    "uk": "- Подивись, - каже їжачок. - Мама-метелик відкладає на листочок крихітні яєчка. Павиче око відкладає їх на кропиву.",
+    "cs": "„Podívej,“ říká ježeček. „Maminka motýla klade na lísteček maličká vajíčka. Babočka paví oko je klade na kopřivu.“",
+    "sk": "„Pozri,“ hovorí ježko. „Motýlia mama kladie na lístok maličké vajíčka. Babôčka pávooká ich kladie na pŕhľavu.“",
+    "ro": "– Uite – spune ariciul. – Mama fluture depune pe o frunzuliță ouă mititele. Fluturele-păun le depune pe urzică.",
+    "hu": "– Nézd csak – mondja sünike. – A lepkemama apró petécskéket rak egy levélre. A nappali pávaszem a csalánra rakja őket."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 54,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Jajeczka są malutkie jak kropeczki. Leżą razem, pod spodem młodych listków.",
+    "en": "The eggs are as tiny as little dots. They lie together on the underside of young leaves.",
+    "de": "Die Eier sind so winzig wie kleine Pünktchen. Sie liegen dicht beieinander, an der Unterseite junger Blätter.",
+    "es": "Los huevitos son diminutos, como puntitos. Están todos juntos, debajo de las hojas jóvenes.",
+    "fr": "Les œufs sont tout petits, comme des points. Ils sont serrés les uns contre les autres, sous les jeunes feuilles.",
+    "it": "Le uova sono piccole come puntini. Stanno tutte insieme, sotto le foglie giovani.",
+    "pt": "Os ovinhos são pequeninos como pintinhas. Ficam juntinhos, na parte de baixo das folhas novas.",
+    "nl": "De eitjes zijn zo klein als stipjes. Ze liggen bij elkaar, aan de onderkant van jonge blaadjes.",
+    "sv": "Äggen är pyttesmå som små prickar. De ligger tillsammans på undersidan av unga blad.",
+    "tr": "Yumurtalar noktacıklar kadar minicik. Genç yaprakların alt yüzünde, hep birlikte dururlar.",
+    "ja": "たまごは、てんてんみたいに小さいです。わかいはっぱのうらがわに、みんなでかたまっています。",
+    "zh": "这些卵小得像一个个小圆点。它们挨在一起，待在嫩叶的背面。",
+    "uk": "Яєчка крихітні, як цяточки. Вони лежать разом, з нижнього боку молодих листочків.",
+    "cs": "Vajíčka jsou maličká jako tečičky. Leží pohromadě, na spodní straně mladých lístků.",
+    "sk": "Vajíčka sú maličké ako bodky. Ležia spolu na spodnej strane mladých lístkov.",
+    "ro": "Ouăle sunt mici ca niște punctișoare. Stau împreună, pe dosul frunzelor tinere.",
+    "hu": "A petécskék picik, mint a pöttyök. Együtt vannak, a fiatal levelek alsó oldalán."
+   },
+   "background": "garden-flowers",
+   "layers": [],
+   "film": {
+    "t": 61,
+    "quiet": true,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Z jajeczek wychodzą malutkie gąsienice. Jedzą listki pokrzywy. Jedzą i rosną, jedzą i rosną.",
+    "en": "Tiny caterpillars come out of the eggs. They eat nettle leaves. They eat and grow, eat and grow.",
+    "de": "Aus den Eiern schlüpfen winzige Raupen. Sie fressen Brennnesselblätter. Sie fressen und wachsen, fressen und wachsen.",
+    "es": "De los huevitos salen orugas diminutas. Comen hojas de ortiga. Comen y crecen, comen y crecen.",
+    "fr": "De tout petites chenilles sortent des œufs. Elles mangent les feuilles d'ortie. Elles mangent et grandissent, mangent et grandissent.",
+    "it": "Dalle uova escono dei bruchi piccolissimi. Mangiano le foglie dell'ortica. Mangiano e crescono, mangiano e crescono.",
+    "pt": "Dos ovinhos saem lagartas pequeninas. Comem folhas de urtiga. Comem e crescem, comem e crescem.",
+    "nl": "Uit de eitjes kruipen piepkleine rupsjes. Ze eten brandnetelblaadjes. Ze eten en groeien, eten en groeien.",
+    "sv": "Ur äggen kryper pyttesmå larver. De äter nässelblad. De äter och växer, äter och växer.",
+    "tr": "Yumurtalardan minicik tırtıllar çıkar. Isırgan otunun yapraklarını yerler. Yerler ve büyürler, yerler ve büyürler.",
+    "ja": "たまごから、小さな小さないもむしがでてきます。イラクサのはっぱをたべます。たべて、おおきくなって、たべて、おおきくなって。",
+    "zh": "卵里钻出小小的毛毛虫。它们吃荨麻叶。吃呀吃，长呀长，吃呀吃，长呀长。",
+    "uk": "З яєчок вилуплюються крихітні гусениці. Вони їдять листя кропиви. Їдять і ростуть, їдять і ростуть.",
+    "cs": "Z vajíček vylezou maličké housenky. Jedí lístky kopřivy. Jedí a rostou, jedí a rostou.",
+    "sk": "Z vajíčok vyliezajú maličké húsenice. Jedia lístky pŕhľavy. Jedia a rastú, jedia a rastú.",
+    "ro": "Din ouă ies omizi mititele. Mănâncă frunze de urzică. Mănâncă și cresc, mănâncă și cresc.",
+    "hu": "A petécskékből apró hernyók bújnak ki. Csalánlevelet esznek. Esznek és nőnek, esznek és nőnek."
+   },
+   "background": "garden-flowers",
+   "layers": [],
+   "film": {
+    "t": 72,
+    "quiet": true,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "stroll": "caterpillar-small",
+    "to": 73,
+    "z": 1.55,
+    "y": 0.58,
+    "x": 0.47
+   }
+  },
+  {
+   "text": {
+    "pl": "- Jak ja przy śniadaniu! - śmieje się Bob.",
+    "en": "\"Just like me at breakfast!\" laughs Bob.",
+    "de": "„Wie ich beim Frühstück!“, lacht Bob.",
+    "es": "-¡Como yo en el desayuno! -se ríe Bob.",
+    "fr": "« Comme moi au petit déjeuner ! » rit Bob.",
+    "it": "«Proprio come me a colazione!» ride Bob.",
+    "pt": "- Como eu ao pequeno-almoço! - ri-se o Bob.",
+    "nl": "‘Net als ik bij het ontbijt!’ lacht Bob.",
+    "sv": "– Precis som jag vid frukosten! skrattar Bob.",
+    "tr": "- Tıpkı kahvaltıda benim gibi! - diye güler Bob.",
+    "ja": "「ぼくの朝ごはんみたい！」と、ボブがわらいます。",
+    "zh": "“就像我吃早饭一样！”鲍勃笑着说。",
+    "uk": "- Як я за сніданком! - сміється Боб.",
+    "cs": "„Jako já u snídaně!“ směje se Bob.",
+    "sk": "„Ako ja pri raňajkách!“ smeje sa Bob.",
+    "ro": "– Ca mine la micul dejun! – râde Bob.",
+    "hu": "– Mint én reggelinél! – nevet Bob."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 81.2,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "stroll": "caterpillar",
+    "z": 1.45,
+    "y": 0.6,
+    "x": 0.47
+   }
+  },
+  {
+   "text": {
+    "pl": "Duża gąsienica zawiesza się na łodyżce i robi się z niej poczwarka. W środku, cichutko, zmienia się w motyla.",
+    "en": "When the caterpillar is big, it hangs from a stem and turns into a chrysalis. Inside, very quietly, it changes into a butterfly.",
+    "de": "Wenn die Raupe groß ist, hängt sie sich an einen Stängel und wird zu einer Puppe. Darin verwandelt sie sich ganz leise in einen Schmetterling.",
+    "es": "Cuando la oruga ya es grande, se cuelga de un tallito y se convierte en crisálida. Dentro, muy despacito y en silencio, se transforma en mariposa.",
+    "fr": "Quand la chenille est grande, elle se suspend à une tige et devient une chrysalide. À l'intérieur, tout doucement, elle se transforme en papillon.",
+    "it": "Quando il bruco è grande, si appende a uno stelo e diventa una crisalide. Dentro, piano piano, si trasforma in farfalla.",
+    "pt": "Quando a lagarta já está grande, pendura-se num caule e torna-se uma crisálida. Lá dentro, muito caladinha, vai-se transformando em borboleta.",
+    "nl": "Als de rups groot is, hangt hij zich aan een steeltje en wordt hij een pop. Daarbinnen verandert hij heel stilletjes in een vlinder.",
+    "sv": "När larven är stor hänger den sig i en stjälk och blir en puppa. Inuti, alldeles tyst, förvandlas den till en fjäril.",
+    "tr": "Büyüyen tırtıl bir sapa asılır ve pupaya dönüşür. İçinde, usulca, sessizce kelebek olur.",
+    "ja": "おおきくなったいもむしは、くきにぶらさがって、さなぎになります。なかでは、しずかに、しずかに、ちょうちょにかわっていきます。",
+    "zh": "毛毛虫长大了，就把自己挂在小茎上，变成一个蛹。在蛹里面，它悄悄地变成蝴蝶。",
+    "uk": "Велика гусениця підвішується на стеблинці й перетворюється на лялечку. Усередині, тихенько, вона стає метеликом.",
+    "cs": "Velká housenka se zavěsí na stonek a promění se v kuklu. Uvnitř se potichoučku mění v motýla.",
+    "sk": "Veľká húsenica sa zavesí na stonku a urobí sa z nej kukla. Vnútri sa potichučky mení na motýľa.",
+    "ro": "Când omida e mare, se agață de o tulpiniță și devine crisalidă. Înăuntru, în liniște, se transformă în fluture.",
+    "hu": "A nagy hernyó felakasztja magát egy kis szárra, és báb lesz belőle. Odabent, csendben, lepkévé alakul."
+   },
+   "background": "garden-flowers",
+   "layers": [],
+   "film": {
+    "t": 85,
+    "quiet": true,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Po mniej więcej dwóch tygodniach poczwarka pęka. Wychodzi z niej motyl!",
+    "en": "After about two weeks, the chrysalis opens. Out comes a butterfly!",
+    "de": "Nach ungefähr zwei Wochen öffnet sich die Puppe. Heraus kommt ein Schmetterling!",
+    "es": "Después de unas dos semanas, la crisálida se abre. ¡Y sale una mariposa!",
+    "fr": "Au bout d'environ deux semaines, la chrysalide s'ouvre. Il en sort un papillon !",
+    "it": "Dopo circa due settimane la crisalide si apre. Ed ecco che esce una farfalla!",
+    "pt": "Passadas mais ou menos duas semanas, a crisálida abre-se. Sai de lá uma borboleta!",
+    "nl": "Na ongeveer twee weken gaat de pop open. Er komt een vlinder uit!",
+    "sv": "Efter ungefär två veckor spricker puppan. Ut kommer en fjäril!",
+    "tr": "Yaklaşık iki hafta sonra pupa çatlar. İçinden bir kelebek çıkar!",
+    "ja": "2しゅうかんくらいたつと、さなぎがぱりっとわれます。なかから、ちょうちょがでてきました！",
+    "zh": "大约两个星期以后，蛹裂开了。一只蝴蝶钻了出来！",
+    "uk": "Десь за два тижні лялечка розкривається. З неї виходить метелик!",
+    "cs": "Asi po dvou týdnech kukla praskne. A vyleze z ní motýl!",
+    "sk": "Asi po dvoch týždňoch kukla praskne. Vyjde z nej motýľ!",
+    "ro": "După aproximativ două săptămâni, crisalida crapă. Din ea iese un fluture!",
+    "hu": "Nagyjából két hét múlva a báb felreped. Kibújik belőle a lepke!"
+   },
+   "background": "garden-flowers",
+   "layers": [],
+   "film": {
+    "t": 99.5,
+    "quiet": true,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Najpierw skrzydła są pomięte i mięciutkie. Motyl je rozprostowuje i suszy. A potem frr, odlatuje.",
+    "en": "At first its wings are crumpled and soft. The butterfly spreads them out and lets them dry. And then, flutter, off it flies.",
+    "de": "Zuerst sind seine Flügel zerknittert und ganz weich. Der Schmetterling breitet sie aus und lässt sie trocknen. Und dann, frrr, fliegt er davon.",
+    "es": "Al principio sus alas están arrugadas y blanditas. La mariposa las estira y las deja secar. Y luego, frrr, se va volando.",
+    "fr": "D'abord, ses ailes sont toutes froissées et toutes molles. Le papillon les déplie et les laisse sécher. Et puis, frrr, il s'envole.",
+    "it": "All'inizio le ali sono stropicciate e morbide morbide. La farfalla le distende e le fa asciugare. E poi, frr, vola via.",
+    "pt": "Ao princípio, as asas estão amarrotadas e moles. A borboleta estica-as e deixa-as secar. E depois, frr, lá vai ela a voar.",
+    "nl": "Eerst zijn de vleugels verkreukeld en heel zacht. De vlinder spreidt ze uit en laat ze drogen. En dan, frr, vliegt hij weg.",
+    "sv": "Först är vingarna skrynkliga och mjuka. Fjärilen vecklar ut dem och låter dem torka. Och sedan, fladder fladder, flyger den iväg.",
+    "tr": "Önce kanatları buruşuk ve yumuşacıktır. Kelebek onları açar ve kurutur. Sonra pır pır, uçup gider.",
+    "ja": "はじめは、はねがしわしわで、ふにゃふにゃです。ちょうちょは、はねをひろげて、かわかします。それから、ひらひら、とんでいきます。",
+    "zh": "刚出来的时候，它的翅膀皱皱的，软软的。蝴蝶把翅膀展开，慢慢晾干。然后，扑扑扑，它飞走啦。",
+    "uk": "Спочатку крильця зім'яті й м'якенькі. Метелик розправляє їх і сушить. А потім фррр - і летить.",
+    "cs": "Nejdřív má křídla zmačkaná a měkoučká. Motýl je roztáhne a nechá uschnout. A pak frr, odletí.",
+    "sk": "Najprv sú krídla pokrčené a mäkučké. Motýľ ich rozprestrie a vysuší. A potom frr, odletí.",
+    "ro": "La început, aripile sunt șifonate și moi. Fluturele le întinde și le lasă să se usuce. Apoi, frr, își ia zborul.",
+    "hu": "Először a szárnyai gyűröttek és puhák. A lepke kiterjeszti és megszárítja őket. Aztán frr, elrepül."
+   },
+   "background": "garden-flowers",
+   "layers": [],
+   "film": {
+    "t": 106.6,
+    "quiet": true,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Jajeczko, gąsienica, poczwarka i motyl! - wylicza Bob. - Szkoda tylko, że motyle żyją jeden dzień.",
+    "en": "\"Egg, caterpillar, chrysalis and butterfly!\" Bob counts. \"It's just a pity butterflies only live for one day.\"",
+    "de": "„Ei, Raupe, Puppe und Schmetterling!“, zählt Bob auf. „Schade nur, dass Schmetterlinge bloß einen Tag lang leben.“",
+    "es": "-¡Huevito, oruga, crisálida y mariposa! -cuenta Bob-. Lo malo es que las mariposas solo viven un día.",
+    "fr": "« L'œuf, la chenille, la chrysalide et le papillon ! » compte Bob. « Dommage que les papillons ne vivent qu'un seul jour. »",
+    "it": "«Ovetto, bruco, crisalide e farfalla!» conta Bob. «Peccato solo che le farfalle vivano un giorno.»",
+    "pt": "- Ovo, lagarta, crisálida e borboleta! - conta o Bob. - Pena é as borboletas só viverem um dia.",
+    "nl": "‘Eitje, rups, pop en vlinder!’ telt Bob. ‘Jammer alleen dat vlinders maar één dag leven.’",
+    "sv": "– Ägg, larv, puppa och fjäril! räknar Bob. – Det är bara synd att fjärilar lever en enda dag.",
+    "tr": "- Yumurta, tırtıl, pupa ve kelebek! - diye sayar Bob. - Ama ne yazık ki kelebekler yalnızca bir gün yaşıyor.",
+    "ja": "「たまご、いもむし、さなぎ、ちょうちょ！」と、ボブはかぞえます。「でも、ちょうちょが一日しかいきられないなんて、ざんねんだなあ。」",
+    "zh": "“卵、毛毛虫、蛹和蝴蝶！”鲍勃数着说，“只可惜蝴蝶只能活一天。”",
+    "uk": "- Яєчко, гусениця, лялечка і метелик! - перелічує Боб. - Шкода тільки, що метелики живуть один день.",
+    "cs": "„Vajíčko, housenka, kukla a motýl!“ počítá Bob. „Jenom škoda, že motýli žijí jen jeden den.“",
+    "sk": "„Vajíčko, húsenica, kukla a motýľ!“ vyratúva Bob. „Len škoda, že motýle žijú iba jeden deň.“",
+    "ro": "– Ou, omidă, crisalidă și fluture! – numără Bob. – Păcat doar că fluturii trăiesc o singură zi.",
+    "hu": "– Pete, hernyó, báb és lepke! – sorolja Bob. – Csak az a kár, hogy a lepkék egyetlen napig élnek."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 113.2,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- To nieprawda, Bobie - mówi łagodnie jeżyk. - Wiele motyli żyje kilka tygodni. A cytrynek może żyć prawie rok!",
+    "en": "\"That's not true, Bob,\" the little hedgehog says gently. \"Many butterflies live for a few weeks. And a brimstone can live for almost a year!\"",
+    "de": "„Das stimmt nicht, Bob“, sagt der kleine Igel sanft. „Viele Schmetterlinge leben ein paar Wochen. Und ein Zitronenfalter kann fast ein Jahr alt werden!“",
+    "es": "-Eso no es verdad, Bob -dice el erizo con dulzura-. Muchas mariposas viven unas semanas. ¡Y la limonera puede vivir casi un año!",
+    "fr": "« Ce n'est pas vrai, Bob, dit doucement le petit hérisson. Beaucoup de papillons vivent quelques semaines. Et le citron peut vivre presque un an ! »",
+    "it": "«Non è vero, Bob» dice dolcemente il riccetto. «Tante farfalle vivono qualche settimana. E la cedronella può vivere quasi un anno!»",
+    "pt": "- Isso não é verdade, Bob - diz o ouriço com meiguice. - Muitas borboletas vivem algumas semanas. E a borboleta-limão pode viver quase um ano!",
+    "nl": "‘Dat klopt niet, Bob,’ zegt het egeltje zacht. ‘Veel vlinders leven een paar weken. En een citroenvlinder kan bijna een jaar oud worden!’",
+    "sv": "– Det stämmer inte, Bob, säger lilla igelkotten snällt. – Många fjärilar lever i några veckor. Och en citronfjäril kan leva nästan ett år!",
+    "tr": "- Bu doğru değil, Bob - der kirpicik yumuşacık bir sesle. - Birçok kelebek birkaç hafta yaşar. Limon kelebeği ise neredeyse bir yıl yaşayabilir!",
+    "ja": "「それはちがいますよ、ボブ」と、ハリネズミくんがやさしくいいます。「たくさんのちょうちょが、なんしゅうかんもいきるんです。ヤマキチョウは、一年ちかくいきることもあるんですよ！」",
+    "zh": "“不是这样的，鲍勃，”小刺猬温柔地说，“很多蝴蝶能活好几个星期。钩粉蝶差不多能活一年呢！”",
+    "uk": "- Це неправда, Бобе, - лагідно каже їжачок. - Багато метеликів живуть кілька тижнів. А лимонниця може прожити майже рік!",
+    "cs": "„To není pravda, Bobe,“ říká jemně ježeček. „Spousta motýlů žije několik týdnů. A žluťásek může žít skoro rok!“",
+    "sk": "„To nie je pravda, Bob,“ hovorí jemne ježko. „Veľa motýľov žije niekoľko týždňov. A žltáčik môže žiť skoro rok!“",
+    "ro": "– Nu e adevărat, Bob – spune blând ariciul. – Mulți fluturi trăiesc câteva săptămâni. Iar lămâița poate trăi aproape un an!",
+    "hu": "– Ez nem igaz, Bob – mondja kedvesen sünike. – Sok lepke néhány hétig él. A citromlepke pedig majdnem egy évig is élhet!"
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 124,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.12,
+    "x": 0.5,
+    "y": 0.62
+   }
+  },
+  {
+   "text": {
+    "pl": "- Prawie rok! - dziwi się Bob. - A co jedzą motyle? Też liście?",
+    "en": "\"Almost a year!\" Bob says in surprise. \"And what do butterflies eat? Leaves too?\"",
+    "de": "„Fast ein Jahr!“, staunt Bob. „Und was fressen Schmetterlinge? Auch Blätter?“",
+    "es": "-¡Casi un año! -se sorprende Bob-. ¿Y qué comen las mariposas? ¿También hojas?",
+    "fr": "« Presque un an ! » s'étonne Bob. « Et que mangent les papillons ? Des feuilles, eux aussi ? »",
+    "it": "«Quasi un anno!» si stupisce Bob. «E che cosa mangiano le farfalle? Anche loro le foglie?»",
+    "pt": "- Quase um ano! - admira-se o Bob. - E o que comem as borboletas? Também folhas?",
+    "nl": "‘Bijna een jaar!’ zegt Bob verbaasd. ‘En wat eten vlinders? Ook blaadjes?’",
+    "sv": "– Nästan ett år! säger Bob förvånat. – Och vad äter fjärilar? Också blad?",
+    "tr": "- Neredeyse bir yıl! - diye şaşırır Bob. - Peki kelebekler ne yer? Onlar da yaprak mı yer?",
+    "ja": "「一年ちかくも！」と、ボブはびっくり。「ちょうちょは、なにをたべるの？やっぱり、はっぱ？」",
+    "zh": "“差不多一年！”鲍勃很惊讶，“那蝴蝶吃什么呢？也吃叶子吗？”",
+    "uk": "- Майже рік! - дивується Боб. - А що їдять метелики? Теж листя?",
+    "cs": "„Skoro rok!“ diví se Bob. „A co jedí motýli? Taky lístky?“",
+    "sk": "„Skoro rok!“ čuduje sa Bob. „A čo jedia motýle? Tiež lístky?“",
+    "ro": "– Aproape un an! – se miră Bob. – Și ce mănâncă fluturii? Tot frunze?",
+    "hu": "– Majdnem egy évig! – csodálkozik Bob. – És mit esznek a lepkék? Ők is leveleket?"
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 141,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.45,
+    "x": 0.32,
+    "y": 0.68
+   }
+  },
+  {
+   "text": {
+    "pl": "- Nie - odpowiada jeżyk. - Motyle piją nektar przez ssawkę, długą jak słomka. Kiedy nie piją, zwijają ją w kółeczko pod główką.",
+    "en": "\"No,\" answers the little hedgehog. \"Butterflies drink nectar through a proboscis, long like a straw. When they're not drinking, they curl it into a little circle under their head.\"",
+    "de": "„Nein“, antwortet der kleine Igel. „Schmetterlinge trinken Nektar mit einem Rüssel, so lang wie ein Strohhalm. Wenn sie nicht trinken, rollen sie ihn unter dem Köpfchen zu einem kleinen Kringel ein.“",
+    "es": "-No -responde el erizo-. Las mariposas beben néctar con una trompita, larga como una pajita. Cuando no beben, la enrollan como un caracolito debajo de la cabeza.",
+    "fr": "« Non, répond le petit hérisson. Les papillons boivent le nectar avec leur trompe, longue comme une paille. Quand ils ne boivent pas, ils l'enroulent en petit rond sous leur tête. »",
+    "it": "«No» risponde il riccetto. «Le farfalle bevono il nettare con la spiritromba, lunga come una cannuccia. Quando non bevono, la arrotolano a cerchietto sotto la testolina.»",
+    "pt": "- Não - responde o ouriço. - As borboletas bebem o néctar por uma tromba comprida como uma palhinha. Quando não estão a beber, enrolam-na numa rodinha debaixo da cabeça.",
+    "nl": "‘Nee,’ antwoordt het egeltje. ‘Vlinders drinken nectar met een roltong, zo lang als een rietje. Als ze niet drinken, rollen ze hem op tot een rondje onder hun kopje.’",
+    "sv": "– Nej, svarar lilla igelkotten. – Fjärilar dricker nektar genom en sugsnabel, lång som ett sugrör. När de inte dricker rullar de ihop den till en liten ring under huvudet.",
+    "tr": "- Hayır - diye cevap verir kirpicik. - Kelebekler nektarı pipet gibi uzun bir hortumla içer. İçmedikleri zaman onu başlarının altında küçük bir halka gibi kıvırırlar.",
+    "ja": "「いいえ」と、ハリネズミくんがこたえます。「ちょうちょは、ストローみたいにながいくちで、みつをのみます。のまないときは、あたまのしたに、くるくるっとまるめておくんですよ。」",
+    "zh": "“不吃，”小刺猬回答，“蝴蝶用口器喝花蜜，口器长长的，像一根吸管。不喝的时候，它们就把口器卷成一个小圈，收在小脑袋下面。”",
+    "uk": "- Ні, - відповідає їжачок. - Метелики п'ють нектар хоботком, довгим, як соломинка. Коли не п'ють, згортають його кружечком під голівкою.",
+    "cs": "„Ne,“ odpovídá ježeček. „Motýli pijí nektar sosáčkem, dlouhým jako brčko. Když nepijí, stočí ho do kolečka pod hlavičkou.“",
+    "sk": "„Nie,“ odpovedá ježko. „Motýle pijú nektár cicavkou, dlhou ako slamka. Keď nepijú, stočia ju do krúžku pod hlávkou.“",
+    "ro": "– Nu – răspunde ariciul. – Fluturii beau nectar printr-o trompă lungă ca un pai. Când nu beau, o rulează într-un cerculeț sub căpșor.",
+    "hu": "– Nem – feleli sünike. – A lepkék a pödörnyelvükkel isszák a nektárt, ami hosszú, mint egy szívószál. Amikor nem isznak, kis karikába tekerik a fejük alatt."
+   },
+   "background": "garden-flowers",
+   "layers": [],
+   "film": {
+    "t": 147.5,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Słomka zwinięta w kółeczko! - śmieje się Bob. - A dlaczego motyle są takie kolorowe?",
+    "en": "\"A straw curled into a circle!\" laughs Bob. \"And why are butterflies so colourful?\"",
+    "de": "„Ein Strohhalm, zu einem Kringel gerollt!“, lacht Bob. „Und warum sind Schmetterlinge so bunt?“",
+    "es": "-¡Una pajita enrollada! -se ríe Bob-. ¿Y por qué las mariposas tienen tantos colores?",
+    "fr": "« Une paille enroulée en rond ! » rit Bob. « Et pourquoi les papillons sont-ils si colorés ? »",
+    "it": "«Una cannuccia arrotolata a cerchietto!» ride Bob. «E perché le farfalle sono così colorate?»",
+    "pt": "- Uma palhinha enrolada numa rodinha! - ri-se o Bob. - E porque é que as borboletas são tão coloridas?",
+    "nl": "‘Een rietje dat is opgerold tot een rondje!’ lacht Bob. ‘En waarom zijn vlinders zo kleurig?’",
+    "sv": "– Ett sugrör som är ihoprullat till en ring! skrattar Bob. – Och varför är fjärilar så färgglada?",
+    "tr": "- Halka gibi kıvrılmış bir pipet! - diye güler Bob. - Peki kelebekler neden bu kadar renkli?",
+    "ja": "「くるくるまるめたストロー！」と、ボブがわらいます。「じゃあ、ちょうちょはどうして、こんなにいろとりどりなの？」",
+    "zh": "“卷成小圈的吸管！”鲍勃笑了，“那蝴蝶为什么这么五颜六色呢？”",
+    "uk": "- Соломинка, згорнута кружечком! - сміється Боб. - А чому метелики такі барвисті?",
+    "cs": "„Brčko stočené do kolečka!“ směje se Bob. „A proč jsou motýli tak barevní?“",
+    "sk": "„Slamka stočená do krúžku!“ smeje sa Bob. „A prečo sú motýle také farebné?“",
+    "ro": "– Un pai rulat într-un cerculeț! – râde Bob. – Și de ce sunt fluturii atât de colorați?",
+    "hu": "– Karikába tekert szívószál! – nevet Bob. – És miért ilyen színesek a lepkék?"
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 164,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.9,
+    "x": 0.22,
+    "y": 0.75
+   }
+  },
+  {
+   "text": {
+    "pl": "- Skrzydła motyla - mówi jeżyk - pokrywają malutkie łuski, jak dachówki. Z tych łusek powstają kolory i wzory.",
+    "en": "\"A butterfly's wings,\" says the little hedgehog, \"are covered with tiny scales, like roof tiles. These scales make the colours and patterns.\"",
+    "de": "„Die Flügel eines Schmetterlings“, sagt der kleine Igel, „sind mit winzigen Schuppen bedeckt, wie mit Dachziegeln. Aus diesen Schuppen entstehen die Farben und Muster.“",
+    "es": "-Las alas de la mariposa -dice el erizo- están cubiertas de escamas diminutas, como las tejas de un tejado. Esas escamas forman los colores y los dibujos.",
+    "fr": "« Les ailes du papillon, dit le petit hérisson, sont couvertes de minuscules écailles, comme les tuiles d'un toit. Ce sont ces écailles qui font les couleurs et les motifs. »",
+    "it": "«Le ali della farfalla» dice il riccetto «sono coperte di squame minuscole, come le tegole di un tetto. Da queste squame nascono i colori e i disegni.»",
+    "pt": "- As asas da borboleta - diz o ouriço - estão cobertas de escamas pequeninas, como telhas. São estas escamas que fazem as cores e os desenhos.",
+    "nl": "‘De vleugels van een vlinder,’ zegt het egeltje, ‘zijn bedekt met piepkleine schubjes, net dakpannen. Die schubjes maken de kleuren en de patronen.’",
+    "sv": "– En fjärils vingar, säger lilla igelkotten, är täckta av pyttesmå fjäll, som takpannor. Fjällen ger färgerna och mönstren.",
+    "tr": "- Kelebeğin kanatları - der kirpicik - kiremitler gibi dizilmiş minicik pullarla kaplıdır. Renkler ve desenler bu pullardan oluşur.",
+    "ja": "「ちょうちょのはねには」とハリネズミくん。「やねのかわらみたいに、小さな小さなうろこがならんでいるんです。このうろこが、いろやもようをつくるんですよ。」",
+    "zh": "“蝴蝶的翅膀上，”小刺猬说，“盖满了小小的鳞片，就像屋顶上的瓦片。颜色和花纹就是这些鳞片变出来的。”",
+    "uk": "- Крильця метелика, - каже їжачок, - вкриті крихітними лусочками, як черепицею. З цих лусочок і складаються кольори та візерунки.",
+    "cs": "„Motýlí křídla,“ říká ježeček, „pokrývají maličké šupinky, jako tašky na střeše. Z těch šupinek vznikají barvy a vzory.“",
+    "sk": "„Krídla motýľa,“ hovorí ježko, „pokrývajú maličké šupinky, ako škridly na streche. Z týchto šupiniek vznikajú farby a vzory.“",
+    "ro": "– Aripile fluturelui – spune ariciul – sunt acoperite cu solzișori mititei, ca țiglele de pe acoperiș. Din acești solzișori se nasc culorile și modelele.",
+    "hu": "– A lepke szárnyát – mondja sünike – apró pikkelyek borítják, mint a tetőcserepek. Ezekből a pikkelyekből lesznek a színek és a minták."
+   },
+   "background": "garden-flowers",
+   "layers": [],
+   "film": {
+    "t": 171,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Łuski są bardzo delikatne. Dlatego nie łapiemy motyli i nie dotykamy ich skrzydeł.",
+    "en": "\"The scales are very delicate. That's why we don't catch butterflies or touch their wings.\"",
+    "de": "„Die Schuppen sind sehr zart. Darum fangen wir keine Schmetterlinge und fassen ihre Flügel nicht an.“",
+    "es": "-Las escamas son muy delicadas. Por eso no atrapamos mariposas ni les tocamos las alas.",
+    "fr": "« Les écailles sont très fragiles. C'est pour ça qu'on n'attrape pas les papillons et qu'on ne touche pas leurs ailes. »",
+    "it": "«Le squame sono molto delicate. Per questo non catturiamo le farfalle e non tocchiamo le loro ali.»",
+    "pt": "- As escamas são muito delicadas. Por isso, não apanhamos borboletas nem lhes tocamos nas asas.",
+    "nl": "‘De schubjes zijn heel teer. Daarom vangen we geen vlinders en raken we hun vleugels niet aan.’",
+    "sv": "– Fjällen är väldigt ömtåliga. Därför fångar vi inte fjärilar och rör inte vid deras vingar.",
+    "tr": "- Pullar çok narindir. Bu yüzden kelebekleri yakalamayız ve kanatlarına dokunmayız.",
+    "ja": "「うろこは、とてもこわれやすいんです。だから、ちょうちょはつかまえないし、はねにもさわらないんですよ。」",
+    "zh": "“鳞片非常娇嫩。所以，我们不捉蝴蝶，也不摸它们的翅膀。”",
+    "uk": "- Лусочки дуже ніжні. Тому ми не ловимо метеликів і не торкаємося їхніх крилець.",
+    "cs": "„Šupinky jsou moc jemné. Proto motýly nechytáme a na jejich křídla nesaháme.“",
+    "sk": "„Šupinky sú veľmi jemné. Preto motýle nechytáme a nedotýkame sa ich krídel.“",
+    "ro": "– Solzișorii sunt foarte delicați. De aceea nu prindem fluturi și nu le atingem aripile.",
+    "hu": "– A pikkelyek nagyon törékenyek. Ezért nem fogjuk meg a lepkéket, és nem érünk a szárnyukhoz."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 182,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Rusałka pawik ma na skrzydłach duże oczka. Kiedy nagle je pokaże, ptak woli odlecieć.",
+    "en": "The peacock butterfly has big eyespots on its wings. When it suddenly shows them, a bird would rather fly away.",
+    "de": "Das Tagpfauenauge hat große Augenflecken auf den Flügeln. Wenn es sie plötzlich zeigt, fliegt ein Vogel lieber weg.",
+    "es": "La mariposa pavo real tiene en las alas unos ojos grandes. Cuando los enseña de repente, el pájaro prefiere irse volando.",
+    "fr": "Le paon-du-jour a de grands yeux dessinés sur ses ailes. Quand il les montre tout à coup, l'oiseau préfère s'envoler.",
+    "it": "La farfalla occhio di pavone ha sulle ali dei grandi occhi. Quando li mostra all'improvviso, l'uccello preferisce volare via.",
+    "pt": "A borboleta pavão-diurno tem uns olhos grandes desenhados nas asas. Quando os mostra de repente, o pássaro prefere ir-se embora.",
+    "nl": "De dagpauwoog heeft grote ogen op zijn vleugels. Als hij ze ineens laat zien, vliegt een vogel liever weg.",
+    "sv": "Påfågelögat har stora ögonfläckar på vingarna. När den plötsligt visar dem vill fågeln hellre flyga iväg.",
+    "tr": "Tavus kelebeğinin kanatlarında büyük göz benekleri vardır. Onları birden gösterince kuş uçup gitmeyi seçer.",
+    "ja": "クジャクチョウのはねには、大きな目のもようがあります。それをぱっとみせると、とりはとおくへとんでいきます。",
+    "zh": "孔雀蛱蝶的翅膀上有大大的眼斑。它突然把眼斑露出来，小鸟就宁愿飞走了。",
+    "uk": "У павичого ока на крильцях великі вічка. Коли метелик раптом їх покаже, пташка воліє відлетіти.",
+    "cs": "Babočka paví oko má na křídlech velká oka. Když je najednou ukáže, ptáček raději odletí.",
+    "sk": "Babôčka pávooká má na krídlach veľké očká. Keď ich zrazu ukáže, vták radšej odletí.",
+    "ro": "Fluturele-păun are pe aripi niște ochi mari. Când îi arată deodată, pasărea preferă să zboare.",
+    "hu": "A nappali pávaszem szárnyán nagy szemfoltok vannak. Amikor hirtelen megmutatja őket, a madár inkább elrepül."
+   },
+   "background": "garden-flowers",
+   "layers": [],
+   "film": {
+    "t": 192,
+    "use": [
+     "bazant",
+     "bird",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- To ja też mam piękne kolory! - puszy się Bob. - A jakie motyle mieszkają u nas?",
+    "en": "\"Then I have beautiful colours too!\" Bob says proudly. \"And which butterflies live here?\"",
+    "de": "„Dann habe ich ja auch schöne Farben!“, plustert sich Bob auf. „Und welche Schmetterlinge wohnen bei uns?“",
+    "es": "-¡Pues yo también tengo colores preciosos! -presume Bob-. ¿Y qué mariposas viven por aquí?",
+    "fr": "« Alors moi aussi, j'ai de belles couleurs ! » se rengorge Bob. « Et quels papillons vivent chez nous ? »",
+    "it": "«Allora anch'io ho dei bei colori!» si pavoneggia Bob. «E quali farfalle vivono qui da noi?»",
+    "pt": "- Então eu também tenho cores lindas! - diz o Bob, todo vaidoso. - E que borboletas vivem cá na nossa terra?",
+    "nl": "‘Dan heb ik ook mooie kleuren!’ zegt Bob trots. ‘En welke vlinders wonen er bij ons?’",
+    "sv": "– Då har jag också vackra färger! säger Bob och putar med bröstet. – Och vilka fjärilar bor här hos oss?",
+    "tr": "- O zaman benim de güzel renklerim var! - diye kabarır Bob. - Peki bizim buralarda hangi kelebekler yaşar?",
+    "ja": "「それなら、ぼくだってきれいないろだよ！」と、ボブはむねをはります。「このあたりには、どんなちょうちょがすんでいるの？」",
+    "zh": "“那我也有漂亮的颜色！”鲍勃神气地说，“那我们这儿住着哪些蝴蝶呢？”",
+    "uk": "- То й у мене гарні кольори! - пишається Боб. - А які метелики живуть у нас?",
+    "cs": "„Tak to já mám taky krásné barvy!“ načepýří se Bob. „A jací motýli žijí u nás?“",
+    "sk": "„Tak to aj ja mám krásne farby!“ nadúva sa Bob. „A aké motýle žijú u nás?“",
+    "ro": "– Atunci și eu am culori frumoase! – se umflă în pene Bob. – Și ce fluturi trăiesc la noi?",
+    "hu": "– Akkor nekem is gyönyörű színeim vannak! – büszkélkedik Bob. – És milyen lepkék élnek nálunk?"
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 224.3,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.12,
+    "x": 0.5,
+    "y": 0.62
+   }
+  },
+  {
+   "text": {
+    "pl": "Żółty cytrynek, biały bielinek i rusałka pawik z oczkami. Duży paź królowej i malutki niebieski modraszek.",
+    "en": "The yellow brimstone, the white cabbage white and the peacock butterfly with its eyespots. The big swallowtail and the tiny blue common blue.",
+    "de": "Der gelbe Zitronenfalter, der weiße Kohlweißling und das Tagpfauenauge mit seinen Augenflecken. Der große Schwalbenschwanz und der winzige blaue Hauhechel-Bläuling.",
+    "es": "La limonera amarilla, la blanca de la col y la mariposa pavo real con sus ojos. El macaón, que es grande, y la ícaro, pequeñita y azul.",
+    "fr": "Le citron tout jaune, la piéride toute blanche et le paon-du-jour avec ses yeux. Le grand machaon et le tout petit azuré, tout bleu.",
+    "it": "La cedronella gialla, la cavolaia bianca e la farfalla occhio di pavone con i suoi occhi. Il grande macaone e il piccolo icaro azzurro.",
+    "pt": "A borboleta-limão amarela, a borboleta-da-couve branca e a pavão-diurno com os seus olhos. A grande cauda-de-andorinha e a azul-comum, pequenina e azul.",
+    "nl": "De gele citroenvlinder, het witte koolwitje en de dagpauwoog met zijn ogen. De grote koninginnenpage en het piepkleine blauwe icarusblauwtje.",
+    "sv": "Den gula citronfjärilen, den vita kålfjärilen och påfågelögat med sina ögonfläckar. Den stora makaonfjärilen och den pyttelilla blå puktörneblåvingen.",
+    "tr": "Sarı limon kelebeği, beyaz lahana kelebeği ve göz benekli tavus kelebeği. Büyük kırlangıçkuyruk ve minicik, masmavi çokgözlü mavi.",
+    "ja": "きいろいヤマキチョウ、しろいモンシロチョウ、目のもようのクジャクチョウ。大きなキアゲハと、小さくてあおいシジミチョウ。",
+    "zh": "黄色的钩粉蝶，白色的菜粉蝶，还有带眼斑的孔雀蛱蝶。大大的金凤蝶，还有小小的蓝色灰蝶。",
+    "uk": "Жовта лимонниця, біла біланка і павиче око з вічками. Великий махаон і крихітний блакитний синявець.",
+    "cs": "Žlutý žluťásek, bílý bělásek a babočka paví oko s očky. Velký otakárek a maličký modrý modrásek.",
+    "sk": "Žltý žltáčik, biely mlynárik a babôčka pávooká s očkami. Veľký vidlochvost feniklový a maličký modrý modráčik.",
+    "ro": "Lămâița galbenă, fluturele alb al verzei și fluturele-păun cu ochi pe aripi. Marele fluture-rândunică și micuțul albăstrel.",
+    "hu": "A sárga citromlepke, a fehér káposztalepke és a szemfoltos nappali pávaszem. A nagy fecskefarkú lepke és az apró, kék közönséges boglárka."
+   },
+   "background": "garden-flowers",
+   "layers": [],
+   "film": {
+    "t": 231,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "A ty pamiętasz, jakiego koloru jest cytrynek? - Żółty, jak cytryna! - woła Bob.",
+    "en": "Do you remember what colour the brimstone is? \"Yellow, like a lemon!\" calls Bob.",
+    "de": "Und weißt du noch, welche Farbe der Zitronenfalter hat? „Gelb, wie eine Zitrone!“, ruft Bob.",
+    "es": "¿Y tú te acuerdas de qué color es la limonera? -¡Amarilla, como un limón! -exclama Bob.",
+    "fr": "Et toi, tu te souviens de la couleur du citron ? « Jaune, comme un citron ! » s'écrie Bob.",
+    "it": "E tu ti ricordi di che colore è la cedronella? «Gialla, come un limone!» esclama Bob.",
+    "pt": "E tu, lembras-te de que cor é a borboleta-limão? - Amarela, como um limão! - exclama o Bob.",
+    "nl": "En weet jij nog welke kleur de citroenvlinder heeft? ‘Geel, net als een citroen!’ roept Bob.",
+    "sv": "Och du, minns du vilken färg citronfjärilen har? – Gul, som en citron! ropar Bob.",
+    "tr": "Sen hatırlıyor musun, limon kelebeği ne renkti? - Sarı, tıpkı limon gibi! - diye seslenir Bob.",
+    "ja": "ねえ、ヤマキチョウはなにいろだったか、おぼえているかな？「レモンみたいな、きいろ！」と、ボブがこたえます。",
+    "zh": "你还记得钩粉蝶是什么颜色的吗？“黄色的，像柠檬一样！”鲍勃喊道。",
+    "uk": "А ти пам'ятаєш, якого кольору лимонниця? - Жовта, як лимон! - гукає Боб.",
+    "cs": "A pamatuješ si, jakou barvu má žluťásek? „Žlutou, jako citron!“ volá Bob.",
+    "sk": "A pamätáš si, akej farby je žltáčik? „Žltý ako citrón!“ volá Bob.",
+    "ro": "Tu îți amintești ce culoare are lămâița? – Galbenă, ca o lămâie! – strigă Bob.",
+    "hu": "És te emlékszel, milyen színű a citromlepke? – Sárga, mint a citrom! – kiáltja Bob."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 246,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.45,
+    "x": 0.68,
+    "y": 0.68
+   }
+  },
+  {
+   "text": {
+    "pl": "- Brawo! - cieszy się jeżyk. - Z dorosłym możesz zostawić w ogródku kącik dzikich kwiatów i pokrzyw. Motyle będą miały co jeść.",
+    "en": "\"Well done!\" says the little hedgehog happily. \"With a grown-up, you can leave a corner of wild flowers and nettles in the garden. The butterflies will have food.\"",
+    "de": "„Prima!“, freut sich der kleine Igel. „Zusammen mit einem Erwachsenen kannst du im Garten eine Ecke mit wilden Blumen und Brennnesseln stehen lassen. Dann haben die Schmetterlinge etwas zu fressen.“",
+    "es": "-¡Muy bien! -se alegra el erizo-. Con un adulto, puedes dejar en el jardín un rinconcito con flores silvestres y ortigas. Así las mariposas tendrán qué comer.",
+    "fr": "« Bravo ! » se réjouit le petit hérisson. « Avec un adulte, tu peux laisser dans le jardin un petit coin de fleurs sauvages et d'orties. Les papillons auront de quoi manger. »",
+    "it": "«Bravo!» dice contento il riccetto. «Insieme a un grande puoi lasciare in giardino un angolino di fiori selvatici e di ortiche. Così le farfalle avranno da mangiare.»",
+    "pt": "- Muito bem! - diz o ouriço, contente. - Com um adulto, podes deixar no jardim um cantinho de flores silvestres e urtigas. Assim, as borboletas vão ter que comer.",
+    "nl": "‘Goed zo!’ zegt het egeltje blij. ‘Samen met een grote mens kun je in de tuin een hoekje met wilde bloemen en brandnetels laten staan. Dan hebben de vlinders te eten.’",
+    "sv": "– Bra! säger lilla igelkotten glatt. – Tillsammans med en vuxen kan du lämna ett hörn med vilda blommor och brännässlor i trädgården. Då har fjärilarna något att äta.",
+    "tr": "- Aferin! - diye sevinir kirpicik. - Bir büyüğünle birlikte bahçede yabani çiçeklere ve ısırgan otlarına küçük bir köşe ayırabilirsin. Böylece kelebeklerin yiyecek bir şeyleri olur.",
+    "ja": "「すごい！」と、ハリネズミくんはにっこり。「おとなのひとといっしょに、にわのすみっこに、のばなやイラクサをのこしておくといいですよ。そうすれば、ちょうちょのごはんになりますね。」",
+    "zh": "“真棒！”小刺猬很高兴，“你可以和大人一起，在花园里留一个小角落，让野花和荨麻自由生长。这样蝴蝶就有东西吃了。”",
+    "uk": "- Молодець! - радіє їжачок. - Разом із дорослим можна залишити в садку куточок диких квітів і кропиви. Метелики матимуть що їсти.",
+    "cs": "„Výborně!“ raduje se ježeček. „S dospělým můžeš na zahrádce nechat koutek divokých květin a kopřiv. Motýli budou mít co jíst.“",
+    "sk": "„Výborne!“ teší sa ježko. „S dospelým môžeš nechať v záhradke kútik divých kvetov a pŕhľavy. Motýle budú mať čo jesť.“",
+    "ro": "– Bravo! – se bucură ariciul. – Împreună cu un adult, poți lăsa în grădină un colțișor cu flori sălbatice și urzici. Fluturii vor avea ce mânca.",
+    "hu": "– Ügyes vagy! – örül sünike. – Egy felnőttel együtt hagyhatsz a kertben egy kis vadvirágos, csalános sarkot. Így a lepkéknek lesz mit enniük."
+   },
+   "background": "meadow-dusk",
+   "layers": [],
+   "film": {
+    "t": 257,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "pokrzywa",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.9,
+    "x": 0.78,
+    "y": 0.75
+   }
+  },
+  {
+   "text": {
+    "pl": "Słońce chowa się za łąką. - Dziękuję, jeżyku! - mówi cicho Bob. - Dobranoc, motylki!",
+    "en": "The sun slips down behind the meadow. \"Thank you, little hedgehog!\" Bob says softly. \"Goodnight, butterflies!\"",
+    "de": "Die Sonne versinkt hinter der Wiese. „Danke, kleiner Igel!“, sagt Bob leise. „Gute Nacht, ihr Schmetterlinge!“",
+    "es": "El sol se esconde detrás del prado. -¡Gracias, erizo! -dice Bob en voz bajita-. ¡Buenas noches, mariposas!",
+    "fr": "Le soleil se cache derrière la prairie. « Merci, petit hérisson ! » dit doucement Bob. « Bonne nuit, les papillons ! »",
+    "it": "Il sole si nasconde dietro il prato. «Grazie, riccetto!» dice piano Bob. «Buonanotte, farfalline!»",
+    "pt": "O sol esconde-se atrás do prado. - Obrigado, ouriço! - diz o Bob baixinho. - Boa noite, borboletas!",
+    "nl": "De zon zakt weg achter de wei. ‘Dank je wel, egeltje!’ zegt Bob zachtjes. ‘Welterusten, vlindertjes!’",
+    "sv": "Solen går ner bakom ängen. – Tack, lilla igelkott! säger Bob tyst. – God natt, fjärilar!",
+    "tr": "Güneş çayırın ardına saklanır. - Teşekkür ederim, kirpicik! - der Bob usulca. - İyi geceler, kelebekler!",
+    "ja": "おひさまが、のはらのむこうにしずんでいきます。「ありがとう、ハリネズミくん！」と、ボブはそっといいます。「おやすみ、ちょうちょたち！」",
+    "zh": "太阳躲到了草地后面。“谢谢你，小刺猬！”鲍勃轻轻地说，“晚安，小蝴蝶们！”",
+    "uk": "Сонечко ховається за лукою. - Дякую, їжачку! - тихо каже Боб. - На добраніч, метелики!",
+    "cs": "Sluníčko zapadá za louku. „Děkuju, ježečku!“ říká potichu Bob. „Dobrou noc, motýlci!“",
+    "sk": "Slnko sa schováva za lúku. „Ďakujem, ježko!“ hovorí potichu Bob. „Dobrú noc, motýliky!“",
+    "ro": "Soarele se ascunde după pajiște. – Mulțumesc, ariciule! – spune încet Bob. – Noapte bună, fluturașilor!",
+    "hu": "A nap lebukik a rét mögött. – Köszönöm, sünike! – mondja halkan Bob. – Jó éjszakát, kis lepkék!"
+   },
+   "background": "meadow-dusk",
+   "layers": [],
+   "film": {
+    "t": 269,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "pokrzywa",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.45,
+    "x": 0.32,
+    "y": 0.68
+   }
+  },
+  {
+   "text": {
+    "pl": "Bob wraca do swojego gniazda pod drzewem. Ziewa i stroszy piórka. Jajeczko, gąsienica, poczwarka, motyl...",
+    "en": "Bob walks home to his nest under the tree. He yawns and fluffs his feathers. Egg, caterpillar, chrysalis, butterfly...",
+    "de": "Bob geht nach Hause in sein Nest unter dem Baum. Er gähnt und plustert seine Federn auf. Ei, Raupe, Puppe, Schmetterling ...",
+    "es": "Bob vuelve a su nido debajo del árbol. Bosteza y ahueca las plumas. Huevito, oruga, crisálida, mariposa...",
+    "fr": "Bob rentre à son nid, sous l'arbre. Il bâille et gonfle ses plumes. L'œuf, la chenille, la chrysalide, le papillon...",
+    "it": "Bob torna al suo nido sotto l'albero. Sbadiglia e arruffa le piume. Ovetto, bruco, crisalide, farfalla...",
+    "pt": "O Bob volta para o seu ninho debaixo da árvore. Boceja e afofa as peninhas. Ovo, lagarta, crisálida, borboleta...",
+    "nl": "Bob gaat terug naar zijn nest onder de boom. Hij gaapt en schudt zijn veertjes op. Eitje, rups, pop, vlinder...",
+    "sv": "Bob går hem till sitt bo under trädet. Han gäspar och burrar upp fjädrarna. Ägg, larv, puppa, fjäril...",
+    "tr": "Bob ağacın altındaki yuvasına döner. Esner ve tüylerini kabartır. Yumurta, tırtıl, pupa, kelebek...",
+    "ja": "ボブは、木のしたのじぶんのすにかえります。あくびをして、はねをふくらませます。たまご、いもむし、さなぎ、ちょうちょ……",
+    "zh": "鲍勃回到树下的窝里。他打了个哈欠，蓬起羽毛。卵、毛毛虫、蛹、蝴蝶……",
+    "uk": "Боб повертається до свого гнізда під деревом. Позіхає й настовбурчує пір'ячко. Яєчко, гусениця, лялечка, метелик...",
+    "cs": "Bob se vrací do svého hnízda pod stromem. Zívá a čechrá si pírka. Vajíčko, housenka, kukla, motýl...",
+    "sk": "Bob sa vracia do svojho hniezda pod stromom. Zíva a čechrá si pierka. Vajíčko, húsenica, kukla, motýľ...",
+    "ro": "Bob se întoarce la cuibul lui de sub copac. Cască și își înfoaie penele. Ou, omidă, crisalidă, fluture...",
+    "hu": "Bob hazamegy a fészkébe, a fa alá. Ásít, és felborzolja a tollait. Pete, hernyó, báb, lepke..."
+   },
+   "background": "meadow-night",
+   "layers": [
+    {
+     "picture": "tree",
+     "x": 0.66,
+     "y": 0.48,
+     "k": 1.2,
+     "anim": []
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.62,
+     "y": 0.73,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.62,
+     "y": 0.68,
+     "k": 0.85,
+     "anim": [
+      "sleepy",
+      "breathe"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.62,
+     "y": 0.73,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Bob szepcze to jeszcze raz, coraz ciszej... i zasypia. Śpij słodko, Bobie.",
+    "en": "Bob whispers it once more, softer and softer... and falls asleep. Sleep tight, Bob.",
+    "de": "Bob flüstert es noch einmal, immer leiser ... und schläft ein. Schlaf schön, Bob.",
+    "es": "Bob lo susurra una vez más, cada vez más bajito... y se queda dormido. Dulces sueños, Bob.",
+    "fr": "Bob le chuchote encore une fois, de plus en plus bas... et il s'endort. Dors bien, Bob.",
+    "it": "Bob lo sussurra ancora una volta, sempre più piano... e si addormenta. Sogni d'oro, Bob.",
+    "pt": "O Bob sussurra tudo mais uma vez, cada vez mais baixinho... e adormece. Dorme bem, Bob.",
+    "nl": "Bob fluistert het nog één keer, steeds zachter... en valt in slaap. Slaap lekker, Bob.",
+    "sv": "Bob viskar det en gång till, tystare och tystare... och somnar. Sov gott, Bob.",
+    "tr": "Bob bunu bir kez daha fısıldar, gittikçe daha sessizce... ve uykuya dalar. Tatlı rüyalar, Bob.",
+    "ja": "ボブはもういちど、だんだん小さなこえでささやいて……ねむってしまいました。おやすみなさい、ボブ。",
+    "zh": "鲍勃又小声念了一遍，声音越来越轻……然后睡着了。睡个好觉，鲍勃。",
+    "uk": "Боб шепоче це ще раз, усе тихіше й тихіше... і засинає. Солодких снів, Бобе.",
+    "cs": "Bob si to šeptá ještě jednou, čím dál tišeji... a usíná. Spi sladce, Bobe.",
+    "sk": "Bob to šepká ešte raz, stále tichšie... a zaspí. Sladko spi, Bob.",
+    "ro": "Bob le șoptește încă o dată, tot mai încet... și adoarme. Somn ușor, Bob.",
+    "hu": "Bob még egyszer elsuttogja, egyre halkabban... és elalszik. Aludj jól, Bob."
+   },
+   "background": "sky-stars",
+   "layers": [
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.42,
+     "y": 0.81,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.42,
+     "y": 0.76,
+     "k": 0.85,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.42,
+     "y": 0.81,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    }
+   ],
+   "sparkles": "stars"
+  }
+ ],
+ "end": {
+  "pl": "Jajeczko, gąsienica, poczwarka i motyl. Dobranoc, motylki. Dobranoc, Bobie.",
+  "en": "Egg, caterpillar, chrysalis and butterfly. Goodnight, butterflies. Goodnight, Bob.",
+  "de": "Ei, Raupe, Puppe und Schmetterling. Gute Nacht, ihr Schmetterlinge. Gute Nacht, Bob.",
+  "es": "Huevito, oruga, crisálida y mariposa. Buenas noches, mariposas. Buenas noches, Bob.",
+  "fr": "L'œuf, la chenille, la chrysalide et le papillon. Bonne nuit, les papillons. Bonne nuit, Bob.",
+  "it": "Ovetto, bruco, crisalide e farfalla. Buonanotte, farfalline. Buonanotte, Bob.",
+  "pt": "Ovo, lagarta, crisálida e borboleta. Boa noite, borboletas. Boa noite, Bob.",
+  "nl": "Eitje, rups, pop en vlinder. Welterusten, vlindertjes. Welterusten, Bob.",
+  "sv": "Ägg, larv, puppa och fjäril. God natt, fjärilar. God natt, Bob.",
+  "tr": "Yumurta, tırtıl, pupa ve kelebek. İyi geceler, kelebekler. İyi geceler, Bob.",
+  "ja": "たまご、いもむし、さなぎ、ちょうちょ。おやすみ、ちょうちょたち。おやすみなさい、ボブ。",
+  "zh": "卵、毛毛虫、蛹和蝴蝶。晚安，小蝴蝶们。晚安，鲍勃。",
+  "uk": "Яєчко, гусениця, лялечка і метелик. На добраніч, метелики. На добраніч, Бобе.",
+  "cs": "Vajíčko, housenka, kukla a motýl. Dobrou noc, motýlci. Dobrou noc, Bobe.",
+  "sk": "Vajíčko, húsenica, kukla a motýľ. Dobrú noc, motýliky. Dobrú noc, Bob.",
+  "ro": "Ou, omidă, crisalidă și fluture. Noapte bună, fluturașilor. Noapte bună, Bob.",
+  "hu": "Pete, hernyó, báb és lepke. Jó éjszakát, kis lepkék. Jó éjszakát, Bob."
+ },
+ "facts_checked": [
+  {
+   "claim": "Motyle zapylają kwiaty: pijąc nektar, ocierają się o pylniki, a pyłek przykleja się do ich nóżek i ciała i trafia na kolejny kwiat.",
+   "claims": {
+    "en": "Butterflies pollinate flowers: while drinking nectar they brush against the anthers, and pollen sticks to their legs and body and is carried to the next flower.",
+    "de": "Schmetterlinge bestäuben Blumen: Beim Nektartrinken streifen sie die Staubbeutel, der Blütenstaub bleibt an ihren Beinen und am Körper haften und gelangt so zur nächsten Blüte.",
+    "es": "Las mariposas polinizan las flores: al beber néctar rozan las anteras, y el polen se les pega a las patas y al cuerpo y llega a la siguiente flor.",
+    "fr": "Les papillons pollinisent les fleurs : en buvant le nectar, ils frôlent les étamines, et le pollen se colle à leurs pattes et à leur corps, puis arrive sur une autre fleur.",
+    "it": "Le farfalle impollinano i fiori: mentre bevono il nettare sfiorano le antere, e il polline si attacca alle loro zampe e al corpo e arriva al fiore successivo.",
+    "pt": "As borboletas polinizam as flores: ao beberem o néctar, roçam nas anteras, e o pólen fica agarrado às suas patas e ao corpo e vai parar à flor seguinte.",
+    "nl": "Vlinders bestuiven bloemen: terwijl ze nectar drinken, strijken ze langs de helmknoppen, waardoor stuifmeel aan hun pootjes en lijf blijft plakken en op de volgende bloem terechtkomt.",
+    "sv": "Fjärilar pollinerar blommor: när de dricker nektar stryker de mot ståndarknapparna, och pollen fastnar på deras ben och kropp och förs vidare till nästa blomma.",
+    "tr": "Kelebekler çiçekleri tozlaştırır: nektar içerken başçıklara sürtünürler, polen bacaklarına ve vücutlarına yapışır ve bir sonraki çiçeğe taşınır.",
+    "ja": "チョウは花の受粉を助けます。蜜を吸うときに葯にふれ、脚や体についた花粉がつぎの花へ運ばれます。",
+    "zh": "蝴蝶会给花传粉：它们喝花蜜时会蹭到花药，花粉粘在它们的脚和身体上，再被带到下一朵花上。",
+    "uk": "Метелики запилюють квіти: коли вони п'ють нектар, то торкаються пиляків, пилок прилипає до їхніх лапок і тіла й потрапляє на наступну квітку.",
+    "cs": "Motýli opylují květy: když pijí nektar, otírají se o prašníky a pyl se jim přichytí na nohy a tělo a přenese se na další květ.",
+    "sk": "Motýle opeľujú kvety: keď pijú nektár, otierajú sa o peľnice a peľ sa im prilepí na nôžky a telo a dostane sa na ďalší kvet.",
+    "ro": "Fluturii polenizează florile: când beau nectar, se ating de antere, iar polenul se lipește de picioarele și corpul lor și ajunge pe floarea următoare.",
+    "hu": "A lepkék beporozzák a virágokat: nektárivás közben hozzádörzsölődnek a portokokhoz, a virágpor a lábukra és a testükre tapad, és a következő virágra kerül."
+   },
+   "source": "https://www.fs.usda.gov/wildflowers/pollinators/animals/butterflies.shtml"
+  },
+  {
+   "claim": "Sikory (bogatka, modraszka) karmią pisklęta głównie gąsienicami motyli.",
+   "claims": {
+    "en": "Tits (great tit, blue tit) feed their chicks mainly on moth and butterfly caterpillars.",
+    "de": "Meisen (Kohlmeise, Blaumeise) füttern ihre Küken hauptsächlich mit Schmetterlingsraupen.",
+    "es": "Los carboneros (el carbonero común y el herrerillo común) alimentan a sus polluelos sobre todo con orugas de mariposas y polillas.",
+    "fr": "Les mésanges (charbonnière, bleue) nourrissent leurs petits surtout de chenilles de papillons.",
+    "it": "Le cince (cinciallegra e cinciarella) nutrono i loro pulcini soprattutto con bruchi di farfalle e falene.",
+    "pt": "Os chapins (o chapim-real e o chapim-azul) alimentam as crias sobretudo com lagartas de borboletas.",
+    "nl": "Mezen (koolmees, pimpelmees) voeren hun jongen vooral met rupsen van vlinders.",
+    "sv": "Mesar (talgoxe, blåmes) matar sina ungar främst med fjärilslarver.",
+    "tr": "Baştankaralar (büyük baştankara, mavi baştankara) yavrularını çoğunlukla kelebek tırtıllarıyla besler.",
+    "ja": "シジュウカラやアオガラは、ひなに主にチョウ目の幼虫（いもむし）を与えます。",
+    "zh": "山雀（大山雀、蓝山雀）主要用蝴蝶和蛾类的幼虫喂养雏鸟。",
+    "uk": "Синиці (велика синиця, лазорівка) вигодовують пташенят переважно гусеницями метеликів.",
+    "cs": "Sýkory (koňadra, modřinka) krmí mláďata hlavně housenkami motýlů.",
+    "sk": "Sýkorky (sýkorka veľká, sýkorka belasá) kŕmia mláďatá najmä húsenicami motýľov.",
+    "ro": "Pițigoii (pițigoiul mare și pițigoiul albastru) își hrănesc puii mai ales cu omizi de fluturi.",
+    "hu": "A cinegék (széncinege, kék cinege) a fiókáikat főleg lepkehernyókkal etetik."
+   },
+   "source": "https://en.wikipedia.org/wiki/Great_tit"
+  },
+  {
+   "claim": "Rusałka pawik składa jajeczka w grupkach na spodzie młodych liści pokrzywy, a gąsienice jedzą pokrzywę. Gąsienica zmienia się w poczwarkę zwisającą z łodyżki, z której po około dwóch tygodniach wychodzi motyl.",
+   "claims": {
+    "en": "The peacock butterfly lays its eggs in batches on the underside of young nettle leaves, and the caterpillars feed on nettles. The caterpillar becomes a chrysalis hanging from a stem, and the butterfly comes out after about two weeks.",
+    "de": "Das Tagpfauenauge legt seine Eier in Gruppen an die Unterseite junger Brennnesselblätter, und die Raupen fressen Brennnesseln. Die Raupe wird zu einer Puppe, die an einem Stängel hängt; nach etwa zwei Wochen schlüpft daraus der Schmetterling.",
+    "es": "La mariposa pavo real pone los huevos en grupos en el envés de las hojas jóvenes de ortiga, y sus orugas comen ortiga. La oruga se transforma en una crisálida que cuelga de un tallo, y de ella sale la mariposa después de unas dos semanas.",
+    "fr": "Le paon-du-jour pond ses œufs en petits groupes sous les jeunes feuilles d'ortie, et ses chenilles mangent l'ortie. La chenille devient une chrysalide suspendue à une tige, d'où sort un papillon au bout d'environ deux semaines.",
+    "it": "La vanessa io (occhio di pavone) depone le uova in gruppetti sotto le foglie giovani dell'ortica, e i bruchi mangiano l'ortica. Il bruco diventa una crisalide appesa a uno stelo, da cui dopo circa due settimane esce la farfalla.",
+    "pt": "A borboleta pavão-diurno põe os ovos em grupos na parte de baixo das folhas novas da urtiga, e as lagartas comem urtiga. A lagarta transforma-se numa crisálida pendurada num caule, da qual sai a borboleta ao fim de cerca de duas semanas.",
+    "nl": "De dagpauwoog legt zijn eitjes in groepjes aan de onderkant van jonge brandnetelblaadjes, en de rupsen eten brandnetel. De rups verandert in een pop die aan een steeltje hangt, en na ongeveer twee weken komt daar een vlinder uit.",
+    "sv": "Påfågelögat lägger sina ägg i grupper på undersidan av unga nässelblad, och larverna äter brännässlor. Larven förvandlas till en puppa som hänger från en stjälk, och ur den kommer fjärilen ut efter ungefär två veckor.",
+    "tr": "Tavus kelebeği yumurtalarını genç ısırgan otu yapraklarının alt yüzüne gruplar halinde bırakır ve tırtıllar ısırgan otuyla beslenir. Tırtıl bir saptan sarkan pupaya dönüşür; yaklaşık iki hafta sonra pupadan kelebek çıkar.",
+    "ja": "クジャクチョウは若いイラクサの葉の裏に卵をまとめて産み、幼虫はイラクサを食べます。幼虫は茎からぶら下がる蛹になり、約2週間でチョウが出てきます。",
+    "zh": "孔雀蛱蝶把卵成堆产在荨麻嫩叶的背面，幼虫以荨麻为食。幼虫会变成挂在茎上的蛹，大约两周后羽化成蝴蝶。",
+    "uk": "Павиче око відкладає яйця купками з нижнього боку молодих листків кропиви, а гусениці живляться кропивою. Гусениця перетворюється на лялечку, що звисає зі стебла, і приблизно за два тижні з неї виходить метелик.",
+    "cs": "Babočka paví oko klade vajíčka ve skupinkách na spodní stranu mladých listů kopřivy a housenky se kopřivou živí. Housenka se promění v kuklu visící ze stonku, ze které asi po dvou týdnech vyleze motýl.",
+    "sk": "Babôčka pávooká kladie vajíčka v skupinkách na spodnú stranu mladých listov pŕhľavy a húsenice sa živia pŕhľavou. Húsenica sa mení na kuklu visiacu zo stonky, z ktorej asi po dvoch týždňoch vyjde motýľ.",
+    "ro": "Fluturele-păun își depune ouăle în grupuri pe dosul frunzelor tinere de urzică, iar omizile mănâncă urzică. Omida se transformă într-o crisalidă atârnată de o tulpiniță, din care după aproximativ două săptămâni iese fluturele.",
+    "hu": "A nappali pávaszem csoportosan rakja petéit a fiatal csalánlevelek fonákjára, a hernyók csalánt esznek. A hernyó szárról lecsüngő bábbá alakul, amelyből nagyjából két hét múlva kel ki a lepke."
+   },
+   "source": "https://butterfly-conservation.org/butterflies/peacock"
+  },
+  {
+   "claim": "Motyle nie żyją jeden dzień (to dorosłe jętki); wiele żyje kilka tygodni. Cytrynek zimuje jako motyl i żyje prawie rok.",
+   "claims": {
+    "en": "Butterflies do not live for just one day (that is adult mayflies); many live for a few weeks. The brimstone overwinters as an adult and lives for almost a year.",
+    "de": "Schmetterlinge leben nicht nur einen Tag (das gilt für erwachsene Eintagsfliegen); viele leben einige Wochen. Der Zitronenfalter überwintert als Schmetterling und lebt fast ein Jahr.",
+    "es": "Las mariposas no viven un solo día (eso les pasa a las efímeras adultas); muchas viven varias semanas. La limonera pasa el invierno como mariposa adulta y vive casi un año.",
+    "fr": "Les papillons ne vivent pas un seul jour (ce sont les éphémères adultes) ; beaucoup vivent quelques semaines. Le citron passe l'hiver sous forme de papillon et vit presque un an.",
+    "it": "Le farfalle non vivono un solo giorno (sono le effimere adulte a vivere così poco); molte vivono qualche settimana. La cedronella sverna da adulta e vive quasi un anno.",
+    "pt": "As borboletas não vivem só um dia (isso acontece com os efémeros adultos); muitas vivem algumas semanas. A borboleta-limão passa o inverno já como borboleta e vive quase um ano.",
+    "nl": "Vlinders leven niet maar één dag (dat geldt voor volwassen eendagsvliegen); veel vlinders leven een paar weken. De citroenvlinder overwintert als vlinder en leeft bijna een jaar.",
+    "sv": "Fjärilar lever inte bara en dag (det gör vuxna dagsländor); många lever i några veckor. Citronfjärilen övervintrar som fjäril och lever nästan ett år.",
+    "tr": "Kelebekler bir gün yaşamaz (bir gün yaşayanlar ergin mayıs sinekleridir); birçoğu birkaç hafta yaşar. Limon kelebeği kışı ergin kelebek olarak geçirir ve neredeyse bir yıl yaşar.",
+    "ja": "チョウの寿命は1日ではありません（1日ほどで死ぬのはカゲロウの成虫です）。多くは数週間生き、ヤマキチョウは成虫のまま冬を越して1年近く生きます。",
+    "zh": "蝴蝶并不是只活一天（只活一天的是蜉蝣的成虫）；许多蝴蝶能活几个星期。钩粉蝶以成虫过冬，寿命接近一年。",
+    "uk": "Метелики не живуть один день (так живуть дорослі одноденки); багато метеликів живуть кілька тижнів. Лимонниця зимує дорослим метеликом і живе майже рік.",
+    "cs": "Motýli nežijí jen jeden den (to platí pro dospělé jepice); mnozí žijí několik týdnů. Žluťásek řešetlákový přezimuje jako motýl a žije téměř rok.",
+    "sk": "Motýle nežijú jeden deň (to platí o dospelých podenkách); mnohé žijú niekoľko týždňov. Žltáčik rešetliakový prezimuje ako motýľ a žije takmer rok.",
+    "ro": "Fluturii nu trăiesc o singură zi (aceea este efemera adultă); mulți trăiesc câteva săptămâni. Lămâița iernează ca fluture și trăiește aproape un an.",
+    "hu": "A lepkék nem egy napig élnek (ez a kifejlett kérészekre igaz); sokuk néhány hétig él. A citromlepke kifejlett lepkeként telel át, és majdnem egy évig él."
+   },
+   "source": "https://butterfly-conservation.org/butterflies/brimstone"
+  },
+  {
+   "claim": "Motyle piją nektar ssawką, która w spoczynku jest zwinięta w spiralkę pod głową. Skrzydła pokrywają drobne łuski ułożone jak dachówki; to one dają kolory i wzory.",
+   "claims": {
+    "en": "Butterflies drink nectar through a proboscis that is coiled into a spiral under the head when not in use. Their wings are covered with tiny overlapping scales, like roof tiles, which give them their colours and patterns.",
+    "de": "Schmetterlinge trinken Nektar mit einem Rüssel, der in Ruhe unter dem Kopf zu einer Spirale eingerollt ist. Die Flügel sind mit winzigen, wie Dachziegel angeordneten Schuppen bedeckt; sie erzeugen die Farben und Muster.",
+    "es": "Las mariposas beben néctar con una trompa (espiritrompa) que, en reposo, queda enrollada en espiral bajo la cabeza. Las alas están cubiertas de escamas diminutas colocadas como tejas; ellas dan los colores y los dibujos.",
+    "fr": "Les papillons boivent le nectar avec une trompe qui, au repos, est enroulée en spirale sous la tête. Les ailes sont couvertes de minuscules écailles disposées comme des tuiles ; ce sont elles qui donnent les couleurs et les motifs.",
+    "it": "Le farfalle bevono il nettare con la spiritromba, che a riposo resta arrotolata a spirale sotto la testa. Le ali sono coperte di minuscole squame disposte come tegole; sono loro a dare colori e disegni.",
+    "pt": "As borboletas bebem o néctar com uma tromba que, em repouso, fica enrolada em espiral debaixo da cabeça. As asas estão cobertas de pequenas escamas dispostas como telhas; são elas que dão as cores e os desenhos.",
+    "nl": "Vlinders drinken nectar met een roltong, die in rust als een spiraaltje onder de kop is opgerold. De vleugels zijn bedekt met kleine schubjes die als dakpannen over elkaar liggen; die zorgen voor de kleuren en patronen.",
+    "sv": "Fjärilar dricker nektar med en sugsnabel som i vila är ihoprullad till en spiral under huvudet. Vingarna är täckta av små fjäll som ligger som takpannor; det är de som ger färgerna och mönstren.",
+    "tr": "Kelebekler nektarı, dinlenirken başlarının altında spiral şeklinde kıvrık duran hortumlarıyla içer. Kanatları kiremit gibi dizilmiş minik pullarla kaplıdır; renkleri ve desenleri bu pullar oluşturur.",
+    "ja": "チョウはストローのような口吻で蜜を吸い、使わないときは頭の下でぜんまいのように巻いています。翅は瓦のように並んだ細かい鱗粉におおわれ、これが色や模様をつくります。",
+    "zh": "蝴蝶用口器吸食花蜜，不用时口器卷成螺旋状收在头部下方。翅膀上覆盖着像瓦片一样排列的细小鳞片，颜色和花纹就来自这些鳞片。",
+    "uk": "Метелики п'ють нектар хоботком, який у спокої згорнутий спіраллю під головою. Крила вкриті дрібними лусочками, розташованими, як черепиця; саме вони створюють кольори й візерунки.",
+    "cs": "Motýli pijí nektar sosákem, který je v klidu stočený do spirálky pod hlavou. Křídla pokrývají drobné šupinky uložené jako střešní tašky; právě ony vytvářejí barvy a vzory.",
+    "sk": "Motýle pijú nektár cicavkou, ktorá je v pokoji stočená do špirálky pod hlavou. Krídla pokrývajú drobné šupinky usporiadané ako škridly; práve ony dávajú krídlam farby a vzory.",
+    "ro": "Fluturii beau nectar cu o trompă care, în repaus, este rulată în spirală sub cap. Aripile sunt acoperite cu solzișori mărunți așezați ca țiglele; ei dau culorile și modelele.",
+    "hu": "A lepkék pödörnyelvvel isszák a nektárt, amely nyugalmi helyzetben spirálba tekeredik a fejük alatt. A szárnyakat tetőcserépszerűen elrendezett apró pikkelyek fedik; ezek adják a színeket és a mintákat."
+   },
+   "source": "https://en.wikipedia.org/wiki/Lepidoptera"
+  },
+  {
+   "claim": "Nagle pokazane oczka na skrzydłach rusałki pawika odstraszają ptaki (doświadczenia z sikorami); cytrynek ze złożonymi skrzydłami przypomina liść.",
+   "claims": {
+    "en": "The peacock butterfly's suddenly revealed eyespots scare off birds (experiments with tits); a brimstone with folded wings looks like a leaf.",
+    "de": "Plötzlich gezeigte Augenflecken auf den Flügeln des Tagpfauenauges schrecken Vögel ab (Versuche mit Meisen); ein Zitronenfalter mit zusammengeklappten Flügeln sieht aus wie ein Blatt.",
+    "es": "Los ojos que la mariposa pavo real muestra de repente en las alas ahuyentan a los pájaros (según experimentos con carboneros); la limonera, con las alas plegadas, se parece a una hoja.",
+    "fr": "Les ocelles du paon-du-jour, montrés soudainement, font fuir les oiseaux (expériences avec des mésanges) ; le citron, ailes repliées, ressemble à une feuille.",
+    "it": "Gli ocelli mostrati all'improvviso sulle ali della vanessa io spaventano gli uccelli (lo dimostrano esperimenti con le cince); la cedronella con le ali chiuse somiglia a una foglia.",
+    "pt": "Os olhos nas asas da borboleta pavão-diurno, mostrados de repente, afastam os pássaros (como mostram experiências com chapins); a borboleta-limão, com as asas fechadas, parece uma folha.",
+    "nl": "De ogen op de vleugels van de dagpauwoog schrikken vogels af als hij ze plotseling laat zien (dat blijkt uit proeven met mezen); een citroenvlinder met dichtgevouwen vleugels lijkt op een blad.",
+    "sv": "Ögonfläckarna som påfågelögat plötsligt visar på vingarna skrämmer bort fåglar (försök med mesar); en citronfjäril med hopfällda vingar liknar ett löv.",
+    "tr": "Tavus kelebeğinin kanatlarındaki göz benekleri birden gösterildiğinde kuşları korkutup uzaklaştırır (baştankaralarla yapılan deneyler); kanatlarını kapatmış bir limon kelebeği yaprağa benzer.",
+    "ja": "クジャクチョウが急に見せる翅の目玉模様は鳥を追いはらいます（シジュウカラを使った実験で確かめられています）。翅を閉じたヤマキチョウは葉にそっくりです。",
+    "zh": "孔雀蛱蝶突然展示翅膀上的眼斑可以吓退鸟类（有用山雀做的实验为证）；钩粉蝶合起翅膀时看起来像一片叶子。",
+    "uk": "Раптово показані вічка на крилах павичого ока відлякують птахів (це підтвердили досліди із синицями); лимонниця зі складеними крилами схожа на листок.",
+    "cs": "Náhle ukázaná oka na křídlech babočky paví oko odstrašují ptáky (pokusy se sýkorami); žluťásek se složenými křídly připomíná list.",
+    "sk": "Náhle ukázané očká na krídlach babôčky pávookej odplašia vtáky (overené pokusmi so sýkorkami); žltáčik so zloženými krídlami pripomína list.",
+    "ro": "Ochii de pe aripile fluturelui-păun, arătați deodată, sperie păsările (experimente cu pițigoi); lămâița cu aripile strânse seamănă cu o frunză.",
+    "hu": "A nappali pávaszem hirtelen felvillantott szemfoltjai elriasztják a madarakat (cinegékkel végzett kísérletek); az összecsukott szárnyú citromlepke levélre hasonlít."
+   },
+   "source": "https://en.wikipedia.org/wiki/Aglais_io"
+  }
+ ]
+}

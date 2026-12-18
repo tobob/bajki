@@ -1,0 +1,1393 @@
+{
+ "slug": "jak-widza-owady",
+ "episode": "bob-pszczoly-oczy",
+ "status": "published",
+ "langs": [
+  "pl",
+  "en",
+  "de",
+  "es",
+  "fr",
+  "it",
+  "pt",
+  "nl",
+  "sv",
+  "tr",
+  "ja",
+  "zh",
+  "uk",
+  "cs",
+  "sk",
+  "ro",
+  "hu"
+ ],
+ "title": {
+  "pl": "Jak widzą owady? Bażant Bob i Pan Sowa",
+  "en": "How do insects see? Bob the pheasant and Mr Owl",
+  "de": "Wie sehen Insekten? Fasan Bob und Herr Eule",
+  "es": "¿Cómo ven los insectos? El faisán Bob y el señor Búho",
+  "fr": "Comment voient les insectes ? Bob le faisan et Monsieur Hibou",
+  "it": "Come vedono gli insetti? Il fagiano Bob e il signor Gufo",
+  "pt": "Como veem os insetos? O faisão Bob e o Senhor Mocho",
+  "nl": "Hoe zien insecten? Fazant Bob en meneer Uil",
+  "sv": "Hur ser insekter? Fasanen Bob och herr Uggla",
+  "tr": "Böcekler nasıl görür? Sülün Bob ve Baykuş Bey",
+  "ja": "虫たちには、どう見えるの？キジのボブとフクロウさん",
+  "zh": "昆虫怎么看东西？野鸡鲍勃和猫头鹰先生",
+  "uk": "Як бачать комахи? Фазан Боб і пан Сова",
+  "cs": "Jak vidí hmyz? Bažant Bob a pan Sova",
+  "sk": "Ako vidí hmyz? Bažant Bob a pán Sova",
+  "ro": "Cum văd insectele? Fazanul Bob și Domnul Bufniță",
+  "hu": "Hogyan látnak a rovarok? Bob, a fácán és Bagoly úr"
+ },
+ "blurb": {
+  "pl": "Na dziobie Boba usiadła mucha z wielkimi oczami. Na letniej łące Pan Sowa opowiada mu, jak widzą mucha, pszczółka i pająk.",
+  "en": "A fly with big eyes landed on Bob's beak. On the summer meadow, Mr Owl tells him how a fly, a bee and a spider see.",
+  "de": "Auf Bobs Schnabel hat sich eine Fliege mit riesigen Augen gesetzt. Auf der Sommerwiese erzählt ihm Herr Eule, wie eine Fliege, ein Bienchen und eine Spinne sehen.",
+  "es": "Una mosca de ojos grandes se posó en el pico de Bob. En el prado de verano, el señor Búho le cuenta cómo ven la mosca, la abejita y la araña.",
+  "fr": "Une mouche aux grands yeux s'est posée sur le bec de Bob. Dans la prairie d'été, Monsieur Hibou lui raconte comment voient la mouche, l'abeille et l'araignée.",
+  "it": "Sul becco di Bob si è posata una mosca dagli occhi grandi. Sul prato d'estate, il signor Gufo gli racconta come vedono la mosca, l'apina e il ragno.",
+  "pt": "Pousou uma mosca de olhos enormes no bico do Bob. No prado de verão, o Senhor Mocho conta-lhe como veem a mosca, a abelhinha e a aranha.",
+  "nl": "Op de snavel van Bob landde een vlieg met grote ogen. Op de zomerse wei vertelt meneer Uil hem hoe een vlieg, een bijtje en een spin zien.",
+  "sv": "En fluga med stora ögon landade på Bobs näbb. På sommarängen berättar herr Uggla för honom hur en fluga, ett bi och en spindel ser.",
+  "tr": "Bob'un gagasına iri gözlü bir sinek kondu. Yaz çayırında Baykuş Bey ona sineğin, arıcığın ve örümceğin nasıl gördüğünü anlatıyor.",
+  "ja": "ボブのくちばしに、大きな目のハエがとまりました。夏ののはらで、フクロウさんが、ハエやミツバチ、クモの見え方をおしえてくれます。",
+  "zh": "一只大眼睛的苍蝇落在了鲍勃的尖嘴上。在夏天的草地上，猫头鹰先生给他讲：苍蝇、小蜜蜂和蜘蛛是怎么看东西的。",
+  "uk": "На дзьоб Боба сіла муха з великими очима. На літній луці пан Сова розповідає йому, як бачать муха, бджілка і павук.",
+  "cs": "Bobovi si na zobák sedla moucha s velkýma očima. Na letní louce mu pan Sova vypráví, jak vidí moucha, včelka a pavouk.",
+  "sk": "Bobovi si na zobák sadla mucha s veľkými očami. Na letnej lúke mu pán Sova rozpráva, ako vidí mucha, včielka a pavúk.",
+  "ro": "Pe ciocul lui Bob s-a așezat o muscă cu ochi mari. Pe pajiștea de vară, Domnul Bufniță îi povestește cum văd musca, albinuța și păianjenul.",
+  "hu": "Bob, a fácán csőrére egy nagy szemű légy szállt. A nyári réten Bagoly úr elmeséli neki, hogyan lát a légy, a méhecske és a pók."
+ },
+ "age": "2–6",
+ "minutes": 7,
+ "cover": {
+  "background": "winter-snow",
+  "layers": [],
+  "film": {
+   "t": 3,
+   "world": "summer",
+   "quiet": true,
+   "use": [
+    "bazant",
+    "cloud",
+    "flower",
+    "owl",
+    "stokrotka",
+    "sun",
+    "tree",
+    "tulipan"
+   ]
+  }
+ },
+ "pages": [
+  {
+   "text": {
+    "pl": "Lato na łące. Trawa pachnie, kwiatki kołyszą się na wietrze. Cieplutko i cichutko.",
+    "en": "Summer on the meadow. The grass smells sweet and the flowers sway in the breeze. So warm and quiet.",
+    "de": "Sommer auf der Wiese. Das Gras duftet, die Blumen wiegen sich im Wind. Ganz warm und ganz still.",
+    "es": "Verano en el prado. La hierba huele bien y las florecitas se mecen con el viento. Todo está tibio y tranquilo.",
+    "fr": "L'été dans la prairie. L'herbe sent bon, les fleurs se balancent dans le vent. Tout est tiède et tranquille.",
+    "it": "Estate sul prato. L'erba profuma e i fiori ondeggiano nella brezza. Che tepore, che silenzio.",
+    "pt": "Verão no prado. A erva cheira bem e as flores baloiçam ao vento. Está tudo quentinho e sossegado.",
+    "nl": "Zomer op de wei. Het gras ruikt lekker en de bloemen wiegen in de wind. Zo warm en zo stil.",
+    "sv": "Sommar på ängen. Gräset doftar och blommorna vajar i vinden. Så varmt och så tyst.",
+    "tr": "Çayırda yaz. Çimenler mis gibi kokuyor, çiçekler rüzgârda sallanıyor. Her yer sıcacık ve sessiz.",
+    "ja": "夏ののはらです。草は、いいにおい。花が、かぜにゆらゆらゆれています。ぽかぽかで、しずかです。",
+    "zh": "夏天的草地上。青草香香的，小花在微风里轻轻摇摆。暖暖的，静悄悄的。",
+    "uk": "Літо на луці. Трава пахне, квіти гойдаються на вітерці. Тепленько й тихенько.",
+    "cs": "Léto na louce. Tráva voní, kytičky se houpají ve větru. Teploučko a tichoučko.",
+    "sk": "Leto na lúke. Tráva vonia, kvietky sa hojdajú vo vetríku. Teplučko a tichučko.",
+    "ro": "Vară pe pajiște. Iarba miroase frumos, florile se leagănă în vânt. E cald și liniște.",
+    "hu": "Nyár van a réten. Illatos a fű, a virágok ringatóznak a szellőben. Jó meleg van, és csendes minden."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 0,
+    "world": "summer",
+    "quiet": true,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Nagle na dziobie Boba usiadła mucha. Miała wielkie, błyszczące oczy!",
+    "en": "Suddenly a fly landed on Bob's beak. She had big, shiny eyes!",
+    "de": "Plötzlich landete eine Fliege auf Bobs Schnabel. Sie hatte große, glänzende Augen!",
+    "es": "De pronto, una mosca se posó en el pico de Bob. ¡Tenía unos ojos grandes y brillantes!",
+    "fr": "Soudain, une mouche se posa sur le bec de Bob. Elle avait de grands yeux brillants !",
+    "it": "All'improvviso una mosca si posò sul becco di Bob. Aveva occhi grandi e lucenti!",
+    "pt": "De repente, pousou uma mosca no bico do Bob. Tinha uns olhos enormes e brilhantes!",
+    "nl": "Opeens landde er een vlieg op de snavel van Bob. Ze had grote, glanzende ogen!",
+    "sv": "Plötsligt landade en fluga på Bobs näbb. Hon hade stora, glänsande ögon!",
+    "tr": "Birden Bob'un gagasına bir sinek kondu. Kocaman, parlak gözleri vardı!",
+    "ja": "とつぜん、ボブのくちばしに、ハエがとまりました。大きくて、きらきらひかる目をしていました！",
+    "zh": "忽然，一只苍蝇落在了鲍勃的尖嘴上。它的眼睛又大又亮！",
+    "uk": "Раптом на дзьоб Боба сіла муха. У неї були великі блискучі очі!",
+    "cs": "Najednou si Bobovi na zobák sedla moucha. Měla velké, lesklé oči!",
+    "sk": "Zrazu si Bobovi na zobák sadla mucha. Mala veľké, lesklé oči!",
+    "ro": "Deodată, pe ciocul lui Bob s-a așezat o muscă. Avea ochi mari și strălucitori!",
+    "hu": "Egyszer csak egy légy szállt Bob csőrére. Hatalmas, csillogó szeme volt!"
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 34,
+    "world": "summer",
+    "quiet": true,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.15
+   }
+  },
+  {
+   "text": {
+    "pl": "- Dzień dobry, Panie Sowo! - zawołał Bob. - Czy mucha widzi tak samo jak ja? Na pewno tak, tylko wszystko mniejsze!",
+    "en": "\"Good morning, Mr Owl!\" called Bob. \"Does a fly see the same way I do? I'm sure she does, just everything smaller!\"",
+    "de": "„Guten Morgen, Herr Eule!“, rief Bob. „Sieht eine Fliege genauso wie ich? Bestimmt, nur alles kleiner!“",
+    "es": "-¡Buenos días, señor Búho! -exclamó Bob-. ¿La mosca ve igual que yo? ¡Seguro que sí, solo que todo más pequeño!",
+    "fr": "- Bonjour, Monsieur Hibou ! s'écria Bob. Est-ce qu'une mouche voit comme moi ? Bien sûr que oui, mais tout en plus petit !",
+    "it": "«Buongiorno, signor Gufo!» esclamò Bob. «La mosca vede come me? Di sicuro sì, solo che tutto è più piccolo!»",
+    "pt": "- Bom dia, Senhor Mocho! - exclamou o Bob. - A mosca vê da mesma maneira que eu? De certeza que sim, só que vê tudo mais pequeno!",
+    "nl": "‘Goedemorgen, meneer Uil!’ riep Bob. ‘Ziet een vlieg net zoals ik? Vast wel, alleen is alles kleiner!’",
+    "sv": "”God morgon, herr Uggla!” ropade Bob. ”Ser en fluga likadant som jag? Det gör hon säkert, fast allting är mindre!”",
+    "tr": "- Günaydın, Baykuş Bey! - diye seslendi Bob. - Sinek de benim gibi mi görüyor? Eminim öyledir, sadece her şey daha küçüktür!",
+    "ja": "「おはようございます、フクロウさん！」とボブがよびました。「ハエも、ぼくとおなじように見えているのかな？きっとそうだよね。ぜんぶ小さく見えるだけで！」",
+    "zh": "“早上好，猫头鹰先生！”鲍勃喊道，“苍蝇看东西和我一样吗？肯定一样，只是什么都变小了！”",
+    "uk": "– Добрий день, пане Сово! – гукнув Боб. – Чи муха бачить так само, як я? Напевно, так, тільки все менше!",
+    "cs": "– Dobrý den, pane Sovo! – zavolal Bob. – Vidí moucha stejně jako já? Určitě ano, jen všechno menší!",
+    "sk": "„Dobrý deň, pán Sova!“ zavolal Bob. „Vidí mucha rovnako ako ja? Určite áno, len všetko menšie!“",
+    "ro": "- Bună dimineața, domnule Bufniță! a strigat Bob. Musca vede la fel ca mine? Sigur că da, doar că totul e mai mic!",
+    "hu": "– Jó reggelt, Bagoly úr! – kiáltotta Bob. – A légy ugyanúgy lát, mint én? Biztosan igen, csak mindent kisebbnek lát!"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 14,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.45,
+    "x": 0.32,
+    "y": 0.68
+   }
+  },
+  {
+   "text": {
+    "pl": "- Dzień dobry, Bobie - uśmiechnął się Pan Sowa. - Mucha widzi inaczej. Jej oczy są zbudowane zupełnie inaczej niż nasze.",
+    "en": "\"Good morning, Bob,\" smiled Mr Owl. \"A fly sees differently. Her eyes are built quite differently from ours.\"",
+    "de": "„Guten Morgen, Bob“, lächelte Herr Eule. „Eine Fliege sieht anders. Ihre Augen sind ganz anders gebaut als unsere.“",
+    "es": "-Buenos días, Bob -sonrió el señor Búho-. La mosca ve de otra manera. Sus ojos están hechos de una forma muy distinta a los nuestros.",
+    "fr": "- Bonjour, Bob, sourit Monsieur Hibou. La mouche voit autrement. Ses yeux ne sont pas du tout faits comme les nôtres.",
+    "it": "«Buongiorno, Bob» sorrise il signor Gufo. «La mosca vede in modo diverso. I suoi occhi sono fatti in un modo tutto diverso dai nostri.»",
+    "pt": "- Bom dia, Bob - sorriu o Senhor Mocho. - A mosca vê de outra maneira. Os olhos dela são feitos de uma forma completamente diferente dos nossos.",
+    "nl": "‘Goedemorgen, Bob,’ glimlachte meneer Uil. ‘Een vlieg ziet anders. Haar ogen zijn heel anders gebouwd dan de onze.’",
+    "sv": "”God morgon, Bob”, log herr Uggla. ”En fluga ser på ett annat sätt. Hennes ögon är byggda helt annorlunda än våra.”",
+    "tr": "- Günaydın, Bob - diye gülümsedi Baykuş Bey. - Sinek başka türlü görür. Onun gözleri bizimkilerden bambaşka yapılmıştır.",
+    "ja": "「おはよう、ボブ」とフクロウさんはにっこりしました。「ハエは、ちがうふうに見えているんだよ。ハエの目は、わたしたちの目とは、まったくちがうつくりなんだ」",
+    "zh": "“早上好，鲍勃。”猫头鹰先生笑了笑，“苍蝇看东西不一样。它的眼睛和我们的眼睛长得完全不一样。”",
+    "uk": "– Добрий день, Бобе, – усміхнувся пан Сова. – Муха бачить інакше. Її очі влаштовані зовсім не так, як наші.",
+    "cs": "– Dobrý den, Bobe – usmál se pan Sova. – Moucha vidí jinak. Její oči jsou udělané úplně jinak než naše.",
+    "sk": "„Dobrý deň, Bob,“ usmial sa pán Sova. „Mucha vidí inak. Jej oči sú stavané úplne inak ako naše.“",
+    "ro": "- Bună dimineața, Bob, a zâmbit Domnul Bufniță. Musca vede altfel. Ochii ei sunt făcuți cu totul altfel decât ai noștri.",
+    "hu": "– Jó reggelt, Bob – mosolygott Bagoly úr. – A légy másképp lát. A szeme egészen másképp van felépítve, mint a miénk."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 19,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.45,
+    "x": 0.68,
+    "y": 0.68
+   }
+  },
+  {
+   "text": {
+    "pl": "Popatrz na oko muchy z bliska. Jest zrobione z tysięcy malutkich oczek, ułożonych jedno przy drugim.",
+    "en": "Look at a fly's eye up close. It is made of thousands of tiny little eyes, packed one next to another.",
+    "de": "Schau dir das Auge einer Fliege einmal ganz nah an. Es besteht aus Tausenden winziger Äuglein, dicht an dicht nebeneinander.",
+    "es": "Mira de cerca el ojo de la mosca. Está hecho de miles de ojitos diminutos, colocados uno junto a otro.",
+    "fr": "Regarde l'œil d'une mouche de tout près. Il est fait de milliers de tout petits yeux, serrés les uns contre les autres.",
+    "it": "Guarda da vicino l'occhio della mosca. È fatto di migliaia di occhietti minuscoli, uno accanto all'altro.",
+    "pt": "Olha para o olho da mosca de perto. É feito de milhares de olhinhos pequeninos, encostados uns aos outros.",
+    "nl": "Kijk eens van dichtbij naar het oog van een vlieg. Het bestaat uit duizenden piepkleine oogjes, dicht naast elkaar.",
+    "sv": "Titta på flugans öga riktigt nära. Det är gjort av tusentals pyttesmå ögon som sitter tätt bredvid varandra.",
+    "tr": "Sineğin gözüne yakından bak. Binlerce minicik gözden oluşur, hepsi yan yana dizilmiştir.",
+    "ja": "ハエの目を、ちかくで見てみましょう。小さな小さな目が、なんぜんも、ぎっしりとならんでできています。",
+    "zh": "凑近看看苍蝇的眼睛吧。它是由好几千只小小的眼睛组成的，一只挨着一只。",
+    "uk": "Поглянь на око мухи зблизька. Воно складається з тисяч крихітних вічок, що тісно прилягають одне до одного.",
+    "cs": "Podívej se na oko mouchy zblízka. Je složené z tisíců malinkých očiček, jedno vedle druhého.",
+    "sk": "Pozri sa zblízka na oko muchy. Je zložené z tisícov maličkých očiek, uložených jedno vedľa druhého.",
+    "ro": "Uită-te de aproape la ochiul muștei. E făcut din mii de ochișori mititei, așezați unul lângă altul.",
+    "hu": "Nézd meg közelről a légy szemét. Sok ezer apró szemecskéből áll, szorosan egymás mellett."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 34,
+    "world": "summer",
+    "quiet": true,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Każde oczko ma własną malutką soczewkę. Takie oko naukowcy nazywają okiem złożonym.",
+    "en": "Each little eye has its own tiny lens. Scientists call this a compound eye.",
+    "de": "Jedes Äuglein hat seine eigene winzige Linse. So ein Auge nennen Wissenschaftler Facettenauge.",
+    "es": "Cada ojito tiene su propia lente diminuta. Los científicos llaman a este ojo ojo compuesto.",
+    "fr": "Chaque petit œil a sa propre lentille minuscule. Les savants appellent cet œil un œil composé.",
+    "it": "Ogni occhietto ha la sua piccolissima lente. Gli scienziati lo chiamano occhio composto.",
+    "pt": "Cada olhinho tem a sua própria lente pequenina. Os cientistas chamam a um olho assim olho composto.",
+    "nl": "Elk oogje heeft zijn eigen piepkleine lens. Zo'n oog noemen wetenschappers een facetoog.",
+    "sv": "Varje litet öga har en egen pytteliten lins. Forskarna kallar ett sådant öga för facettöga.",
+    "tr": "Her minik gözün kendi minicik merceği vardır. Bilim insanları böyle bir göze bileşik göz der.",
+    "ja": "小さな目のひとつひとつに、それぞれ小さなレンズがあります。こういう目を、かがくしゃは「ふくがん」とよびます。",
+    "zh": "每只小眼睛都有自己小小的晶状体。科学家把这样的眼睛叫作复眼。",
+    "uk": "Кожне вічко має власну крихітну лінзу. Таке око науковці називають складним.",
+    "cs": "Každé očko má svou vlastní malinkou čočku. Takovému oku vědci říkají složené oko.",
+    "sk": "Každé očko má vlastnú maličkú šošovku. Takému oku vedci hovoria zložené oko.",
+    "ro": "Fiecare ochișor are lentila lui mititică. Oamenii de știință numesc un astfel de ochi ochi compus.",
+    "hu": "Minden szemecskének saját, apró lencséje van. Az ilyen szemet a tudósok összetett szemnek hívják."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 45,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Tysiące oczek! - zdziwił się Bob. - A ja mam tylko dwoje oczu.",
+    "en": "\"Thousands of little eyes!\" said Bob in surprise. \"And I only have two eyes.\"",
+    "de": "„Tausende Äuglein!“, staunte Bob. „Und ich habe nur zwei Augen.“",
+    "es": "-¡Miles de ojitos! -se sorprendió Bob-. Y yo solo tengo dos ojos.",
+    "fr": "- Des milliers de petits yeux ! s'étonna Bob. Et moi, je n'ai que deux yeux.",
+    "it": "«Migliaia di occhietti!» si stupì Bob. «E io ho solo due occhi.»",
+    "pt": "- Milhares de olhinhos! - admirou-se o Bob. - E eu só tenho dois olhos.",
+    "nl": "‘Duizenden oogjes!’ zei Bob verbaasd. ‘En ik heb maar twee ogen.’",
+    "sv": "”Tusentals små ögon!” sa Bob förvånat. ”Och jag har bara två ögon.”",
+    "tr": "- Binlerce minik göz! - diye şaşırdı Bob. - Benimse yalnızca iki gözüm var.",
+    "ja": "「なんぜんもの目！」とボブはびっくりしました。「ぼくには、目がふたつしかないよ」",
+    "zh": "“好几千只小眼睛！”鲍勃惊讶地说，“可我只有两只眼睛。”",
+    "uk": "– Тисячі вічок! – здивувався Боб. – А в мене тільки двоє очей.",
+    "cs": "– Tisíce očiček! – podivil se Bob. – A já mám jen dvě oči.",
+    "sk": "„Tisíce očiek!“ začudoval sa Bob. „A ja mám len dve oči.“",
+    "ro": "- Mii de ochișori! s-a mirat Bob. Iar eu am doar doi ochi.",
+    "hu": "– Sok ezer szemecske! – csodálkozott Bob. – Nekem pedig csak két szemem van."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 56,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Tak - powiedział Pan Sowa. - W każdym twoim oku jest jedna soczewka. U mnie też. I u dzieci też.",
+    "en": "\"Yes,\" said Mr Owl. \"Each of your eyes has one lens. Mine too. And children's too.\"",
+    "de": "„Ja“, sagte Herr Eule. „In jedem deiner Augen ist eine Linse. Bei mir auch. Und bei Kindern auch.“",
+    "es": "-Así es -dijo el señor Búho-. Cada uno de tus ojos tiene una sola lente. Los míos también. Y los de los niños también.",
+    "fr": "- Oui, dit Monsieur Hibou. Dans chacun de tes yeux, il y a une seule lentille. Chez moi aussi. Et chez les enfants aussi.",
+    "it": "«Sì» disse il signor Gufo. «In ognuno dei tuoi occhi c'è una sola lente. Anche nei miei. E anche in quelli dei bambini.»",
+    "pt": "- Pois é - disse o Senhor Mocho. - Em cada um dos teus olhos há uma lente. Nos meus também. E nos das crianças também.",
+    "nl": "‘Ja,’ zei meneer Uil. ‘In elk van jouw ogen zit één lens. Bij mij ook. En bij kinderen ook.’",
+    "sv": "”Ja”, sa herr Uggla. ”I vart och ett av dina ögon finns en lins. I mina också. Och hos barn också.”",
+    "tr": "- Evet - dedi Baykuş Bey. - Senin her gözünde bir mercek var. Benimkilerde de öyle. Çocuklarınkinde de.",
+    "ja": "「そうだね」とフクロウさんはいいました。「きみの目には、ひとつずつレンズがある。わたしの目もおなじ。子どもたちの目も、おなじだよ」",
+    "zh": "“是呀，”猫头鹰先生说，“你的每只眼睛里只有一个晶状体。我的也是。小朋友的也是。”",
+    "uk": "– Так, – сказав пан Сова. – У кожному твоєму оці одна лінза. У мене теж. І в дітей теж.",
+    "cs": "– Ano – řekl pan Sova. – V každém tvém oku je jedna čočka. U mě taky. A u dětí taky.",
+    "sk": "„Áno,“ povedal pán Sova. „V každom tvojom oku je jedna šošovka. Aj u mňa. Aj u detí.“",
+    "ro": "- Da, a spus Domnul Bufniță. În fiecare ochi al tău este o singură lentilă. Și la mine. Și la copii la fel.",
+    "hu": "– Igen – mondta Bagoly úr. – Mindkét szemedben egy-egy lencse van. Az enyémben is. És a gyerekekében is."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 62,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.9,
+    "x": 0.78,
+    "y": 0.75
+   }
+  },
+  {
+   "text": {
+    "pl": "- To jak mucha widzi przez tyle oczek naraz? - zapytał Bob.",
+    "en": "\"So how does a fly see through so many little eyes at once?\" asked Bob.",
+    "de": "„Und wie sieht eine Fliege durch so viele Äuglein auf einmal?“, fragte Bob.",
+    "es": "-Entonces, ¿cómo ve la mosca con tantos ojitos a la vez? -preguntó Bob.",
+    "fr": "- Alors comment la mouche voit-elle à travers tant de petits yeux à la fois ? demanda Bob.",
+    "it": "«E allora come fa la mosca a vedere con tanti occhietti insieme?» chiese Bob.",
+    "pt": "- Então, como é que a mosca vê por tantos olhinhos ao mesmo tempo? - perguntou o Bob.",
+    "nl": "‘Hoe ziet een vlieg dan door zoveel oogjes tegelijk?’ vroeg Bob.",
+    "sv": "”Hur kan flugan se genom så många små ögon på en gång?” frågade Bob.",
+    "tr": "- Peki sinek bu kadar çok minik gözle aynı anda nasıl görüyor? - diye sordu Bob.",
+    "ja": "「じゃあ、ハエは、そんなにたくさんの目で、いっぺんにどうやって見ているの？」とボブがききました。",
+    "zh": "“那苍蝇怎么同时用这么多小眼睛看东西呢？”鲍勃问。",
+    "uk": "– То як же муха бачить крізь стільки вічок одразу? – запитав Боб.",
+    "cs": "– Tak jak moucha vidí přes tolik očiček najednou? – zeptal se Bob.",
+    "sk": "„Ako teda mucha vidí cez toľko očiek naraz?“ opýtal sa Bob.",
+    "ro": "- Atunci cum vede musca prin atâția ochișori deodată? a întrebat Bob.",
+    "hu": "– Akkor hogyan lát a légy ennyi szemecskén át egyszerre? – kérdezte Bob."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 73.5,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.9,
+    "x": 0.22,
+    "y": 0.75
+   }
+  },
+  {
+   "text": {
+    "pl": "- Każde oczko widzi tylko mały kawałek świata - powiedział Pan Sowa. - A mucha składa te kawałki w jeden obrazek, jak puzzle.",
+    "en": "\"Each little eye sees just one small piece of the world,\" said Mr Owl. \"And the fly puts the pieces together into one picture, like a puzzle.\"",
+    "de": "„Jedes Äuglein sieht nur ein kleines Stück der Welt“, sagte Herr Eule. „Und die Fliege setzt die Stücke zu einem Bild zusammen, wie ein Puzzle.“",
+    "es": "-Cada ojito ve solo un trocito pequeño del mundo -dijo el señor Búho-. Y la mosca junta esos trocitos en una sola imagen, como un rompecabezas.",
+    "fr": "- Chaque petit œil ne voit qu'un petit morceau du monde, dit Monsieur Hibou. Et la mouche assemble tous ces morceaux en une seule image, comme un puzzle.",
+    "it": "«Ogni occhietto vede solo un pezzetto di mondo» disse il signor Gufo. «E la mosca mette insieme i pezzetti in un'unica immagine, come un puzzle.»",
+    "pt": "- Cada olhinho vê só um pedacinho do mundo - disse o Senhor Mocho. - E a mosca junta esses pedacinhos numa só imagem, como um puzzle.",
+    "nl": "‘Elk oogje ziet maar een klein stukje van de wereld,’ zei meneer Uil. ‘En de vlieg legt al die stukjes samen tot één plaatje, net als een puzzel.’",
+    "sv": "”Varje litet öga ser bara en liten bit av världen”, sa herr Uggla. ”Och flugan lägger ihop bitarna till en enda bild, som ett pussel.”",
+    "tr": "- Her minik göz dünyanın yalnızca küçük bir parçasını görür - dedi Baykuş Bey. - Sinek de bu parçaları yapboz gibi birleştirip tek bir resim yapar.",
+    "ja": "「小さな目は、それぞれ、せかいの小さなかけらだけを見ているんだ」とフクロウさんはいいました。「そしてハエは、そのかけらをあわせて、ひとつの絵にするんだよ。パズルみたいにね」",
+    "zh": "“每只小眼睛只能看到世界的一小块，”猫头鹰先生说，“苍蝇把这些小块拼成一幅画，就像拼图一样。”",
+    "uk": "– Кожне вічко бачить лише маленький шматочок світу, – сказав пан Сова. – А муха складає ці шматочки в одну картинку, як пазл.",
+    "cs": "– Každé očko vidí jen malý kousek světa – řekl pan Sova. – A moucha ty kousky složí do jednoho obrázku, jako skládačku.",
+    "sk": "„Každé očko vidí iba malý kúsok sveta,“ povedal pán Sova. „A mucha si tie kúsky poskladá do jedného obrázka, ako puzzle.“",
+    "ro": "- Fiecare ochișor vede doar o bucățică mică din lume, a spus Domnul Bufniță. Iar musca pune bucățile împreună într-o singură imagine, ca un puzzle.",
+    "hu": "– Minden szemecske csak egy kis darabkát lát a világból – mondta Bagoly úr. – A légy pedig ezeket a darabkákat egyetlen képpé rakja össze, mint egy kirakóst."
+   },
+   "background": "garden-flowers",
+   "layers": [],
+   "film": {
+    "t": 80,
+    "world": "summer",
+    "quiet": true,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Ten obrazek jest trochę mniej wyraźny niż nasz. Ale mucha widzi prawie dookoła siebie, bez obracania głowy.",
+    "en": "Her picture is a bit less sharp than ours. But a fly can see almost all the way around herself, without turning her head.",
+    "de": "Dieses Bild ist ein bisschen weniger scharf als unseres. Aber eine Fliege sieht fast rundherum, ohne den Kopf zu drehen.",
+    "es": "Esa imagen es un poco menos nítida que la nuestra. Pero la mosca ve casi todo a su alrededor, sin girar la cabeza.",
+    "fr": "Son image est un peu moins nette que la nôtre. Mais la mouche voit presque tout autour d'elle, sans tourner la tête.",
+    "it": "La sua immagine è un po' meno nitida della nostra. Ma la mosca vede quasi tutto intorno a sé, senza girare la testa.",
+    "pt": "Essa imagem é um pouco menos nítida do que a nossa. Mas a mosca vê quase tudo à sua volta, sem virar a cabeça.",
+    "nl": "Dat plaatje is wat minder scherp dan het onze. Maar een vlieg kan bijna helemaal om zich heen kijken, zonder haar kop te draaien.",
+    "sv": "Hennes bild är lite suddigare än vår. Men en fluga kan se nästan runt om sig, utan att vrida på huvudet.",
+    "tr": "Bu resim bizimkinden biraz daha bulanıktır. Ama sinek, başını hiç çevirmeden neredeyse çevresinin her yanını görür.",
+    "ja": "その絵は、わたしたちが見る絵より、すこしぼんやりしています。でもハエは、あたまをうごかさなくても、まわりをほとんどぐるりと見ることができるのです。",
+    "zh": "这幅画没有我们看到的那么清楚。可是苍蝇不用转头，就能看到身边差不多一整圈。",
+    "uk": "Ця картинка трохи менш чітка, ніж наша. Зате муха бачить майже все довкола себе, не повертаючи голови.",
+    "cs": "Ten obrázek je trochu méně ostrý než náš. Ale moucha vidí skoro všude kolem sebe a nemusí přitom otáčet hlavou.",
+    "sk": "Ten obrázok je trochu menej ostrý ako náš. Ale mucha vidí takmer dookola okolo seba, bez otáčania hlavy.",
+    "ro": "Imaginea ei e puțin mai neclară decât a noastră. Dar musca vede aproape de jur împrejur, fără să întoarcă capul.",
+    "hu": "Ez a kép kicsit kevésbé éles, mint a miénk. De a légy majdnem teljesen körbelát, anélkül hogy elfordítaná a fejét."
+   },
+   "background": "garden-flowers",
+   "layers": [],
+   "film": {
+    "t": 93.5,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Prawie dookoła! - zawołał Bob. - A ja muszę obracać głowę. W lewo, w prawo. W lewo, w prawo.",
+    "en": "\"Almost all the way around!\" called Bob. \"And I have to turn my head. Left, right. Left, right.\"",
+    "de": "„Fast rundherum!“, rief Bob. „Und ich muss den Kopf drehen. Nach links, nach rechts. Nach links, nach rechts.“",
+    "es": "-¡Casi todo alrededor! -exclamó Bob-. Y yo tengo que girar la cabeza. A la izquierda, a la derecha. A la izquierda, a la derecha.",
+    "fr": "- Presque tout autour ! s'écria Bob. Et moi, je dois tourner la tête. À gauche, à droite. À gauche, à droite.",
+    "it": "«Quasi tutto intorno!» esclamò Bob. «E io devo girare la testa. A sinistra, a destra. A sinistra, a destra.»",
+    "pt": "- Quase tudo à volta! - exclamou o Bob. - E eu tenho de virar a cabeça. Para a esquerda, para a direita. Para a esquerda, para a direita.",
+    "nl": "‘Bijna helemaal rond!’ riep Bob. ‘En ik moet mijn kop draaien. Naar links, naar rechts. Naar links, naar rechts.’",
+    "sv": "”Nästan runt om!” ropade Bob. ”Och jag måste vrida på huvudet. Åt vänster, åt höger. Åt vänster, åt höger.”",
+    "tr": "- Neredeyse her yanını! - diye seslendi Bob. - Bense başımı çevirmek zorundayım. Sola, sağa. Sola, sağa.",
+    "ja": "「ほとんどぐるりと！」とボブはこえをあげました。「ぼくは、あたまをうごかさなくちゃ。ひだり、みぎ。ひだり、みぎ」",
+    "zh": "“差不多一整圈！”鲍勃喊道，“我可得转头才行。向左，向右。向左，向右。”",
+    "uk": "– Майже довкола! – гукнув Боб. – А мені треба повертати голову. Ліворуч, праворуч. Ліворуч, праворуч.",
+    "cs": "– Skoro všude kolem! – zavolal Bob. – A já musím otáčet hlavou. Doleva, doprava. Doleva, doprava.",
+    "sk": "„Takmer dookola!“ zvolal Bob. „A ja musím otáčať hlavou. Doľava, doprava. Doľava, doprava.“",
+    "ro": "- Aproape de jur împrejur! a strigat Bob. Iar eu trebuie să întorc capul. La stânga, la dreapta. La stânga, la dreapta.",
+    "hu": "– Majdnem teljesen körbe! – kiáltotta Bob. – Nekem pedig forgatnom kell a fejemet. Balra, jobbra. Balra, jobbra."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 106.5,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.12,
+    "x": 0.5,
+    "y": 0.62
+   }
+  },
+  {
+   "text": {
+    "pl": "- Oko muchy świetnie widzi też ruch - powiedział Pan Sowa. - Mucha zauważa bardzo szybkie ruchy, których my prawie nie widzimy.",
+    "en": "\"A fly's eye is also great at seeing movement,\" said Mr Owl. \"A fly notices very quick movements that we can hardly see.\"",
+    "de": "„Das Fliegenauge sieht auch Bewegungen sehr gut“, sagte Herr Eule. „Eine Fliege bemerkt ganz schnelle Bewegungen, die wir kaum sehen.“",
+    "es": "-El ojo de la mosca también ve muy bien el movimiento -dijo el señor Búho-. La mosca nota movimientos muy rápidos que nosotros casi no vemos.",
+    "fr": "- L'œil de la mouche voit aussi très bien les mouvements, dit Monsieur Hibou. La mouche remarque des mouvements très rapides, que nous voyons à peine.",
+    "it": "«L'occhio della mosca vede benissimo anche il movimento» disse il signor Gufo. «La mosca nota movimenti velocissimi, che noi vediamo appena.»",
+    "pt": "- O olho da mosca também é ótimo a ver movimentos - disse o Senhor Mocho. - A mosca repara em movimentos muito rápidos, que nós quase não conseguimos ver.",
+    "nl": "‘Het oog van een vlieg ziet ook heel goed beweging,’ zei meneer Uil. ‘Een vlieg merkt heel snelle bewegingen op die wij bijna niet zien.’",
+    "sv": "”Flugans öga är också väldigt bra på att se rörelser”, sa herr Uggla. ”En fluga märker jättesnabba rörelser som vi knappt kan se.”",
+    "tr": "- Sineğin gözü hareketi de çok iyi görür - dedi Baykuş Bey. - Sinek, bizim neredeyse göremediğimiz çok hızlı hareketleri fark eder.",
+    "ja": "「ハエの目は、うごきを見るのも、とてもとくいなんだ」とフクロウさんはいいました。「わたしたちには、ほとんど見えないような、とてもはやいうごきにも、ハエはきがつくんだよ」",
+    "zh": "“苍蝇的眼睛还特别会看动来动去的东西，”猫头鹰先生说，“很快很快的动作，我们几乎看不见，苍蝇却能发现。”",
+    "uk": "– Око мухи ще й чудово бачить рух, – сказав пан Сова. – Муха помічає дуже швидкі рухи, яких ми майже не бачимо.",
+    "cs": "– Oko mouchy taky skvěle vidí pohyb – řekl pan Sova. – Moucha si všimne velmi rychlých pohybů, které my skoro nevidíme.",
+    "sk": "„Oko muchy výborne vidí aj pohyb,“ povedal pán Sova. „Mucha si všimne veľmi rýchle pohyby, ktoré my takmer nevidíme.“",
+    "ro": "- Ochiul muștei vede foarte bine și mișcarea, a spus Domnul Bufniță. Musca observă mișcări foarte repezi, pe care noi abia le vedem.",
+    "hu": "– A légy szeme a mozgást is nagyon jól látja – mondta Bagoly úr. – A légy észreveszi a nagyon gyors mozdulatokat is, amelyeket mi alig látunk."
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 116,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Dla muchy szybki ruch wygląda trochę jak w zwolnionym tempie. Dlatego mucha zwykle zdąży odlecieć.",
+    "en": "To a fly, a quick movement looks a bit like slow motion. That's why a fly usually has time to fly away.",
+    "de": "Für eine Fliege sieht eine schnelle Bewegung ein bisschen aus wie in Zeitlupe. Darum schafft es die Fliege meistens, rechtzeitig wegzufliegen.",
+    "es": "Para la mosca, un movimiento rápido parece un poco a cámara lenta. Por eso la mosca casi siempre tiene tiempo de echar a volar.",
+    "fr": "Pour une mouche, un mouvement rapide ressemble un peu à un ralenti. C'est pour ça qu'en général, la mouche a le temps de s'envoler.",
+    "it": "Per la mosca, un movimento veloce sembra un po' al rallentatore. Per questo, di solito, la mosca fa in tempo a volare via.",
+    "pt": "Para a mosca, um movimento rápido parece um bocadinho em câmara lenta. É por isso que a mosca costuma ter tempo de voar para longe.",
+    "nl": "Voor een vlieg lijkt een snelle beweging een beetje op slow motion. Daarom heeft een vlieg meestal nog tijd om weg te vliegen.",
+    "sv": "För en fluga ser en snabb rörelse ut nästan som i ultrarapid. Därför hinner flugan oftast flyga sin väg.",
+    "tr": "Sinek için hızlı bir hareket biraz ağır çekim gibi görünür. Bu yüzden sinek çoğu zaman uçup gitmeye vakit bulur.",
+    "ja": "ハエには、はやいうごきが、すこしスローモーションのように見えます。だからハエは、たいてい、とんでいくのがまにあうのです。",
+    "zh": "在苍蝇眼里，很快的动作看起来有点像慢动作。所以苍蝇通常来得及飞走。",
+    "uk": "Для мухи швидкий рух виглядає трохи як у сповільненому кіно. Тому муха зазвичай встигає відлетіти.",
+    "cs": "Pro mouchu vypadá rychlý pohyb trochu jako zpomalený film. Proto moucha většinou stihne odletět.",
+    "sk": "Pre muchu vyzerá rýchly pohyb trochu ako v spomalenom zábere. Preto mucha zvyčajne stihne odletieť.",
+    "ro": "Pentru muscă, o mișcare repede arată puțin ca filmată cu încetinitorul. De aceea musca are de obicei timp să zboare.",
+    "hu": "A légynek a gyors mozdulat kicsit olyan, mintha lassítva látná. Ezért a légynek többnyire van ideje elrepülni."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 129.5,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Jak w zwolnionym tempie! Ale sprytnie! - ucieszył się Bob. - A pszczółki? Też mają takie oczy?",
+    "en": "\"Like slow motion! How clever!\" said Bob happily. \"And the bees? Do they have eyes like that too?\"",
+    "de": "„Wie in Zeitlupe! Wie schlau!“, freute sich Bob. „Und die Bienchen? Haben die auch solche Augen?“",
+    "es": "-¡Como a cámara lenta! ¡Qué lista! -se alegró Bob-. ¿Y las abejitas? ¿También tienen ojos así?",
+    "fr": "- Comme au ralenti ! Comme c'est malin ! se réjouit Bob. Et les petites abeilles ? Elles ont aussi des yeux comme ça ?",
+    "it": "«Al rallentatore! Che furbizia!» si rallegrò Bob. «E le apine? Hanno anche loro occhi così?»",
+    "pt": "- Como em câmara lenta! Que esperto! - alegrou-se o Bob. - E as abelhinhas? Também têm olhos assim?",
+    "nl": "‘Net als slow motion! Wat slim!’ zei Bob blij. ‘En de bijtjes? Hebben die ook zulke ogen?’",
+    "sv": "”Som i ultrarapid! Vad smart!” sa Bob glatt. ”Och bina då? Har de också sådana ögon?”",
+    "tr": "- Ağır çekim gibi! Ne akıllıca! - diye sevindi Bob. - Ya arıcıklar? Onların da böyle gözleri mi var?",
+    "ja": "「スローモーションみたい！かしこいなあ！」とボブはうれしくなりました。「じゃあ、ミツバチさんは？おなじような目をしているの？」",
+    "zh": "“像慢动作一样！真聪明！”鲍勃高兴地说，“那小蜜蜂呢？它们也有这样的眼睛吗？”",
+    "uk": "– Як у сповільненому кіно! Оце так спритно! – зрадів Боб. – А бджілки? У них теж такі очі?",
+    "cs": "– Jako zpomalený film! To je ale chytré! – zaradoval se Bob. – A včelky? Mají taky takové oči?",
+    "sk": "„Ako v spomalenom zábere! To je ale šikovné!“ potešil sa Bob. „A včielky? Aj tie majú také oči?“",
+    "ro": "- Ca la încetinitor! Ce isteț! s-a bucurat Bob. Dar albinuțele? Și ele au ochi așa?",
+    "hu": "– Mintha lassítva! De ügyes! – örült Bob. – És a méhecskék? Nekik is ilyen szemük van?"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 142,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.45,
+    "x": 0.32,
+    "y": 0.68
+   }
+  },
+  {
+   "text": {
+    "pl": "- Tak - powiedział Pan Sowa. - Pszczoła ma dwoje dużych oczu złożonych. A na czubku głowy jeszcze trzy malutkie oczka.",
+    "en": "\"Yes,\" said Mr Owl. \"A bee has two big compound eyes. And on top of her head, three more tiny eyes.\"",
+    "de": "„Ja“, sagte Herr Eule. „Eine Biene hat zwei große Facettenaugen. Und oben auf dem Kopf noch drei winzige Äuglein.“",
+    "es": "-Sí -dijo el señor Búho-. La abeja tiene dos ojos compuestos grandes. Y en lo alto de la cabeza, otros tres ojitos diminutos.",
+    "fr": "- Oui, dit Monsieur Hibou. L'abeille a deux grands yeux composés. Et sur le dessus de la tête, encore trois tout petits yeux.",
+    "it": "«Sì» disse il signor Gufo. «L'ape ha due grandi occhi composti. E in cima alla testa, altri tre occhietti minuscoli.»",
+    "pt": "- Têm - disse o Senhor Mocho. - A abelha tem dois olhos compostos grandes. E, no alto da cabeça, tem mais três olhinhos pequeninos.",
+    "nl": "‘Ja,’ zei meneer Uil. ‘Een bij heeft twee grote facetogen. En boven op haar kop nog drie piepkleine oogjes.’",
+    "sv": "”Ja”, sa herr Uggla. ”Ett bi har två stora facettögon. Och högst upp på huvudet har det tre pyttesmå ögon till.”",
+    "tr": "- Evet - dedi Baykuş Bey. - Arının iki büyük bileşik gözü var. Başının tepesinde de üç minicik göz daha.",
+    "ja": "「そうだよ」とフクロウさんはいいました。「ミツバチには、大きなふくがんがふたつある。それから、あたまのてっぺんに、小さな目がもうみっつあるんだよ」",
+    "zh": "“有的，”猫头鹰先生说，“蜜蜂有两只大大的复眼。头顶上还有三只小小的眼睛。”",
+    "uk": "– Так, – сказав пан Сова. – У бджоли двоє великих складних очей. А на маківці ще три крихітні вічка.",
+    "cs": "– Ano – řekl pan Sova. – Včela má dvě velké složené oči. A na temeni hlavy ještě tři malinká očka.",
+    "sk": "„Áno,“ povedal pán Sova. „Včela má dve veľké zložené oči. A na temene hlavy ešte tri maličké očká.“",
+    "ro": "- Da, a spus Domnul Bufniță. Albina are doi ochi compuși mari. Iar în creștetul capului mai are trei ochișori mititei.",
+    "hu": "– Igen – mondta Bagoly úr. – A méhnek két nagy összetett szeme van. A feje búbján pedig még három apró szemecske."
+   },
+   "background": "garden-flowers",
+   "layers": [],
+   "film": {
+    "t": 155,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Pszczoła widzi kolor, którego my nie widzimy. Ten kolor nazywa się ultrafiolet.",
+    "en": "A bee sees a colour we can't see. That colour is called ultraviolet.",
+    "de": "Die Biene sieht eine Farbe, die wir nicht sehen. Diese Farbe heißt Ultraviolett.",
+    "es": "La abeja ve un color que nosotros no vemos. Ese color se llama ultravioleta.",
+    "fr": "L'abeille voit une couleur que nous ne voyons pas. Cette couleur s'appelle l'ultraviolet.",
+    "it": "L'ape vede un colore che noi non vediamo. Quel colore si chiama ultravioletto.",
+    "pt": "A abelha vê uma cor que nós não vemos. Essa cor chama-se ultravioleta.",
+    "nl": "Een bij ziet een kleur die wij niet kunnen zien. Die kleur heet ultraviolet.",
+    "sv": "Biet ser en färg som vi inte kan se. Den färgen heter ultraviolett.",
+    "tr": "Arı, bizim göremediğimiz bir rengi görür. Bu rengin adı morötesi.",
+    "ja": "ミツバチには、わたしたちには見えない色が見えます。その色は「しがいせん」といいます。",
+    "zh": "蜜蜂能看见一种我们看不见的颜色。这种颜色叫紫外线。",
+    "uk": "Бджола бачить колір, якого ми не бачимо. Цей колір називається ультрафіолет.",
+    "cs": "Včela vidí barvu, kterou my nevidíme. Ta barva se jmenuje ultrafialová.",
+    "sk": "Včela vidí farbu, ktorú my nevidíme. Tá farba sa volá ultrafialová.",
+    "ro": "Albina vede o culoare pe care noi nu o vedem. Culoarea aceasta se numește ultraviolet.",
+    "hu": "A méh lát egy olyan színt, amelyet mi nem látunk. Ezt a színt ultraibolyának hívják."
+   },
+   "background": "garden-flowers",
+   "layers": [],
+   "film": {
+    "t": 166,
+    "world": "summer",
+    "quiet": true,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Na płatkach wielu kwiatów są wzory w tym kolorze. Pokazują pszczółce drogę do słodkiego nektaru.",
+    "en": "Many flowers have patterns in that colour on their petals. They show the bee the way to the sweet nectar.",
+    "de": "Auf den Blütenblättern vieler Blumen sind Muster in dieser Farbe. Sie zeigen dem Bienchen den Weg zum süßen Nektar.",
+    "es": "En los pétalos de muchas flores hay dibujos de ese color. Le muestran a la abejita el camino hacia el néctar dulce.",
+    "fr": "Sur les pétales de beaucoup de fleurs, il y a des dessins de cette couleur. Ils montrent à la petite abeille le chemin vers le doux nectar.",
+    "it": "Sui petali di molti fiori ci sono disegni di quel colore. Mostrano all'apina la strada verso il dolce nettare.",
+    "pt": "Nas pétalas de muitas flores há desenhos nessa cor. Mostram à abelhinha o caminho até ao néctar docinho.",
+    "nl": "Veel bloemen hebben patronen in die kleur op hun bloemblaadjes. Die wijzen het bijtje de weg naar de zoete nectar.",
+    "sv": "Många blommor har mönster i den färgen på sina kronblad. De visar biet vägen till den söta nektarn.",
+    "tr": "Birçok çiçeğin taç yapraklarında bu renkte desenler vardır. Bu desenler arıcığa tatlı nektarın yolunu gösterir.",
+    "ja": "たくさんの花の花びらに、その色のもようがあります。もようは、あまいみつへのみちを、ミツバチにおしえてくれるのです。",
+    "zh": "很多花的花瓣上，都有这种颜色的花纹。它们给小蜜蜂指路，带它找到甜甜的花蜜。",
+    "uk": "На пелюстках багатьох квітів є візерунки цього кольору. Вони показують бджілці дорогу до солодкого нектару.",
+    "cs": "Na lístcích mnoha květin jsou vzory v této barvě. Ukazují včelce cestu ke sladkému nektaru.",
+    "sk": "Na lupienkoch mnohých kvetov sú vzory v tejto farbe. Ukazujú včielke cestu k sladkému nektáru.",
+    "ro": "Pe petalele multor flori sunt desene în această culoare. Ele îi arată albinuței drumul spre nectarul dulce.",
+    "hu": "Sok virág szirmán vannak ilyen színű minták. Ezek mutatják meg a méhecskének az utat az édes nektárhoz."
+   },
+   "background": "garden-flowers",
+   "layers": [],
+   "film": {
+    "t": 172,
+    "world": "summer",
+    "quiet": true,
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.25
+   }
+  },
+  {
+   "text": {
+    "pl": "- Ukryte drogowskazy na kwiatkach! - zachwycił się Bob. - Jak w zagadce!",
+    "en": "\"Hidden signposts on the flowers!\" said Bob in delight. \"Like a riddle!\"",
+    "de": "„Versteckte Wegweiser auf den Blumen!“, rief Bob begeistert. „Wie bei einem Rätsel!“",
+    "es": "-¡Señales escondidas en las flores! -dijo Bob, encantado-. ¡Como en una adivinanza!",
+    "fr": "- Des panneaux cachés sur les fleurs ! s'émerveilla Bob. Comme dans une devinette !",
+    "it": "«Cartelli nascosti sui fiori!» si incantò Bob. «Come in un indovinello!»",
+    "pt": "- Sinais escondidos nas flores! - encantou-se o Bob. - Como numa adivinha!",
+    "nl": "‘Verstopte wegwijzers op de bloemen!’ zei Bob opgetogen. ‘Net een raadsel!’",
+    "sv": "”Hemliga vägvisare på blommorna!” sa Bob förtjust. ”Som en gåta!”",
+    "tr": "- Çiçeklerde gizli yol işaretleri! - diye hayran kaldı Bob. - Tıpkı bir bilmece gibi!",
+    "ja": "「花の上の、かくれたみちしるべだね！」とボブはうっとりしました。「なぞなぞみたい！」",
+    "zh": "“花朵上藏着路标！”鲍勃高兴极了，“就像猜谜语一样！”",
+    "uk": "– Сховані дороговкази на квіточках! – захопився Боб. – Як у загадці!",
+    "cs": "– Schované ukazatele na kytičkách! – nadchl se Bob. – Jako v hádance!",
+    "sk": "„Skryté smerovky na kvietkoch!“ nadchol sa Bob. „Ako v hádanke!“",
+    "ro": "- Indicatoare ascunse pe flori! s-a minunat Bob. Ca într-o ghicitoare!",
+    "hu": "– Rejtett útjelzők a virágokon! – lelkendezett Bob. – Mint egy rejtvény!"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 187.5,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.9,
+    "x": 0.22,
+    "y": 0.75
+   }
+  },
+  {
+   "text": {
+    "pl": "- A pająk? - zapytał Bob. - On na pewno ma najwięcej oczek ze wszystkich! Całe tysiące!",
+    "en": "\"And the spider?\" asked Bob. \"I bet he has the most little eyes of all! Thousands and thousands!\"",
+    "de": "„Und die Spinne?“, fragte Bob. „Die hat bestimmt die meisten Äuglein von allen! Tausende und Abertausende!“",
+    "es": "-¿Y la araña? -preguntó Bob-. ¡Seguro que tiene más ojitos que nadie! ¡Miles y miles!",
+    "fr": "- Et l'araignée ? demanda Bob. Elle, c'est sûr, elle a plus de petits yeux que tout le monde ! Des milliers et des milliers !",
+    "it": "«E il ragno?» chiese Bob. «Scommetto che ha più occhietti di tutti! Migliaia e migliaia!»",
+    "pt": "- E a aranha? - perguntou o Bob. - Essa de certeza que tem mais olhinhos do que todos! Milhares e milhares!",
+    "nl": "‘En de spin?’ vroeg Bob. ‘Die heeft vast de meeste oogjes van allemaal! Wel duizenden en duizenden!’",
+    "sv": "”Och spindeln då?” frågade Bob. ”Han har säkert flest små ögon av alla! Tusentals och åter tusentals!”",
+    "tr": "- Ya örümcek? - diye sordu Bob. - Eminim en çok minik göz onundur! Binlerce, binlerce!",
+    "ja": "「じゃあ、クモは？」とボブがききました。「クモは、きっといちばんたくさん目があるよね！なんぜんも、なんぜんも！」",
+    "zh": "“那蜘蛛呢？”鲍勃问，“它的小眼睛肯定最多了！有好几千好几千只！”",
+    "uk": "– А павук? – запитав Боб. – У нього, мабуть, найбільше вічок з усіх! Цілі тисячі!",
+    "cs": "– A pavouk? – zeptal se Bob. – Ten má určitě nejvíc očiček ze všech! Celé tisíce!",
+    "sk": "„A pavúk?“ opýtal sa Bob. „Ten má určite najviac očiek zo všetkých! Celé tisíce!“",
+    "ro": "- Dar păianjenul? a întrebat Bob. Sigur el are cei mai mulți ochișori dintre toți! Mii și mii!",
+    "hu": "– És a pók? – kérdezte Bob. – Neki biztosan mindenkinél több szemecskéje van! Sok-sok ezer!"
+   },
+   "background": "winter-snow",
+   "layers": [],
+   "film": {
+    "t": 197,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.12,
+    "x": 0.4,
+    "y": 0.62
+   }
+  },
+  {
+   "text": {
+    "pl": "- Nie, Bobie. Pająk to nie owad i ma inne oczy. Większość pająków ma osiem oczu. Każde ma jedną soczewkę, jak nasze.",
+    "en": "\"No, Bob. A spider isn't an insect, and his eyes are different. Most spiders have eight eyes. Each one has a single lens, like ours.\"",
+    "de": "„Nein, Bob. Eine Spinne ist kein Insekt, und ihre Augen sind anders. Die meisten Spinnen haben acht Augen. Jedes hat eine einzige Linse, wie unsere.“",
+    "es": "-No, Bob. La araña no es un insecto y tiene otros ojos. La mayoría de las arañas tienen ocho ojos. Cada uno tiene una sola lente, como los nuestros.",
+    "fr": "- Non, Bob. L'araignée n'est pas un insecte, et ses yeux sont différents. La plupart des araignées ont huit yeux. Chacun a une seule lentille, comme les nôtres.",
+    "it": "«No, Bob. Il ragno non è un insetto e ha occhi diversi. La maggior parte dei ragni ha otto occhi. Ognuno ha una sola lente, come i nostri.»",
+    "pt": "- Não, Bob. A aranha não é um inseto e tem olhos diferentes. A maioria das aranhas tem oito olhos. Cada um tem uma só lente, como os nossos.",
+    "nl": "‘Nee, Bob. Een spin is geen insect, en zijn ogen zijn anders. De meeste spinnen hebben acht ogen. Elk oog heeft één lens, net als de onze.’",
+    "sv": "”Nej, Bob. En spindel är inte en insekt, och den har andra sorters ögon. De flesta spindlar har åtta ögon. Vart och ett har en enda lins, precis som våra.”",
+    "tr": "- Hayır, Bob. Örümcek böcek değildir, gözleri de başkadır. Örümceklerin çoğunun sekiz gözü vardır. Her birinde, bizimkiler gibi, tek bir mercek bulunur.",
+    "ja": "「ちがうよ、ボブ。クモはこんちゅうではなくて、目もちがうんだ。たいていのクモには、目がやっつある。どの目にも、レンズはひとつ。わたしたちの目とおなじだよ」",
+    "zh": "“不是的，鲍勃。蜘蛛不是昆虫，它的眼睛也不一样。大多数蜘蛛有八只眼睛。每只眼睛只有一个晶状体，和我们的一样。”",
+    "uk": "– Ні, Бобе. Павук – не комаха, і очі в нього інші. У більшості павуків вісім очей. Кожне має одну лінзу, як наші.",
+    "cs": "– Ne, Bobe. Pavouk není hmyz a má jiné oči. Většina pavouků má osm očí. Každé má jednu čočku, jako ty naše.",
+    "sk": "„Nie, Bob. Pavúk nie je hmyz a má iné oči. Väčšina pavúkov má osem očí. Každé má jednu šošovku, ako tie naše.“",
+    "ro": "- Nu, Bob. Păianjenul nu e insectă și are alți ochi. Cei mai mulți păianjeni au opt ochi. Fiecare are o singură lentilă, ca ai noștri.",
+    "hu": "– Nem, Bob. A pók nem rovar, és más a szeme. A legtöbb póknak nyolc szeme van. Mindegyikben egy lencse van, mint a miénkben."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 203,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Pająk skakun ma z przodu dwoje dużych oczu. Nimi widzi wyraźnie i w kolorach. A pozostałymi oczkami zauważa ruch.",
+    "en": "A jumping spider has two big eyes at the front. With them, he sees clearly and in colour. And with his other little eyes, he notices movement.",
+    "de": "Die Springspinne hat vorne zwei große Augen. Mit ihnen sieht sie scharf und in Farbe. Und mit ihren anderen Äuglein bemerkt sie Bewegungen.",
+    "es": "La araña saltadora tiene dos ojos grandes delante. Con ellos ve con claridad y en colores. Y con sus otros ojitos nota el movimiento.",
+    "fr": "L'araignée sauteuse a deux grands yeux devant. Avec eux, elle voit net et en couleurs. Et avec ses autres petits yeux, elle remarque les mouvements.",
+    "it": "Il ragno saltatore ha davanti due occhi grandi. Con quelli vede nitido e a colori. E con gli altri occhietti nota il movimento.",
+    "pt": "A aranha-saltadora tem dois olhos grandes à frente. Com eles, vê com nitidez e a cores. E com os outros olhinhos repara nos movimentos.",
+    "nl": "Een springspin heeft voorop twee grote ogen. Daarmee ziet hij scherp en in kleur. En met zijn andere oogjes ziet hij beweging.",
+    "sv": "En hoppspindel har två stora ögon längst fram. Med dem ser den skarpt och i färg. Och med sina andra små ögon märker den rörelser.",
+    "tr": "Sıçrayan örümceğin önde iki büyük gözü vardır. Onlarla net ve renkli görür. Öbür minik gözleriyle de hareketi fark eder.",
+    "ja": "ハエトリグモには、まえに大きな目がふたつあります。その目で、はっきりと、色もわかるように見えます。そして、ほかの小さな目で、うごきにきがつくのです。",
+    "zh": "跳蛛的前面有两只大眼睛。用这两只眼睛，它看得很清楚，还能看到颜色。用其他的小眼睛，它能发现东西在动。",
+    "uk": "Павук-стрибун має спереду двоє великих очей. Ними він бачить чітко і в кольорах. А іншими вічками помічає рух.",
+    "cs": "Pavouk skákavka má vpředu dvě velké oči. Těmi vidí ostře a barevně. A ostatními očky si všímá pohybu.",
+    "sk": "Pavúk skákavka má vpredu dve veľké oči. Nimi vidí ostro a farebne. A ostatnými očkami si všíma pohyb.",
+    "ro": "Păianjenul săritor are în față doi ochi mari. Cu ei vede clar și în culori. Iar cu ceilalți ochișori observă mișcarea.",
+    "hu": "Az ugrópóknak elöl két nagy szeme van. Ezekkel élesen és színesen lát. A többi szemecskéjével pedig a mozgást veszi észre."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 218,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "A pająki, które plotą sieci, widzą słabo. Za to czują nóżkami, kiedy coś porusza nitkami sieci.",
+    "en": "And spiders that spin webs don't see very well. Instead, they feel with their legs when something moves the threads of the web.",
+    "de": "Und Spinnen, die Netze weben, sehen nicht gut. Dafür spüren sie mit ihren Beinchen, wenn sich etwas an den Fäden des Netzes bewegt.",
+    "es": "Y las arañas que tejen telarañas ven poco. En cambio, sienten con las patitas cuando algo mueve los hilos de la telaraña.",
+    "fr": "Les araignées qui tissent des toiles, elles, voient mal. Mais elles sentent avec leurs pattes quand quelque chose fait bouger les fils de la toile.",
+    "it": "E i ragni che tessono la tela vedono poco. In compenso sentono con le zampette quando qualcosa muove i fili della tela.",
+    "pt": "Já as aranhas que tecem teias veem mal. Mas sentem com as patinhas quando alguma coisa mexe nos fios da teia.",
+    "nl": "En spinnen die webben weven, zien niet zo goed. Maar ze voelen met hun pootjes wanneer er iets aan de draden van het web beweegt.",
+    "sv": "Och spindlar som spinner nät ser inte så bra. I stället känner de med benen när något rör trådarna i nätet.",
+    "tr": "Ağ ören örümcekler ise iyi göremez. Ama ağın ipliklerini bir şey kıpırdattığında bunu bacaklarıyla hissederler.",
+    "ja": "それから、あみをはるクモは、あまりよく見えません。そのかわり、あみの糸がうごくと、あしでそれをかんじるのです。",
+    "zh": "会织网的蜘蛛，眼睛不太好。不过，有东西碰动蛛网的丝时，它们能用脚感觉到。",
+    "uk": "А павуки, які плетуть павутину, бачать погано. Зате вони відчувають ніжками, коли щось ворушить нитки павутини.",
+    "cs": "A pavouci, kteří pletou sítě, vidí špatně. Zato nožičkami cítí, když něco pohne vlákny sítě.",
+    "sk": "A pavúky, ktoré pletú siete, vidia slabo. Zato nôžkami cítia, keď niečo pohne vláknami siete.",
+    "ro": "Iar păianjenii care țes pânze văd slab. În schimb, simt cu piciorușele când ceva mișcă firele pânzei.",
+    "hu": "A hálót szövő pókok pedig gyengén látnak. Viszont a lábukkal érzik, ha valami megmozdítja a háló szálait."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 232,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Czuje nóżkami, zamiast patrzeć! Ale ciekawe! - powiedział Bob. Na łąkę powoli spadał wieczór.",
+    "en": "\"He feels with his legs instead of looking! How interesting!\" said Bob. Evening was slowly falling over the meadow.",
+    "de": "„Sie spürt mit den Beinchen, statt zu schauen! Wie spannend!“, sagte Bob. Langsam wurde es Abend auf der Wiese.",
+    "es": "-¡Siente con las patitas en lugar de mirar! ¡Qué interesante! -dijo Bob. Sobre el prado caía despacio la tarde.",
+    "fr": "- Elle sent avec ses pattes au lieu de regarder ! Comme c'est intéressant ! dit Bob. Le soir tombait doucement sur la prairie.",
+    "it": "«Sente con le zampette invece di guardare! Che interessante!» disse Bob. Sul prato scendeva piano piano la sera.",
+    "pt": "- Sente com as patinhas em vez de olhar! Que interessante! - disse o Bob. No prado, começava devagarinho a anoitecer.",
+    "nl": "‘Hij voelt met zijn pootjes in plaats van te kijken! Wat interessant!’ zei Bob. Langzaam werd het avond op de wei.",
+    "sv": "”Den känner med benen i stället för att titta! Så spännande!” sa Bob. Kvällen föll sakta över ängen.",
+    "tr": "- Bakmak yerine bacaklarıyla hissediyor! Ne ilginç! - dedi Bob. Çayıra yavaş yavaş akşam iniyordu.",
+    "ja": "「見るかわりに、あしでかんじるんだね！おもしろいなあ！」とボブはいいました。のはらに、ゆっくりと夕方がやってきました。",
+    "zh": "“用脚感觉，不用眼睛看！真有意思！”鲍勃说。夜色慢慢地落在草地上。",
+    "uk": "– Відчуває ніжками, замість дивитися! Як цікаво! – сказав Боб. На луку поволі спускався вечір.",
+    "cs": "– Cítí nožičkami, místo aby se díval! To je zajímavé! – řekl Bob. Na louku se pomalu snášel večer.",
+    "sk": "„Cíti nôžkami, namiesto toho, aby sa pozeral! To je zaujímavé!“ povedal Bob. Na lúku sa pomaly znášal večer.",
+    "ro": "- Simte cu piciorușele, în loc să se uite! Ce interesant! a spus Bob. Peste pajiște se lăsa încet seara.",
+    "hu": "– A lábával érez, ahelyett hogy nézne! De érdekes! – mondta Bob. A rétre lassan ráereszkedett az este."
+   },
+   "background": "winter-dusk",
+   "layers": [],
+   "film": {
+    "t": 246.5,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.45,
+    "x": 0.32,
+    "y": 0.68
+   }
+  },
+  {
+   "text": {
+    "pl": "- A pamiętasz, Bobie? - zapytał cicho Pan Sowa. - Ile oczu ma większość pająków?",
+    "en": "\"Do you remember, Bob?\" asked Mr Owl softly. \"How many eyes do most spiders have?\"",
+    "de": "„Weißt du es noch, Bob?“, fragte Herr Eule leise. „Wie viele Augen haben die meisten Spinnen?“",
+    "es": "-¿Te acuerdas, Bob? -preguntó bajito el señor Búho-. ¿Cuántos ojos tienen la mayoría de las arañas?",
+    "fr": "- Tu te souviens, Bob ? demanda doucement Monsieur Hibou. Combien d'yeux ont la plupart des araignées ?",
+    "it": "«Ti ricordi, Bob?» chiese piano il signor Gufo. «Quanti occhi ha la maggior parte dei ragni?»",
+    "pt": "- E lembras-te, Bob? - perguntou baixinho o Senhor Mocho. - Quantos olhos tem a maioria das aranhas?",
+    "nl": "‘Weet je het nog, Bob?’ vroeg meneer Uil zachtjes. ‘Hoeveel ogen hebben de meeste spinnen?’",
+    "sv": "”Kommer du ihåg, Bob?” frågade herr Uggla tyst. ”Hur många ögon har de flesta spindlar?”",
+    "tr": "- Hatırlıyor musun, Bob? - diye sordu Baykuş Bey usulca. - Örümceklerin çoğunun kaç gözü vardır?",
+    "ja": "「ボブ、おぼえているかな？」とフクロウさんがしずかにききました。「たいていのクモには、目がいくつあるかな？」",
+    "zh": "“鲍勃，你还记得吗？”猫头鹰先生轻声问，“大多数蜘蛛有几只眼睛？”",
+    "uk": "– А пам'ятаєш, Бобе? – тихо запитав пан Сова. – Скільки очей у більшості павуків?",
+    "cs": "– A pamatuješ si, Bobe? – zeptal se tiše pan Sova. – Kolik očí má většina pavouků?",
+    "sk": "„A pamätáš si, Bob?“ opýtal sa potichu pán Sova. „Koľko očí má väčšina pavúkov?“",
+    "ro": "- Mai ții minte, Bob? a întrebat încet Domnul Bufniță. Câți ochi au cei mai mulți păianjeni?",
+    "hu": "– Emlékszel még, Bob? – kérdezte halkan Bagoly úr. – Hány szeme van a legtöbb póknak?"
+   },
+   "background": "winter-dusk",
+   "layers": [],
+   "film": {
+    "t": 256,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Osiem! - zawołał Bob. Pan Sowa kiwnął głową. - Brawo, Bobie.",
+    "en": "\"Eight!\" called Bob. Mr Owl nodded. \"Well done, Bob.\"",
+    "de": "„Acht!“, rief Bob. Herr Eule nickte. „Bravo, Bob.“",
+    "es": "-¡Ocho! -exclamó Bob. El señor Búho asintió con la cabeza-. Muy bien, Bob.",
+    "fr": "- Huit ! s'écria Bob. Monsieur Hibou hocha la tête. - Bravo, Bob.",
+    "it": "«Otto!» esclamò Bob. Il signor Gufo annuì. «Bravo, Bob.»",
+    "pt": "- Oito! - exclamou o Bob. O Senhor Mocho acenou com a cabeça. - Muito bem, Bob.",
+    "nl": "‘Acht!’ riep Bob. Meneer Uil knikte. ‘Goed zo, Bob.’",
+    "sv": "”Åtta!” ropade Bob. Herr Uggla nickade. ”Bra gjort, Bob.”",
+    "tr": "- Sekiz! - diye seslendi Bob. Baykuş Bey başını salladı. - Aferin, Bob.",
+    "ja": "「やっつ！」とボブがこたえました。フクロウさんは、うなずきました。「よくできたね、ボブ」",
+    "zh": "“八只！”鲍勃喊道。猫头鹰先生点点头：“真棒，鲍勃。”",
+    "uk": "– Вісім! – гукнув Боб. Пан Сова кивнув головою. – Молодець, Бобе.",
+    "cs": "– Osm! – zavolal Bob. Pan Sova kývl hlavou. – Výborně, Bobe.",
+    "sk": "„Osem!“ zvolal Bob. Pán Sova prikývol. „Výborne, Bob.“",
+    "ro": "- Opt! a strigat Bob. Domnul Bufniță a dat din cap. - Bravo, Bob.",
+    "hu": "– Nyolc! – kiáltotta Bob. Bagoly úr bólintott. – Ügyes vagy, Bob."
+   },
+   "background": "winter-dusk",
+   "layers": [],
+   "film": {
+    "t": 265.5,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.9,
+    "x": 0.22,
+    "y": 0.75
+   }
+  },
+  {
+   "text": {
+    "pl": "- Dziękuję, Panie Sowo! Jutro popatrzę, jak pszczółki szukają na kwiatkach swoich drogowskazów.",
+    "en": "\"Thank you, Mr Owl! Tomorrow I'll watch the bees look for their signposts on the flowers.\"",
+    "de": "„Danke, Herr Eule! Morgen schaue ich zu, wie die Bienchen auf den Blumen ihre Wegweiser suchen.“",
+    "es": "-¡Gracias, señor Búho! Mañana miraré cómo las abejitas buscan sus señales en las flores.",
+    "fr": "- Merci, Monsieur Hibou ! Demain, je regarderai les petites abeilles chercher leurs panneaux sur les fleurs.",
+    "it": "«Grazie, signor Gufo! Domani guarderò le apine che cercano i loro cartelli sui fiori.»",
+    "pt": "- Obrigado, Senhor Mocho! Amanhã vou ver as abelhinhas a procurar os seus sinais nas flores.",
+    "nl": "‘Dank u wel, meneer Uil! Morgen ga ik kijken hoe de bijtjes op de bloemen hun wegwijzers zoeken.’",
+    "sv": "”Tack, herr Uggla! I morgon ska jag titta på hur bina letar efter sina vägvisare på blommorna.”",
+    "tr": "- Teşekkür ederim, Baykuş Bey! Yarın arıcıkların çiçeklerde yol işaretlerini nasıl aradığını izleyeceğim.",
+    "ja": "「ありがとう、フクロウさん！あしたは、ミツバチさんが花の上でみちしるべをさがすところを、見てみるよ」",
+    "zh": "“谢谢您，猫头鹰先生！明天我要去看看，小蜜蜂怎么在花朵上找它们的路标。”",
+    "uk": "– Дякую, пане Сово! Завтра подивлюся, як бджілки шукають на квіточках свої дороговкази.",
+    "cs": "– Děkuju, pane Sovo! Zítra se podívám, jak včelky hledají na kytičkách své ukazatele.",
+    "sk": "„Ďakujem, pán Sova! Zajtra sa pozriem, ako včielky hľadajú na kvietkoch svoje smerovky.“",
+    "ro": "- Mulțumesc, domnule Bufniță! Mâine o să mă uit cum își caută albinuțele indicatoarele pe flori.",
+    "hu": "– Köszönöm, Bagoly úr! Holnap megnézem, hogyan keresik a méhecskék a virágokon az útjelzőiket."
+   },
+   "background": "winter-dusk",
+   "layers": [],
+   "film": {
+    "t": 272,
+    "world": "summer",
+    "use": [
+     "bazant",
+     "cloud",
+     "flower",
+     "owl",
+     "stokrotka",
+     "sun",
+     "tree",
+     "tulipan"
+    ],
+    "z": 1.12,
+    "x": 0.4,
+    "y": 0.62
+   }
+  },
+  {
+   "text": {
+    "pl": "Zrobiło się ciemno. Bob usiadł w swoim gnieździe pod jabłonią i nastroszył ciepłe piórka.",
+    "en": "It grew dark. Bob settled into his nest under the apple tree and fluffed up his warm feathers.",
+    "de": "Es wurde dunkel. Bob kuschelte sich in sein Nest unter dem Apfelbaum und plusterte seine warmen Federn auf.",
+    "es": "Se hizo de noche. Bob se acomodó en su nido bajo el manzano y esponjó sus plumas calentitas.",
+    "fr": "Il fit nuit. Bob s'installa dans son nid sous le pommier et gonfla ses plumes bien chaudes.",
+    "it": "Si fece buio. Bob si sistemò nel suo nido sotto il melo e gonfiò le sue piume calde.",
+    "pt": "Ficou escuro. O Bob aconchegou-se no seu ninho debaixo da macieira e afofou as penas quentinhas.",
+    "nl": "Het werd donker. Bob ging in zijn nestje onder de appelboom zitten en zette zijn warme veertjes op.",
+    "sv": "Det blev mörkt. Bob satte sig i sitt bo under äppelträdet och burrade upp sina varma fjädrar.",
+    "tr": "Hava karardı. Bob elma ağacının altındaki yuvasına yerleşti ve sıcacık tüylerini kabarttı.",
+    "ja": "あたりは、くらくなりました。ボブはリンゴの木の下のすにすわって、あたたかいはねを、ふんわりふくらませました。",
+    "zh": "天黑了。鲍勃坐进苹果树下的窝里，蓬起暖和的羽毛。",
+    "uk": "Стемніло. Боб умостився у своєму гнізді під яблунею і настовбурчив тепле пір'ячко.",
+    "cs": "Setmělo se. Bob se usadil ve svém hnízdě pod jabloní a načechral si teplá pírka.",
+    "sk": "Zotmelo sa. Bob si sadol do svojho hniezda pod jabloňou a načuchral si teplé pierka.",
+    "ro": "S-a făcut întuneric. Bob s-a așezat în cuibul lui de sub măr și și-a înfoiat penele calde.",
+    "hu": "Besötétedett. Bob letelepedett a fészkébe az almafa alatt, és felborzolta meleg tollait."
+   },
+   "background": "meadow-night",
+   "layers": [
+    {
+     "picture": "tree",
+     "x": 0.74,
+     "y": 0.52,
+     "k": 1.1,
+     "anim": []
+    },
+    {
+     "picture": "owl",
+     "x": 0.81,
+     "y": 0.34,
+     "k": 0.42,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.36,
+     "y": 0.73,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.36,
+     "y": 0.68,
+     "k": 0.85,
+     "anim": [
+      "breathe",
+      "sleepy"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.36,
+     "y": 0.73,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Bob zamknął swoje dwoje oczu. W każdym jedna soczewka. Cicho, cichutko. I zasnął.",
+    "en": "Bob closed his two eyes. One lens in each. Quiet, so quiet. And he fell asleep.",
+    "de": "Bob schloss seine zwei Augen. In jedem eine Linse. Leise, ganz leise. Und er schlief ein.",
+    "es": "Bob cerró sus dos ojos. En cada uno, una lente. Silencio, silencio. Y se quedó dormido.",
+    "fr": "Bob ferma ses deux yeux. Dans chacun, une seule lentille. Tout doux, tout doucement. Et il s'endormit.",
+    "it": "Bob chiuse i suoi due occhi. In ognuno, una lente. Piano, pianissimo. E si addormentò.",
+    "pt": "O Bob fechou os seus dois olhos. Em cada um, uma lente. Baixinho, muito baixinho. E adormeceu.",
+    "nl": "Bob deed zijn twee ogen dicht. In elk oog één lens. Stil, heel stil. En hij viel in slaap.",
+    "sv": "Bob slöt sina två ögon. En lins i vart och ett. Tyst, alldeles tyst. Och så somnade han.",
+    "tr": "Bob iki gözünü kapadı. Her birinde bir mercek. Sessizce, usulcacık. Ve uykuya daldı.",
+    "ja": "ボブは、ふたつの目をとじました。どちらの目にも、レンズがひとつ。しずかに、しずかに。そして、ねむりました。",
+    "zh": "鲍勃闭上了他的两只眼睛。每只眼睛里，有一个晶状体。静悄悄，静悄悄。他睡着了。",
+    "uk": "Боб заплющив свої двоє очей. У кожному одна лінза. Тихо, тихесенько. І заснув.",
+    "cs": "Bob zavřel svoje dvě oči. V každém jedna čočka. Tiše, tichoučko. A usnul.",
+    "sk": "Bob zavrel svoje dve oči. V každom jedna šošovka. Ticho, tichučko. A zaspal.",
+    "ro": "Bob și-a închis cei doi ochi. În fiecare, o lentilă. Liniște, liniștică. Și a adormit.",
+    "hu": "Bob lehunyta a két szemét. Mindegyikben egy lencse. Halkan, csendesen. És elaludt."
+   },
+   "background": "sky-stars",
+   "layers": [
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.45,
+     "y": 0.73,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.45,
+     "y": 0.68,
+     "k": 0.85,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.45,
+     "y": 0.73,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    }
+   ],
+   "sparkles": "fireflies"
+  }
+ ],
+ "end": {
+  "pl": "Dobranoc, Bobie. Dobranoc, Panie Sowo. Dobranoc, wszystkie małe oczka.",
+  "en": "Good night, Bob. Good night, Mr Owl. Good night, all you tiny eyes.",
+  "de": "Gute Nacht, Bob. Gute Nacht, Herr Eule. Gute Nacht, all ihr kleinen Äuglein.",
+  "es": "Buenas noches, Bob. Buenas noches, señor Búho. Buenas noches, todos los ojitos pequeños.",
+  "fr": "Bonne nuit, Bob. Bonne nuit, Monsieur Hibou. Bonne nuit, tous les petits yeux.",
+  "it": "Buonanotte, Bob. Buonanotte, signor Gufo. Buonanotte a tutti i piccoli occhietti.",
+  "pt": "Boa noite, Bob. Boa noite, Senhor Mocho. Boa noite a todos os olhinhos pequeninos.",
+  "nl": "Welterusten, Bob. Welterusten, meneer Uil. Welterusten, alle kleine oogjes.",
+  "sv": "God natt, Bob. God natt, herr Uggla. God natt, alla små ögon.",
+  "tr": "İyi geceler, Bob. İyi geceler, Baykuş Bey. İyi geceler, bütün minik gözler.",
+  "ja": "おやすみ、ボブ。おやすみ、フクロウさん。おやすみ、小さな目のみんな。",
+  "zh": "晚安，鲍勃。晚安，猫头鹰先生。晚安，所有小小的眼睛。",
+  "uk": "На добраніч, Бобе. На добраніч, пане Сово. На добраніч, усі маленькі вічка.",
+  "cs": "Dobrou noc, Bobe. Dobrou noc, pane Sovo. Dobrou noc, všechna malá očička.",
+  "sk": "Dobrú noc, Bob. Dobrú noc, pán Sova. Dobrú noc, všetky malé očká.",
+  "ro": "Noapte bună, Bob. Noapte bună, domnule Bufniță. Noapte bună, ochișori mici.",
+  "hu": "Jó éjszakát, Bob. Jó éjszakát, Bagoly úr. Jó éjszakát, minden kicsi szemecske."
+ },
+ "facts_checked": [
+  {
+   "claim": "Oko złożone owada, np. muchy, składa się z tysięcy małych oczek (omatidiów), każde z własną soczewką; każde widzi mały wycinek, a z nich powstaje jeden obraz jak mozaika. Mucha domowa ma ok. 3500 takich oczek w jednym oku (strony 5-6, 10).",
+   "claims": {
+    "en": "An insect's compound eye, such as a fly's, is made of thousands of small units (ommatidia), each with its own lens; each sees a small part of the view and together they form one mosaic-like picture. A house fly has about 3,500 of them in each eye (pages 5-6, 10).",
+    "de": "Das Facettenauge eines Insekts, zum Beispiel einer Fliege, besteht aus Tausenden kleiner Einzelaugen (Ommatidien), jedes mit eigener Linse; jedes sieht einen kleinen Ausschnitt, und daraus entsteht ein Bild wie ein Mosaik. Die Stubenfliege hat etwa 3500 solcher Einzelaugen in einem Auge (Seiten 5–6, 10).",
+    "es": "El ojo compuesto de un insecto, por ejemplo de la mosca, está formado por miles de ojitos pequeños (omatidios), cada uno con su propia lente; cada uno ve una pequeña parte y con ellas se forma una sola imagen, como un mosaico. La mosca doméstica tiene unos 3500 de estos ojitos en cada ojo (páginas 5-6, 10).",
+    "fr": "L'œil composé d'un insecte, par exemple de la mouche, est formé de milliers de petits yeux (ommatidies), chacun avec sa propre lentille ; chacun voit une petite portion de l'espace, et l'ensemble forme une seule image, comme une mosaïque. La mouche domestique a environ 3 500 de ces petits yeux dans chaque œil (pages 5-6, 10).",
+    "it": "L'occhio composto di un insetto, per esempio della mosca, è formato da migliaia di piccoli occhi (ommatidi), ciascuno con la propria lente; ognuno vede una piccola porzione e insieme formano un'unica immagine, come un mosaico. La mosca domestica ha circa 3500 ommatidi in ciascun occhio (pagine 5-6, 10).",
+    "pt": "O olho composto de um inseto, por exemplo da mosca, é formado por milhares de pequenos olhos (omatídeos), cada um com a sua própria lente; cada um vê uma pequena parte do campo de visão e, juntas, formam uma só imagem, como um mosaico. A mosca-doméstica tem cerca de 3500 destes olhinhos em cada olho (páginas 5-6, 10).",
+    "nl": "Het facetoog van een insect, bijvoorbeeld een vlieg, bestaat uit duizenden kleine oogjes (ommatidiën), elk met een eigen lens; elk oogje ziet een klein stukje, en samen vormen ze één beeld, als een mozaïek. Een huisvlieg heeft ongeveer 3500 van zulke oogjes in één oog (pagina's 5-6, 10).",
+    "sv": "En insekts facettöga, till exempel flugans, består av tusentals små ögon (ommatidier), vart och ett med en egen lins. Varje litet öga ser en liten del av omgivningen, och tillsammans bildar de en enda bild, som en mosaik. En husfluga har cirka 3 500 sådana små ögon i varje öga (sidorna 5–6, 10).",
+    "tr": "Böceklerin, örneğin sineğin bileşik gözü, her biri kendi merceğine sahip binlerce küçük gözcükten (ommatidyum) oluşur; her gözcük küçük bir parçayı görür ve bunlardan mozaik gibi tek bir görüntü oluşur. Ev sineğinin bir gözünde yaklaşık 3500 gözcük vardır (sayfa 5-6, 10).",
+    "ja": "ハエなどの昆虫の複眼は、何千もの小さな目（個眼）でできていて、それぞれに自分のレンズがあります。ひとつひとつが小さな範囲を見て、それがモザイクのように一つの像になります。イエバエの片目には約3500個の個眼があります（5〜6ページ、10ページ）。",
+    "zh": "昆虫（例如苍蝇）的复眼由几千只小眼（小眼睛）组成，每只小眼都有自己的晶状体；每只小眼只看到一小块，它们合起来像马赛克一样组成一幅图像。家蝇的一只眼睛里约有3500只这样的小眼（第5-6页、第10页）。",
+    "uk": "Складне (фасеткове) око комахи, наприклад мухи, складається з тисяч маленьких вічок (оматидіїв), кожне з власною лінзою; кожне бачить маленький фрагмент, і з них складається одне зображення, як мозаїка. Кімнатна муха має близько 3500 таких вічок в одному оці (сторінки 5-6, 10).",
+    "cs": "Složené oko hmyzu, např. mouchy, se skládá z tisíců malých očiček (omatidií), každé s vlastní čočkou; každé vidí malý výsek a z nich vzniká jeden obraz jako mozaika. Moucha domácí má v jednom oku asi 3500 takových očiček (strany 5–6, 10).",
+    "sk": "Zložené oko hmyzu, napr. muchy, sa skladá z tisícov malých očiek (omatídií), každé s vlastnou šošovkou; každé vidí malý výsek a z nich vzniká jeden obraz ako mozaika. Mucha domáca má v jednom oku asi 3 500 takých očiek (strany 5 – 6, 10).",
+    "ro": "Ochiul compus al unei insecte, de exemplu al muștei, este format din mii de ochișori mici (omatidii), fiecare cu lentila lui; fiecare vede o mică parte, iar din ele se formează o singură imagine, ca un mozaic. Musca de casă are aproximativ 3500 de astfel de ochișori într-un ochi (paginile 5-6, 10).",
+    "hu": "A rovarok, például a legyek összetett szeme sok ezer apró szemecskéből (ommatídiumból) áll, mindegyiknek saját lencséje van; mindegyik a világ egy kis részletét látja, és ezekből mozaikszerűen egyetlen kép áll össze. A házilégy egy szemében kb. 3500 ilyen szemecske van (5–6., 10. oldal)."
+   },
+   "source": "https://en.wikipedia.org/wiki/Compound_eye"
+  },
+  {
+   "claim": "Ludzie i ptaki mają w każdym oku jedną soczewkę. Oko złożone daje obraz mniej ostry, ale bardzo szerokie pole widzenia: mucha widzi prawie dookoła siebie (strony 8, 11).",
+   "claims": {
+    "en": "Humans and birds have one lens in each eye. A compound eye gives a less sharp picture but a very wide field of view: a fly sees almost all the way around itself (pages 8, 11).",
+    "de": "Menschen und Vögel haben in jedem Auge eine einzige Linse. Das Facettenauge liefert ein weniger scharfes Bild, aber ein sehr weites Gesichtsfeld: Eine Fliege sieht fast rundherum (Seiten 8, 11).",
+    "es": "Las personas y las aves tienen una sola lente en cada ojo. El ojo compuesto da una imagen menos nítida, pero un campo de visión muy amplio: la mosca ve casi todo a su alrededor (páginas 8, 11).",
+    "fr": "Les humains et les oiseaux ont une seule lentille dans chaque œil. L'œil composé donne une image moins nette, mais un champ de vision très large : la mouche voit presque tout autour d'elle (pages 8, 11).",
+    "it": "Le persone e gli uccelli hanno una sola lente in ciascun occhio. L'occhio composto dà un'immagine meno nitida, ma un campo visivo molto ampio: la mosca vede quasi tutto intorno a sé (pagine 8, 11).",
+    "pt": "As pessoas e as aves têm uma só lente em cada olho. O olho composto dá uma imagem menos nítida, mas um campo de visão muito largo: a mosca vê quase tudo à sua volta (páginas 8, 11).",
+    "nl": "Mensen en vogels hebben in elk oog één lens. Een facetoog geeft een minder scherp beeld, maar een heel breed gezichtsveld: een vlieg ziet bijna helemaal om zich heen (pagina's 8, 11).",
+    "sv": "Människor och fåglar har en lins i varje öga. Facettögat ger en mindre skarp bild men ett mycket brett synfält: en fluga ser nästan runt om sig (sidorna 8, 11).",
+    "tr": "İnsanların ve kuşların her gözünde tek bir mercek vardır. Bileşik göz daha az net bir görüntü verir ama görüş alanı çok geniştir: sinek neredeyse çevresinin her yanını görür (sayfa 8, 11).",
+    "ja": "人や鳥の目には、片目にひとつずつレンズがあります。複眼の像はあまりくっきりしませんが、視野はとても広く、ハエは自分のまわりをほぼぐるりと見渡せます（8ページ、11ページ）。",
+    "zh": "人和鸟的每只眼睛里只有一个晶状体。复眼看到的图像没那么清晰，但视野非常宽：苍蝇几乎能看到身体周围一整圈（第8页、第11页）。",
+    "uk": "Люди й птахи мають у кожному оці одну лінзу. Складне око дає менш чітке зображення, але дуже широке поле зору: муха бачить майже все довкола себе (сторінки 8, 11).",
+    "cs": "Lidé a ptáci mají v každém oku jednu čočku. Složené oko dává méně ostrý obraz, ale velmi široké zorné pole: moucha vidí skoro všude kolem sebe (strany 8, 11).",
+    "sk": "Ľudia a vtáky majú v každom oku jednu šošovku. Zložené oko dáva menej ostrý obraz, ale veľmi široké zorné pole: mucha vidí takmer dookola okolo seba (strany 8, 11).",
+    "ro": "Oamenii și păsările au o singură lentilă în fiecare ochi. Ochiul compus dă o imagine mai puțin clară, dar un câmp vizual foarte larg: musca vede aproape de jur împrejur (paginile 8, 11).",
+    "hu": "Az embereknek és a madaraknak minden szemükben egy lencse van. Az összetett szem kevésbé éles képet ad, de nagyon széles a látómezeje: a légy szinte teljesen körbelát (8., 11. oldal)."
+   },
+   "source": "https://genent.cals.ncsu.edu/bug-bytes/senses/photoreceptors"
+  },
+  {
+   "claim": "Muchy rejestrują ruch znacznie szybciej niż ludzie (ok. 250 obrazów na sekundę wobec ok. 60 u człowieka), więc szybki ruch wygląda dla nich trochę jak w zwolnionym tempie (strony 13-14).",
+   "claims": {
+    "en": "Flies register motion much faster than humans (about 250 images per second versus about 60 for people), so a quick movement looks a bit like slow motion to them (pages 13-14).",
+    "de": "Fliegen nehmen Bewegungen viel schneller wahr als Menschen (etwa 250 Bilder pro Sekunde gegenüber etwa 60 beim Menschen), daher wirkt eine schnelle Bewegung für sie ein bisschen wie in Zeitlupe (Seiten 13–14).",
+    "es": "Las moscas registran el movimiento mucho más rápido que las personas (unas 250 imágenes por segundo frente a unas 60 en el ser humano), por eso un movimiento rápido les parece un poco a cámara lenta (páginas 13-14).",
+    "fr": "Les mouches perçoivent le mouvement bien plus vite que les humains (environ 250 images par seconde contre environ 60 chez l'humain), si bien qu'un mouvement rapide leur paraît un peu ralenti (pages 13-14).",
+    "it": "Le mosche percepiscono il movimento molto più velocemente delle persone (circa 250 immagini al secondo contro circa 60 nell'essere umano), quindi un movimento rapido per loro sembra un po' al rallentatore (pagine 13-14).",
+    "pt": "As moscas registam o movimento muito mais depressa do que as pessoas (cerca de 250 imagens por segundo, contra cerca de 60 no ser humano), por isso um movimento rápido lhes parece um pouco em câmara lenta (páginas 13-14).",
+    "nl": "Vliegen nemen beweging veel sneller waar dan mensen (ongeveer 250 beelden per seconde tegenover ongeveer 60 bij de mens), dus een snelle beweging lijkt voor hen een beetje op slow motion (pagina's 13-14).",
+    "sv": "Flugor uppfattar rörelser mycket snabbare än människor (cirka 250 bilder per sekund jämfört med cirka 60 hos människan), så för dem ser en snabb rörelse ut lite som i ultrarapid (sidorna 13–14).",
+    "tr": "Sinekler hareketi insanlardan çok daha hızlı algılar (insanda saniyede yaklaşık 60 görüntüye karşı yaklaşık 250 görüntü), bu yüzden hızlı bir hareket onlara biraz ağır çekim gibi görünür (sayfa 13-14).",
+    "ja": "ハエは人よりずっと速く動きをとらえます（人の約60枚に対し、1秒に約250枚の像）。そのため、速い動きがハエには少しスローモーションのように見えます（13〜14ページ）。",
+    "zh": "苍蝇感知动作比人快得多（每秒约250幅画面，人约60幅），所以快速的动作在它们看来有点像慢动作（第13-14页）。",
+    "uk": "Мухи сприймають рух значно швидше, ніж люди (близько 250 зображень на секунду проти близько 60 у людини), тому швидкий рух виглядає для них трохи як сповільнена зйомка (сторінки 13-14).",
+    "cs": "Mouchy zaznamenávají pohyb mnohem rychleji než lidé (asi 250 obrazů za sekundu oproti asi 60 u člověka), takže rychlý pohyb pro ně vypadá trochu jako zpomalený (strany 13–14).",
+    "sk": "Muchy zaznamenávajú pohyb oveľa rýchlejšie ako ľudia (asi 250 obrazov za sekundu oproti asi 60 u človeka), takže rýchly pohyb pre ne vyzerá trochu ako v spomalenom zábere (strany 13 – 14).",
+    "ro": "Muștele percep mișcarea mult mai repede decât oamenii (aproximativ 250 de imagini pe secundă, față de aproximativ 60 la om), așa că o mișcare rapidă arată pentru ele puțin ca la încetinitor (paginile 13-14).",
+    "hu": "A legyek sokkal gyorsabban érzékelik a mozgást, mint az emberek (kb. 250 kép másodpercenként, szemben az ember kb. 60 képével), ezért a gyors mozgás számukra kicsit olyan, mintha lassítva látnák (13–14. oldal)."
+   },
+   "source": "https://www.smithsonianmag.com/smart-news/flies-chipmunks-and-other-tiny-creatures-see-the-world-in-slow-motion-8851902/"
+  },
+  {
+   "claim": "Pszczoła miodna ma dwoje dużych oczu złożonych i trzy przyoczka (proste oczka) na czubku głowy (strona 16).",
+   "claims": {
+    "en": "A honey bee has two large compound eyes and three ocelli (simple eyes) on top of its head (page 16).",
+    "de": "Die Honigbiene hat zwei große Facettenaugen und drei Punktaugen (einfache Augen) oben auf dem Kopf (Seite 16).",
+    "es": "La abeja melífera tiene dos ojos compuestos grandes y tres ocelos (ojos simples) en lo alto de la cabeza (página 16).",
+    "fr": "L'abeille domestique a deux grands yeux composés et trois ocelles (yeux simples) sur le dessus de la tête (page 16).",
+    "it": "L'ape da miele ha due grandi occhi composti e tre ocelli (occhi semplici) sulla sommità del capo (pagina 16).",
+    "pt": "A abelha-melífera tem dois olhos compostos grandes e três ocelos (olhos simples) no alto da cabeça (página 16).",
+    "nl": "De honingbij heeft twee grote facetogen en drie puntogen (eenvoudige oogjes) boven op de kop (pagina 16).",
+    "sv": "Honungsbiet har två stora facettögon och tre punktögon (enkla ögon) högst upp på huvudet (sidan 16).",
+    "tr": "Bal arısının iki büyük bileşik gözü ve başının tepesinde üç basit göz (nokta göz) vardır (sayfa 16).",
+    "ja": "ミツバチには大きな複眼が2つと、頭のてっぺんに3つの単眼（シンプルな小さな目）があります（16ページ）。",
+    "zh": "蜜蜂有两只大复眼，头顶上还有三只单眼（简单的小眼睛）（第16页）。",
+    "uk": "Медоносна бджола має двоє великих складних очей і три прості вічка на маківці (сторінка 16).",
+    "cs": "Včela medonosná má dvě velké složené oči a tři jednoduchá očka (ocely) na temeni hlavy (strana 16).",
+    "sk": "Včela medonosná má dve veľké zložené oči a tri jednoduché očká (ocely) na temene hlavy (strana 16).",
+    "ro": "Albina meliferă are doi ochi compuși mari și trei oceli (ochi simpli) în creștetul capului (pagina 16).",
+    "hu": "A mézelő méhnek két nagy összetett szeme és a feje búbján három pontszeme (egyszerű szeme) van (16. oldal)."
+   },
+   "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3928595/"
+  },
+  {
+   "claim": "Pszczoły widzą ultrafiolet, a wiele kwiatów ma na płatkach wzory w ultrafiolecie, niewidoczne dla ludzi, które prowadzą do nektaru (strony 17-18).",
+   "claims": {
+    "en": "Bees see ultraviolet, and many flowers have ultraviolet patterns on their petals, invisible to people, that guide bees to the nectar (pages 17-18).",
+    "de": "Bienen sehen Ultraviolett, und viele Blüten tragen auf ihren Blütenblättern UV-Muster, die für Menschen unsichtbar sind und zum Nektar führen (Seiten 17–18).",
+    "es": "Las abejas ven el ultravioleta, y muchas flores tienen en los pétalos dibujos ultravioleta, invisibles para las personas, que las guían hacia el néctar (páginas 17-18).",
+    "fr": "Les abeilles voient l'ultraviolet, et beaucoup de fleurs portent sur leurs pétales des motifs ultraviolets, invisibles pour les humains, qui mènent au nectar (pages 17-18).",
+    "it": "Le api vedono l'ultravioletto, e molti fiori hanno sui petali disegni ultravioletti, invisibili alle persone, che guidano verso il nettare (pagine 17-18).",
+    "pt": "As abelhas veem o ultravioleta, e muitas flores têm nas pétalas desenhos em ultravioleta, invisíveis para as pessoas, que as guiam até ao néctar (páginas 17-18).",
+    "nl": "Bijen zien ultraviolet, en veel bloemen hebben op hun bloemblaadjes patronen in ultraviolet die mensen niet kunnen zien en die naar de nectar leiden (pagina's 17-18).",
+    "sv": "Bin ser ultraviolett ljus. Många blommor har ultravioletta mönster på kronbladen som människor inte kan se och som leder bina till nektarn (sidorna 17–18).",
+    "tr": "Arılar morötesi ışığı görür; birçok çiçeğin taç yapraklarında insanların göremediği, nektara yol gösteren morötesi desenler bulunur (sayfa 17-18).",
+    "ja": "ミツバチは紫外線が見えます。多くの花の花びらには、人には見えない紫外線の模様があり、蜜のありかへ導きます（17〜18ページ）。",
+    "zh": "蜜蜂能看见紫外线；很多花的花瓣上有紫外线花纹，人眼看不见，这些花纹能把蜜蜂引向花蜜（第17-18页）。",
+    "uk": "Бджоли бачать ультрафіолет, а багато квітів мають на пелюстках ультрафіолетові візерунки, невидимі для людей, які ведуть до нектару (сторінки 17-18).",
+    "cs": "Včely vidí ultrafialové světlo a mnoho květin má na lístcích ultrafialové vzory, které lidé nevidí a které vedou k nektaru (strany 17–18).",
+    "sk": "Včely vidia ultrafialové svetlo a mnohé kvety majú na lupienkoch ultrafialové vzory, ktoré ľudia nevidia a ktoré včely vedú k nektáru (strany 17 – 18).",
+    "ro": "Albinele văd ultravioletul, iar multe flori au pe petale desene în ultraviolet, invizibile pentru oameni, care le conduc spre nectar (paginile 17-18).",
+    "hu": "A méhek látják az ultraibolya fényt, és sok virág szirmán vannak az ember számára láthatatlan ultraibolya minták, amelyek a nektárhoz vezetnek (17–18. oldal)."
+   },
+   "source": "https://www.fs.usda.gov/wildflowers/pollinators/Plant_Strategies/visualcues.shtml"
+  },
+  {
+   "claim": "Pająki to nie owady. Większość ma osiem prostych oczu, każde z jedną soczewką; pająk skakun widzi ostro i w kolorach dwojgiem dużych przednich oczu, a pająki plotące sieci widzą słabo i czują drgania nitek nogami (strony 21-23, 25-26).",
+   "claims": {
+    "en": "Spiders are not insects. Most have eight simple eyes, each with a single lens; a jumping spider sees sharply and in colour with its two big front eyes, and web-spinning spiders see poorly and feel the threads vibrate with their legs (pages 21-23, 25-26).",
+    "de": "Spinnen sind keine Insekten. Die meisten haben acht einfache Augen mit je einer Linse; Springspinnen sehen mit zwei großen vorderen Augen scharf und in Farbe, Netzspinnen sehen schlecht und spüren die Schwingungen der Fäden mit den Beinen (Seiten 21–23, 25–26).",
+    "es": "Las arañas no son insectos. La mayoría tiene ocho ojos simples, cada uno con una sola lente; la araña saltadora ve con nitidez y en colores con sus dos grandes ojos delanteros, y las arañas que tejen telarañas ven poco y sienten con las patas las vibraciones de los hilos (páginas 21-23, 25-26).",
+    "fr": "Les araignées ne sont pas des insectes. La plupart ont huit yeux simples, chacun avec une seule lentille ; l'araignée sauteuse voit net et en couleurs grâce à ses deux grands yeux avant, tandis que les araignées qui tissent des toiles voient mal et sentent avec leurs pattes les vibrations des fils (pages 21-23, 25-26).",
+    "it": "I ragni non sono insetti. La maggior parte ha otto occhi semplici, ciascuno con una sola lente; il ragno saltatore vede nitido e a colori con i due grandi occhi anteriori, mentre i ragni che tessono la tela vedono poco e percepiscono con le zampe le vibrazioni dei fili (pagine 21-23, 25-26).",
+    "pt": "As aranhas não são insetos. A maioria tem oito olhos simples, cada um com uma só lente; a aranha-saltadora vê com nitidez e a cores com os dois olhos grandes da frente, e as aranhas que tecem teias veem mal e sentem com as patas as vibrações dos fios (páginas 21-23, 25-26).",
+    "nl": "Spinnen zijn geen insecten. De meeste hebben acht eenvoudige ogen, elk met één lens; een springspin ziet scherp en in kleur met zijn twee grote voorste ogen, en spinnen die webben weven zien slecht en voelen de trillingen van de draden met hun poten (pagina's 21-23, 25-26).",
+    "sv": "Spindlar är inte insekter. De flesta har åtta enkla ögon med en lins vardera. Hoppspindlar ser skarpt och i färg med sina två stora främre ögon, medan spindlar som spinner nät ser dåligt och känner trådarnas vibrationer med benen (sidorna 21–23, 25–26).",
+    "tr": "Örümcekler böcek değildir. Çoğunun her biri tek mercekli sekiz basit gözü vardır; sıçrayan örümcek iki büyük ön gözüyle net ve renkli görür, ağ ören örümcekler ise zayıf görür ve ağ ipliklerindeki titreşimleri bacaklarıyla hisseder (sayfa 21-23, 25-26).",
+    "ja": "クモは昆虫ではありません。多くのクモは8つの単眼を持ち、それぞれにレンズがひとつあります。ハエトリグモは前にある2つの大きな目でくっきりと色も見え、網を張るクモは目があまりよくなく、糸の振動を脚で感じとります（21〜23ページ、25〜26ページ）。",
+    "zh": "蜘蛛不是昆虫。大多数蜘蛛有八只单眼，每只眼睛只有一个晶状体；跳蛛用前面两只大眼睛看得清楚，还能看到颜色；织网的蜘蛛视力很弱，它们用脚感觉蛛丝的振动（第21-23页、第25-26页）。",
+    "uk": "Павуки не є комахами. Більшість має вісім простих очей, кожне з однією лінзою; павук-стрибун бачить чітко і в кольорах двома великими передніми очима, а павуки, що плетуть павутину, бачать погано й відчувають ногами коливання ниток (сторінки 21-23, 25-26).",
+    "cs": "Pavouci nejsou hmyz. Většina má osm jednoduchých očí, každé s jednou čočkou; pavouk skákavka vidí ostře a barevně dvěma velkýma předníma očima, a pavouci, kteří pletou sítě, vidí špatně a chvění vláken cítí nohama (strany 21–23, 25–26).",
+    "sk": "Pavúky nie sú hmyz. Väčšina má osem jednoduchých očí, každé s jednou šošovkou; skákavky vidia ostro a farebne dvoma veľkými prednými očami a pavúky, ktoré pletú siete, vidia slabo a vibrácie vlákien cítia nohami (strany 21 – 23, 25 – 26).",
+    "ro": "Păianjenii nu sunt insecte. Cei mai mulți au opt ochi simpli, fiecare cu o singură lentilă; păianjenul săritor vede clar și în culori cu cei doi ochi mari din față, iar păianjenii care țes pânze văd slab și simt vibrațiile firelor cu picioarele (paginile 21-23, 25-26).",
+    "hu": "A pókok nem rovarok. A legtöbbnek nyolc egyszerű szeme van, mindegyikben egy lencsével; az ugrópók két nagy elülső szemével élesen és színesen lát, a hálót szövő pókok viszont gyengén látnak, és a lábukkal érzik a szálak rezgését (21–23., 25–26. oldal)."
+   },
+   "source": "https://australian.museum/learn/animals/spiders/how-spiders-see-the-world/"
+  }
+ ]
+}

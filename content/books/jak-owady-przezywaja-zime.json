@@ -1,0 +1,1599 @@
+{
+ "slug": "jak-owady-przezywaja-zime",
+ "episode": "bob-pszczoly-owady-zima",
+ "status": "published",
+ "langs": [
+  "pl",
+  "en",
+  "de",
+  "es",
+  "fr",
+  "it",
+  "pt",
+  "nl",
+  "sv",
+  "tr",
+  "ja",
+  "zh",
+  "uk",
+  "cs",
+  "sk",
+  "ro",
+  "hu"
+ ],
+ "title": {
+  "pl": "Jak owady przeżywają zimę?",
+  "en": "How do insects survive the winter?",
+  "de": "Wie überstehen Insekten den Winter?",
+  "es": "¿Cómo pasan el invierno los insectos?",
+  "fr": "Comment les insectes passent-ils l'hiver ?",
+  "it": "Come passano l'inverno gli insetti?",
+  "pt": "Como passam os insetos o inverno?",
+  "nl": "Hoe overleven insecten de winter?",
+  "sv": "Hur klarar sig insekterna på vintern?",
+  "tr": "Böcekler kışı nasıl geçirir?",
+  "ja": "虫は 冬を どう すごすの？",
+  "zh": "昆虫怎样过冬？",
+  "uk": "Як комахи переживають зиму?",
+  "cs": "Jak hmyz přežívá zimu?",
+  "sk": "Ako hmyz prežíva zimu?",
+  "ro": "Cum trec insectele iarna?",
+  "hu": "Hogyan vészelik át a telet a rovarok?"
+ },
+ "blurb": {
+  "pl": "Latem ogród bzyczał i fruwał, a zimą jest cichutko. Gdzie są owady? Bażant Bob pyta Pana Sowę i odkrywa ich zimowe kryjówki.",
+  "en": "In summer the garden buzzed and fluttered, but in winter it's so quiet. Where are the insects? Bob the pheasant asks Mr Owl and finds their winter hiding places.",
+  "de": "Im Sommer hat es im Garten gesummt und geflattert, doch im Winter ist es ganz still. Wo sind die Insekten? Fasan Bob fragt Herrn Eule und entdeckt ihre Winterverstecke.",
+  "es": "En verano el jardín zumbaba y revoloteaba, pero en invierno está muy tranquilo. ¿Dónde están los insectos? El faisán Bob le pregunta al señor Búho y descubre sus escondites de invierno.",
+  "fr": "En été, le jardin bourdonnait et voletait, mais en hiver, tout est si calme. Où sont les insectes ? Bob le faisan pose la question à Monsieur Hibou et découvre leurs cachettes d'hiver.",
+  "it": "D'estate il giardino ronzava e svolazzava, ma d'inverno è tutto silenzioso. Dove sono gli insetti? Il fagiano Bob lo chiede al signor Gufo e scopre i loro nascondigli invernali.",
+  "pt": "No verão, o jardim zumbia e esvoaçava, mas no inverno está tudo tão calmo. Onde estão os insetos? O faisão Bob pergunta ao Senhor Mocho e descobre os esconderijos de inverno deles.",
+  "nl": "In de zomer zoemde en fladderde het in de tuin, maar in de winter is het heel stil. Waar zijn de insecten? Fazant Bob vraagt het aan meneer Uil en ontdekt hun winterse schuilplekjes.",
+  "sv": "På sommaren surrade och fladdrade det i trädgården, men på vintern är det alldeles tyst. Var är insekterna? Fasanen Bob frågar Herr Uggla och hittar deras gömställen för vintern.",
+  "tr": "Yazın bahçe vızıldıyor, uçuşuyordu; kışın ise her yer sessiz. Böcekler nerede? Sülün Bob, Baykuş Bey'e soruyor ve onların kış saklanma yerlerini keşfediyor.",
+  "ja": "夏の にわは ぶんぶん、ひらひら、にぎやかだったのに、冬は とても しずかです。虫たちは どこへ いったのでしょう？ キジのボブが フクロウさんに たずねて、虫たちの 冬の かくれがを 見つけます。",
+  "zh": "夏天，花园里嗡嗡响，大家飞来飞去；到了冬天，却静悄悄的。昆虫都去哪儿了？野鸡鲍勃去问猫头鹰先生，找到了它们冬天的藏身之处。",
+  "uk": "Улітку сад дзижчав і пурхав, а взимку тут тихесенько. Де ж комахи? Фазан Боб питає пана Сову й знаходить їхні зимові схованки.",
+  "cs": "V létě to na zahradě bzučelo a poletovalo, ale v zimě je tu tichoučko. Kde je hmyz? Bažant Bob se ptá pana Sovy a objevuje zimní úkryty hmyzu.",
+  "sk": "V lete záhrada bzučala a poletovala, no v zime je tu tichučko. Kde je hmyz? Bažant Bob sa pýta pána Sovu a objavuje jeho zimné skrýše.",
+  "ro": "Vara, grădina bâzâia și fâlfâia, iar iarna e liniște. Unde sunt insectele? Fazanul Bob îl întreabă pe Domnul Bufniță și le descoperă ascunzătorile de iarnă.",
+  "hu": "Nyáron zümmögés és szárnyrebbenés töltötte be a kertet, télen viszont csend van. Hol vannak a rovarok? Bob, a fácán Bagoly urat kérdezi, és felfedezi a téli búvóhelyeiket."
+ },
+ "age": "2–6",
+ "minutes": 7,
+ "cover": {
+  "background": "winter-snow",
+  "layers": [
+   {
+    "picture": "jablon-zima",
+    "x": 0.74,
+    "y": 0.52,
+    "k": 1.1
+   },
+   {
+    "picture": "owl",
+    "x": 0.72,
+    "y": 0.28,
+    "k": 0.5,
+    "anim": [
+     "blink"
+    ]
+   },
+   {
+    "picture": "bazant",
+    "x": 0.3,
+    "y": 0.66,
+    "k": 1,
+    "anim": [
+     "breathe",
+     "blink",
+     "look:right"
+    ]
+   }
+  ],
+  "sparkles": "snow"
+ },
+ "pages": [
+  {
+   "text": {
+    "pl": "Zima przykryła ogród białym śniegiem. Nic nie bzyczało i nic nie fruwało. Cicho, cichutko.",
+    "en": "Winter covered the garden with white snow. Nothing buzzed and nothing fluttered. Quiet, so quiet.",
+    "de": "Der Winter hatte den Garten mit weißem Schnee zugedeckt. Nichts summte und nichts flatterte. Still, ganz still.",
+    "es": "El invierno cubrió el jardín de nieve blanca. Nada zumbaba y nada revoloteaba. Silencio, mucho silencio.",
+    "fr": "L'hiver a recouvert le jardin de neige blanche. Plus rien ne bourdonnait, plus rien ne voletait. Chut, tout doux.",
+    "it": "L'inverno ha coperto il giardino di neve bianca. Niente ronzava e niente svolazzava. Silenzio, che silenzio.",
+    "pt": "O inverno cobriu o jardim de neve branca. Nada zumbia e nada esvoaçava. Quietinho, tão quietinho.",
+    "nl": "De winter bedekte de tuin met witte sneeuw. Niets zoemde en niets fladderde. Stil, heel stil.",
+    "sv": "Vintern bäddade in trädgården i vit snö. Ingenting surrade och ingenting fladdrade. Tyst, så tyst.",
+    "tr": "Kış, bahçeyi beyaz karla örttü. Hiçbir şey vızıldamıyor, hiçbir şey uçuşmuyordu. Sessiz, çok sessiz.",
+    "ja": "冬が、にわを 白い 雪で おおいました。ぶんぶん いう 虫も、ひらひら とぶ 虫も いません。しーん。しずか、しずか。",
+    "zh": "冬天给花园盖上了白白的雪。没有嗡嗡声，也没有谁飞来飞去。安静，静悄悄。",
+    "uk": "Зима вкрила сад білим снігом. Ніщо не дзижчало і ніщо не пурхало. Тихо, тихесенько.",
+    "cs": "Zima přikryla zahradu bílým sněhem. Nic nebzučelo a nic nepoletovalo. Ticho, tichoučko.",
+    "sk": "Zima prikryla záhradu bielym snehom. Nič nebzučalo a nič nepoletovalo. Ticho, tichučko.",
+    "ro": "Iarna a acoperit grădina cu zăpadă albă. Nimic nu bâzâia și nimic nu zbura. Liniște, liniștiță.",
+    "hu": "A tél fehér hóval takarta be a kertet. Semmi sem zümmögött, és semmi sem repkedett. Csend, nagy-nagy csend."
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.74,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "bazant",
+     "x": 0.32,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:up"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Dzień dobry, Panie Sowo! - zawołał Bob. - Latem wszystko tu bzyczało. Gdzie się podziały wszystkie owady?",
+    "en": "\"Good morning, Mr Owl!\" called Bob. \"In summer, everything here buzzed. Where did all the insects go?\"",
+    "de": "„Guten Morgen, Herr Eule!“, rief Bob. „Im Sommer hat hier alles gesummt. Wo sind denn all die Insekten hin?“",
+    "es": "-¡Buenos días, señor Búho! -exclamó Bob-. En verano aquí todo zumbaba. ¿Adónde se fueron todos los insectos?",
+    "fr": "« Bonjour, Monsieur Hibou ! » s'écria Bob. « En été, tout bourdonnait ici. Où sont passés tous les insectes ? »",
+    "it": "«Buongiorno, signor Gufo!» chiamò Bob. «D'estate qui tutto ronzava. Dove sono finiti tutti gli insetti?»",
+    "pt": "- Bom dia, Senhor Mocho! - chamou o Bob. - No verão, tudo aqui zumbia. Para onde foram todos os insetos?",
+    "nl": "‘Goedemorgen, meneer Uil!’ riep Bob. ‘In de zomer zoemde hier alles. Waar zijn alle insecten gebleven?’",
+    "sv": "”God morgon, Herr Uggla!” ropade Bob. ”På sommaren surrade allting här. Vart har alla insekter tagit vägen?”",
+    "tr": "- Günaydın, Baykuş Bey! - diye seslendi Bob. - Yazın burada her şey vızıldıyordu. Bütün böcekler nereye gitti?",
+    "ja": "「おはようございます、フクロウさん！」と ボブが よびました。「夏は、ここで みんな ぶんぶん いっていたのに。虫たちは みんな どこへ いったのですか？」",
+    "zh": "“早上好，猫头鹰先生！”鲍勃喊道，“夏天的时候，这里到处嗡嗡响。所有的昆虫都去哪儿了？”",
+    "uk": "- Добрий ранок, пане Сово! - гукнув Боб. - Улітку тут усе дзижчало. Куди поділися всі комахи?",
+    "cs": "„Dobré ráno, pane Sovo!“ zavolal Bob. „V létě tady všechno bzučelo. Kam se poděl všechen hmyz?“",
+    "sk": "– Dobrý deň, pán Sova! – zvolal Bob. – V lete tu všetko bzučalo. Kam sa podel všetok hmyz?",
+    "ro": "- Bună dimineața, Domnule Bufniță! a strigat Bob. - Vara, aici totul bâzâia. Unde au dispărut toate insectele?",
+    "hu": "– Jó reggelt, Bagoly úr! – kiáltotta Bob. – Nyáron itt minden zümmögött. Hová lett az összes rovar?"
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.74,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "owl",
+     "x": 0.72,
+     "y": 0.28,
+     "k": 0.5,
+     "anim": [
+      "blink",
+      "look:left"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Dzień dobry, Bobie - odpowiedział Pan Sowa. - Owady nie zniknęły. Schowały się i odpoczywają aż do wiosny.",
+    "en": "\"Good morning, Bob,\" said Mr Owl. \"The insects haven't disappeared. They're hiding and resting until spring.\"",
+    "de": "„Guten Morgen, Bob“, antwortete Herr Eule. „Die Insekten sind nicht verschwunden. Sie haben sich versteckt und ruhen sich aus, bis zum Frühling.“",
+    "es": "-Buenos días, Bob -respondió el señor Búho-. Los insectos no han desaparecido. Se han escondido y descansan hasta la primavera.",
+    "fr": "« Bonjour, Bob », répondit Monsieur Hibou. « Les insectes n'ont pas disparu. Ils se sont cachés et ils se reposent jusqu'au printemps. »",
+    "it": "«Buongiorno, Bob» rispose il signor Gufo. «Gli insetti non sono spariti. Si sono nascosti e riposano fino alla primavera.»",
+    "pt": "- Bom dia, Bob - respondeu o Senhor Mocho. - Os insetos não desapareceram. Esconderam-se e estão a descansar até à primavera.",
+    "nl": "‘Goedemorgen, Bob,’ zei meneer Uil. ‘De insecten zijn niet verdwenen. Ze hebben zich verstopt en rusten uit tot de lente.’",
+    "sv": "”God morgon, Bob”, svarade Herr Uggla. ”Insekterna har inte försvunnit. De har gömt sig och vilar ända tills det blir vår.”",
+    "tr": "- Günaydın, Bob - diye karşılık verdi Baykuş Bey. - Böcekler kaybolmadı. Saklandılar ve bahara kadar dinleniyorlar.",
+    "ja": "「おはよう、ボブ」と フクロウさんが こたえました。「虫たちは いなくなったのでは ありませんよ。かくれて、春まで 休んでいるのです」",
+    "zh": "“早上好，鲍勃。”猫头鹰先生回答，“昆虫没有不见。它们躲起来了，要一直休息到春天。”",
+    "uk": "- Добрий ранок, Бобе, - відповів пан Сова. - Комахи не зникли. Вони сховалися й відпочивають аж до весни.",
+    "cs": "„Dobré ráno, Bobe,“ odpověděl pan Sova. „Hmyz nezmizel. Schoval se a odpočívá až do jara.“",
+    "sk": "– Dobrý deň, Bob – odpovedal pán Sova. – Hmyz nezmizol. Schoval sa a odpočíva až do jari.",
+    "ro": "- Bună dimineața, Bob, a răspuns Domnul Bufniță. - Insectele n-au dispărut. S-au ascuns și se odihnesc până la primăvară.",
+    "hu": "– Jó reggelt, Bob – felelte Bagoly úr. – A rovarok nem tűntek el. Elbújtak, és pihennek egészen tavaszig."
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.74,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "owl",
+     "x": 0.72,
+     "y": 0.28,
+     "k": 0.5,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Po co się chować? - zdziwił się Bob. - Ja nastroszę piórka i od razu jest mi ciepło!",
+    "en": "\"Why hide?\" wondered Bob. \"I just fluff up my feathers, and I'm warm right away!\"",
+    "de": "„Warum verstecken?“, wunderte sich Bob. „Ich plustere einfach meine Federn auf, und schon ist mir warm!“",
+    "es": "-¿Para qué esconderse? -se extrañó Bob-. ¡Yo ahueco las plumas y enseguida tengo calor!",
+    "fr": "« Pourquoi se cacher ? » s'étonna Bob. « Moi, je gonfle mes plumes et j'ai tout de suite chaud ! »",
+    "it": "«Perché nascondersi?» si stupì Bob. «Io arruffo le piume e mi scaldo subito!»",
+    "pt": "- Esconder-se para quê? - admirou-se o Bob. - Eu eriço as penas e fico logo quentinho!",
+    "nl": "‘Waarom zou je je verstoppen?’ vroeg Bob verbaasd. ‘Ik zet gewoon mijn veertjes op en dan heb ik het meteen warm!’",
+    "sv": "”Varför gömma sig?” undrade Bob. ”Jag burrar bara upp fjädrarna, och då blir jag varm med en gång!”",
+    "tr": "- Neden saklansınlar ki? - diye şaşırdı Bob. - Ben tüylerimi kabartırım, hemen ısınırım!",
+    "ja": "「どうして かくれるの？」と ボブは ふしぎに 思いました。「ぼくは はねを ふくらませれば、すぐに あたたかく なるのに！」",
+    "zh": "“为什么要躲起来呢？”鲍勃很奇怪，“我把羽毛蓬起来，马上就暖和了！”",
+    "uk": "- Навіщо ховатися? - здивувався Боб. - Я настовбурчу пір'ячко, і мені одразу тепло!",
+    "cs": "„Proč se schovávat?“ podivil se Bob. „Já si načepýřím peříčka a hned je mi teplo!“",
+    "sk": "– Prečo sa schovávať? – čudoval sa Bob. – Ja si načuchrám pierka a hneď je mi teplo!",
+    "ro": "- De ce să se ascundă? s-a mirat Bob. - Eu îmi zburlesc penele și îmi e cald imediat!",
+    "hu": "– Minek elbújni? – csodálkozott Bob. – Én csak felborzolom a tollamat, és máris melegem van!"
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.74,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "owl",
+     "x": 0.72,
+     "y": 0.28,
+     "k": 0.5,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "blink",
+      "joy",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Ty sam robisz sobie ciepło w środku - powiedział Pan Sowa. - Owad tak nie umie. Kiedy jest zimno, robi się bardzo, bardzo powolny.",
+    "en": "\"You make your own warmth inside,\" said Mr Owl. \"An insect can't do that. When it's cold, it gets very, very slow.\"",
+    "de": "„Du machst dir deine Wärme selbst, ganz von innen“, sagte Herr Eule. „Ein Insekt kann das nicht. Wenn es kalt ist, wird es sehr, sehr langsam.“",
+    "es": "-Tú haces tu propio calor por dentro -dijo el señor Búho-. Un insecto no sabe hacerlo. Cuando hace frío, se vuelve muy, muy lento.",
+    "fr": "« Toi, tu fabriques ta propre chaleur à l'intérieur », dit Monsieur Hibou. « Un insecte ne sait pas faire ça. Quand il fait froid, il devient très, très lent. »",
+    "it": "«Tu ti fai il caldo da solo, dentro di te» disse il signor Gufo. «Un insetto non ci riesce. Quando fa freddo, diventa molto, molto lento.»",
+    "pt": "- Tu fazes o teu próprio calor cá dentro - disse o Senhor Mocho. - Um inseto não consegue. Quando está frio, fica muito, muito lento.",
+    "nl": "‘Jij maakt zelf warmte, vanbinnen,’ zei meneer Uil. ‘Een insect kan dat niet. Als het koud is, wordt het heel, heel langzaam.’",
+    "sv": "”Du gör din egen värme inuti”, sa Herr Uggla. ”Det kan inte en insekt. När det är kallt blir den väldigt, väldigt långsam.”",
+    "tr": "- Sen kendi sıcaklığını içinde kendin yaparsın - dedi Baykuş Bey. - Böcek bunu yapamaz. Hava soğuyunca çok, çok yavaşlar.",
+    "ja": "「きみは、からだの 中で じぶんで あたたかさを つくれるのです」と フクロウさんが いいました。「虫には それが できません。さむく なると、とても とても ゆっくりに なってしまうのです」",
+    "zh": "“你自己能让身体里面暖起来。”猫头鹰先生说，“昆虫可不会。天一冷，它就变得非常、非常慢。”",
+    "uk": "- Ти сам робиш собі тепло всередині, - сказав пан Сова. - Комаха так не вміє. Коли холодно, вона стає дуже-дуже повільною.",
+    "cs": "„Ty si umíš udělat teplo uvnitř sám,“ řekl pan Sova. „Hmyz to neumí. Když je chladno, je moc a moc pomalý.“",
+    "sk": "– Ty si teplo robíš sám vo vnútri – povedal pán Sova. – Hmyz to nevie. Keď je chladno, je veľmi, veľmi pomalý.",
+    "ro": "- Tu îți faci singur căldură înăuntru, a spus Domnul Bufniță. - O insectă nu poate face asta. Când e frig, devine foarte, foarte înceată.",
+    "hu": "– Te belülről magad melegíted magad – mondta Bagoly úr. – A rovar ezt nem tudja. Amikor hideg van, nagyon-nagyon lelassul."
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.74,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "owl",
+     "x": 0.72,
+     "y": 0.28,
+     "k": 0.5,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "Pod korą starego drzewa i w suchych listkach spały biedronki. Wszystkie razem, w gromadce, jedna przy drugiej.",
+    "en": "Under the bark of an old tree and in the dry leaves, ladybirds were sleeping. All together in a little group, one next to another.",
+    "de": "Unter der Rinde eines alten Baumes und im trockenen Laub schliefen Marienkäfer. Alle zusammen, in einem kleinen Grüppchen, dicht an dicht.",
+    "es": "Bajo la corteza de un árbol viejo y entre las hojas secas dormían las mariquitas. Todas juntas, en un grupito, una al lado de la otra.",
+    "fr": "Sous l'écorce d'un vieil arbre et dans les feuilles sèches, des coccinelles dormaient. Toutes ensemble, en petit groupe, serrées les unes contre les autres.",
+    "it": "Sotto la corteccia di un vecchio albero e tra le foglie secche dormivano le coccinelle. Tutte insieme, in un gruppetto, una vicina all'altra.",
+    "pt": "Debaixo da casca de uma árvore velha e nas folhas secas, dormiam as joaninhas. Todas juntas, num pequeno grupo, umas ao lado das outras.",
+    "nl": "Onder de schors van een oude boom en tussen de droge blaadjes sliepen lieveheersbeestjes. Allemaal samen, in een groepje, dicht tegen elkaar aan.",
+    "sv": "Under barken på ett gammalt träd och bland torra löv sov nyckelpigorna. Alla tillsammans i en liten klunga, tätt intill varandra.",
+    "tr": "Yaşlı bir ağacın kabuğunun altında ve kuru yaprakların arasında uğur böcekleri uyuyordu. Hepsi bir arada, küçük bir küme hâlinde, yan yana.",
+    "ja": "古い 木の かわの 下や、かれた はっぱの 中で、テントウムシが ねむっていました。みんな いっしょに、ひとつの むれに なって、よりそって。",
+    "zh": "在老树的树皮下面，在干树叶里，瓢虫在睡觉。大家挤在一起，一只挨着一只。",
+    "uk": "Під корою старого дерева і в сухому листі спали сонечка. Усі разом, купкою, одне біля одного.",
+    "cs": "Pod kůrou starého stromu a v suchém listí spaly berušky. Všechny spolu, v hloučku, jedna vedle druhé.",
+    "sk": "Pod kôrou starého stromu a v suchých lístkoch spali lienky. Všetky spolu, v hŕbke, jedna vedľa druhej.",
+    "ro": "Sub scoarța unui copac bătrân și în frunzele uscate dormeau buburuzele. Toate împreună, într-o grămăjoară, una lângă alta.",
+    "hu": "Egy öreg fa kérge alatt és a száraz levelek között katicák aludtak. Mind együtt, egy kis csapatban, egymás mellett."
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "film-ekran-biedronki",
+     "x": 0.62,
+     "y": 0.51,
+     "k": 2.2,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.2,
+     "y": 0.68,
+     "k": 0.9,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Cała gromadka w jednym łóżeczku! - szepnął Bob.",
+    "en": "\"A whole group in one little bed!\" whispered Bob.",
+    "de": "„Ein ganzes Grüppchen in einem Bettchen!“, flüsterte Bob.",
+    "es": "-¡Todo un grupito en una sola camita! -susurró Bob.",
+    "fr": "« Toute une petite bande dans un seul petit lit ! » chuchota Bob.",
+    "it": "«Tutto il gruppetto in un solo lettino!» sussurrò Bob.",
+    "pt": "- Um grupo inteiro numa caminha só! - sussurrou o Bob.",
+    "nl": "‘Een heel groepje in één bedje!’ fluisterde Bob.",
+    "sv": "”En hel klunga i en enda liten säng!” viskade Bob.",
+    "tr": "- Koca bir küme, tek bir küçük yatakta! - diye fısıldadı Bob.",
+    "ja": "「みんなで ひとつの ベッドだね！」と ボブは ささやきました。",
+    "zh": "“一大群睡在一张小床上！”鲍勃小声说。",
+    "uk": "- Ціла купка в одному ліжечку! - прошепотів Боб.",
+    "cs": "„Celý hlouček v jedné postýlce!“ zašeptal Bob.",
+    "sk": "– Celá hŕbka v jednej postieľke! – zašepkal Bob.",
+    "ro": "- Toată grămăjoara într-un singur pătuț! a șoptit Bob.",
+    "hu": "– Egy egész kis csapat egyetlen ágyacskában! – suttogta Bob."
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "film-ekran-biedronki",
+     "x": 0.62,
+     "y": 0.51,
+     "k": 2.2,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.2,
+     "y": 0.68,
+     "k": 0.9,
+     "anim": [
+      "breathe",
+      "blink",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Tak - kiwnął głową Pan Sowa. - A kiedy zrobi się ciepło, biedronki obudzą się i polecą szukać jedzenia.",
+    "en": "\"Yes,\" Mr Owl nodded. \"And when it gets warm, the ladybirds will wake up and fly off to look for food.\"",
+    "de": "„Ja“, nickte Herr Eule. „Und wenn es warm wird, wachen die Marienkäfer auf und fliegen los, um Futter zu suchen.“",
+    "es": "-Sí -asintió el señor Búho-. Y cuando haga calor, las mariquitas se despertarán y volarán a buscar comida.",
+    "fr": "« Oui », fit Monsieur Hibou en hochant la tête. « Et quand il fera chaud, les coccinelles se réveilleront et s'envoleront chercher à manger. »",
+    "it": "«Sì» annuì il signor Gufo. «E quando farà caldo, le coccinelle si sveglieranno e voleranno a cercare da mangiare.»",
+    "pt": "- Sim - acenou o Senhor Mocho com a cabeça. - E quando ficar quentinho, as joaninhas vão acordar e voar à procura de comida.",
+    "nl": "‘Ja,’ knikte meneer Uil. ‘En als het warm wordt, worden de lieveheersbeestjes wakker en vliegen ze weg om eten te zoeken.’",
+    "sv": "”Ja”, nickade Herr Uggla. ”Och när det blir varmt vaknar nyckelpigorna och flyger i väg för att leta mat.”",
+    "tr": "- Evet - diyerek başını salladı Baykuş Bey. - Havalar ısınınca uğur böcekleri uyanacak ve yiyecek aramaya uçacaklar.",
+    "ja": "「そうですよ」と フクロウさんは うなずきました。「あたたかく なったら、テントウムシは 目を さまして、ごはんを さがしに とんでいきます」",
+    "zh": "“是呀。”猫头鹰先生点点头，“等天暖和了，瓢虫就会醒来，飞去找吃的。”",
+    "uk": "- Так, - кивнув головою пан Сова. - А коли потеплішає, сонечка прокинуться й полетять шукати їжу.",
+    "cs": "„Ano,“ kývl hlavou pan Sova. „A až se oteplí, berušky se probudí a poletí hledat jídlo.“",
+    "sk": "– Áno – prikývol pán Sova. – A keď sa oteplí, lienky sa zobudia a odletia hľadať jedlo.",
+    "ro": "- Da, a dat din cap Domnul Bufniță. - Iar când se va încălzi, buburuzele se vor trezi și vor zbura să caute mâncare.",
+    "hu": "– Igen – bólintott Bagoly úr. – Amikor pedig meleg lesz, a katicák felébrednek, és elrepülnek élelmet keresni."
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.82,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "owl",
+     "x": 0.8,
+     "y": 0.28,
+     "k": 0.5,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "film-ekran-biedronki",
+     "x": 0.4,
+     "y": 0.51,
+     "k": 2.2,
+     "anim": []
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- A motyle? - zapytał Bob. - Przecież one są takie delikatne.",
+    "en": "\"And butterflies?\" asked Bob. \"They're so delicate.\"",
+    "de": "„Und die Schmetterlinge?“, fragte Bob. „Die sind doch so zart.“",
+    "es": "-¿Y las mariposas? -preguntó Bob-. Son tan delicadas.",
+    "fr": "« Et les papillons ? » demanda Bob. « Ils sont si fragiles. »",
+    "it": "«E le farfalle?» chiese Bob. «Sono così delicate.»",
+    "pt": "- E as borboletas? - perguntou o Bob. - São tão delicadas.",
+    "nl": "‘En de vlinders?’ vroeg Bob. ‘Die zijn toch zo teer.’",
+    "sv": "”Och fjärilarna?” frågade Bob. ”De är ju så sköra.”",
+    "tr": "- Ya kelebekler? - diye sordu Bob. - Onlar o kadar narin ki.",
+    "ja": "「じゃあ、チョウは？」と ボブは ききました。「チョウは とても かよわいのに」",
+    "zh": "“那蝴蝶呢？”鲍勃问，“它们那么娇嫩。”",
+    "uk": "- А метелики? - запитав Боб. - Вони ж такі ніжні.",
+    "cs": "„A motýli?“ zeptal se Bob. „Vždyť jsou tak křehcí.“",
+    "sk": "– A motýle? – spýtal sa Bob. – Veď sú také jemné.",
+    "ro": "- Și fluturii? a întrebat Bob. - Doar sunt atât de gingași.",
+    "hu": "– És a lepkék? – kérdezte Bob. – Hiszen ők olyan törékenyek."
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "film-ekran-pawik",
+     "x": 0.62,
+     "y": 0.51,
+     "k": 2.2,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.2,
+     "y": 0.68,
+     "k": 0.9,
+     "anim": [
+      "breathe",
+      "blink",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Niektóre motyle zimują jako dorosłe motyle - powiedział Pan Sowa. - Rusałka pawik śpi w szopie albo w dziupli drzewa.",
+    "en": "\"Some butterflies spend the winter as grown-up butterflies,\" said Mr Owl. \"The peacock butterfly sleeps in a shed or in a hollow tree.\"",
+    "de": "„Manche Schmetterlinge überwintern als erwachsene Schmetterlinge“, sagte Herr Eule. „Das Tagpfauenauge schläft in einem Schuppen oder in einer Baumhöhle.“",
+    "es": "-Algunas mariposas pasan el invierno ya como mariposas adultas -dijo el señor Búho-. La mariposa pavo real duerme en un cobertizo o en el hueco de un árbol.",
+    "fr": "« Certains papillons passent l'hiver en papillons adultes », dit Monsieur Hibou. « Le paon-du-jour dort dans une cabane ou dans le creux d'un arbre. »",
+    "it": "«Alcune farfalle passano l'inverno da farfalle grandi» disse il signor Gufo. «La vanessa io dorme in una casetta degli attrezzi o nel buco di un albero.»",
+    "pt": "- Algumas borboletas passam o inverno já crescidas - disse o Senhor Mocho. - A borboleta-pavão dorme num barracão ou no oco de uma árvore.",
+    "nl": "‘Sommige vlinders overwinteren als volwassen vlinder,’ zei meneer Uil. ‘De dagpauwoog slaapt in een schuur of in een holle boom.’",
+    "sv": "”En del fjärilar övervintrar som vuxna fjärilar”, sa Herr Uggla. ”Påfågelögat sover i ett skjul eller i ett ihåligt träd.”",
+    "tr": "- Bazı kelebekler kışı yetişkin kelebek olarak geçirir - dedi Baykuş Bey. - Tavus kelebeği bir kulübede ya da bir ağaç kovuğunda uyur.",
+    "ja": "「おとなの チョウの すがたで 冬を こす チョウも いるのですよ」と フクロウさんが いいました。「クジャクチョウは、小屋の 中や、木の あなの 中で ねむります」",
+    "zh": "“有些蝴蝶过冬的时候，已经是长大的蝴蝶了。”猫头鹰先生说，“孔雀蛱蝶睡在小棚子里，或者树洞里。”",
+    "uk": "- Деякі метелики зимують дорослими метеликами, - сказав пан Сова. - Павине око спить у сараї або в дуплі дерева.",
+    "cs": "„Někteří motýli přezimují jako dospělí motýli,“ řekl pan Sova. „Babočka paví oko spí v kůlně nebo v dutině stromu.“",
+    "sk": "– Niektoré motýle prezimujú ako dospelé motýle – povedal pán Sova. – Babôčka pávooká spí v kôlni alebo v dutine stromu.",
+    "ro": "- Unii fluturi iernează ca fluturi mari, a spus Domnul Bufniță. - Ochiul-păunului doarme într-o magazie sau în scorbura unui copac.",
+    "hu": "– Némelyik lepke kifejlett lepkeként telel – mondta Bagoly úr. – A nappali pávaszem egy fészerben vagy egy odvas fában alszik."
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.82,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "owl",
+     "x": 0.8,
+     "y": 0.28,
+     "k": 0.5,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "film-ekran-pawik",
+     "x": 0.4,
+     "y": 0.51,
+     "k": 2.2,
+     "anim": []
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "Pawik składa skrzydełka. Od spodu są ciemne, więc śpiący motylek wygląda jak suchy listek.",
+    "en": "The peacock folds her wings. Underneath they're dark, so the sleeping butterfly looks like a dry leaf.",
+    "de": "Das Tagpfauenauge klappt seine Flügel zusammen. Von unten sind sie dunkel, und so sieht der schlafende Schmetterling aus wie ein trockenes Blatt.",
+    "es": "La mariposa pavo real pliega las alas. Por debajo son oscuras, así que la mariposita dormida parece una hoja seca.",
+    "fr": "Le paon-du-jour replie ses ailes. Dessous, elles sont sombres, alors le petit papillon endormi ressemble à une feuille sèche.",
+    "it": "La vanessa io chiude le ali. Sotto sono scure, così la farfallina addormentata sembra una foglia secca.",
+    "pt": "A borboleta-pavão fecha as asas. Por baixo são escuras, por isso a borboletinha a dormir parece uma folha seca.",
+    "nl": "De dagpauwoog vouwt haar vleugeltjes dicht. Aan de onderkant zijn ze donker, dus de slapende vlinder lijkt op een droog blaadje.",
+    "sv": "Påfågelögat fäller ihop vingarna. Undertill är de mörka, så den sovande fjärilen ser ut som ett torrt löv.",
+    "tr": "Tavus kelebeği kanatlarını kapatır. Kanatlarının altı koyu renklidir, bu yüzden uyuyan kelebek kuru bir yaprağa benzer.",
+    "ja": "クジャクチョウは はねを とじます。はねの うらがわは 黒っぽいので、ねむっている チョウは かれた はっぱの ように 見えます。",
+    "zh": "孔雀蛱蝶把翅膀合起来。翅膀背面是深色的，所以睡着的蝴蝶看起来像一片干树叶。",
+    "uk": "Павине око складає крильця. Знизу вони темні, тож сплячий метелик схожий на сухий листочок.",
+    "cs": "Paví oko složí křidélka. Zespodu jsou tmavá, a tak spící motýlek vypadá jako suchý lístek.",
+    "sk": "Babôčka zloží krídelká. Zospodu sú tmavé, takže spiaci motýlik vyzerá ako suchý lístok.",
+    "ro": "Ochiul-păunului își strânge aripioarele. Pe dedesubt sunt întunecate, așa că fluturașul adormit arată ca o frunzuliță uscată.",
+    "hu": "A pávaszem összecsukja a szárnyát. Alul sötét a szárnya, ezért az alvó lepke olyan, mint egy száraz levélke."
+   },
+   "background": "winter-dusk",
+   "layers": [
+    {
+     "picture": "film-ekran-pawik-zlozony",
+     "x": 0.35,
+     "y": 0.51,
+     "k": 2.3,
+     "anim": []
+    },
+    {
+     "picture": "lisc-jesienny",
+     "x": 0.75,
+     "y": 0.52,
+     "k": 0.8,
+     "anim": []
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- A cytrynek zimuje na dworze, wśród listków bluszczu. Ma w sobie coś jak płyn, który chroni go przed zamarznięciem.",
+    "en": "\"And the brimstone spends the winter outside, among ivy leaves. He has something inside him like a liquid that keeps him from freezing.\"",
+    "de": "„Und der Zitronenfalter überwintert draußen, zwischen Efeublättern. In ihm ist so etwas wie eine Flüssigkeit, die ihn vor dem Erfrieren schützt.“",
+    "es": "-Y la mariposa limonera pasa el invierno al aire libre, entre las hojas de la hiedra. Tiene dentro algo como un líquido que la protege de congelarse.",
+    "fr": "« Et le citron passe l'hiver dehors, parmi les feuilles de lierre. Il a en lui comme un liquide qui l'empêche de geler. »",
+    "it": "«E la cedronella passa l'inverno all'aperto, tra le foglie dell'edera. Ha dentro di sé una specie di liquido che la protegge dal gelo.»",
+    "pt": "- E a borboleta-limão passa o inverno lá fora, entre as folhas de hera. Tem dentro de si uma espécie de líquido que a protege de congelar.",
+    "nl": "‘En de citroenvlinder overwintert buiten, tussen de blaadjes van de klimop. Hij heeft iets in zich als een vloeistof die hem beschermt tegen bevriezen.’",
+    "sv": "”Och citronfjärilen övervintrar ute, bland murgrönans blad. Den har något som liknar en vätska inuti sig, som hindrar den från att frysa.”",
+    "tr": "- Limon kelebeği ise kışı dışarıda, sarmaşık yaprakları arasında geçirir. İçinde onu donmaktan koruyan, sıvıya benzer bir şey vardır.",
+    "ja": "「それから ヤマキチョウは、外で、ツタの はっぱの あいだで 冬を こします。からだの 中に、こおらないように まもってくれる 水の ような ものを もっているのです」",
+    "zh": "“钩粉蝶就在外面过冬，躲在常春藤的叶子中间。它身体里有一种像液体一样的东西，能让它不被冻住。”",
+    "uk": "- А лимонниця зимує надворі, серед листочків плюща. У ній є щось ніби рідина, яка береже її від замерзання.",
+    "cs": "„A žluťásek přezimuje venku, mezi lístky břečťanu. Má v sobě něco jako tekutinu, která ho chrání, aby nezmrzl.“",
+    "sk": "– A žltáčik prezimuje vonku, medzi lístkami brečtanu. Má v sebe niečo ako tekutinu, ktorá ho chráni pred zamrznutím.",
+    "ro": "- Iar lămâița iernează afară, printre frunzele de iederă. Are în ea ceva ca un lichid care o apără să nu înghețe.",
+    "hu": "– A citromlepke pedig kint telel, a borostyán levelei között. Van benne valami folyadékféle, ami megvédi a megfagyástól."
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.82,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "owl",
+     "x": 0.8,
+     "y": 0.28,
+     "k": 0.5,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "film-ekran-cytrynek",
+     "x": 0.4,
+     "y": 0.51,
+     "k": 2.2,
+     "anim": []
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Motyl z płynem przeciw mrozowi! - zachwycił się Bob. - Ale sprytnie!",
+    "en": "\"A butterfly with anti-frost liquid!\" said Bob, delighted. \"How clever!\"",
+    "de": "„Ein Schmetterling mit Frostschutz!“, rief Bob begeistert. „Wie schlau!“",
+    "es": "-¡Una mariposa con líquido contra el frío! -se maravilló Bob-. ¡Qué lista!",
+    "fr": "« Un papillon avec un liquide antigel ! » s'émerveilla Bob. « Comme c'est malin ! »",
+    "it": "«Una farfalla con il liquido antigelo!» disse Bob, incantato. «Che furba!»",
+    "pt": "- Uma borboleta com líquido contra a geada! - exclamou o Bob, encantado. - Que esperta!",
+    "nl": "‘Een vlinder met antivries!’ zei Bob vol bewondering. ‘Wat slim!’",
+    "sv": "”En fjäril med frostskyddsvätska!” sa Bob förtjust. ”Vad smart!”",
+    "tr": "- Donmaya karşı sıvısı olan bir kelebek! - diye sevindi Bob. - Ne akıllıca!",
+    "ja": "「こおらない 水を もった チョウだなんて！」と ボブは 大よろこび。「かしこいなあ！」",
+    "zh": "“有防冻液的蝴蝶！”鲍勃高兴极了，“真聪明！”",
+    "uk": "- Метелик із рідиною проти морозу! - захопився Боб. - Оце хитро!",
+    "cs": "„Motýl s tekutinou proti mrazu!“ zaradoval se Bob. „To je ale chytré!“",
+    "sk": "– Motýľ s tekutinou proti mrazu! – nadchol sa Bob. – To je ale šikovné!",
+    "ro": "- Un fluture cu lichid împotriva înghețului! s-a minunat Bob. - Ce isteț!",
+    "hu": "– Lepke fagyálló folyadékkal! – lelkendezett Bob. – De ügyes!"
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "film-ekran-cytrynek",
+     "x": 0.62,
+     "y": 0.51,
+     "k": 2.2,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.2,
+     "y": 0.68,
+     "k": 0.9,
+     "anim": [
+      "blink",
+      "joy",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- A komary? - zapytał Bob. - Latem ciągle bzyczały mi koło ucha.",
+    "en": "\"And mosquitoes?\" asked Bob. \"In summer they kept buzzing by my ear.\"",
+    "de": "„Und die Mücken?“, fragte Bob. „Im Sommer haben sie mir dauernd ums Ohr gesummt.“",
+    "es": "-¿Y los mosquitos? -preguntó Bob-. En verano no paraban de zumbarme junto a la oreja.",
+    "fr": "« Et les moustiques ? » demanda Bob. « En été, ils bourdonnaient sans arrêt près de mon oreille. »",
+    "it": "«E le zanzare?» chiese Bob. «D'estate mi ronzavano sempre vicino all'orecchio.»",
+    "pt": "- E os mosquitos? - perguntou o Bob. - No verão, estavam sempre a zumbir ao pé do meu ouvido.",
+    "nl": "‘En de muggen?’ vroeg Bob. ‘In de zomer zoemden ze steeds bij mijn oor.’",
+    "sv": "”Och myggorna?” frågade Bob. ”På sommaren surrade de hela tiden vid mitt öra.”",
+    "tr": "- Ya sivrisinekler? - diye sordu Bob. - Yazın hep kulağımın dibinde vızıldıyorlardı.",
+    "ja": "「じゃあ、カは？」と ボブは ききました。「夏は、いつも ぼくの 耳の そばで ぶーんって いっていたよ」",
+    "zh": "“那蚊子呢？”鲍勃问，“夏天它们老在我耳朵边嗡嗡叫。”",
+    "uk": "- А комарі? - запитав Боб. - Улітку вони весь час дзижчали мені біля вуха.",
+    "cs": "„A komáři?“ zeptal se Bob. „V létě mi pořád bzučeli kolem ucha.“",
+    "sk": "– A komáre? – spýtal sa Bob. – V lete mi stále bzučali pri uchu.",
+    "ro": "- Și țânțarii? a întrebat Bob. - Vara îmi bâzâiau mereu pe lângă ureche.",
+    "hu": "– És a szúnyogok? – kérdezte Bob. – Nyáron folyton a fülem mellett zümmögtek."
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "film-ekran-komary",
+     "x": 0.62,
+     "y": 0.51,
+     "k": 2.2,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.2,
+     "y": 0.68,
+     "k": 0.9,
+     "anim": [
+      "breathe",
+      "blink",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Komary-mamy chowają się w chłodnych piwnicach i w szopach - powiedział Pan Sowa. - Siedzą cichutko na ścianie i nic nie jedzą aż do wiosny.",
+    "en": "\"Mother mosquitoes hide in cool cellars and sheds,\" said Mr Owl. \"They sit very still on the wall and eat nothing until spring.\"",
+    "de": "„Die Mückenmamas verstecken sich in kühlen Kellern und Schuppen“, sagte Herr Eule. „Sie sitzen ganz still an der Wand und fressen nichts bis zum Frühling.“",
+    "es": "-Las mamás mosquito se esconden en sótanos frescos y en cobertizos -dijo el señor Búho-. Se quedan muy quietecitas en la pared y no comen nada hasta la primavera.",
+    "fr": "« Les mamans moustiques se cachent dans les caves fraîches et dans les cabanes », dit Monsieur Hibou. « Elles restent sans bouger sur le mur et ne mangent rien jusqu'au printemps. »",
+    "it": "«Le mamme zanzara si nascondono nelle cantine fresche e nelle casette degli attrezzi» disse il signor Gufo. «Stanno ferme ferme sul muro e non mangiano niente fino alla primavera.»",
+    "pt": "- As mamãs mosquito escondem-se em caves frescas e em barracões - disse o Senhor Mocho. - Ficam quietinhas na parede e não comem nada até à primavera.",
+    "nl": "‘Muggenmama’s verstoppen zich in koele kelders en schuren,’ zei meneer Uil. ‘Ze zitten heel stil op de muur en eten niets tot de lente.’",
+    "sv": "”Myggmammorna gömmer sig i svala källare och skjul”, sa Herr Uggla. ”De sitter alldeles stilla på väggen och äter ingenting ända tills det blir vår.”",
+    "tr": "- Anne sivrisinekler serin bodrumlarda ve kulübelerde saklanır - dedi Baykuş Bey. - Duvarda kıpırdamadan otururlar ve bahara kadar hiçbir şey yemezler.",
+    "ja": "「おかあさんの カは、ひんやりした 地下室や 小屋に かくれます」と フクロウさんが いいました。「かべに じっと とまって、春まで なにも 食べないのです」",
+    "zh": "“蚊子妈妈躲在凉凉的地窖和棚子里。”猫头鹰先生说，“它们静静地待在墙上，什么也不吃，一直等到春天。”",
+    "uk": "- Комарі-мами ховаються в прохолодних підвалах і сараях, - сказав пан Сова. - Сидять тихесенько на стіні й нічого не їдять аж до весни.",
+    "cs": "„Komáří maminky se schovávají v chladných sklepech a v kůlnách,“ řekl pan Sova. „Sedí tichoučce na zdi a až do jara nic nejedí.“",
+    "sk": "– Komárie mamy sa schovávajú v chladných pivniciach a v kôlňach – povedal pán Sova. – Sedia potichučky na stene a nič nejedia až do jari.",
+    "ro": "- Țânțarii-mămici se ascund în pivnițe și magazii răcoroase, a spus Domnul Bufniță. - Stau liniștiți pe perete și nu mănâncă nimic până la primăvară.",
+    "hu": "– A szúnyoganyukák hűvös pincékben és fészerekben bújnak el – mondta Bagoly úr. – Csendben ülnek a falon, és semmit sem esznek egészen tavaszig."
+   },
+   "background": "winter-dusk",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.82,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "owl",
+     "x": 0.8,
+     "y": 0.28,
+     "k": 0.5,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "film-ekran-komary",
+     "x": 0.4,
+     "y": 0.51,
+     "k": 2.2,
+     "anim": []
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "A muchy? Niektóre muchy zimują na strychu, w małych zakamarkach. Wszystkie razem.",
+    "en": "And flies? Some flies spend the winter in the attic, in little nooks. All together.",
+    "de": "Und die Fliegen? Manche Fliegen überwintern auf dem Dachboden, in kleinen Ritzen und Winkeln. Alle zusammen.",
+    "es": "¿Y las moscas? Algunas moscas pasan el invierno en el desván, en rinconcitos pequeños. Todas juntas.",
+    "fr": "Et les mouches ? Certaines mouches passent l'hiver au grenier, dans de petits recoins. Toutes ensemble.",
+    "it": "E le mosche? Alcune mosche passano l'inverno in soffitta, in piccoli angolini. Tutte insieme.",
+    "pt": "E as moscas? Algumas moscas passam o inverno no sótão, em cantinhos pequenos. Todas juntas.",
+    "nl": "En de vliegen? Sommige vliegen overwinteren op zolder, in kleine hoekjes. Allemaal samen.",
+    "sv": "Och flugorna? En del flugor övervintrar på vinden, i små skrymslen. Alla tillsammans.",
+    "tr": "Ya sinekler? Bazı sinekler kışı tavan arasında, küçük köşelerde geçirir. Hepsi bir arada.",
+    "ja": "じゃあ、ハエは？ ハエの なかには、やねうらの 小さな すきまで 冬を こすものも います。みんな いっしょに。",
+    "zh": "那苍蝇呢？有些苍蝇在阁楼上的小角落里过冬。大家在一起。",
+    "uk": "А мухи? Деякі мухи зимують на горищі, у маленьких закутках. Усі разом.",
+    "cs": "A mouchy? Některé mouchy přezimují na půdě, v malých skulinkách. Všechny pohromadě.",
+    "sk": "A muchy? Niektoré muchy prezimujú na povale, v malých kútikoch. Všetky spolu.",
+    "ro": "Dar muștele? Unele muște iernează în pod, în colțișoare mici. Toate împreună.",
+    "hu": "És a legyek? Némelyik légy a padláson telel, kis zugokban. Mind együtt."
+   },
+   "background": "winter-dusk",
+   "layers": [
+    {
+     "picture": "film-ekran-muchy",
+     "x": 0.5,
+     "y": 0.51,
+     "k": 2.5,
+     "anim": []
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Inne czekają w ziemi jako poczwarki, takie małe brązowe ziarenka. Wiosną wyjdą z nich nowe muchy.",
+    "en": "Others wait in the ground as pupae, like little brown seeds. In spring, new flies will come out of them.",
+    "de": "Andere warten in der Erde als Puppen, wie kleine braune Körnchen. Im Frühling schlüpfen daraus neue Fliegen.",
+    "es": "Otras esperan en la tierra como pupas, como semillitas marrones. En primavera saldrán de ellas moscas nuevas.",
+    "fr": "D'autres attendent dans la terre sous forme de pupes, comme de petites graines brunes. Au printemps, de nouvelles mouches en sortiront.",
+    "it": "Altre aspettano sotto terra come pupe, come piccoli semini marroni. In primavera ne usciranno mosche nuove.",
+    "pt": "Outras esperam na terra como pupas, parecidas com sementinhas castanhas. Na primavera, delas vão sair moscas novas.",
+    "nl": "Andere wachten in de grond als pop, net kleine bruine zaadjes. In de lente komen er nieuwe vliegen uit.",
+    "sv": "Andra väntar i jorden som puppor, som små bruna frön. På våren kommer nya flugor ut ur dem.",
+    "tr": "Diğerleri toprakta pupa olarak bekler, küçük kahverengi tohumlar gibi. İlkbaharda onlardan yeni sinekler çıkar.",
+    "ja": "ほかの ハエは、さなぎに なって 土の 中で まっています。小さな ちゃいろの たねの ような さなぎです。春に なると、そこから あたらしい ハエが 出てきます。",
+    "zh": "还有一些苍蝇变成蛹，在土里等着，就像一颗颗棕色的小种子。到了春天，新的苍蝇会从里面钻出来。",
+    "uk": "Інші чекають у землі лялечками, схожими на маленькі коричневі зернятка. Навесні з них вийдуть нові мухи.",
+    "cs": "Jiné čekají v zemi jako kukly, takové malé hnědé zrníčko. Na jaře z nich vylezou nové mouchy.",
+    "sk": "Iné čakajú v zemi ako kukly, také malé hnedé zrniečka. Na jar z nich vyjdú nové muchy.",
+    "ro": "Altele așteaptă în pământ ca pupe, ca niște semințe mici și maronii. Primăvara, din ele vor ieși muște noi.",
+    "hu": "Mások bábként várnak a földben, olyanok, mint az apró barna magocskák. Tavasszal új legyek bújnak ki belőlük."
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.82,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "owl",
+     "x": 0.8,
+     "y": 0.28,
+     "k": 0.5,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "picture": "film-ekran-poczwarki",
+     "x": 0.4,
+     "y": 0.51,
+     "k": 2.2,
+     "anim": []
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- A pająk? - zapytał Bob bardzo pewnym głosem. - On też jest owadem, prawda?",
+    "en": "\"And the spider?\" asked Bob in a very sure voice. \"He's an insect too, isn't he?\"",
+    "de": "„Und die Spinne?“, fragte Bob ganz sicher. „Die ist doch auch ein Insekt, oder?“",
+    "es": "-¿Y la araña? -preguntó Bob con voz muy segura-. También es un insecto, ¿verdad?",
+    "fr": "« Et l'araignée ? » demanda Bob d'une voix très sûre. « C'est un insecte, elle aussi, n'est-ce pas ? »",
+    "it": "«E il ragno?» chiese Bob con voce molto sicura. «Anche lui è un insetto, vero?»",
+    "pt": "- E a aranha? - perguntou o Bob, com uma voz muito segura. - Também é um inseto, não é?",
+    "nl": "‘En de spin?’ vroeg Bob heel zeker. ‘Die is toch ook een insect?’",
+    "sv": "”Och spindeln?” frågade Bob med mycket säker röst. ”Den är också en insekt, eller hur?”",
+    "tr": "- Ya örümcek? - diye sordu Bob çok emin bir sesle. - O da bir böcek, değil mi?",
+    "ja": "「じゃあ、クモは？」と ボブは じしん たっぷりに ききました。「クモも 虫だよね？」",
+    "zh": "“那蜘蛛呢？”鲍勃很有把握地问，“它也是昆虫，对吧？”",
+    "uk": "- А павук? - дуже впевнено запитав Боб. - Він теж комаха, правда?",
+    "cs": "„A pavouk?“ zeptal se Bob velmi jistým hlasem. „To je taky hmyz, viď?“",
+    "sk": "– A pavúk? – spýtal sa Bob veľmi istým hlasom. – Aj on je hmyz, však?",
+    "ro": "- Și păianjenul? a întrebat Bob cu o voce foarte sigură. - Și el e insectă, nu-i așa?",
+    "hu": "– És a pók? – kérdezte Bob nagyon magabiztosan. – Ő is rovar, ugye?"
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "film-ekran-pajak",
+     "x": 0.62,
+     "y": 0.51,
+     "k": 2.2,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.2,
+     "y": 0.68,
+     "k": 0.9,
+     "anim": [
+      "blink",
+      "joy",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Nie! Policz jego nóżki - uśmiechnął się Pan Sowa. - Pająk ma osiem nóżek, a owad tylko sześć. Pająk to nie owad.",
+    "en": "\"No! Count his legs,\" smiled Mr Owl. \"A spider has eight legs, and an insect has only six. A spider isn't an insect.\"",
+    "de": "„Nein! Zähl mal ihre Beinchen“, lächelte Herr Eule. „Eine Spinne hat acht Beinchen, ein Insekt nur sechs. Eine Spinne ist kein Insekt.“",
+    "es": "-¡No! Cuéntale las patitas -sonrió el señor Búho-. La araña tiene ocho patitas, y un insecto solo seis. La araña no es un insecto.",
+    "fr": "« Non ! Compte ses pattes », sourit Monsieur Hibou. « L'araignée a huit pattes, et l'insecte seulement six. L'araignée n'est pas un insecte. »",
+    "it": "«No! Contagli le zampette» sorrise il signor Gufo. «Il ragno ha otto zampette, l'insetto solo sei. Il ragno non è un insetto.»",
+    "pt": "- Não! Conta-lhe as patas - sorriu o Senhor Mocho. - A aranha tem oito patinhas, e um inseto só tem seis. A aranha não é um inseto.",
+    "nl": "‘Nee! Tel zijn pootjes maar,’ glimlachte meneer Uil. ‘Een spin heeft acht pootjes, en een insect maar zes. Een spin is geen insect.’",
+    "sv": "”Nej! Räkna benen”, log Herr Uggla. ”En spindel har åtta ben, och en insekt har bara sex. En spindel är inte en insekt.”",
+    "tr": "- Hayır! Bacaklarını say - diye gülümsedi Baykuş Bey. - Örümceğin sekiz bacağı vardır, böceğin ise yalnızca altı. Örümcek böcek değildir.",
+    "ja": "「いいえ！ あしを かぞえてごらん」と フクロウさんは にっこりしました。「クモの あしは 8本、虫の あしは 6本だけ。クモは 虫では ないのですよ」",
+    "zh": "“不是！数数它的腿吧。”猫头鹰先生笑了，“蜘蛛有八条腿，昆虫只有六条腿。蜘蛛不是昆虫。”",
+    "uk": "- Ні! Порахуй його ніжки, - усміхнувся пан Сова. - У павука вісім ніжок, а в комахи лише шість. Павук - не комаха.",
+    "cs": "„Ne! Spočítej mu nožičky,“ usmál se pan Sova. „Pavouk má osm nožiček a hmyz jenom šest. Pavouk není hmyz.“",
+    "sk": "– Nie! Spočítaj mu nožičky – usmial sa pán Sova. – Pavúk má osem nožičiek a hmyz iba šesť. Pavúk nie je hmyz.",
+    "ro": "- Nu! Numără-i piciorușele, a zâmbit Domnul Bufniță. - Păianjenul are opt piciorușe, iar insecta doar șase. Păianjenul nu e insectă.",
+    "hu": "– Nem! Számold meg a lábacskáit – mosolygott Bagoly úr. – A póknak nyolc lába van, a rovarnak csak hat. A pók nem rovar."
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.82,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "owl",
+     "x": 0.8,
+     "y": 0.28,
+     "k": 0.5,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "film-ekran-nozki",
+     "x": 0.4,
+     "y": 0.51,
+     "k": 2.2,
+     "anim": []
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "Ale pająki też umieją przeczekać zimę. Chowają się pod suchymi liśćmi, a śnieg przykrywa je jak kołderka.",
+    "en": "But spiders know how to wait out the winter too. They hide under dry leaves, and the snow covers them like a blanket.",
+    "de": "Aber auch Spinnen wissen, wie man den Winter übersteht. Sie verstecken sich unter trockenem Laub, und der Schnee deckt sie zu wie eine Bettdecke.",
+    "es": "Pero las arañas también saben esperar a que pase el invierno. Se esconden bajo las hojas secas, y la nieve las cubre como una mantita.",
+    "fr": "Mais les araignées savent, elles aussi, attendre la fin de l'hiver. Elles se cachent sous les feuilles sèches, et la neige les recouvre comme une couverture.",
+    "it": "Ma anche i ragni sanno aspettare che passi l'inverno. Si nascondono sotto le foglie secche, e la neve li copre come una copertina.",
+    "pt": "Mas as aranhas também sabem esperar que o inverno passe. Escondem-se debaixo das folhas secas, e a neve cobre-as como um cobertor.",
+    "nl": "Maar ook spinnen weten hoe ze de winter doorkomen. Ze verstoppen zich onder droge bladeren, en de sneeuw bedekt ze als een dekentje.",
+    "sv": "Men spindlarna kan också vänta ut vintern. De gömmer sig under torra löv, och snön täcker dem som ett täcke.",
+    "tr": "Ama örümcekler de kışı atlatmayı bilir. Kuru yaprakların altına saklanırlar, kar da onları bir yorgan gibi örter.",
+    "ja": "でも、クモも 冬を じょうずに こせます。かれた はっぱの 下に かくれると、雪が おふとんの ように かぶさって くれるのです。",
+    "zh": "不过，蜘蛛也会等冬天过去。它们躲在干树叶下面，雪像小被子一样盖着它们。",
+    "uk": "Але павуки теж уміють перечекати зиму. Вони ховаються під сухим листям, а сніг укриває їх, як ковдрочка.",
+    "cs": "Ale i pavouci umějí zimu přečkat. Schovávají se pod suchým listím a sníh je přikryje jako peřinka.",
+    "sk": "Ale aj pavúky vedia prečkať zimu. Schovávajú sa pod suchými listami a sneh ich prikryje ako perinka.",
+    "ro": "Dar și păianjenii știu să aștepte să treacă iarna. Se ascund sub frunze uscate, iar zăpada îi acoperă ca o plăpumioară.",
+    "hu": "De a pókok is át tudják vészelni a telet. Száraz levelek alá bújnak, és a hó betakarja őket, mint egy paplan."
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "film-ekran-pajak-spi",
+     "x": 0.5,
+     "y": 0.51,
+     "k": 2.5,
+     "anim": []
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "A maleńkie pajączki czekają na wiosnę w miękkim woreczku z pajęczyny.",
+    "en": "And tiny baby spiders wait for spring in a soft little bag made of silk.",
+    "de": "Und die winzigen Spinnenkinder warten auf den Frühling in einem weichen Säckchen aus Spinnenseide.",
+    "es": "Y las arañitas muy pequeñas esperan la primavera en una bolsita suave de seda.",
+    "fr": "Et les toutes petites araignées attendent le printemps dans un petit sac tout doux, fait de soie.",
+    "it": "E i ragnetti piccoli piccoli aspettano la primavera in un morbido sacchettino di seta.",
+    "pt": "E as aranhinhas bebés esperam pela primavera num saquinho macio feito de seda.",
+    "nl": "En piepkleine spinnetjes wachten op de lente in een zacht zakje van spinrag.",
+    "sv": "Och de pyttesmå spindelungarna väntar på våren i en mjuk liten påse av spindeltråd.",
+    "tr": "Minicik yavru örümcekler ise baharı ağdan yapılmış yumuşacık küçük bir kesecikte bekler.",
+    "ja": "そして、小さな クモの 赤ちゃんたちは、クモの 糸で できた やわらかい ふくろの 中で 春を まっています。",
+    "zh": "小小的蜘蛛宝宝，在软软的丝做的小袋子里等春天。",
+    "uk": "А крихітні павученята чекають на весну в м'якому мішечку з павутини.",
+    "cs": "A maličká pavoučí mláďátka čekají na jaro v měkkém pytlíčku z pavučiny.",
+    "sk": "A malilinké pavúčiky čakajú na jar v mäkkom vrecúšku z pavučiny.",
+    "ro": "Iar puii mititei de păianjen așteaptă primăvara într-un săculeț moale, țesut din fir de păianjen.",
+    "hu": "Az apró pókocskák pedig egy puha, pókfonálból szőtt kis zsákocskában várják a tavaszt."
+   },
+   "background": "winter-snow",
+   "layers": [
+    {
+     "picture": "film-ekran-woreczek",
+     "x": 0.5,
+     "y": 0.51,
+     "k": 2.5,
+     "anim": []
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "Zaczęło się ściemniać. - To może ktoś śpi też w moim ogrodzie? - zapytał Bob.",
+    "en": "It began to get dark. \"So maybe someone is sleeping in my garden too?\" asked Bob.",
+    "de": "Es wurde langsam dunkel. „Schläft vielleicht auch in meinem Garten jemand?“, fragte Bob.",
+    "es": "Empezó a oscurecer. -¿Entonces quizá alguien duerme también en mi jardín? -preguntó Bob.",
+    "fr": "La nuit commençait à tomber. « Alors, quelqu'un dort peut-être aussi dans mon jardin ? » demanda Bob.",
+    "it": "Cominciava a fare buio. «Allora forse qualcuno dorme anche nel mio giardino?» chiese Bob.",
+    "pt": "Começou a escurecer. - Então, se calhar, também há alguém a dormir no meu jardim? - perguntou o Bob.",
+    "nl": "Het begon donker te worden. ‘Slaapt er dan misschien ook iemand in mijn tuin?’ vroeg Bob.",
+    "sv": "Det började skymma. ”Sover det kanske någon i min trädgård också?” frågade Bob.",
+    "tr": "Hava kararmaya başladı. - Belki benim bahçemde de uyuyan biri vardır? - diye sordu Bob.",
+    "ja": "あたりが くらく なってきました。「じゃあ、ぼくの にわにも だれか ねているのかな？」と ボブは ききました。",
+    "zh": "天慢慢黑了。“那我的花园里，是不是也有谁在睡觉呀？”鲍勃问。",
+    "uk": "Почало смеркати. - То, може, хтось спить і в моєму саду? - запитав Боб.",
+    "cs": "Začalo se stmívat. „Spí možná někdo i v mé zahradě?“ zeptal se Bob.",
+    "sk": "Začalo sa stmievať. – Tak možno niekto spí aj v mojej záhrade? – spýtal sa Bob.",
+    "ro": "A început să se întunece. - Atunci poate doarme cineva și în grădina mea? a întrebat Bob.",
+    "hu": "Kezdett sötétedni. – Akkor talán az én kertemben is alszik valaki? – kérdezte Bob."
+   },
+   "background": "winter-dusk",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.74,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "owl",
+     "x": 0.72,
+     "y": 0.28,
+     "k": 0.5,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "picture": "kupka-lisci",
+     "x": 0.5,
+     "y": 0.76,
+     "k": 0.8
+    },
+    {
+     "picture": "bazant",
+     "x": 0.22,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Na pewno - powiedział Pan Sowa. - W tej kupce liści i w suchych łodygach śpią owady i pająki. To ich zimowy domek.",
+    "en": "\"Surely,\" said Mr Owl. \"Insects and spiders are sleeping in this pile of leaves and in the dry stems. It's their winter home.\"",
+    "de": "„Ganz bestimmt“, sagte Herr Eule. „In diesem Laubhaufen und in den trockenen Stängeln schlafen Insekten und Spinnen. Das ist ihr Winterhäuschen.“",
+    "es": "-Seguro que sí -dijo el señor Búho-. En este montoncito de hojas y en los tallos secos duermen insectos y arañas. Es su casita de invierno.",
+    "fr": "« Bien sûr », dit Monsieur Hibou. « Dans ce tas de feuilles et dans les tiges sèches, des insectes et des araignées dorment. C'est leur maison d'hiver. »",
+    "it": "«Di sicuro» disse il signor Gufo. «In questo mucchio di foglie e negli steli secchi dormono insetti e ragni. È la loro casetta d'inverno.»",
+    "pt": "- Com certeza - disse o Senhor Mocho. - Neste monte de folhas e nos caules secos dormem insetos e aranhas. É a casinha de inverno deles.",
+    "nl": "‘Vast en zeker,’ zei meneer Uil. ‘In dit hoopje bladeren en in de droge stengels slapen insecten en spinnen. Dat is hun winterhuisje.’",
+    "sv": "”Helt säkert”, sa Herr Uggla. ”I den här lövhögen och i de torra stjälkarna sover insekter och spindlar. Det är deras vinterhus.”",
+    "tr": "- Elbette - dedi Baykuş Bey. - Şu yaprak yığınında ve kuru saplarda böcekler ve örümcekler uyuyor. Burası onların kış evi.",
+    "ja": "「きっと いますよ」と フクロウさんが いいました。「この はっぱの 山や、かれた くきの 中で、虫や クモが ねむっています。ここが みんなの 冬の おうちなのです」",
+    "zh": "“一定有。”猫头鹰先生说，“这堆树叶里，还有干干的草茎里，都睡着昆虫和蜘蛛。这是它们冬天的小家。”",
+    "uk": "- Звісно, - сказав пан Сова. - У цій купці листя і в сухих стеблинах сплять комахи й павуки. Це їхній зимовий будиночок.",
+    "cs": "„Určitě,“ řekl pan Sova. „V téhle hromádce listí a v suchých stoncích spí hmyz a pavouci. To je jejich zimní domeček.“",
+    "sk": "– Určite – povedal pán Sova. – V tejto kôpke lístia a v suchých stonkách spí hmyz aj pavúky. To je ich zimný domček.",
+    "ro": "- Sigur că da, a spus Domnul Bufniță. - În grămada asta de frunze și în tulpinile uscate dorm insecte și păianjeni. E căsuța lor de iarnă.",
+    "hu": "– Biztosan – mondta Bagoly úr. – Ebben a levélkupacban és a száraz szárakban rovarok és pókok alszanak. Ez a téli házikójuk."
+   },
+   "background": "winter-dusk",
+   "layers": [
+    {
+     "picture": "film-ekran-biedronki",
+     "x": 0.3,
+     "y": 0.51,
+     "k": 1.8,
+     "anim": []
+    },
+    {
+     "picture": "film-ekran-pajak-spi",
+     "x": 0.7,
+     "y": 0.51,
+     "k": 1.8,
+     "anim": []
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- A pamiętasz, Bobie? Ile nóżek ma pająk?",
+    "en": "\"Do you remember, Bob? How many legs does a spider have?\"",
+    "de": "„Weißt du noch, Bob? Wie viele Beinchen hat eine Spinne?“",
+    "es": "-¿Te acuerdas, Bob? ¿Cuántas patitas tiene la araña?",
+    "fr": "« Tu t'en souviens, Bob ? Combien de pattes a l'araignée ? »",
+    "it": "«Ti ricordi, Bob? Quante zampette ha il ragno?»",
+    "pt": "- E lembras-te, Bob? Quantas patas tem uma aranha?",
+    "nl": "‘Weet je het nog, Bob? Hoeveel pootjes heeft een spin?’",
+    "sv": "”Kommer du ihåg, Bob? Hur många ben har en spindel?”",
+    "tr": "- Hatırlıyor musun, Bob? Örümceğin kaç bacağı var?",
+    "ja": "「ねえ、ボブ、おぼえていますか？ クモの あしは なん本でしたか？」",
+    "zh": "“鲍勃，你还记得吗？蜘蛛有几条腿？”",
+    "uk": "- А ти пам'ятаєш, Бобе? Скільки ніжок у павука?",
+    "cs": "„A pamatuješ si, Bobe? Kolik nožiček má pavouk?“",
+    "sk": "– A pamätáš si, Bob? Koľko nožičiek má pavúk?",
+    "ro": "- Îți mai amintești, Bob? Câte piciorușe are păianjenul?",
+    "hu": "– Emlékszel még, Bob? Hány lába van a póknak?"
+   },
+   "background": "winter-dusk",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.82,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "owl",
+     "x": 0.8,
+     "y": 0.28,
+     "k": 0.5,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "film-ekran-pajak",
+     "x": 0.4,
+     "y": 0.51,
+     "k": 2.2,
+     "anim": []
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Osiem! - zawołał Bob. I zaraz zasłonił dziób skrzydłem. - Ćśś... osiem - szepnął.",
+    "en": "\"Eight!\" called Bob. Then he quickly covered his beak with his wing. \"Shh... eight,\" he whispered.",
+    "de": "„Acht!“, rief Bob. Und schnell hielt er sich den Flügel vor den Schnabel. „Pssst … acht“, flüsterte er.",
+    "es": "-¡Ocho! -exclamó Bob. Y enseguida se tapó el pico con el ala-. Chis... ocho -susurró.",
+    "fr": "« Huit ! » s'écria Bob. Puis il cacha vite son bec sous son aile. « Chut... huit », chuchota-t-il.",
+    "it": "«Otto!» esclamò Bob. E subito si coprì il becco con l'ala. «Sss... otto» sussurrò.",
+    "pt": "- Oito! - exclamou o Bob. E logo tapou o bico com a asa. - Chiu... oito - sussurrou.",
+    "nl": "‘Acht!’ riep Bob. En meteen hield hij zijn vleugel voor zijn snavel. ‘Sst... acht,’ fluisterde hij.",
+    "sv": "”Åtta!” ropade Bob. Sedan höll han snabbt vingen för näbben. ”Sch... åtta”, viskade han.",
+    "tr": "- Sekiz! - diye seslendi Bob. Sonra hemen kanadıyla gagasını kapattı. - Şşş... sekiz - diye fısıldadı.",
+    "ja": "「8本！」と ボブは 大きな こえで いいました。そして すぐに、はねで くちばしを おさえました。「しーっ……8本」と ささやきました。",
+    "zh": "“八条！”鲍勃大声说。他马上用翅膀捂住了嘴巴。“嘘……八条。”他小声说。",
+    "uk": "- Вісім! - гукнув Боб. І одразу прикрив дзьоба крилом. - Цсс... вісім, - прошепотів він.",
+    "cs": "„Osm!“ zavolal Bob. A hned si zakryl zobák křídlem. „Pšš… osm,“ zašeptal.",
+    "sk": "– Osem! – zvolal Bob. A hneď si zakryl zobák krídlom. – Pst... osem – zašepkal.",
+    "ro": "- Opt! a strigat Bob. Și imediat și-a acoperit ciocul cu aripa. - Șșș... opt, a șoptit el.",
+    "hu": "– Nyolc! – kiáltotta Bob. Aztán gyorsan eltakarta a csőrét a szárnyával. – Pszt... nyolc – suttogta."
+   },
+   "background": "winter-dusk",
+   "layers": [
+    {
+     "picture": "film-ekran-pajak-osiem",
+     "x": 0.62,
+     "y": 0.51,
+     "k": 2.2,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.2,
+     "y": 0.68,
+     "k": 0.9,
+     "anim": [
+      "blink",
+      "joy",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- Brawo! - szepnął Pan Sowa. - Zimą nie budzimy śpiących owadów. Niech sobie spokojnie odpoczywają.",
+    "en": "\"Well done!\" whispered Mr Owl. \"In winter we don't wake sleeping insects. Let them rest quietly.\"",
+    "de": "„Gut gemacht!“, flüsterte Herr Eule. „Im Winter wecken wir schlafende Insekten nicht. Sie sollen sich in Ruhe ausruhen.“",
+    "es": "-¡Muy bien! -susurró el señor Búho-. En invierno no despertamos a los insectos que duermen. Dejemos que descansen tranquilos.",
+    "fr": "« Bravo ! » chuchota Monsieur Hibou. « L'hiver, on ne réveille pas les insectes qui dorment. Laissons-les se reposer tranquillement. »",
+    "it": "«Bravo!» sussurrò il signor Gufo. «D'inverno non svegliamo gli insetti che dormono. Lasciamoli riposare in pace.»",
+    "pt": "- Muito bem! - sussurrou o Senhor Mocho. - No inverno, não acordamos os insetos que estão a dormir. Deixemo-los descansar em paz.",
+    "nl": "‘Goed zo!’ fluisterde meneer Uil. ‘In de winter maken we slapende insecten niet wakker. Laat ze maar rustig uitrusten.’",
+    "sv": "”Bra!” viskade Herr Uggla. ”På vintern väcker vi inte sovande insekter. Låt dem vila i lugn och ro.”",
+    "tr": "- Aferin! - diye fısıldadı Baykuş Bey. - Kışın uyuyan böcekleri uyandırmayız. Bırakalım rahat rahat dinlensinler.",
+    "ja": "「よく できました！」と フクロウさんは ささやきました。「冬は、ねむっている 虫を おこさないのです。しずかに 休ませて あげましょうね」",
+    "zh": "“真棒！”猫头鹰先生小声说，“冬天，我们不吵醒睡觉的昆虫。让它们安安静静地休息吧。”",
+    "uk": "- Молодець! - прошепотів пан Сова. - Узимку ми не будимо сплячих комах. Нехай собі спокійно відпочивають.",
+    "cs": "„Výborně!“ zašeptal pan Sova. „V zimě spící hmyz nebudíme. Ať si v klidu odpočívá.“",
+    "sk": "– Výborne! – zašepkal pán Sova. – V zime spiaci hmyz nebudíme. Nech si pokojne odpočíva.",
+    "ro": "- Bravo! a șoptit Domnul Bufniță. - Iarna nu trezim insectele care dorm. Să se odihnească în liniște.",
+    "hu": "– Ügyes vagy! – suttogta Bagoly úr. – Télen nem ébresztjük fel az alvó rovarokat. Hadd pihenjenek nyugodtan."
+   },
+   "background": "winter-dusk",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.74,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "owl",
+     "x": 0.72,
+     "y": 0.28,
+     "k": 0.5,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "kupka-lisci",
+     "x": 0.5,
+     "y": 0.76,
+     "k": 0.8
+    },
+    {
+     "picture": "bazant",
+     "x": 0.22,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "- A jeśli w ciepłym domu znajdziesz śpiącego motyla, poproś dorosłego, żeby przeniósł go do chłodnej szopy.",
+    "en": "\"And if you find a sleeping butterfly in a warm house, ask a grown-up to carry it to a cool shed.\"",
+    "de": "„Und wenn du in einem warmen Haus einen schlafenden Schmetterling findest, bitte einen Erwachsenen, ihn in einen kühlen Schuppen zu bringen.“",
+    "es": "-Y si en una casa calentita encuentras una mariposa dormida, pídele a un adulto que la lleve a un cobertizo fresco.",
+    "fr": "« Et si tu trouves un papillon endormi dans une maison chaude, demande à un adulte de le porter dans une cabane fraîche. »",
+    "it": "«E se in una casa calda trovi una farfalla addormentata, chiedi a un grande di portarla in una casetta degli attrezzi fresca.»",
+    "pt": "- E se encontrares uma borboleta a dormir numa casa quentinha, pede a um adulto que a leve para um barracão fresco.",
+    "nl": "‘En vind je in een warm huis een slapende vlinder, vraag dan een grote mens om hem naar een koele schuur te brengen.’",
+    "sv": "”Och om du hittar en sovande fjäril i ett varmt hus, be en vuxen att bära ut den till ett svalt skjul.”",
+    "tr": "- Sıcak bir evde uyuyan bir kelebek bulursan, bir büyüğünden onu serin bir kulübeye taşımasını iste.",
+    "ja": "「それから、あたたかい おうちの 中で ねむっている チョウを 見つけたら、おとなの 人に たのんで、ひんやりした 小屋へ はこんで もらいましょう」",
+    "zh": "“要是你在暖和的房子里发现一只睡着的蝴蝶，就请大人把它送到凉快的棚子里去。”",
+    "uk": "- А якщо в теплому домі знайдеш сплячого метелика, попроси дорослого перенести його в прохолодний сарай.",
+    "cs": "„A když v teplém domě najdeš spícího motýla, popros dospělého, ať ho přenese do chladné kůlny.“",
+    "sk": "– A keď v teplom dome nájdeš spiaceho motýľa, popros dospelého, aby ho preniesol do chladnej kôlne.",
+    "ro": "- Iar dacă găsești un fluture adormit într-o casă caldă, roagă un adult să-l ducă într-o magazie răcoroasă.",
+    "hu": "– Ha pedig egy meleg házban alvó lepkét találsz, kérj meg egy felnőttet, hogy vigye át egy hűvös fészerbe."
+   },
+   "background": "winter-dusk",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.82,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "owl",
+     "x": 0.8,
+     "y": 0.28,
+     "k": 0.5,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "film-ekran-pawik-zlozony",
+     "x": 0.4,
+     "y": 0.51,
+     "k": 2.2,
+     "anim": []
+    }
+   ],
+   "sparkles": "snow"
+  },
+  {
+   "text": {
+    "pl": "Zrobiło się ciemno. Bob usiadł w swoim gnieździe. - Pa, pa, owady - szepnął. - Do zobaczenia wiosną.",
+    "en": "It grew dark. Bob settled into his nest. \"Bye-bye, insects,\" he whispered. \"See you in spring.\"",
+    "de": "Es war dunkel geworden. Bob setzte sich in sein Nest. „Tschüss, ihr Insekten“, flüsterte er. „Bis zum Frühling.“",
+    "es": "Se hizo de noche. Bob se acomodó en su nido. -Adiós, insectos -susurró-. Hasta la primavera.",
+    "fr": "Il faisait nuit. Bob s'installa dans son nid. « Au revoir, les insectes », chuchota-t-il. « À bientôt, au printemps. »",
+    "it": "Si fece buio. Bob si sistemò nel suo nido. «Ciao ciao, insetti» sussurrò. «Ci vediamo in primavera.»",
+    "pt": "Ficou escuro. O Bob aconchegou-se no seu ninho. - Adeus, insetos - sussurrou. - Até à primavera.",
+    "nl": "Het werd donker. Bob ging in zijn nest zitten. ‘Dag, dag, insecten,’ fluisterde hij. ‘Tot in de lente.’",
+    "sv": "Det blev mörkt. Bob satte sig till rätta i sitt bo. ”Hej då, insekter”, viskade han. ”Vi ses i vår.”",
+    "tr": "Hava karardı. Bob yuvasına yerleşti. - Hoşça kalın, böcekler - diye fısıldadı. - Baharda görüşürüz.",
+    "ja": "あたりは まっくらに なりました。ボブは じぶんの すに すわりました。「バイバイ、虫さんたち」と ボブは ささやきました。「また 春に あおうね」",
+    "zh": "天黑了。鲍勃在自己的窝里坐好。“拜拜，昆虫们。”他小声说，“春天见。”",
+    "uk": "Стало темно. Боб умостився у своєму гнізді. - Па-па, комахи, - прошепотів він. - До зустрічі навесні.",
+    "cs": "Setmělo se. Bob se uvelebil ve svém hnízdě. „Pa, pa, hmyzáčci,“ zašeptal. „Uvidíme se na jaře.“",
+    "sk": "Zotmelo sa. Bob si sadol do svojho hniezda. – Pá, pá, hmyz – zašepkal. – Dovidenia na jar.",
+    "ro": "S-a făcut întuneric. Bob s-a așezat în cuibul lui. - Pa, pa, insectelor, a șoptit el. - Ne vedem la primăvară.",
+    "hu": "Besötétedett. Bob letelepedett a fészkébe. – Szia, szia, rovarok – suttogta. – Tavasszal találkozunk."
+   },
+   "background": "winter-night",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.74,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "owl",
+     "x": 0.72,
+     "y": 0.28,
+     "k": 0.5,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.36,
+     "y": 0.75,
+     "k": 1
+    },
+    {
+     "picture": "bazant",
+     "x": 0.36,
+     "y": 0.7,
+     "k": 0.85,
+     "anim": [
+      "breathe",
+      "sleepy",
+      "talk"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.36,
+     "y": 0.75,
+     "k": 1,
+     "front": 60
+    }
+   ],
+   "sparkles": "stars"
+  },
+  {
+   "text": {
+    "pl": "Pan Sowa cicho pohukiwał na gałęzi. A Bob nastroszył piórka, zamknął oczy i zasnął. Cicho, cichutko.",
+    "en": "Mr Owl hooted softly on his branch. And Bob fluffed up his feathers, closed his eyes and fell asleep. Quiet, so quiet.",
+    "de": "Herr Eule schuhute leise auf seinem Ast. Und Bob plusterte seine Federn auf, schloss die Augen und schlief ein. Still, ganz still.",
+    "es": "El señor Búho ululaba bajito en su rama. Y Bob ahuecó las plumas, cerró los ojos y se durmió. Silencio, mucho silencio.",
+    "fr": "Monsieur Hibou hululait doucement sur sa branche. Et Bob gonfla ses plumes, ferma les yeux et s'endormit. Chut, tout doux.",
+    "it": "Il signor Gufo bubolava piano sul suo ramo. E Bob arruffò le piume, chiuse gli occhi e si addormentò. Silenzio, che silenzio.",
+    "pt": "O Senhor Mocho piava baixinho no seu ramo. E o Bob eriçou as penas, fechou os olhos e adormeceu. Quietinho, tão quietinho.",
+    "nl": "Meneer Uil oehoede zachtjes op zijn tak. En Bob zette zijn veertjes op, deed zijn ogen dicht en viel in slaap. Stil, heel stil.",
+    "sv": "Herr Uggla hoade stilla på sin gren. Och Bob burrade upp fjädrarna, blundade och somnade. Tyst, så tyst.",
+    "tr": "Baykuş Bey dalında usul usul ötüyordu. Bob da tüylerini kabarttı, gözlerini kapadı ve uykuya daldı. Sessiz, çok sessiz.",
+    "ja": "フクロウさんは えだの 上で、ほう、ほう、と しずかに なきました。ボブは はねを ふくらませて、目を とじて、ねむりました。しーん。しずか、しずか。",
+    "zh": "猫头鹰先生在树枝上轻轻地咕咕叫。鲍勃把羽毛蓬起来，闭上眼睛，睡着了。安静，静悄悄。",
+    "uk": "Пан Сова тихенько ухкав на гілці. А Боб настовбурчив пір'ячко, заплющив очі й заснув. Тихо, тихесенько.",
+    "cs": "Pan Sova potichu houkal na větvi. A Bob si načepýřil peříčka, zavřel oči a usnul. Ticho, tichoučko.",
+    "sk": "Pán Sova potichu húkal na konári. A Bob si načuchral pierka, zavrel oči a zaspal. Ticho, tichučko.",
+    "ro": "Domnul Bufniță huhuia încet pe creangă. Iar Bob și-a zburlit penele, a închis ochii și a adormit. Liniște, liniștiță.",
+    "hu": "Bagoly úr halkan huhogott az ágon. Bob pedig felborzolta a tollát, lehunyta a szemét, és elaludt. Csend, nagy-nagy csend."
+   },
+   "background": "winter-night",
+   "layers": [
+    {
+     "picture": "jablon-zima",
+     "x": 0.74,
+     "y": 0.52,
+     "k": 1.1
+    },
+    {
+     "picture": "owl",
+     "x": 0.72,
+     "y": 0.28,
+     "k": 0.5,
+     "anim": [
+      "blink"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.36,
+     "y": 0.75,
+     "k": 1
+    },
+    {
+     "picture": "bazant",
+     "x": 0.36,
+     "y": 0.7,
+     "k": 0.85,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.36,
+     "y": 0.75,
+     "k": 1,
+     "front": 60
+    }
+   ],
+   "sparkles": "snow"
+  }
+ ],
+ "end": {
+  "pl": "Śpijcie spokojnie, owady. Dobranoc, Bobie. Dobranoc.",
+  "en": "Sleep peacefully, insects. Good night, Bob. Good night.",
+  "de": "Schlaft schön, ihr Insekten. Gute Nacht, Bob. Gute Nacht.",
+  "es": "Dormid tranquilos, insectos. Buenas noches, Bob. Buenas noches.",
+  "fr": "Dormez bien, les insectes. Bonne nuit, Bob. Bonne nuit.",
+  "it": "Dormite tranquilli, insetti. Buonanotte, Bob. Buonanotte.",
+  "pt": "Durmam em paz, insetos. Boa noite, Bob. Boa noite.",
+  "nl": "Slaap lekker, insecten. Welterusten, Bob. Welterusten.",
+  "sv": "Sov gott, insekter. God natt, Bob. God natt.",
+  "tr": "Huzurla uyuyun, böcekler. İyi geceler, Bob. İyi geceler.",
+  "ja": "ぐっすり おやすみなさい、虫さんたち。おやすみ、ボブ。おやすみなさい。",
+  "zh": "睡个好觉吧，昆虫们。晚安，鲍勃。晚安。",
+  "uk": "Спіть спокійно, комахи. На добраніч, Бобе. На добраніч.",
+  "cs": "Spěte klidně, hmyzáčci. Dobrou noc, Bobe. Dobrou noc.",
+  "sk": "Spi pokojne, hmyz. Dobrú noc, Bob. Dobrú noc.",
+  "ro": "Dormiți liniștite, insectelor. Noapte bună, Bob. Noapte bună.",
+  "hu": "Aludjatok nyugodtan, rovarok. Jó éjt, Bob. Jó éjszakát."
+ },
+ "facts_checked": [
+  {
+   "claim": "Owady nie wytwarzają same ciepła jak ptaki: w zimnie zwalniają, a wiele z nich przeczekuje zimę w uśpieniu (strony 3-5).",
+   "claims": {
+    "en": "Insects can't make their own body heat like birds do: in the cold they slow down, and many wait out the winter in a resting state (pages 3-5).",
+    "de": "Insekten erzeugen keine eigene Wärme wie Vögel: In der Kälte werden sie langsam, und viele von ihnen überstehen den Winter in einer Ruhestarre (Seiten 3-5).",
+    "es": "Los insectos no producen su propio calor como las aves: con el frío se vuelven lentos, y muchos pasan el invierno en reposo (páginas 3-5).",
+    "fr": "Les insectes ne produisent pas eux-mêmes leur chaleur comme les oiseaux : dans le froid, ils ralentissent, et beaucoup d'entre eux passent l'hiver en sommeil (pages 3-5).",
+    "it": "Gli insetti non producono calore da soli come gli uccelli: con il freddo rallentano e molti trascorrono l'inverno in uno stato di riposo (pagine 3-5).",
+    "pt": "Os insetos não produzem o seu próprio calor como as aves: com o frio ficam mais lentos, e muitos passam o inverno em repouso (páginas 3-5).",
+    "nl": "Insecten maken zelf geen warmte zoals vogels: in de kou worden ze trager, en veel insecten komen de winter door in een soort winterslaap (pagina's 3-5).",
+    "sv": "Insekter gör inte sin egen värme som fåglar: i kylan blir de långsamma, och många av dem väntar ut vintern i dvala (sidorna 3–5).",
+    "tr": "Böcekler kuşlar gibi kendi vücut ısılarını üretmez: soğukta yavaşlarlar ve birçoğu kışı uyku hâlinde geçirir (sayfa 3-5).",
+    "ja": "虫は鳥のように自分で体温をつくることができません。寒くなると動きがゆっくりになり、多くの虫は休眠状態で冬を越します（3～5ページ）。",
+    "zh": "昆虫不像鸟那样自己产生热量：天冷时它们会变慢，很多昆虫在休眠中度过冬天（第3-5页）。",
+    "uk": "Комахи не виробляють тепло самі, як птахи: на холоді вони сповільнюються, і багато з них перечікують зиму в стані спокою (сторінки 3–5).",
+    "cs": "Hmyz si na rozdíl od ptáků nevytváří teplo sám: v chladu se zpomalí a mnoho druhů přečká zimu v klidovém stavu (strany 3–5).",
+    "sk": "Hmyz si na rozdiel od vtákov nevytvára teplo sám: v chlade sa spomalí a veľa druhov prečká zimu v strnulosti (strany 3 – 5).",
+    "ro": "Insectele nu își produc singure căldura, așa cum fac păsările: la frig devin încete, iar multe dintre ele trec iarna în amorțire (paginile 3-5).",
+    "hu": "A rovarok nem termelnek maguknak hőt úgy, mint a madarak: a hidegben lelassulnak, és sokan nyugalmi állapotban vészelik át a telet (3–5. oldal)."
+   },
+   "source": "https://en.wikipedia.org/wiki/Insect_winter_ecology"
+  },
+  {
+   "claim": "Biedronki zimują jako dorosłe owady pod korą, w szczelinach i w suchych liściach, często w gromadkach; wiosną się budzą (strony 6-8).",
+   "claims": {
+    "en": "Ladybirds spend the winter as adults under bark, in cracks and in dry leaves, often in groups; they wake up in spring (pages 6-8).",
+    "de": "Marienkäfer überwintern als erwachsene Käfer unter Rinde, in Spalten und im trockenen Laub, oft in Gruppen; im Frühling wachen sie auf (Seiten 6-8).",
+    "es": "Las mariquitas pasan el invierno como insectos adultos bajo la corteza, en grietas y entre hojas secas, a menudo en grupos; en primavera se despiertan (páginas 6-8).",
+    "fr": "Les coccinelles passent l'hiver à l'état adulte sous l'écorce, dans des fissures et dans les feuilles sèches, souvent en groupes ; au printemps, elles se réveillent (pages 6-8).",
+    "it": "Le coccinelle svernano da adulte sotto la corteccia, nelle fessure e tra le foglie secche, spesso in gruppi; in primavera si risvegliano (pagine 6-8).",
+    "pt": "As joaninhas passam o inverno como insetos adultos debaixo da casca das árvores, em fendas e em folhas secas, muitas vezes em grupos; acordam na primavera (páginas 6-8).",
+    "nl": "Lieveheersbeestjes overwinteren als volwassen insect onder schors, in spleten en tussen droge bladeren, vaak in groepjes; in de lente worden ze wakker (pagina's 6-8).",
+    "sv": "Nyckelpigor övervintrar som vuxna insekter under bark, i springor och bland torra löv, ofta i klungor; på våren vaknar de (sidorna 6–8).",
+    "tr": "Uğur böcekleri kışı yetişkin olarak ağaç kabuğunun altında, yarıklarda ve kuru yapraklarda, çoğu zaman küme hâlinde geçirir; ilkbaharda uyanırlar (sayfa 6-8).",
+    "ja": "テントウムシは成虫の姿で、木の皮の下やすき間、枯れ葉の中で冬を越し、よく集団で集まっています。春になると目を覚まします（6～8ページ）。",
+    "zh": "瓢虫以成虫过冬，躲在树皮下、缝隙里和干树叶中，常常聚成一群；春天醒来（第6-8页）。",
+    "uk": "Сонечка зимують дорослими комахами під корою, у щілинах і в сухому листі, часто купками; навесні вони прокидаються (сторінки 6–8).",
+    "cs": "Berušky (slunéčka) přezimují jako dospělý hmyz pod kůrou, ve škvírách a v suchém listí, často ve skupinkách; na jaře se probouzejí (strany 6–8).",
+    "sk": "Lienky prezimujú ako dospelý hmyz pod kôrou, v škárach a v suchom lístí, často v skupinkách; na jar sa prebudia (strany 6 – 8).",
+    "ro": "Buburuzele iernează ca insecte adulte sub scoarță, în crăpături și în frunze uscate, adesea în grupuri; primăvara se trezesc (paginile 6-8).",
+    "hu": "A katicák kifejlett rovarként telelnek a fakéreg alatt, résekben és a száraz levelek között, gyakran csoportokban; tavasszal felébrednek (6–8. oldal)."
+   },
+   "source": "https://www.discoverwildlife.com/wildlife/insects-invertebrates/facts-about-ladybirds"
+  },
+  {
+   "claim": "Rusałka pawik zimuje jako dorosły motyl w szopach i dziuplach, a złożona wygląda jak suchy liść; cytrynek zimuje na dworze wśród bluszczu. Śpiącego motyla z ciepłego domu warto przenieść w chłodne miejsce, np. do szopy (strony 10-12, 27).",
+   "claims": {
+    "en": "The peacock butterfly overwinters as an adult in sheds and hollow trees and looks like a dry leaf with its wings folded; the brimstone overwinters outdoors among ivy. A sleeping butterfly found in a warm house is best moved to a cool place such as a shed (pages 10-12, 27).",
+    "de": "Das Tagpfauenauge überwintert als erwachsener Falter in Schuppen und Baumhöhlen und sieht mit zusammengeklappten Flügeln wie ein trockenes Blatt aus; der Zitronenfalter überwintert draußen im Efeu. Einen schlafenden Schmetterling aus einem warmen Haus bringt man am besten an einen kühlen Ort, zum Beispiel in einen Schuppen (Seiten 10-12, 27).",
+    "es": "La mariposa pavo real pasa el invierno como adulta en cobertizos y huecos de árboles, y con las alas plegadas parece una hoja seca; la limonera inverna al aire libre entre la hiedra. Si una mariposa duerme en una casa caliente, conviene llevarla a un lugar fresco, por ejemplo un cobertizo (páginas 10-12, 27).",
+    "fr": "Le paon-du-jour passe l'hiver en papillon adulte dans les cabanes et les creux d'arbres, et ailes repliées il ressemble à une feuille sèche ; le citron passe l'hiver dehors, parmi le lierre. Un papillon endormi trouvé dans une maison chaude peut être déplacé dans un endroit frais, par exemple une cabane (pages 10-12, 27).",
+    "it": "La vanessa io sverna da farfalla adulta in capanni e cavità degli alberi e, con le ali chiuse, sembra una foglia secca; la cedronella sverna all'aperto tra l'edera. Una farfalla addormentata trovata in una casa calda va spostata in un luogo fresco, per esempio un capanno (pagine 10-12, 27).",
+    "pt": "A borboleta-pavão passa o inverno como borboleta adulta em barracões e em ocos de árvores e, de asas fechadas, parece uma folha seca; a borboleta-limão passa o inverno ao ar livre, entre a hera. Uma borboleta a dormir numa casa quente deve ser levada para um sítio fresco, por exemplo um barracão (páginas 10-12, 27).",
+    "nl": "De dagpauwoog overwintert als volwassen vlinder in schuren en holle bomen en lijkt met dichtgevouwen vleugels op een droog blad; de citroenvlinder overwintert buiten tussen de klimop. Een slapende vlinder in een warm huis kun je het best naar een koele plek brengen, bijvoorbeeld een schuur (pagina's 10-12, 27).",
+    "sv": "Påfågelögat övervintrar som vuxen fjäril i skjul och ihåliga träd, och med hopfällda vingar liknar det ett torrt löv; citronfjärilen övervintrar utomhus bland murgröna. En sovande fjäril i ett varmt hus kan med fördel flyttas till en sval plats, till exempel ett skjul (sidorna 10–12, 27).",
+    "tr": "Tavus kelebeği kışı yetişkin kelebek olarak kulübelerde ve ağaç kovuklarında geçirir, kanatları kapalıyken kuru bir yaprağa benzer; limon kelebeği kışı dışarıda, sarmaşıklar arasında geçirir. Sıcak bir evde uyuyan bir kelebeği serin bir yere, örneğin bir kulübeye taşımak iyi olur (sayfa 10-12, 27).",
+    "ja": "クジャクチョウは成虫の姿で小屋や木のうろの中で冬を越し、はねを閉じると枯れ葉のように見えます。ヤマキチョウは屋外のツタの葉の間で冬を越します。暖かい家の中で眠っているチョウを見つけたら、小屋など涼しい場所へ移してあげるとよいでしょう（10～12ページ、27ページ）。",
+    "zh": "孔雀蛱蝶以成虫在棚子和树洞里过冬，合起翅膀时像一片干树叶；钩粉蝶在户外的常春藤丛中过冬。在暖和的屋里发现睡着的蝴蝶，最好把它移到凉爽的地方，比如棚子里（第10-12页、第27页）。",
+    "uk": "Денне павине око зимує дорослим метеликом у сараях і дуплах, а зі складеними крилами схоже на сухий листок; лимонниця зимує надворі серед плюща. Сплячого метелика з теплого дому варто перенести в прохолодне місце, наприклад у сарай (сторінки 10–12, 27).",
+    "cs": "Babočka paví oko přezimuje jako dospělý motýl v kůlnách a dutinách stromů a se složenými křídly vypadá jako suchý list; žluťásek přezimuje venku mezi břečťanem. Spícího motýla z teplého domu je dobré přenést na chladné místo, například do kůlny (strany 10–12, 27).",
+    "sk": "Babôčka pávooká prezimuje ako dospelý motýľ v kôlňach a dutinách stromov a so zloženými krídlami vyzerá ako suchý list; žltáčik prezimuje vonku medzi brečtanom. Spiaceho motýľa z teplého domu je dobré preniesť na chladné miesto, napríklad do kôlne (strany 10 – 12, 27).",
+    "ro": "Ochiul-păunului iernează ca fluture adult în magazii și scorburi, iar cu aripile strânse arată ca o frunză uscată; lămâița iernează afară, printre frunzele de iederă. Un fluture adormit găsit într-o casă caldă e bine să fie mutat într-un loc răcoros, de exemplu într-o magazie (paginile 10-12, 27).",
+    "hu": "A nappali pávaszem kifejlett lepkeként telel fészerekben és faodvakban, összecsukott szárnnyal pedig száraz levélre hasonlít; a citromlepke a szabadban telel, a borostyán levelei között. A meleg házban talált alvó lepkét érdemes hűvös helyre, például fészerbe vinni (10–12. és 27. oldal)."
+   },
+   "source": "https://butterfly-conservation.org/news-and-blog/winging-it-through-the-winter"
+  },
+  {
+   "claim": "Cytrynek ma w płynach ciała substancje (m.in. glicerol), które działają jak płyn przeciw zamarzaniu (strony 12-13).",
+   "claims": {
+    "en": "The brimstone has substances in its body fluids (such as glycerol) that work like antifreeze (pages 12-13).",
+    "de": "Der Zitronenfalter hat in seinen Körperflüssigkeiten Stoffe (unter anderem Glycerin), die wie ein Frostschutzmittel wirken (Seiten 12-13).",
+    "es": "La mariposa limonera tiene en sus fluidos corporales sustancias (entre ellas glicerol) que actúan como anticongelante (páginas 12-13).",
+    "fr": "Le citron a dans les liquides de son corps des substances (notamment du glycérol) qui agissent comme un antigel (pages 12-13).",
+    "it": "La cedronella ha nei liquidi del corpo sostanze (tra cui il glicerolo) che agiscono come un antigelo (pagine 12-13).",
+    "pt": "A borboleta-limão tem nos líquidos do corpo substâncias (entre elas o glicerol) que funcionam como anticongelante (páginas 12-13).",
+    "nl": "De citroenvlinder heeft in zijn lichaamsvocht stoffen (onder andere glycerol) die werken als antivries (pagina's 12-13).",
+    "sv": "Citronfjärilen har ämnen i kroppsvätskorna (bland annat glycerol) som fungerar som frostskyddsvätska (sidorna 12–13).",
+    "tr": "Limon kelebeğinin vücut sıvılarında antifriz gibi işleyen maddeler (örneğin gliserol) bulunur (sayfa 12-13).",
+    "ja": "ヤマキチョウの体液には、グリセロールなど凍結防止剤のように働く物質が含まれています（12～13ページ）。",
+    "zh": "钩粉蝶的体液里有一些物质（包括甘油），作用就像防冻液（第12-13页）。",
+    "uk": "У рідинах тіла лимонниці є речовини (зокрема гліцерин), які діють як рідина проти замерзання (сторінки 12–13).",
+    "cs": "Žluťásek má v tělních tekutinách látky (mimo jiné glycerol), které působí jako nemrznoucí směs (strany 12–13).",
+    "sk": "Žltáčik má v telových tekutinách látky (okrem iného glycerol), ktoré pôsobia ako nemrznúca kvapalina (strany 12 – 13).",
+    "ro": "Lămâița are în lichidele corpului substanțe (printre altele glicerol) care acționează ca un lichid împotriva înghețului (paginile 12-13).",
+    "hu": "A citromlepke testnedveiben olyan anyagok (többek között glicerin) vannak, amelyek fagyállóként működnek (12–13. oldal)."
+   },
+   "source": "https://www.waldwissen.net/en/forest-ecology/forest-fauna/insects-invertebrates/the-brimstone-butterfly-and-its-antifreeze"
+  },
+  {
+   "claim": "Zimują samice komara brzęczącego: nienakarmione, w chłodnych piwnicach i szopach (strona 15).",
+   "claims": {
+    "en": "In the common house mosquito, it is the females that overwinter, without feeding, in cool cellars and sheds (page 15).",
+    "de": "Bei der Gemeinen Stechmücke überwintern die Weibchen: ohne Nahrung, in kühlen Kellern und Schuppen (Seite 15).",
+    "es": "Del mosquito común pasan el invierno las hembras: sin alimentarse, en sótanos frescos y cobertizos (página 15).",
+    "fr": "Ce sont les femelles du moustique commun qui passent l'hiver : sans se nourrir, dans des caves et des cabanes fraîches (page 15).",
+    "it": "Della zanzara comune svernano le femmine: senza nutrirsi, in cantine e capanni freschi (pagina 15).",
+    "pt": "No mosquito comum, são as fêmeas que passam o inverno, sem se alimentarem, em caves e barracões frescos (página 15).",
+    "nl": "Van de gewone steekmug overwinteren de vrouwtjes: zonder te eten, in koele kelders en schuren (pagina 15).",
+    "sv": "Det är honorna av den vanliga stickmyggan som övervintrar, utan att ha ätit, i svala källare och skjul (sidan 15).",
+    "tr": "Ev sivrisineğinin (Culex pipiens) kışı geçiren dişileridir: beslenmeden, serin bodrumlarda ve kulübelerde beklerler (sayfa 15).",
+    "ja": "アカイエカは、血を吸っていないメスが涼しい地下室や小屋で冬を越します（15ページ）。",
+    "zh": "过冬的是没有吸血进食的尖音库蚊雌蚊，它们待在凉爽的地窖和棚子里（第15页）。",
+    "uk": "Зимують самки комара звичайного: без їжі, у прохолодних підвалах і сараях (сторінка 15).",
+    "cs": "Přezimují samice komára pisklavého: nenasycené, v chladných sklepech a kůlnách (strana 15).",
+    "sk": "Prezimujú samičky komára piskľavého: bez potravy, v chladných pivniciach a kôlňach (strana 15).",
+    "ro": "Iernează femelele țânțarului comun: fără să se hrănească, în pivnițe și magazii răcoroase (pagina 15).",
+    "hu": "A dalos szúnyog nőstényei telelnek át: táplálkozás nélkül, hűvös pincékben és fészerekben (15. oldal)."
+   },
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9667720"
+  },
+  {
+   "claim": "Pająk to nie owad: ma osiem nóg, a owad sześć. Wiele pająków zimuje pod liśćmi, gdzie śnieg je osłania, a młode wielu gatunków czekają na wiosnę w kokonie z jedwabiu (strony 18-21, 24-25).",
+   "claims": {
+    "en": "A spider isn't an insect: it has eight legs, and an insect has six. Many spiders overwinter under leaf litter, sheltered by the snow, and the young of many species wait for spring in a silk egg sac (pages 18-21, 24-25).",
+    "de": "Eine Spinne ist kein Insekt: Sie hat acht Beine, ein Insekt hat sechs. Viele Spinnen überwintern unter Laub, wo der Schnee sie schützt, und die Jungen vieler Arten warten in einem Kokon aus Spinnenseide auf den Frühling (Seiten 18-21, 24-25).",
+    "es": "La araña no es un insecto: tiene ocho patas y un insecto, seis. Muchas arañas pasan el invierno bajo las hojas, donde la nieve las protege, y las crías de muchas especies esperan la primavera en un capullo de seda (páginas 18-21, 24-25).",
+    "fr": "L'araignée n'est pas un insecte : elle a huit pattes, l'insecte en a six. Beaucoup d'araignées passent l'hiver sous les feuilles, où la neige les protège, et les petits de nombreuses espèces attendent le printemps dans un cocon de soie (pages 18-21, 24-25).",
+    "it": "Il ragno non è un insetto: ha otto zampe, mentre l'insetto ne ha sei. Molti ragni svernano sotto le foglie, dove la neve li ripara, e i piccoli di molte specie aspettano la primavera in un bozzolo di seta (pagine 18-21, 24-25).",
+    "pt": "A aranha não é um inseto: tem oito patas e o inseto tem seis. Muitas aranhas passam o inverno debaixo das folhas, protegidas pela neve, e as crias de muitas espécies esperam pela primavera num casulo de seda (páginas 18-21, 24-25).",
+    "nl": "Een spin is geen insect: een spin heeft acht poten, een insect zes. Veel spinnen overwinteren onder bladeren, waar de sneeuw ze beschermt, en de jongen van veel soorten wachten op de lente in een cocon van spinsel (pagina's 18-21, 24-25).",
+    "sv": "En spindel är inte en insekt: den har åtta ben, medan en insekt har sex. Många spindlar övervintrar under löv där snön skyddar dem, och ungarna hos många arter väntar på våren i en kokong av spindeltråd (sidorna 18–21, 24–25).",
+    "tr": "Örümcek böcek değildir: sekiz bacağı vardır, böceğin ise altı. Birçok örümcek kışı karın koruduğu yaprakların altında geçirir ve pek çok türün yavruları baharı ipekten bir kozanın içinde bekler (sayfa 18-21, 24-25).",
+    "ja": "クモは虫（昆虫）ではありません。クモのあしは8本、昆虫のあしは6本です。多くのクモは落ち葉の下で雪に守られて冬を越し、多くの種類では子グモが糸でできた卵のうの中で春を待ちます（18～21ページ、24～25ページ）。",
+    "zh": "蜘蛛不是昆虫：蜘蛛有八条腿，昆虫有六条腿。许多蜘蛛在落叶下过冬，有雪为它们遮挡；许多种类的小蜘蛛在丝做的卵囊里等待春天（第18-21页、第24-25页）。",
+    "uk": "Павук - не комаха: у нього вісім ніг, а в комахи шість. Багато павуків зимують під листям, де їх укриває сніг, а молодь багатьох видів чекає на весну в шовковому коконі (сторінки 18–21, 24–25).",
+    "cs": "Pavouk není hmyz: má osm nohou, hmyz šest. Mnoho pavouků přezimuje pod listím, kde je chrání sníh, a mláďata mnoha druhů čekají na jaro v kokonu z hedvábí (strany 18–21, 24–25).",
+    "sk": "Pavúk nie je hmyz: má osem nôh a hmyz šesť. Mnohé pavúky prezimujú pod lístím, kde ich chráni sneh, a mláďatá mnohých druhov čakajú na jar v kokóne z hodvábu (strany 18 – 21, 24 – 25).",
+    "ro": "Păianjenul nu este insectă: are opt picioare, iar insecta are șase. Mulți păianjeni iernează sub frunze, unde zăpada îi apără, iar puii multor specii așteaptă primăvara într-un cocon de mătase (paginile 18-21, 24-25).",
+    "hu": "A pók nem rovar: nyolc lába van, a rovarnak hat. Sok pók a levelek alatt telel, ahol a hó védi, és sok faj fiataljai selyemgubóban várják a tavaszt (18–21. és 24–25. oldal)."
+   },
+   "source": "https://vtecostudies.org/?p=5051"
+  }
+ ]
+}

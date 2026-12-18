@@ -1,0 +1,1471 @@
+{
+ "slug": "gdzie-mieszkaja-dzikie-pszczoly",
+ "episode": "bob-pszczoly-domek",
+ "status": "published",
+ "langs": [
+  "pl",
+  "en",
+  "de",
+  "es",
+  "fr",
+  "it",
+  "pt",
+  "nl",
+  "sv",
+  "tr",
+  "ja",
+  "zh",
+  "uk",
+  "cs",
+  "sk",
+  "ro",
+  "hu"
+ ],
+ "title": {
+  "pl": "Gdzie mieszkają dzikie pszczoły?",
+  "en": "Where do wild bees live?",
+  "de": "Wo wohnen Wildbienen?",
+  "es": "¿Dónde viven las abejas silvestres?",
+  "fr": "Où vivent les abeilles sauvages ?",
+  "it": "Dove vivono le api selvatiche?",
+  "pt": "Onde vivem as abelhas selvagens?",
+  "nl": "Waar wonen wilde bijen?",
+  "sv": "Var bor vilda bin?",
+  "tr": "Yabani arılar nerede yaşar?",
+  "ja": "やせいのハチは、どこにすんでいるの？",
+  "zh": "野生蜜蜂住在哪里？",
+  "uk": "Де живуть дикі бджоли?",
+  "cs": "Kde bydlí divoké včely?",
+  "sk": "Kde bývajú divé včely?",
+  "ro": "Unde locuiesc albinele sălbatice?",
+  "hu": "Hol laknak a vadméhek?"
+ },
+ "blurb": {
+  "pl": "Bob myśli, że każda pszczoła mieszka w ulu. Jeżyk pokazuje mu trzmiela i murarkę, a razem wymyślają domek dla dzikich pszczół.",
+  "en": "Bob thinks every bee lives in a hive. The hedgehog shows him a bumblebee and a mason bee, and together they come up with a little house for wild bees.",
+  "de": "Fasan Bob glaubt, dass jede Biene in einem Bienenstock wohnt. Der kleine Igel zeigt ihm eine Hummel und eine Mauerbiene, und zusammen denken sie sich ein Häuschen für Wildbienen aus.",
+  "es": "Bob cree que todas las abejas viven en una colmena. El erizo le enseña un abejorro y una abeja albañil, y juntos piensan una casita para las abejas silvestres.",
+  "fr": "Bob le faisan croit que toutes les abeilles vivent dans une ruche. Le petit hérisson lui montre un bourdon et une abeille maçonne, et ensemble, ils imaginent une petite maison pour les abeilles sauvages.",
+  "it": "Bob pensa che tutte le api vivano in un alveare. Il riccetto gli fa conoscere un bombo e un'ape muratrice, e insieme pensano a una casetta per le api selvatiche.",
+  "pt": "O Bob acha que todas as abelhas vivem numa colmeia. O ouriço mostra-lhe um abelhão e uma abelha-pedreira, e juntos imaginam uma casinha para abelhas selvagens.",
+  "nl": "Bob denkt dat elke bij in een bijenkorf woont. Het egeltje laat hem een hommel en een metselbij zien, en samen bedenken ze een huisje voor wilde bijen.",
+  "sv": "Bob tror att alla bin bor i en bikupa. Den lilla igelkotten visar honom en humla och ett murarbi, och tillsammans hittar de på ett litet hus åt vilda bin.",
+  "tr": "Bob her arının kovanda yaşadığını sanıyor. Kirpicik ona bir bombus arısıyla bir duvarcı arıyı gösteriyor ve birlikte yabani arılar için küçük bir ev tasarlıyorlar.",
+  "ja": "キジのボブは、ハチはみんなすばこにすんでいると思っています。ハリネズミくんがマルハナバチとツツハナバチを見せてくれて、ふたりはいっしょに、やせいのハチのおうちを考えます。",
+  "zh": "鲍勃以为每只蜜蜂都住在蜂箱里。小刺猬带他认识了熊蜂和壁蜂，他们还一起想出了一个给野生蜜蜂住的小房子。",
+  "uk": "Боб думає, що кожна бджола живе у вулику. Їжачок показує йому джмеля і бджолу-мулярку, і разом вони вигадують будиночок для диких бджіл.",
+  "cs": "Bažant Bob si myslí, že každá včela bydlí v úlu. Ježeček mu ukáže čmeláka a zednici a spolu vymyslí domeček pro divoké včely.",
+  "sk": "Bob si myslí, že každá včela býva v úli. Ježko mu ukáže čmeliaka a murárku a spolu vymyslia domček pre divé včely.",
+  "ro": "Bob crede că orice albină locuiește într-un stup. Ariciul îi arată un bondar și o albină zidar, iar împreună se gândesc la o căsuță pentru albinele sălbatice.",
+  "hu": "Bob, a fácán azt hiszi, hogy minden méh kaptárban lakik. A sünike megmutat neki egy poszméhet és egy faliméhet, és együtt kitalálnak egy kis házikót a vadméheknek."
+ },
+ "age": "2–6",
+ "minutes": 7,
+ "cover": {
+  "background": "meadow-dusk",
+  "layers": [],
+  "film": {
+   "t": 3,
+   "z": 1.08,
+   "quiet": true,
+   "use": [
+    "bazant",
+    "beehive",
+    "cloud",
+    "flower",
+    "hedgehog",
+    "stokrotka",
+    "sun",
+    "tree",
+    "trzmiel",
+    "tulipan"
+   ]
+  }
+ },
+ "pages": [
+  {
+   "text": {
+    "pl": "Na łące, pod starym drzewem, mieszka bażant Bob. Jest ciepły, słoneczny dzień.",
+    "en": "In the meadow, under an old tree, lives Bob the pheasant. It is a warm, sunny day.",
+    "de": "Auf der Wiese, unter einem alten Baum, wohnt Fasan Bob. Es ist ein warmer, sonniger Tag.",
+    "es": "En el prado, bajo un árbol viejo, vive el faisán Bob. Es un día cálido y soleado.",
+    "fr": "Dans la prairie, sous un vieil arbre, vit Bob le faisan. C'est une journée chaude et ensoleillée.",
+    "it": "Nel prato, sotto un vecchio albero, vive il fagiano Bob. È una giornata calda e piena di sole.",
+    "pt": "No prado, debaixo de uma árvore velha, vive o faisão Bob. Está um dia quente e cheio de sol.",
+    "nl": "In de wei, onder een oude boom, woont fazant Bob. Het is een warme, zonnige dag.",
+    "sv": "På ängen, under ett gammalt träd, bor fasanen Bob. Det är en varm och solig dag.",
+    "tr": "Çayırda, yaşlı bir ağacın altında Sülün Bob yaşar. Sıcak, güneşli bir gün.",
+    "ja": "はらっぱの、ふるい木の下に、キジのボブがすんでいます。ぽかぽかあたたかい、よく晴れた日です。",
+    "zh": "在草地上，一棵老树下，住着野鸡鲍勃。今天暖洋洋的，阳光真好。",
+    "uk": "На луці, під старим деревом, живе фазан Боб. Стоїть теплий, сонячний день.",
+    "cs": "Na louce, pod starým stromem, bydlí bažant Bob. Je teplý, slunečný den.",
+    "sk": "Na lúke, pod starým stromom, býva bažant Bob. Je teplý, slnečný deň.",
+    "ro": "Pe pajiște, sub un copac bătrân, locuiește fazanul Bob. E o zi caldă și însorită.",
+    "hu": "A réten, egy öreg fa alatt lakik Bob, a fácán. Meleg, napsütéses nap van."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 0,
+    "quiet": true,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Bzz, bzz. Nad stokrotkami leci puchata pszczółka. Brzuszek ma okrągły i miękki jak pompon.",
+    "en": "Buzz, buzz. A fluffy bee flies over the daisies. Her tummy is round and soft, like a pom-pom.",
+    "de": "Bzz, bzz. Über den Gänseblümchen fliegt ein flauschiges Bienchen. Sein Bäuchlein ist rund und weich wie ein Pompon.",
+    "es": "Bzz, bzz. Sobre las margaritas vuela una abejita peludita. Tiene la barriguita redonda y suave como un pompón.",
+    "fr": "Bzz, bzz. Une petite abeille toute duveteuse vole au-dessus des pâquerettes. Son ventre est rond et doux comme un pompon.",
+    "it": "Bzz, bzz. Sopra le margherite vola un'apina pelosetta. Ha il pancino tondo e morbido come un pompon.",
+    "pt": "Bzz, bzz. Por cima das margaridas voa uma abelhinha fofinha. Tem a barriguinha redonda e macia como um pompom.",
+    "nl": "Bzz, bzz. Boven de madeliefjes vliegt een donzig bijtje. Haar buikje is rond en zacht, als een pompon.",
+    "sv": "Bzz, bzz. Ett luddigt litet bi flyger över tusenskönorna. Hennes mage är rund och mjuk som en pompong.",
+    "tr": "Vızz, vızz. Papatyaların üstünde pofuduk bir arıcık uçuyor. Karnı bir ponpon gibi yuvarlak ve yumuşacık.",
+    "ja": "ぶん、ぶん。デイジーの上を、ふわふわのハチさんがとんでいきます。おなかはまるくて、ポンポンみたいにやわらかです。",
+    "zh": "嗡嗡，嗡嗡。一只毛茸茸的小蜜蜂飞过雏菊。她的小肚子圆圆的，软软的，像一个小绒球。",
+    "uk": "Дзз, дзз. Над стокротками летить пухнаста бджілка. Животик у неї круглий і м'який, як помпон.",
+    "cs": "Bzz, bzz. Nad sedmikráskami letí chlupatá včelička. Bříško má kulaté a měkké jako bambulka.",
+    "sk": "Bzz, bzz. Nad sedmokráskami letí huňatá včielka. Bruško má okrúhle a mäkké ako brmbolec.",
+    "ro": "Bzz, bzz. Deasupra margaretelor zboară o albinuță pufoasă. Are burtica rotundă și moale ca un pompon.",
+    "hu": "Bzz, bzz. A százszorszépek fölött egy pihe-puha méhecske repül. A pocakja kerek és puha, mint egy pompon."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 1.3,
+    "quiet": true,
+    "z": 1.6,
+    "y": 0.55,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ],
+    "x": 0.5
+   }
+  },
+  {
+   "text": {
+    "pl": "- Ooo! Jaka puchata pszczółka! - woła Bob. - Na pewno leci do ula.",
+    "en": "\"Ooo! What a fluffy little bee!\" says Bob. \"She must be flying to the hive.\"",
+    "de": "„Ooh! Was für ein flauschiges Bienchen!“, ruft Bob. „Bestimmt fliegt es zu seinem Bienenstock.“",
+    "es": "-¡Ooo! ¡Qué abejita tan peludita! -dice Bob-. Seguro que va volando a su colmena.",
+    "fr": "« Oh ! Quelle petite abeille toute duveteuse ! » s'écrie Bob. « Elle vole sûrement vers sa ruche. »",
+    "it": "«Ooh! Che apina pelosetta!» esclama Bob. «Di sicuro sta volando verso l'alveare.»",
+    "pt": "- Ooh! Que abelhinha tão fofinha! - exclama o Bob. - De certeza que vai para a colmeia.",
+    "nl": "\"Ooo! Wat een donzig bijtje!\" roept Bob. \"Ze vliegt vast naar de bijenkorf.\"",
+    "sv": "– Åh! Vilket luddigt litet bi! ropar Bob. – Hon flyger säkert hem till bikupan.",
+    "tr": "– Ooo! Ne pofuduk bir arıcık! diye seslenir Bob. – Kesin kovana uçuyordur.",
+    "ja": "「わあ！ふわふわのハチさんだ！」とボブ。「きっと、すばこへとんでいくんだね。」",
+    "zh": "“哦！好一只毛茸茸的小蜜蜂！”鲍勃说，“她一定是要飞回蜂箱吧。”",
+    "uk": "- Ооо! Яка пухнаста бджілка! - гукає Боб. - Мабуть, летить до вулика.",
+    "cs": "„Ó! To je ale chlupatá včelička!“ volá Bob. „Určitě letí do úlu.“",
+    "sk": "- Óóó! Aká huňatá včielka! - volá Bob. - Určite letí do úľa.",
+    "ro": "– Ooo! Ce albinuță pufoasă! – strigă Bob. – Sigur zboară spre stup.",
+    "hu": "– Ó! Milyen pihe-puha méhecske! – kiált fel Bob. – Biztosan a kaptárba repül."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 2,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ],
+    "z": 1.45,
+    "x": 0.36,
+    "y": 0.58
+   }
+  },
+  {
+   "text": {
+    "pl": "Spod krzaczka wychodzi jeżyk. Tup, tup, tup. Zatrzymuje się w trawie i patrzy na pszczółkę.",
+    "en": "A little hedgehog comes out from under a bush. Pitter-pat, pitter-pat. He stops in the grass and looks at the bee.",
+    "de": "Unter einem Busch kommt ein kleiner Igel hervor. Tapp, tapp, tapp. Er bleibt im Gras stehen und schaut das Bienchen an.",
+    "es": "De debajo de un arbusto sale el erizo. Tap, tap, tap. Se detiene en la hierba y mira a la abejita.",
+    "fr": "Un petit hérisson sort de sous un buisson. Trotte, trotte, trotte. Il s'arrête dans l'herbe et regarde la petite abeille.",
+    "it": "Da sotto un cespuglio esce il riccetto. Tip, tap, tip. Si ferma nell'erba e guarda l'apina.",
+    "pt": "De debaixo de um arbusto sai um ouriço. Tum, tum, tum. Para na erva e olha para a abelhinha.",
+    "nl": "Onder een struikje komt een egeltje vandaan. Trip, trap, trip. Hij blijft staan in het gras en kijkt naar het bijtje.",
+    "sv": "En liten igelkott kommer fram under en buske. Tipp, tapp, tipp. Han stannar i gräset och tittar på biet.",
+    "tr": "Bir çalının altından kirpicik çıkar. Tıpış, tıpış, tıpış. Çimenlerde durur ve arıcığa bakar.",
+    "ja": "しげみの下から、ハリネズミくんが出てきました。とこ、とこ、とこ。くさの中で立ちどまって、ハチさんをじっと見ています。",
+    "zh": "一只小刺猬从灌木丛下面走出来。嗒，嗒，嗒。他在草里停下来，看着小蜜蜂。",
+    "uk": "З-під кущика виходить їжачок. Туп, туп, туп. Він зупиняється в траві й дивиться на бджілку.",
+    "cs": "Zpod keříku vyjde ježeček. Cupy, cupy, cup. Zastaví se v trávě a dívá se na včeličku.",
+    "sk": "Spod kríčka vyjde ježko. Cup, cup, cup. Zastaví sa v tráve a pozerá na včielku.",
+    "ro": "De sub un tufiș iese ariciul. Tup, tup, tup. Se oprește în iarbă și se uită la albinuță.",
+    "hu": "A bokor alól előbújik a sünike. Tipi-tapi, tipi-tapi. Megáll a fűben, és a méhecskét nézi."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 7,
+    "quiet": true,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ],
+    "z": 1.6,
+    "x": 0.68,
+    "y": 0.68
+   }
+  },
+  {
+   "text": {
+    "pl": "- To trzmiel, Bobie - mówi jeżyk. - Trzmiel nie mieszka w ulu.",
+    "en": "\"That's a bumblebee, Bob,\" says the hedgehog. \"Bumblebees don't live in hives.\"",
+    "de": "„Das ist eine Hummel, Bob“, sagt der kleine Igel. „Hummeln wohnen nicht in einem Bienenstock.“",
+    "es": "-Es un abejorro, Bob -dice el erizo-. El abejorro no vive en una colmena.",
+    "fr": "« C'est un bourdon, Bob, dit le petit hérisson. Le bourdon ne vit pas dans une ruche. »",
+    "it": "«Quello è un bombo, Bob» dice il riccetto. «Il bombo non vive nell'alveare.»",
+    "pt": "- É um abelhão, Bob - diz o ouriço. - O abelhão não vive numa colmeia.",
+    "nl": "\"Dat is een hommel, Bob,\" zegt het egeltje. \"Een hommel woont niet in een bijenkorf.\"",
+    "sv": "– Det där är en humla, Bob, säger den lilla igelkotten. – Humlor bor inte i bikupor.",
+    "tr": "– O bir bombus arısı, Bob, der kirpicik. – Bombus arıları kovanda yaşamaz.",
+    "ja": "「あれはマルハナバチだよ、ボブ」とハリネズミくん。「マルハナバチは、すばこにはすんでいないんだ。」",
+    "zh": "“鲍勃，这是熊蜂，”小刺猬说，“熊蜂不住在蜂箱里。”",
+    "uk": "- Це джміль, Бобе, - каже їжачок. - Джміль не живе у вулику.",
+    "cs": "„To je čmelák, Bobe,“ říká ježeček. „Čmelák v úlu nebydlí.“",
+    "sk": "- To je čmeliak, Bob - hovorí ježko. - Čmeliak nebýva v úli.",
+    "ro": "– Acela e un bondar, Bob – spune ariciul. – Bondarii nu locuiesc în stup.",
+    "hu": "– Ez egy poszméh, Bob – mondja a sünike. – A poszméh nem kaptárban lakik."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 8,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ],
+    "z": 1.5,
+    "x": 0.66,
+    "y": 0.66
+   }
+  },
+  {
+   "text": {
+    "pl": "- Jak to? - dziwi się Bob. - Przecież każda pszczoła mieszka w ulu i ma królową! Wiem to na pewno.",
+    "en": "\"What?\" Bob says, surprised. \"But every bee lives in a hive and has a queen! I'm quite sure of it.\"",
+    "de": "„Wie bitte?“, wundert sich Bob. „Jede Biene wohnt doch in einem Bienenstock und hat eine Königin! Das weiß ich ganz genau.“",
+    "es": "-¿Cómo? -se sorprende Bob-. ¡Pero si todas las abejas viven en una colmena y tienen una reina! Lo sé seguro.",
+    "fr": "« Comment ça ? s'étonne Bob. Toutes les abeilles vivent dans une ruche et ont une reine ! J'en suis sûr. »",
+    "it": "«Come?» si stupisce Bob. «Ma tutte le api vivono nell'alveare e hanno una regina! Ne sono proprio sicuro.»",
+    "pt": "- Como assim? - admira-se o Bob. - Todas as abelhas vivem numa colmeia e têm uma rainha! Tenho a certeza.",
+    "nl": "\"Hoe kan dat nou?\" vraagt Bob verbaasd. \"Elke bij woont toch in een bijenkorf en heeft een koningin! Dat weet ik zeker.\"",
+    "sv": "– Hur då? undrar Bob förvånat. – Alla bin bor ju i en kupa och har en drottning! Det vet jag säkert.",
+    "tr": "– Nasıl yani? diye şaşırır Bob. – Her arı kovanda yaşar ve bir kraliçesi vardır! Bundan çok eminim.",
+    "ja": "「えっ？」とボブはびっくり。「ハチはみんな、すばこにすんでいて、じょおうさまがいるんだよ！ぜったいそうだよ。」",
+    "zh": "“什么？”鲍勃很惊讶，“可是每只蜜蜂都住在蜂箱里，都有蜂后呀！这个我很确定。”",
+    "uk": "- Як це? - дивується Боб. - Кожна бджола живе у вулику й має королеву! Я це точно знаю.",
+    "cs": "„Jak to?“ diví se Bob. „Vždyť každá včela bydlí v úlu a má královnu! To vím úplně jistě.“",
+    "sk": "- Ako to? - čuduje sa Bob. - Veď každá včela býva v úli a má kráľovnú! Viem to naisto.",
+    "ro": "– Cum așa? – se miră Bob. – Doar orice albină locuiește în stup și are o regină! Știu sigur asta.",
+    "hu": "– Hogyhogy? – csodálkozik Bob. – Hiszen minden méh kaptárban lakik, és van királynője! Ezt biztosan tudom."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 13.2,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ],
+    "z": 1.45,
+    "x": 0.34,
+    "y": 0.66
+   }
+  },
+  {
+   "text": {
+    "pl": "- Nie każda, Bobie - uśmiecha się jeżyk. - Trzmiele mają małe rodziny.",
+    "en": "\"Not every one, Bob,\" the hedgehog smiles. \"Bumblebees have small families.\"",
+    "de": "„Nicht jede, Bob“, lächelt der kleine Igel. „Hummeln haben kleine Familien.“",
+    "es": "-No todas, Bob -sonríe el erizo-. Los abejorros tienen familias pequeñas.",
+    "fr": "« Pas toutes, Bob, sourit le petit hérisson. Les bourdons vivent en petites familles. »",
+    "it": "«Non tutte, Bob» sorride il riccetto. «I bombi hanno famiglie piccole.»",
+    "pt": "- Nem todas, Bob - sorri o ouriço. - Os abelhões têm famílias pequenas.",
+    "nl": "\"Niet elke bij, Bob,\" glimlacht het egeltje. \"Hommels hebben kleine families.\"",
+    "sv": "– Inte alla, Bob, ler igelkotten. – Humlor har små familjer.",
+    "tr": "– Her arı değil, Bob, diye gülümser kirpicik. – Bombus arılarının küçük aileleri vardır.",
+    "ja": "「みんなじゃないよ、ボブ」とハリネズミくんはにっこり。「マルハナバチは、ちいさなかぞくでくらしているんだ。」",
+    "zh": "“不是每一只都这样，鲍勃。”小刺猬笑了笑，“熊蜂的家庭小小的。”",
+    "uk": "- Не кожна, Бобе, - усміхається їжачок. - У джмелів маленькі родини.",
+    "cs": "„Každá ne, Bobe,“ usměje se ježeček. „Čmeláci mají malé rodinky.“",
+    "sk": "- Nie každá, Bob - usmieva sa ježko. - Čmeliaky majú malé rodiny.",
+    "ro": "– Nu orice albină, Bob – zâmbește ariciul. – Bondarii au familii mici.",
+    "hu": "– Nem mindegyik, Bob – mosolyog a sünike. – A poszméheknek kicsi a családjuk."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 20.3,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Ich gniazdo jest często pod ziemią. Prowadzi do niego wąski tunelik, schowany w trawie.",
+    "en": "Their nest is often under the ground. A narrow little tunnel leads down to it, hidden in the grass.",
+    "de": "Ihr Nest ist oft unter der Erde. Ein schmaler kleiner Tunnel führt dorthin, versteckt im Gras.",
+    "es": "Su nido muchas veces está bajo la tierra. Se llega por un tunelito estrecho, escondido en la hierba.",
+    "fr": "Leur nid est souvent sous la terre. Un petit tunnel étroit y mène, caché dans l'herbe.",
+    "it": "Il loro nido spesso è sotto terra. Ci si arriva da una galleria stretta stretta, nascosta nell'erba.",
+    "pt": "O ninho deles fica muitas vezes debaixo da terra. Até lá leva um tunelzinho estreito, escondido na erva.",
+    "nl": "Hun nest zit vaak onder de grond. Er loopt een smal tunneltje naartoe, verstopt in het gras.",
+    "sv": "Deras bo ligger ofta under jorden. Dit ner leder en smal liten tunnel, gömd i gräset.",
+    "tr": "Yuvaları çoğu zaman toprağın altındadır. Oraya, çimenlerin arasına gizlenmiş dar, küçük bir tünel iner.",
+    "ja": "マルハナバチのおうちは、よく土の中にあります。くさにかくれた、ほそいトンネルが、おうちまでつづいています。",
+    "zh": "它们的窝常常在地底下。一条窄窄的小隧道通到那里，藏在草丛中。",
+    "uk": "Їхнє гніздо часто буває під землею. До нього веде вузенький тунельчик, схований у траві.",
+    "cs": "Jejich hnízdo je často pod zemí. Vede k němu úzký tunýlek, schovaný v trávě.",
+    "sk": "Ich hniezdo je často pod zemou. Vedie k nemu úzky tunelík, skrytý v tráve.",
+    "ro": "Cuibul lor e adesea sub pământ. Până la el duce un tunel îngust, ascuns în iarbă.",
+    "hu": "A fészkük gyakran a föld alatt van. Egy keskeny kis alagút vezet hozzá, elrejtve a fűben."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 24,
+    "quiet": true,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Na przykład w starej, pustej mysiej norce - dodaje jeżyk. Myszka dawno już tam nie mieszka.",
+    "en": "\"For example, in an old, empty mouse hole,\" the hedgehog adds. The mouse moved out long ago.",
+    "de": "„Zum Beispiel in einem alten, leeren Mauseloch“, sagt der kleine Igel. Die Maus wohnt dort schon lange nicht mehr.",
+    "es": "-Por ejemplo, en una vieja madriguera de ratón, vacía -añade el erizo. El ratoncito ya no vive allí desde hace mucho.",
+    "fr": "« Par exemple dans un vieux trou de souris tout vide », ajoute le petit hérisson. La souris n'y habite plus depuis longtemps.",
+    "it": "«Per esempio in una vecchia tana di topolino, vuota» aggiunge il riccetto. Il topolino non abita più lì da tanto tempo.",
+    "pt": "- Por exemplo, numa velha toca de rato, vazia - acrescenta o ouriço. O ratinho já não vive lá há muito tempo.",
+    "nl": "\"Bijvoorbeeld in een oud, leeg muizenholletje,\" zegt het egeltje erbij. Het muisje woont er al lang niet meer.",
+    "sv": "– Till exempel i ett gammalt, tomt musbo, lägger igelkotten till. Musen flyttade därifrån för länge sedan.",
+    "tr": "– Mesela eski, boş bir fare deliğinde, diye ekler kirpicik. Farecik oradan çoktan taşınmış.",
+    "ja": "「たとえば、ふるい、からっぽのネズミのあなとかね」とハリネズミくん。ネズミさんは、もうずっとまえから、そこにはすんでいません。",
+    "zh": "“比如，在一个空空的旧老鼠洞里，”小刺猬又说。小老鼠早就搬走了。",
+    "uk": "- Наприклад, у старій, порожній мишачій нірці, - додає їжачок. Мишка вже давно там не живе.",
+    "cs": "„Třeba ve staré, prázdné myší norce,“ dodá ježeček. Myška už tam dávno nebydlí.",
+    "sk": "- Napríklad v starej, prázdnej myšej norke - dodá ježko. Myška tam už dávno nebýva.",
+    "ro": "– De exemplu, într-o vizuină veche și goală de șoricel – adaugă ariciul. Șoricelul s-a mutat de acolo demult.",
+    "hu": "– Például egy régi, üres egérlyukban – teszi hozzá a sünike. Az egérke már régen nem lakik ott."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 29.5,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ],
+    "z": 1.3,
+    "y": 0.55
+   }
+  },
+  {
+   "text": {
+    "pl": "- W mysiej norce? - Bob przechyla głowę. - Bardzo sprytnie!",
+    "en": "\"In a mouse hole?\" Bob tilts his head. \"How very clever!\"",
+    "de": "„In einem Mauseloch?“ Bob legt den Kopf schief. „Wie schlau!“",
+    "es": "-¿En una madriguera de ratón? -Bob ladea la cabeza-. ¡Qué listos!",
+    "fr": "« Dans un trou de souris ? » Bob penche la tête. « Comme c'est malin ! »",
+    "it": "«In una tana di topolino?» Bob piega la testa. «Che furbi!»",
+    "pt": "- Numa toca de rato? - O Bob inclina a cabeça. - Que esperto!",
+    "nl": "\"In een muizenholletje?\" Bob houdt zijn kop schuin. \"Wat slim!\"",
+    "sv": "– I ett musbo? Bob lutar på huvudet. – Vad smart!",
+    "tr": "– Fare deliğinde mi? Bob başını yana eğer. – Ne kadar akıllıca!",
+    "ja": "「ネズミのあなに？」ボブはくびをかしげます。「とってもかしこいね！」",
+    "zh": "“在老鼠洞里？”鲍勃歪着头，“真聪明呀！”",
+    "uk": "- У мишачій нірці? - Боб нахиляє голову. - Дуже кмітливо!",
+    "cs": "„V myší norce?“ nakloní Bob hlavu. „To je ale chytré!“",
+    "sk": "- V myšej norke? - Bob nakloní hlavu. - Aké šikovné!",
+    "ro": "– Într-o vizuină de șoricel? – Bob își înclină capul. – Ce isteț!",
+    "hu": "– Egérlyukban? – Bob oldalra billenti a fejét. – Ez aztán nagyon okos!"
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 34.8,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "W środku jest miękko i cieplutko. Cała mała rodzina trzmieli jest razem. Bzz, bzz, cichutko.",
+    "en": "Inside, it is soft and cosy. The whole small bumblebee family is together. Buzz, buzz, very softly.",
+    "de": "Drinnen ist es weich und kuschelig warm. Die ganze kleine Hummelfamilie ist beisammen. Bzz, bzz, ganz leise.",
+    "es": "Dentro está blandito y calentito. Toda la pequeña familia de abejorros está junta. Bzz, bzz, muy bajito.",
+    "fr": "Dedans, c'est doux et bien chaud. Toute la petite famille de bourdons est réunie. Bzz, bzz, tout doucement.",
+    "it": "Dentro è morbido e caldo caldo. Tutta la piccola famiglia di bombi sta insieme. Bzz, bzz, piano piano.",
+    "pt": "Lá dentro está macio e quentinho. Toda a pequena família de abelhões está junta. Bzz, bzz, baixinho.",
+    "nl": "Binnen is het zacht en lekker warm. Het hele kleine hommelfamilietje is bij elkaar. Bzz, bzz, heel zachtjes.",
+    "sv": "Där inne är det mjukt och varmt. Hela den lilla humlefamiljen är tillsammans. Bzz, bzz, så tyst och mjukt.",
+    "tr": "İçerisi yumuşacık ve sıcacıktır. Küçük bombus ailesinin hepsi bir arada. Vızz, vızz, usulca.",
+    "ja": "なかは、ふかふかで、ぽかぽか。マルハナバチのちいさなかぞくが、みんないっしょです。ぶん、ぶん、そうっと。",
+    "zh": "洞里软软的，暖暖的。小小的熊蜂一家都在一起。嗡嗡，嗡嗡，轻轻的。",
+    "uk": "Усередині м'якенько й тепленько. Уся маленька родина джмелів разом. Дзз, дзз, тихесенько.",
+    "cs": "Uvnitř je měkko a teploučko. Celá malá čmeláčí rodinka je pohromadě. Bzz, bzz, potichoučku.",
+    "sk": "Vnútri je mäkko a teplučko. Celá malá rodinka čmeliakov je spolu. Bzz, bzz, potichučky.",
+    "ro": "Înăuntru e moale și călduț. Toată mica familie de bondari stă laolaltă. Bzz, bzz, încetișor.",
+    "hu": "Bent puha és meleg minden. Az egész kis poszméhcsalád együtt van. Bzz, bzz, egészen halkan."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 31,
+    "quiet": true,
+    "z": 1.6,
+    "y": 0.62,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Wtem przylatuje inna pszczółka. Ruda i puchata, z ciemną główką.",
+    "en": "Then another little bee flies in. She is ginger and fluffy, with a dark head.",
+    "de": "Da kommt ein anderes Bienchen geflogen. Es ist rostrot und flauschig, mit einem dunklen Köpfchen.",
+    "es": "De pronto llega otra abejita. Pelirroja y peludita, con la cabecita oscura.",
+    "fr": "Soudain, une autre petite abeille arrive. Elle est rousse et duveteuse, avec une petite tête sombre.",
+    "it": "Ed ecco che arriva un'altra apina. È rossiccia e pelosetta, con la testolina scura.",
+    "pt": "De repente chega outra abelhinha. Ruiva e fofinha, com a cabecinha escura.",
+    "nl": "Dan komt er nog een bijtje aanvliegen. Ze is rossig en donzig, met een donker kopje.",
+    "sv": "Då kommer ett annat litet bi flygande. Hon är rödbrun och luddig, med ett mörkt huvud.",
+    "tr": "Derken başka bir arıcık uçup gelir. Kızıl ve pofuduk, başı koyu renkli.",
+    "ja": "そこへ、べつのハチさんがとんできました。あかちゃいろでふわふわ、あたまはくろっぽいいろです。",
+    "zh": "这时，又飞来一只小蜜蜂。她是棕红色的，毛茸茸的，脑袋黑黑的。",
+    "uk": "Аж ось прилітає інша бджілка. Руденька й пухнаста, з темною голівкою.",
+    "cs": "Vtom přiletí jiná včelička. Rezavá a chlupatá, s tmavou hlavičkou.",
+    "sk": "Vtom priletí iná včielka. Ryšavá a huňatá, s tmavou hlávkou.",
+    "ro": "Deodată sosește o altă albinuță. E roșcată și pufoasă, cu căpșorul închis la culoare.",
+    "hu": "Ekkor egy másik méhecske érkezik. Rozsdavörös és pihe-puha, a feje sötét."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 39.2,
+    "quiet": true,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ],
+    "to": 46
+   }
+  },
+  {
+   "text": {
+    "pl": "- A to murarka - mówi jeżyk. - Ona mieszka sama, bez królowej.",
+    "en": "\"And this is a mason bee,\" says the hedgehog. \"She lives alone, with no queen.\"",
+    "de": "„Und das ist eine Mauerbiene“, sagt der kleine Igel. „Sie wohnt allein, ohne Königin.“",
+    "es": "-Y esta es una abeja albañil -dice el erizo-. Ella vive sola, sin reina.",
+    "fr": "« Et ça, c'est une osmie, une abeille maçonne, dit le petit hérisson. Elle vit toute seule, sans reine. »",
+    "it": "«E questa è un'ape muratrice» dice il riccetto. «Lei vive da sola, senza regina.»",
+    "pt": "- E esta é uma abelha-pedreira - diz o ouriço. - Ela vive sozinha, sem rainha.",
+    "nl": "\"En dit is een metselbij,\" zegt het egeltje. \"Zij woont alleen, zonder koningin.\"",
+    "sv": "– Och det här är ett murarbi, säger igelkotten. – Hon bor ensam, utan drottning.",
+    "tr": "– Bu da bir duvarcı arı, der kirpicik. – O tek başına yaşar, kraliçesi yoktur.",
+    "ja": "「こっちはツツハナバチだよ」とハリネズミくん。「ひとりでくらしていて、じょおうさまはいないんだ。」",
+    "zh": "“这是壁蜂，”小刺猬说，“她自己一个住，没有蜂后。”",
+    "uk": "- А це бджола-мулярка, - каже їжачок. - Вона живе сама, без королеви.",
+    "cs": "„A tohle je zednice,“ říká ježeček. „Ta bydlí sama, bez královny.“",
+    "sk": "- A toto je murárka - hovorí ježko. - Tá býva sama, bez kráľovnej.",
+    "ro": "– Iar aceasta e o albină zidar – spune ariciul. – Ea locuiește singură, fără regină.",
+    "hu": "– Ez pedig egy faliméh – mondja a sünike. – Ő egyedül él, királynő nélkül."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 40,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ],
+    "to": 46
+   }
+  },
+  {
+   "text": {
+    "pl": "Murarka składa jajeczka w małych tunelach. W drewnie, w pustych łodyżkach albo w szparach murku.",
+    "en": "The mason bee lays her eggs in little tunnels. In wood, in hollow stems, or in the cracks of a little wall.",
+    "de": "Die Mauerbiene legt ihre Eier in kleine Tunnel. Ins Holz, in hohle Stängel oder in die Ritzen einer kleinen Mauer.",
+    "es": "La abeja albañil pone sus huevitos en túneles pequeños. En la madera, en tallos huecos o en las grietas de un murito.",
+    "fr": "L'abeille maçonne pond ses œufs dans de petits tunnels. Dans le bois, dans des tiges creuses ou dans les fentes d'un petit mur.",
+    "it": "L'ape muratrice depone le uova in piccole gallerie. Nel legno, negli steli vuoti o nelle fessure di un muretto.",
+    "pt": "A abelha-pedreira põe os ovinhos em pequenos túneis. Na madeira, em caules ocos ou nas fendas de um murinho.",
+    "nl": "De metselbij legt haar eitjes in kleine tunneltjes. In hout, in holle stengels of in de spleetjes van een muurtje.",
+    "sv": "Murarbiet lägger sina ägg i små tunnlar. I trä, i ihåliga stjälkar eller i springorna i en liten mur.",
+    "tr": "Duvarcı arı yumurtalarını küçük tünellere bırakır. Tahtaya, içi boş saplara ya da küçük bir duvarın çatlaklarına.",
+    "ja": "ツツハナバチは、ちいさなトンネルにたまごをうみます。木のあなや、なかがからっぽのくきや、ちいさなかべのすきまに。",
+    "zh": "壁蜂把卵产在小小的隧道里。在木头里，在空心的草茎里，或者在小墙的缝里。",
+    "uk": "Мулярка відкладає яєчка в маленьких тунельчиках. У деревині, у порожніх стебельцях або в шпаринках невеликого муру.",
+    "cs": "Zednice klade vajíčka do malých tunýlků. Do dřeva, do dutých stonků nebo do škvír ve zídce.",
+    "sk": "Murárka kladie vajíčka do malých tunelov. Do dreva, do prázdnych stoniek alebo do škár v múriku.",
+    "ro": "Albina zidar își depune ouăle în tuneluri mici. În lemn, în tulpini goale sau în crăpăturile unui zidișor.",
+    "hu": "A faliméh kis alagutakba rakja az apró petéit. Fába, üreges szárakba vagy egy kis fal repedéseibe."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 46,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Przy każdym jajeczku zostawia kulkę pyłku. To jedzenie dla małej pszczółki, która się z niego wykluje.",
+    "en": "Next to each egg she leaves a little ball of pollen. It is food for the tiny bee that will hatch from it.",
+    "de": "Neben jedes Ei legt sie ein Kügelchen Blütenstaub. Das ist das Essen für das winzige Bienchen, das aus dem Ei schlüpfen wird.",
+    "es": "Junto a cada huevito deja una bolita de polen. Es la comida para la abejita pequeña que va a salir de él.",
+    "fr": "À côté de chaque œuf, elle laisse une petite boule de pollen. C'est la nourriture du bébé abeille qui en sortira.",
+    "it": "Accanto a ogni uovo lascia una pallina di polline. È il cibo per la piccola ape che ne nascerà.",
+    "pt": "Junto de cada ovinho deixa uma bolinha de pólen. É a comida para a abelhinha pequenina que vai nascer dele.",
+    "nl": "Bij elk eitje laat ze een balletje stuifmeel achter. Dat is eten voor het kleine bijtje dat eruit komt.",
+    "sv": "Bredvid varje ägg lämnar hon en liten kula pollen. Det är mat åt det lilla bi som ska kläckas ur ägget.",
+    "tr": "Her yumurtanın yanına küçük bir polen topu bırakır. Bu, yumurtadan çıkacak minik arının yiyeceğidir.",
+    "ja": "たまごのそばには、かふんのおだんごをひとつおいていきます。たまごから生まれる、ちっちゃなハチさんのごはんです。",
+    "zh": "她在每一颗卵旁边，都留下一小团花粉。这是给小蜜蜂吃的，小蜜蜂会从卵里孵出来。",
+    "uk": "Біля кожного яєчка вона залишає кульку пилку. Це їжа для маленької бджілки, яка з нього вилупиться.",
+    "cs": "Ke každému vajíčku nechá kuličku pylu. To je jídlo pro malou včeličku, která se z něj vylíhne.",
+    "sk": "Ku každému vajíčku nechá guľôčku peľu. To je jedlo pre malú včielku, ktorá sa z neho vyliahne.",
+    "ro": "Lângă fiecare ou lasă o biluță de polen. E mâncarea pentru albinuța care va ieși din el.",
+    "hu": "Minden pete mellé egy kis virágporgombócot tesz. Ez lesz az étele a pici méhecskének, amely majd kikel belőle."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 50,
+    "quiet": true,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Potem zamyka tunel błotem. Pac, pac. Mała błotna zatyczka i gotowe.",
+    "en": "Then she closes the tunnel with mud. Pat, pat. A little mud plug, and it's done.",
+    "de": "Dann verschließt sie den Tunnel mit Lehm. Patsch, patsch. Ein kleiner Lehmpfropfen, und fertig.",
+    "es": "Después cierra el túnel con barro. Plaf, plaf. Un tapón chiquito de barro, y listo.",
+    "fr": "Puis elle ferme le tunnel avec de la boue. Pat, pat. Un petit bouchon de boue, et voilà.",
+    "it": "Poi chiude la galleria con il fango. Pat, pat. Un piccolo tappo di fango, ed è fatto.",
+    "pt": "Depois fecha o túnel com lama. Pac, pac. Uma pequena rolha de lama, e pronto.",
+    "nl": "Dan sluit ze het tunneltje af met modder. Plak, plak. Een klein modderdopje en klaar.",
+    "sv": "Sedan stänger hon tunneln med lera. Klapp, klapp. En liten lerpropp, och så är det klart.",
+    "tr": "Sonra tüneli çamurla kapatır. Pat, pat. Küçük bir çamur tıpa ve tamam.",
+    "ja": "それから、どろでトンネルにふたをします。ぺた、ぺた。ちいさなどろのふたで、できあがり。",
+    "zh": "然后，她用泥巴把隧道封好。啪，啪。一个小小的泥塞子，好啦。",
+    "uk": "Потім вона закриває тунель грязюкою. Пац, пац. Маленька пробочка з грязюки - і готово.",
+    "cs": "Potom tunýlek zavře blátem. Plác, plác. Malá zátka z bláta a hotovo.",
+    "sk": "Potom tunel zavrie blatom. Plác, plác. Malá blatová zátka a hotovo.",
+    "ro": "Apoi închide tunelul cu noroi. Pac, pac. Un mic dop de noroi, și gata.",
+    "hu": "Aztán sárral bezárja az alagutat. Paccs, paccs. Egy kis sárdugó, és kész."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 55.6,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Błotem? - woła Bob. - Jak murarz! Dlatego to murarka!",
+    "en": "\"With mud?\" says Bob. \"Just like a mason! That's why she's a mason bee!\"",
+    "de": "„Mit Lehm?“, ruft Bob. „Wie ein Maurer! Darum heißt sie Mauerbiene!“",
+    "es": "-¿Con barro? -dice Bob-. ¡Como un albañil! ¡Por eso es una abeja albañil!",
+    "fr": "« Avec de la boue ? s'écrie Bob. Comme un maçon ! Voilà pourquoi c'est une abeille maçonne ! »",
+    "it": "«Con il fango?» esclama Bob. «Proprio come un muratore! Ecco perché si chiama ape muratrice!»",
+    "pt": "- Com lama? - exclama o Bob. - Como um pedreiro! É por isso que é uma abelha-pedreira!",
+    "nl": "\"Met modder?\" roept Bob. \"Net als een metselaar! Daarom heet ze metselbij!\"",
+    "sv": "– Med lera? ropar Bob. – Precis som en murare! Det är därför hon heter murarbi!",
+    "tr": "– Çamurla mı? diye seslenir Bob. – Tıpkı bir duvarcı gibi! Adı bu yüzden duvarcı arı!",
+    "ja": "「どろで？」とボブ。「さかんやさんみたい！どろでかべをつくるハチさんなんだね！」",
+    "zh": "“用泥巴？”鲍勃说，“就像砌墙的工人一样！怪不得她叫壁蜂！”",
+    "uk": "- Грязюкою? - гукає Боб. - Як муляр! Тому вона й мулярка!",
+    "cs": "„Blátem?“ volá Bob. „Jako zedník! Proto je to zednice!“",
+    "sk": "- Blatom? - volá Bob. - Ako murár! Preto je to murárka!",
+    "ro": "– Cu noroi? – strigă Bob. – Ca un zidar! De aceea e albină zidar!",
+    "hu": "– Sárral? – kiált fel Bob. – Mint egy kőműves, aki falat rak! Ezért faliméh!"
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 59.3,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Tak - kiwa głową jeżyk. - A na łące mieszka jeszcze wiele innych dzikich pszczół.",
+    "en": "\"Yes,\" nods the hedgehog. \"And there are many more wild bees living in the meadow.\"",
+    "de": "„Ja“, nickt der kleine Igel. „Und auf der Wiese wohnen noch viele andere Wildbienen.“",
+    "es": "-Sí -asiente el erizo-. Y en el prado viven muchas otras abejas silvestres.",
+    "fr": "« Oui, dit le petit hérisson en hochant la tête. Et dans la prairie vivent encore beaucoup d'autres abeilles sauvages. »",
+    "it": "«Sì» annuisce il riccetto. «E nel prato vivono tante altre api selvatiche.»",
+    "pt": "- Sim - acena o ouriço com a cabeça. - E no prado vivem ainda muitas outras abelhas selvagens.",
+    "nl": "\"Ja,\" knikt het egeltje. \"En in de wei wonen nog veel meer wilde bijen.\"",
+    "sv": "– Ja, nickar igelkotten. – Och på ängen bor det många fler vilda bin.",
+    "tr": "– Evet, diye başını sallar kirpicik. – Çayırda daha birçok yabani arı yaşar.",
+    "ja": "「そうだよ」とハリネズミくんはうなずきます。「はらっぱには、ほかにも、やせいのハチがたくさんすんでいるんだ。」",
+    "zh": "“对呀，”小刺猬点点头，“草地上还住着好多别的野生蜜蜂呢。”",
+    "uk": "- Так, - киває їжачок. - А на луці живе ще багато інших диких бджіл.",
+    "cs": "„Ano,“ kývne ježeček. „A na louce bydlí ještě spousta dalších divokých včel.“",
+    "sk": "- Áno - prikývne ježko. - A na lúke býva ešte veľa ďalších divých včiel.",
+    "ro": "– Da – dă din cap ariciul. – Și pe pajiște mai trăiesc multe alte albine sălbatice.",
+    "hu": "– Úgy van – bólint a sünike. – És a réten még sok más vadméh is lakik."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 65.8,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ],
+    "z": 1.45,
+    "x": 0.68,
+    "y": 0.68
+   }
+  },
+  {
+   "text": {
+    "pl": "Jeżyk pyta cichutko: - Jak możemy pomóc dzikim pszczołom? Bob myśli i myśli.",
+    "en": "The hedgehog asks softly, \"How can we help wild bees?\" Bob thinks and thinks.",
+    "de": "Der kleine Igel fragt ganz leise: „Wie können wir den Wildbienen helfen?“ Bob denkt und denkt.",
+    "es": "El erizo pregunta muy bajito: -¿Cómo podemos ayudar a las abejas silvestres? Bob piensa y piensa.",
+    "fr": "Le petit hérisson demande tout doucement : « Comment pouvons-nous aider les abeilles sauvages ? » Bob réfléchit, réfléchit.",
+    "it": "Il riccetto chiede piano piano: «Come possiamo aiutare le api selvatiche?» Bob pensa e ripensa.",
+    "pt": "O ouriço pergunta baixinho: - Como podemos ajudar as abelhas selvagens? O Bob pensa e pensa.",
+    "nl": "Het egeltje vraagt zachtjes: \"Hoe kunnen we de wilde bijen helpen?\" Bob denkt en denkt.",
+    "sv": "Igelkotten frågar tyst: – Hur kan vi hjälpa de vilda bina? Bob tänker och tänker.",
+    "tr": "Kirpicik usulca sorar: – Yabani arılara nasıl yardım edebiliriz? Bob düşünür de düşünür.",
+    "ja": "ハリネズミくんが、そっとききます。「やせいのハチを、どうやったらたすけてあげられるかな？」ボブは、かんがえて、かんがえて……。",
+    "zh": "小刺猬轻轻地问：“我们怎么帮助野生蜜蜂呢？”鲍勃想啊想。",
+    "uk": "Їжачок тихенько питає: - Як ми можемо допомогти диким бджолам? Боб думає і думає.",
+    "cs": "Ježeček se potichoučku zeptá: „Jak můžeme divokým včelám pomoct?“ Bob přemýšlí a přemýšlí.",
+    "sk": "Ježko sa potichučky pýta: - Ako môžeme pomôcť divým včelám? Bob rozmýšľa a rozmýšľa.",
+    "ro": "Ariciul întreabă încetișor: – Cum putem ajuta albinele sălbatice? Bob se gândește și iar se gândește.",
+    "hu": "A sünike halkan megkérdezi: – Hogyan segíthetünk a vadméheknek? Bob gondolkodik, csak gondolkodik."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 70.7,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "- Wiem! - woła Bob. - Zbudujemy im domek!",
+    "en": "\"I know!\" says Bob. \"We'll build them a little house!\"",
+    "de": "„Ich weiß!“, ruft Bob. „Wir bauen ihnen ein Häuschen!“",
+    "es": "-¡Ya sé! -dice Bob-. ¡Les haremos una casita!",
+    "fr": "« Je sais ! s'écrie Bob. Nous allons leur construire une petite maison ! »",
+    "it": "«Lo so!» esclama Bob. «Costruiamo per loro una casetta!»",
+    "pt": "- Já sei! - exclama o Bob. - Vamos construir-lhes uma casinha!",
+    "nl": "\"Ik weet het!\" roept Bob. \"We bouwen een huisje voor ze!\"",
+    "sv": "– Jag vet! ropar Bob. – Vi bygger ett litet hus åt dem!",
+    "tr": "– Buldum! diye seslenir Bob. – Onlara küçük bir ev yapalım!",
+    "ja": "「わかった！」とボブ。「ハチさんに、おうちをつくってあげよう！」",
+    "zh": "“我知道了！”鲍勃说，“我们给它们盖一个小房子！”",
+    "uk": "- Знаю! - гукає Боб. - Ми збудуємо їм будиночок!",
+    "cs": "„Už vím!“ volá Bob. „Postavíme jim domeček!“",
+    "sk": "- Viem! - volá Bob. - Postavíme im domček!",
+    "ro": "– Știu! – strigă Bob. – Le construim o căsuță!",
+    "hu": "– Tudom már! – kiált fel Bob. – Építünk nekik egy kis házikót!"
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 77.5,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ],
+    "z": 1.35,
+    "x": 0.36,
+    "y": 0.68
+   }
+  },
+  {
+   "text": {
+    "pl": "- Tak - mówi jeżyk. - Z dorosłym robimy domek dla owadów: z pustych łodyżek i drewna z dziurkami.",
+    "en": "\"Yes,\" says the hedgehog. \"With a grown-up, we make an insect house: hollow stems and wood with little holes.\"",
+    "de": "„Ja“, sagt der kleine Igel. „Mit einem Erwachsenen bauen wir ein Insektenhaus: aus hohlen Stängeln und Holz mit kleinen Löchern.“",
+    "es": "-Sí -dice el erizo-. Con un adulto hacemos una casita para insectos: con tallos huecos y madera con agujeritos.",
+    "fr": "« Oui, dit le petit hérisson. Avec un adulte, on fabrique une maison à insectes : des tiges creuses et du bois avec de petits trous. »",
+    "it": "«Sì» dice il riccetto. «Con un adulto facciamo una casetta per insetti: con steli vuoti e legno con tanti buchini.»",
+    "pt": "- Sim - diz o ouriço. - Com um adulto, fazemos uma casinha para insetos: com caules ocos e madeira com buraquinhos.",
+    "nl": "\"Ja,\" zegt het egeltje. \"Samen met een grote mens maken we een insectenhuisje: van holle stengels en hout met gaatjes.\"",
+    "sv": "– Ja, säger igelkotten. – Tillsammans med en vuxen gör vi ett insektshotell: av ihåliga stjälkar och trä med små hål.",
+    "tr": "– Evet, der kirpicik. – Bir büyükle birlikte böcek evi yaparız: içi boş saplardan ve delikli tahtadan.",
+    "ja": "「うん」とハリネズミくん。「おとなの人といっしょに、むしのおうちをつくろう。なかがからっぽのくきと、ちいさなあなのあいた木で。」",
+    "zh": "“好呀，”小刺猬说，“我们和大人一起做一个昆虫小屋：用空心的草茎，还有带小洞的木头。”",
+    "uk": "- Так, - каже їжачок. - Разом із дорослим робимо будиночок для комах: з порожніх стебелець і деревини з дірочками.",
+    "cs": "„Ano,“ říká ježeček. „S dospělým uděláme domeček pro hmyz: z dutých stonků a ze dřeva s dírkami.“",
+    "sk": "- Áno - hovorí ježko. - S dospelým urobíme domček pre hmyz: z prázdnych stoniek a dreva s dierkami.",
+    "ro": "– Da – spune ariciul. – Împreună cu un adult facem o căsuță pentru insecte: din tulpini goale și lemn cu găurele.",
+    "hu": "– Igen – mondja a sünike. – Egy felnőttel együtt rovarházikót készítünk: üreges szárakból és kis lyukakkal teli fából."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 82,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ]
+   }
+  },
+  {
+   "text": {
+    "pl": "Domek stawiamy w słońcu. A obok płytką miseczkę z wodą i kamykami.",
+    "en": "We put the house in the sun. And next to it, a shallow dish of water with pebbles.",
+    "de": "Das Häuschen stellen wir in die Sonne. Und daneben ein flaches Schälchen mit Wasser und Steinchen.",
+    "es": "Ponemos la casita al sol. Y al lado, un platito poco hondo con agua y piedrecitas.",
+    "fr": "On installe la maison au soleil. Et juste à côté, une coupelle peu profonde avec de l'eau et des petits cailloux.",
+    "it": "Mettiamo la casetta al sole. E lì accanto una ciotola bassa con acqua e sassolini.",
+    "pt": "Pomos a casinha ao sol. E ao lado, uma taça baixinha com água e pedrinhas.",
+    "nl": "We zetten het huisje in de zon. En ernaast een ondiep schaaltje met water en steentjes.",
+    "sv": "Huset ställer vi i solen. Och bredvid ställer vi en grund skål med vatten och små stenar.",
+    "tr": "Evi güneşli bir yere koyarız. Yanına da içinde su ve çakıl taşları olan sığ bir kap.",
+    "ja": "おうちは、おひさまのあたるところにおきます。そのよこには、お水と小石を入れた、あさいおさら。",
+    "zh": "我们把小屋放在太阳底下。旁边再放一个浅浅的小碟子，里面有水，还有小石子。",
+    "uk": "Будиночок ставимо на сонці. А поруч - мілку мисочку з водою і камінцями.",
+    "cs": "Domeček postavíme na sluníčko. A vedle něj mělkou misku s vodou a kamínky.",
+    "sk": "Domček postavíme na slniečko. A vedľa plytkú misku s vodou a kamienkami.",
+    "ro": "Căsuța o punem la soare. Iar lângă ea, un castronel puțin adânc, cu apă și pietricele.",
+    "hu": "A házikót napos helyre tesszük. Mellé pedig egy lapos tálkát vízzel és kavicsokkal."
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 91,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ],
+    "z": 1.6,
+    "x": 0.42,
+    "y": 0.75
+   }
+  },
+  {
+   "text": {
+    "pl": "- Żeby pszczółki mogły usiąść na kamyku i się napić! - cieszy się Bob. - Zapraszamy!",
+    "en": "\"So the bees can sit on a pebble and have a drink!\" says Bob happily. \"Everyone's welcome!\"",
+    "de": "„Damit sich die Bienchen auf ein Steinchen setzen und trinken können!“, freut sich Bob. „Herzlich willkommen!“",
+    "es": "-¡Así las abejitas pueden posarse en una piedrecita y beber! -dice Bob contento-. ¡Bienvenidas!",
+    "fr": "« Pour que les abeilles puissent se poser sur un caillou et boire ! se réjouit Bob. Bienvenue à toutes ! »",
+    "it": "«Così le apine possono posarsi su un sassolino e bere!» dice Bob tutto contento. «Benvenute!»",
+    "pt": "- Para as abelhinhas se poderem sentar numa pedrinha e beber! - alegra-se o Bob. - Sejam bem-vindas!",
+    "nl": "\"Dan kunnen de bijtjes op een steentje zitten en drinken!\" zegt Bob blij. \"Iedereen is welkom!\"",
+    "sv": "– Så att bina kan sitta på en sten och dricka! säger Bob glatt. – Välkomna, allihop!",
+    "tr": "– Arıcıklar bir çakıl taşına konup su içebilsin diye! diye sevinir Bob. – Herkes buyursun!",
+    "ja": "「ハチさんが小石にとまって、お水をのめるように！」とボブはうれしそう。「みんな、いらっしゃい！」",
+    "zh": "“这样小蜜蜂就能站在小石子上喝水啦！”鲍勃开心地说，“欢迎大家来！”",
+    "uk": "- Щоб бджілки могли сісти на камінчик і попити! - радіє Боб. - Ласкаво просимо!",
+    "cs": "„Aby si včeličky mohly sednout na kamínek a napít se!“ raduje se Bob. „Všechny jsou vítané!“",
+    "sk": "- Aby si včielky mohli sadnúť na kamienok a napiť sa! - teší sa Bob. - Vitajte u nás!",
+    "ro": "– Ca albinuțele să se poată așeza pe o pietricică și să bea apă! – se bucură Bob. – Bine ați venit!",
+    "hu": "– Hogy a méhecskék leülhessenek egy kavicsra, és ihassanak! – örül Bob. – Szeretettel várunk mindenkit!"
+   },
+   "background": "meadow-day",
+   "layers": [],
+   "film": {
+    "t": 99.3,
+    "use": [
+     "bazant",
+     "beehive",
+     "cloud",
+     "flower",
+     "hedgehog",
+     "stokrotka",
+     "sun",
+     "tree",
+     "trzmiel",
+     "tulipan"
+    ],
+    "z": 1.45,
+    "x": 0.42,
+    "y": 0.72
+   }
+  },
+  {
+   "text": {
+    "pl": "Słońce chowa się za łąką. Murarka zagląda do dziurki w domku. Trzmiel wraca do swojej norki.",
+    "en": "The sun slips down behind the meadow. The mason bee peeks into a hole in the little house. The bumblebee flies home to her burrow.",
+    "de": "Die Sonne versinkt hinter der Wiese. Die Mauerbiene schaut in ein Loch im Häuschen. Die Hummel fliegt heim in ihre kleine Höhle.",
+    "es": "El sol se esconde detrás del prado. La abeja albañil se asoma a un agujerito de la casita. El abejorro vuelve a su madriguera.",
+    "fr": "Le soleil se cache derrière la prairie. L'abeille maçonne jette un œil dans un trou de la petite maison. Le bourdon rentre dans son terrier.",
+    "it": "Il sole si nasconde dietro il prato. L'ape muratrice sbircia in un buchino della casetta. Il bombo torna nella sua tana.",
+    "pt": "O sol esconde-se atrás do prado. A abelha-pedreira espreita para um buraquinho da casinha. O abelhão volta para a sua toca.",
+    "nl": "De zon zakt weg achter de wei. De metselbij gluurt in een gaatje van het huisje. De hommel gaat terug naar haar holletje.",
+    "sv": "Solen går ner bakom ängen. Murarbiet kikar in i ett hål i det lilla huset. Humlan flyger hem till sin lilla håla.",
+    "tr": "Güneş çayırın ardına saklanır. Duvarcı arı küçük evin bir deliğine bakar. Bombus arısı kendi yuvacığına döner.",
+    "ja": "おひさまが、はらっぱのむこうにしずんでいきます。ツツハナバチは、むしのおうちのあなをのぞいています。マルハナバチは、じぶんのおうちへかえっていきます。",
+    "zh": "太阳慢慢落到草地后面去了。壁蜂往小屋的洞里看一看。熊蜂飞回了自己的小洞。",
+    "uk": "Сонце ховається за луку. Мулярка зазирає в дірочку в будиночку. Джміль повертається до своєї нірки.",
+    "cs": "Sluníčko se schovává za louku. Zednice nakoukne do dírky v domečku. Čmelák se vrací do své norky.",
+    "sk": "Slnko sa schováva za lúku. Murárka nakukne do dierky v domčeku. Čmeliak sa vracia do svojej norky.",
+    "ro": "Soarele se ascunde după pajiște. Albina zidar se uită într-o găurică din căsuță. Bondarul se întoarce în vizuina lui.",
+    "hu": "A nap lebukik a rét mögött. A faliméh bekukucskál a házikó egyik lyukába. A poszméh hazarepül a kis üregébe."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "domek-dla-owadow",
+     "x": 0.42,
+     "y": 0.56,
+     "k": 0.85,
+     "anim": []
+    },
+    {
+     "picture": "murarka",
+     "x": 0.46,
+     "y": 0.5,
+     "k": 0.26,
+     "anim": [
+      "breathe"
+     ],
+     "pollen": 10,
+     "face": -1
+    },
+    {
+     "picture": "trzmiel",
+     "x": 0.74,
+     "y": 0.6,
+     "k": 0.26,
+     "anim": [
+      "fly:path"
+     ],
+     "pollen": 10
+    },
+    {
+     "picture": "miseczka-z-woda",
+     "x": 0.6,
+     "y": 0.84,
+     "k": 0.36,
+     "anim": []
+    },
+    {
+     "picture": "kepka-trawy",
+     "x": 0.8,
+     "y": 0.8,
+     "k": 0.36,
+     "anim": []
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "- Dobranoc, Bobie - mówi jeżyk. - Dobranoc, jeżyku - ziewa Bob.",
+    "en": "\"Goodnight, Bob,\" says the hedgehog. \"Goodnight, little hedgehog,\" Bob yawns.",
+    "de": "„Gute Nacht, Bob“, sagt der kleine Igel. „Gute Nacht, kleiner Igel“, gähnt Bob.",
+    "es": "-Buenas noches, Bob -dice el erizo. -Buenas noches, erizo -bosteza Bob.",
+    "fr": "« Bonne nuit, Bob », dit le petit hérisson. « Bonne nuit, petit hérisson », bâille Bob.",
+    "it": "«Buonanotte, Bob» dice il riccetto. «Buonanotte, riccetto» sbadiglia Bob.",
+    "pt": "- Boa noite, Bob - diz o ouriço. - Boa noite, ouriço - boceja o Bob.",
+    "nl": "\"Welterusten, Bob,\" zegt het egeltje. \"Welterusten, egeltje,\" geeuwt Bob.",
+    "sv": "– God natt, Bob, säger igelkotten. – God natt, lilla igelkott, gäspar Bob.",
+    "tr": "– İyi geceler, Bob, der kirpicik. – İyi geceler, kirpicik, diye esner Bob.",
+    "ja": "「おやすみ、ボブ」とハリネズミくん。「おやすみ、ハリネズミくん」とボブはあくびをします。",
+    "zh": "“晚安，鲍勃。”小刺猬说。“晚安，小刺猬。”鲍勃打了个哈欠。",
+    "uk": "- Добраніч, Бобе, - каже їжачок. - Добраніч, їжачку, - позіхає Боб.",
+    "cs": "„Dobrou noc, Bobe,“ říká ježeček. „Dobrou noc, ježečku,“ zívá Bob.",
+    "sk": "- Dobrú noc, Bob - hovorí ježko. - Dobrú noc, ježko - zíva Bob.",
+    "ro": "– Noapte bună, Bob – spune ariciul. – Noapte bună, ariciule – cască Bob.",
+    "hu": "– Jó éjszakát, Bob – mondja a sünike. – Jó éjszakát, sünike – ásít Bob."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 0.9,
+     "anim": [
+      "breathe",
+      "sleepy"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.72,
+     "y": 0.7,
+     "k": 0.5,
+     "anim": [
+      "blink",
+      "talk"
+     ],
+     "face": -1
+    },
+    {
+     "picture": "domek-dla-owadow",
+     "x": 0.52,
+     "y": 0.58,
+     "k": 0.55,
+     "anim": []
+    },
+    {
+     "picture": "stokrotka",
+     "x": 0.44,
+     "y": 0.85,
+     "k": 0.28,
+     "anim": []
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Bob wraca do swojego gniazda pod drzewem. Ziewa szeroko i stroszy piórka.",
+    "en": "Bob goes back to his nest under the tree. He yawns a big yawn and fluffs his feathers.",
+    "de": "Bob geht zurück in sein Nest unter dem Baum. Er gähnt ganz weit und plustert seine Federn auf.",
+    "es": "Bob vuelve a su nido bajo el árbol. Bosteza muy grande y ahueca sus plumitas.",
+    "fr": "Bob retourne à son nid sous l'arbre. Il bâille un grand coup et gonfle ses plumes.",
+    "it": "Bob torna al suo nido sotto l'albero. Fa un grande sbadiglio e arruffa le piume.",
+    "pt": "O Bob volta para o seu ninho debaixo da árvore. Dá um grande bocejo e afofa as peninhas.",
+    "nl": "Bob gaat terug naar zijn nest onder de boom. Hij geeuwt heel groot en schudt zijn veertjes op.",
+    "sv": "Bob går tillbaka till sitt bo under trädet. Han gäspar stort och burrar upp fjädrarna.",
+    "tr": "Bob ağacın altındaki yuvasına döner. Kocaman esner ve tüylerini kabartır.",
+    "ja": "ボブは、木の下の巣にかえります。おおきなあくびをして、はねをふんわりふくらませます。",
+    "zh": "鲍勃回到老树下自己的窝里。他打了一个大大的哈欠，蓬起了羽毛。",
+    "uk": "Боб повертається до свого гнізда під деревом. Широко позіхає і настовбурчує пір'ячко.",
+    "cs": "Bob se vrací do svého hnízda pod stromem. Zeširoka zívne a načechrá si peříčka.",
+    "sk": "Bob sa vracia do svojho hniezda pod stromom. Široko zíva a načuchrá si pierka.",
+    "ro": "Bob se întoarce la cuibul lui de sub copac. Cască larg și își înfoaie penele.",
+    "hu": "Bob visszamegy a fészkébe a fa alá. Nagyot ásít, és felborzolja a tollait."
+   },
+   "background": "meadow-night",
+   "layers": [
+    {
+     "picture": "tree",
+     "x": 0.58,
+     "y": 0.48,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.56,
+     "y": 0.73,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.56,
+     "y": 0.68,
+     "k": 0.85,
+     "anim": [
+      "sleepy",
+      "breathe"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.56,
+     "y": 0.73,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    },
+    {
+     "picture": "kepka-trawy",
+     "x": 0.34,
+     "y": 0.82,
+     "k": 0.3,
+     "anim": []
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Każdy ma swój domek. Trzmiel w norce, murarka w tunelu, a Bob w gnieździe.",
+    "en": "Everyone has a home of their own. The bumblebee in a burrow, the mason bee in a tunnel, and Bob in his nest.",
+    "de": "Jeder hat sein eigenes Zuhause. Die Hummel in ihrer Höhle, die Mauerbiene im Tunnel und Bob in seinem Nest.",
+    "es": "Cada uno tiene su casita. El abejorro en la madriguera, la abeja albañil en el túnel y Bob en su nido.",
+    "fr": "Chacun a sa petite maison. Le bourdon dans son terrier, l'abeille maçonne dans son tunnel, et Bob dans son nid.",
+    "it": "Ognuno ha la sua casetta. Il bombo nella tana, l'ape muratrice nella galleria e Bob nel suo nido.",
+    "pt": "Cada um tem a sua casinha. O abelhão na toca, a abelha-pedreira no túnel e o Bob no ninho.",
+    "nl": "Iedereen heeft een eigen huisje. De hommel in een holletje, de metselbij in een tunneltje en Bob in zijn nest.",
+    "sv": "Alla har sitt eget hem. Humlan i sin håla, murarbiet i sin tunnel och Bob i sitt bo.",
+    "tr": "Herkesin kendi evi var. Bombus arısı toprak yuvasında, duvarcı arı tünelinde, Bob da kendi yuvasında.",
+    "ja": "みんな、じぶんのおうちがあります。マルハナバチはあなのなか、ツツハナバチはトンネルのなか、そしてボブは巣のなか。",
+    "zh": "大家都有自己的小家。熊蜂在小洞里，壁蜂在隧道里，鲍勃在窝里。",
+    "uk": "У кожного є свій будиночок. Джміль у нірці, мулярка в тунельчику, а Боб у гнізді.",
+    "cs": "Každý má svůj domeček. Čmelák v norce, zednice v tunýlku a Bob v hnízdě.",
+    "sk": "Každý má svoj domček. Čmeliak v norke, murárka v tuneli a Bob v hniezde.",
+    "ro": "Fiecare are căsuța lui. Bondarul în vizuină, albina zidar în tunel, iar Bob în cuib.",
+    "hu": "Mindenkinek megvan a maga kis otthona. A poszméhnek az ürege, a faliméhnek az alagútja, Bobnak pedig a fészke."
+   },
+   "background": "sky-stars",
+   "layers": [
+    {
+     "picture": "domek-dla-owadow",
+     "x": 0.27,
+     "y": 0.6,
+     "k": 0.5,
+     "anim": []
+    },
+    {
+     "picture": "kepka-trawy",
+     "x": 0.74,
+     "y": 0.8,
+     "k": 0.4,
+     "anim": []
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.5,
+     "y": 0.73,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.5,
+     "y": 0.68,
+     "k": 0.85,
+     "anim": [
+      "sleepy"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.5,
+     "y": 0.73,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    }
+   ],
+   "sparkles": "stars"
+  },
+  {
+   "text": {
+    "pl": "Trzmiel, murarka, domek i miseczka. Bob szepcze to jeszcze raz, coraz ciszej… i zasypia.",
+    "en": "Bumblebee, mason bee, little house and dish. Bob whispers it once more, softer and softer… and falls asleep.",
+    "de": "Hummel, Mauerbiene, Häuschen und Schälchen. Bob flüstert es noch einmal, immer leiser … und schläft ein.",
+    "es": "Abejorro, abeja albañil, casita y platito. Bob lo susurra otra vez, cada vez más bajito… y se queda dormido.",
+    "fr": "Bourdon, abeille maçonne, petite maison et coupelle. Bob le chuchote encore une fois, de plus en plus bas… et s'endort.",
+    "it": "Bombo, ape muratrice, casetta e ciotola. Bob lo sussurra ancora una volta, sempre più piano… e si addormenta.",
+    "pt": "Abelhão, abelha-pedreira, casinha e taça. O Bob sussurra tudo mais uma vez, cada vez mais baixinho… e adormece.",
+    "nl": "Hommel, metselbij, huisje en schaaltje. Bob fluistert het nog één keer, steeds zachter… en valt in slaap.",
+    "sv": "Humla, murarbi, litet hus och skål. Bob viskar det en gång till, tystare och tystare… och somnar.",
+    "tr": "Bombus arısı, duvarcı arı, küçük ev ve kap. Bob bunları bir kez daha fısıldar, gittikçe daha sessizce… ve uykuya dalar.",
+    "ja": "マルハナバチ、ツツハナバチ、おうちとおさら。ボブはもういちど、だんだんちいさなこえでささやいて……そして、ねむりました。",
+    "zh": "熊蜂，壁蜂，小屋和小碟子。鲍勃又轻轻说了一遍，声音越来越小……然后睡着了。",
+    "uk": "Джміль, мулярка, будиночок і мисочка. Боб шепоче це ще раз, усе тихше й тихше… і засинає.",
+    "cs": "Čmelák, zednice, domeček a miska. Bob to šeptá ještě jednou, tišeji a tišeji… a usíná.",
+    "sk": "Čmeliak, murárka, domček a miska. Bob to šepká ešte raz, čoraz tichšie… a zaspí.",
+    "ro": "Bondar, albină zidar, căsuță și castronel. Bob le șoptește încă o dată, tot mai încet… și adoarme.",
+    "hu": "Poszméh, faliméh, házikó és tálka. Bob még egyszer elsuttogja, egyre halkabban… és elalszik."
+   },
+   "background": "meadow-night",
+   "layers": [
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.48,
+     "y": 0.78,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.48,
+     "y": 0.73,
+     "k": 0.85,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.48,
+     "y": 0.78,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    },
+    {
+     "picture": "stokrotka",
+     "x": 0.3,
+     "y": 0.84,
+     "k": 0.28,
+     "anim": []
+    },
+    {
+     "picture": "kepka-trawy",
+     "x": 0.68,
+     "y": 0.84,
+     "k": 0.3,
+     "anim": []
+    }
+   ],
+   "sparkles": "stars"
+  }
+ ],
+ "end": {
+  "pl": "Bzz, bzz, każdy ma swój domek. Dobranoc, pszczółki. Dobranoc, Bobie.",
+  "en": "Buzz, buzz, everyone has a home. Goodnight, little bees. Goodnight, Bob.",
+  "de": "Bzz, bzz, jeder hat sein Zuhause. Gute Nacht, ihr Bienchen. Gute Nacht, Bob.",
+  "es": "Bzz, bzz, cada uno tiene su casita. Buenas noches, abejitas. Buenas noches, Bob.",
+  "fr": "Bzz, bzz, chacun a sa petite maison. Bonne nuit, petites abeilles. Bonne nuit, Bob.",
+  "it": "Bzz, bzz, ognuno ha la sua casetta. Buonanotte, apine. Buonanotte, Bob.",
+  "pt": "Bzz, bzz, cada um tem a sua casinha. Boa noite, abelhinhas. Boa noite, Bob.",
+  "nl": "Bzz, bzz, iedereen heeft een eigen huisje. Welterusten, bijtjes. Welterusten, Bob.",
+  "sv": "Bzz, bzz, alla har sitt eget hem. God natt, små bin. God natt, Bob.",
+  "tr": "Vızz, vızz, herkesin bir evi var. İyi geceler, arıcıklar. İyi geceler, Bob.",
+  "ja": "ぶん、ぶん、みんな、じぶんのおうちがあります。おやすみなさい、ハチさん。おやすみなさい、ボブ。",
+  "zh": "嗡嗡，嗡嗡，大家都有自己的小家。晚安，小蜜蜂。晚安，鲍勃。",
+  "uk": "Дзз, дзз, у кожного є свій будиночок. Добраніч, бджілки. Добраніч, Бобе.",
+  "cs": "Bzz, bzz, každý má svůj domeček. Dobrou noc, včeličky. Dobrou noc, Bobe.",
+  "sk": "Bzz, bzz, každý má svoj domček. Dobrú noc, včielky. Dobrú noc, Bob.",
+  "ro": "Bzz, bzz, fiecare are căsuța lui. Noapte bună, albinuțelor. Noapte bună, Bob.",
+  "hu": "Bzz, bzz, mindenkinek megvan a maga kis otthona. Jó éjszakát, méhecskék. Jó éjszakát, Bob."
+ },
+ "facts_checked": [
+  {
+   "claim": "Nie każda pszczoła mieszka w ulu. Trzmiele żyją w małych rodzinach (zwykle od 50 do 400 trzmieli), a wiele gatunków zakłada gniazdo pod ziemią, często w starych norkach gryzoni.",
+   "claims": {
+    "en": "Not every bee lives in a hive. Bumblebees live in small colonies (usually 50 to 400 bees), and many species nest underground, often in old rodent burrows.",
+    "de": "Nicht jede Biene lebt in einem Bienenstock. Hummeln leben in kleinen Völkern (meist 50 bis 400 Tiere), und viele Arten legen ihr Nest unter der Erde an, oft in alten Nagetierbauten.",
+    "es": "No todas las abejas viven en una colmena. Los abejorros viven en familias pequeñas (normalmente de 50 a 400 abejorros), y muchas especies hacen su nido bajo tierra, a menudo en viejas madrigueras de roedores.",
+    "fr": "Toutes les abeilles ne vivent pas dans une ruche. Les bourdons vivent en petites colonies (en général de 50 à 400 bourdons), et beaucoup d'espèces installent leur nid sous terre, souvent dans d'anciens terriers de rongeurs.",
+    "it": "Non tutte le api vivono in un alveare. I bombi vivono in piccole famiglie (di solito da 50 a 400 bombi) e molte specie fanno il nido sotto terra, spesso in vecchie tane di roditori.",
+    "pt": "Nem todas as abelhas vivem numa colmeia. Os abelhões vivem em famílias pequenas (normalmente de 50 a 400 abelhões), e muitas espécies fazem o ninho debaixo da terra, muitas vezes em tocas velhas de roedores.",
+    "nl": "Niet elke bij woont in een bijenkorf. Hommels leven in kleine volkjes (meestal 50 tot 400 hommels), en veel soorten maken hun nest onder de grond, vaak in oude holen van knaagdieren.",
+    "sv": "Alla bin bor inte i en bikupa. Humlor lever i små samhällen (oftast 50 till 400 humlor), och många arter bygger sitt bo under jorden, ofta i gamla gnagarbon.",
+    "tr": "Her arı kovanda yaşamaz. Bombus arıları küçük aileler hâlinde yaşar (genellikle 50 ile 400 arı arası) ve birçok tür yuvasını toprağın altına, çoğu zaman kemirgenlerin eski yuvalarına kurar.",
+    "ja": "すべてのハチが巣箱にすむわけではありません。マルハナバチは小さな家族（ふつう50〜400匹ほど）でくらし、多くの種類が地中に巣をつくります。古いネズミなどの巣穴を使うこともよくあります。",
+    "zh": "不是所有蜜蜂都住在蜂箱里。熊蜂生活在小家庭里（通常有50到400只熊蜂），很多种类把巢建在地下，常常在废弃的啮齿动物洞穴里。",
+    "uk": "Не кожна бджола живе у вулику. Джмелі живуть маленькими родинами (зазвичай від 50 до 400 джмелів), а багато видів влаштовують гніздо під землею, часто в старих норах гризунів.",
+    "cs": "Ne každá včela bydlí v úlu. Čmeláci žijí v malých rodinách (obvykle 50 až 400 čmeláků) a mnoho druhů si zakládá hnízdo pod zemí, často ve starých norách hlodavců.",
+    "sk": "Nie každá včela žije v úli. Čmeliaky žijú v malých rodinách (zvyčajne od 50 do 400 čmeliakov) a mnohé druhy si zakladajú hniezdo pod zemou, často v starých norách hlodavcov.",
+    "ro": "Nu orice albină locuiește în stup. Bondarii trăiesc în familii mici (de obicei între 50 și 400 de bondari), iar multe specii își fac cuibul sub pământ, adesea în vizuini vechi de rozătoare.",
+    "hu": "Nem minden méh él kaptárban. A poszméhek kis családokban élnek (általában 50–400 poszméh), és sok fajuk a föld alatt fészkel, gyakran rágcsálók régi üregeiben."
+   },
+   "source": "https://en.wikipedia.org/wiki/Bumblebee"
+  },
+  {
+   "claim": "Murarki to pszczoły samotne: nie mają królowej ani robotnic, każda samica sama buduje swoje gniazdo.",
+   "claims": {
+    "en": "Mason bees are solitary: they have no queen or workers, and every female builds her own nest.",
+    "de": "Mauerbienen sind Solitärbienen: Sie haben weder Königin noch Arbeiterinnen, jedes Weibchen baut sein Nest allein.",
+    "es": "Las abejas albañiles son abejas solitarias: no tienen reina ni obreras, y cada hembra construye sola su nido.",
+    "fr": "Les osmies sont des abeilles solitaires : elles n'ont ni reine ni ouvrières, chaque femelle construit seule son nid.",
+    "it": "Le api muratrici (osmie) sono api solitarie: non hanno né regina né operaie, e ogni femmina costruisce da sola il proprio nido.",
+    "pt": "As abelhas-pedreiras são abelhas solitárias: não têm rainha nem obreiras, e cada fêmea constrói sozinha o seu ninho.",
+    "nl": "Metselbijen zijn solitaire bijen: ze hebben geen koningin en geen werksters, elk vrouwtje bouwt zelf haar eigen nest.",
+    "sv": "Murarbin är solitära bin: de har ingen drottning och inga arbetare, och varje hona bygger sitt bo själv.",
+    "tr": "Duvarcı arılar yalnız yaşayan arılardır: kraliçeleri ve işçileri yoktur, her dişi kendi yuvasını tek başına yapar.",
+    "ja": "ツツハナバチは単独で生活するハチです。女王バチも働きバチもおらず、メスが1匹で自分の巣をつくります。",
+    "zh": "壁蜂是独居蜂：没有蜂后，也没有工蜂，每只雌蜂都独自建造自己的巢。",
+    "uk": "Осмії (бджоли-мулярки) - одиночні бджоли: у них немає ні матки, ні робочих бджіл, кожна самка сама будує своє гніздо.",
+    "cs": "Zednice jsou samotářské včely: nemají královnu ani dělnice, každá samička si staví hnízdo sama.",
+    "sk": "Murárky sú samotárske včely: nemajú kráľovnú ani robotnice, každá samička si sama stavia svoje hniezdo.",
+    "ro": "Albinele zidar sunt albine solitare: nu au regină și nici lucrătoare, fiecare femelă își construiește singură cuibul.",
+    "hu": "A faliméhek magányos méhek: nincs királynőjük és nincsenek dolgozóik, minden nőstény maga építi a fészkét."
+   },
+   "source": "https://en.wikipedia.org/wiki/Mason_bee"
+  },
+  {
+   "claim": "Murarka ruda gniazduje w gotowych otworach: w drewnie, w pustych łodygach, w starych murach. W każdej komórce zostawia pyłek i składa jedno jajo.",
+   "claims": {
+    "en": "The red mason bee nests in ready-made holes: in wood, in hollow stems, in old walls. In each cell she leaves pollen and lays one egg.",
+    "de": "Die Rostrote Mauerbiene nistet in vorhandenen Hohlräumen: in Holz, in hohlen Stängeln, in alten Mauern. In jede Zelle trägt sie Pollen ein und legt ein einziges Ei.",
+    "es": "La abeja albañil roja anida en agujeros que ya existen: en la madera, en tallos huecos o en muros viejos. En cada celda deja polen y pone un solo huevo.",
+    "fr": "L'osmie rousse niche dans des cavités déjà existantes : dans le bois, dans des tiges creuses, dans de vieux murs. Dans chaque cellule, elle dépose du pollen et pond un seul œuf.",
+    "it": "L'osmia rossa nidifica in cavità già pronte: nel legno, negli steli vuoti, nei vecchi muri. In ogni cella lascia del polline e depone un solo uovo.",
+    "pt": "A abelha-pedreira-ruiva faz o ninho em buracos já existentes: na madeira, em caules ocos, em muros velhos. Em cada célula deixa pólen e põe um único ovo.",
+    "nl": "De rosse metselbij nestelt in bestaande gaten: in hout, in holle stengels, in oude muren. In elke cel laat ze stuifmeel achter en legt ze één eitje.",
+    "sv": "Rödmurarbiet bygger bo i färdiga hål: i trä, i ihåliga stjälkar och i gamla murar. I varje cell lämnar hon pollen och lägger ett enda ägg.",
+    "tr": "Kızıl duvarcı arı hazır deliklere yuva yapar: tahtaya, içi boş saplara, eski duvarlara. Her hücreye polen bırakır ve bir yumurta yumurtlar.",
+    "ja": "ツツハナバチの仲間（ヨーロッパのオスミア・ビコルニスなど）は、木の穴、中が空洞の茎、古い壁のすきまなど、すでにある穴に巣をつくります。ひとつの部屋ごとに花粉をたくわえ、卵を1つ産みます。",
+    "zh": "红壁蜂在现成的孔洞里筑巢：木头里、空心的植物茎里、旧墙里。它在每个巢室里留下花粉，并产下一枚卵。",
+    "uk": "Осмія руда гніздиться в готових отворах: у деревині, у порожніх стеблах, у старих мурах. У кожній комірці вона залишає пилок і відкладає одне яйце.",
+    "cs": "Zednice rezavá hnízdí v hotových otvorech: ve dřevě, v dutých stoncích, ve starých zdech. Do každé komůrky uloží pyl a naklade jedno vajíčko.",
+    "sk": "Murárka Osmia bicornis hniezdi v hotových otvoroch: v dreve, v prázdnych stonkách, v starých múroch. Do každej komôrky nanosí peľ a nakladie jedno vajíčko.",
+    "ro": "Albina zidar roșcată își face cuibul în găuri gata făcute: în lemn, în tulpini goale, în ziduri vechi. În fiecare celulă lasă polen și depune un singur ou.",
+    "hu": "A rozsdás faliméh kész üregekben fészkel: fában, üreges növényi szárakban, régi falakban. Minden sejtbe virágport hord, és egy petét rak."
+   },
+   "source": "https://en.wikipedia.org/wiki/Osmia_bicornis"
+  },
+  {
+   "claim": "Murarka oddziela komórki ściankami z błota i na koniec zatyka wejście do tunelu. Nazwa (ang. mason bee) pochodzi od budowania z błota, jak murarz.",
+   "claims": {
+    "en": "The mason bee divides the cells with mud walls and finally plugs the tunnel entrance. The name comes from building with mud, like a mason.",
+    "de": "Die Mauerbiene trennt die Zellen mit Wänden aus Lehm und verschließt zum Schluss den Eingang des Ganges. Der Name kommt vom Bauen mit Lehm, wie ein Maurer.",
+    "es": "La abeja albañil separa las celdas con paredes de barro y al final tapa la entrada del túnel. Su nombre viene de que construye con barro, como un albañil.",
+    "fr": "L'osmie sépare les cellules par des cloisons de boue et bouche pour finir l'entrée du tunnel. Son surnom d'abeille maçonne vient de cette construction en boue, comme un maçon.",
+    "it": "L'ape muratrice separa le celle con pareti di fango e alla fine tappa l'ingresso della galleria. Il nome viene proprio da questo costruire con il fango, come un muratore.",
+    "pt": "A abelha-pedreira separa as células com paredes de lama e, no fim, tapa a entrada do túnel. O nome vem de construir com lama, como um pedreiro.",
+    "nl": "De metselbij scheidt de cellen met wandjes van modder en sluit aan het eind de ingang van de gang af. De naam (Engels: mason bee) komt van het bouwen met modder, net als een metselaar.",
+    "sv": "Murarbiet skiljer cellerna åt med väggar av lera och tätar till sist ingången till tunneln. Namnet kommer av att hon bygger med lera, som en murare (på engelska mason bee).",
+    "tr": "Duvarcı arı hücreleri çamurdan duvarlarla ayırır ve en sonunda tünelin girişini kapatır. Adı (İngilizcede mason bee) bir duvarcı gibi çamurla yapı yapmasından gelir.",
+    "ja": "部屋と部屋のあいだを泥の壁で仕切り、最後にトンネルの入り口をふさぎます。英語名の mason bee（石工のハチ）は、左官のように泥で巣をつくることに由来します。",
+    "zh": "壁蜂用泥巴做隔墙，把巢室一个个分开，最后再封住隧道口。它的波兰语名字和英语名字（mason bee）都和“泥瓦匠”有关，因为它像泥瓦匠一样用泥巴筑巢。",
+    "uk": "Осмія відокремлює комірки стінками з грязі й наприкінці затикає вхід до тунелю. Назва (англ. mason bee - бджола-муляр) походить від будування з грязі, як у муляра.",
+    "cs": "Zednice odděluje komůrky přepážkami z bláta a nakonec ucpe vchod do tunelu. Jméno dostala podle stavění z bláta, jako zedník (anglicky mason bee).",
+    "sk": "Murárka oddeľuje komôrky stienkami z blata a nakoniec upchá vchod do tunela. Názov murárka (angl. mason bee) pochádza zo stavania z blata, ako murár.",
+    "ro": "Albina zidar desparte celulele cu pereți de noroi și la final astupă intrarea în tunel. Numele vine de la construitul cu noroi, ca un zidar (în engleză: mason bee).",
+    "hu": "A faliméh a sejteket sárfalakkal választja el egymástól, végül az alagút bejáratát is betömi. Angol neve, a mason bee („kőműves méh”) arra utal, hogy sárból épít, mint egy kőműves."
+   },
+   "source": "https://en.wikipedia.org/wiki/Mason_bee"
+  },
+  {
+   "claim": "Domek dla owadów to puste łodygi (trzcina, bambus) i drewno z nawierconymi otworami (ok. 2–10 mm); korzystają z niego m.in. murarki. Najlepiej stoi w ciepłym, słonecznym i osłoniętym miejscu. Wiercenie robi dorosły.",
+   "claims": {
+    "en": "An insect house is made of hollow stems (reed, bamboo) and wood with drilled holes (about 2–10 mm); mason bees are among the bees that use it. It works best in a warm, sunny, sheltered spot. A grown-up does the drilling.",
+    "de": "Ein Insektenhotel besteht aus hohlen Stängeln (Schilf, Bambus) und Holz mit gebohrten Löchern (etwa 2–10 mm); es wird unter anderem von Mauerbienen genutzt. Am besten steht es an einem warmen, sonnigen und geschützten Platz. Das Bohren übernimmt ein Erwachsener.",
+    "es": "Una casita para insectos se hace con tallos huecos (caña, bambú) y madera con agujeros taladrados (de unos 2 a 10 mm); la usan, entre otras, las abejas albañiles. Funciona mejor en un lugar cálido, soleado y resguardado. Los agujeros los hace un adulto.",
+    "fr": "Un hôtel à insectes, ce sont des tiges creuses (roseau, bambou) et du bois percé de trous (environ 2 à 10 mm) ; les osmies, entre autres, l'utilisent. Il se place de préférence dans un endroit chaud, ensoleillé et abrité. C'est un adulte qui perce les trous.",
+    "it": "Una casetta per insetti è fatta di steli vuoti (canna, bambù) e di legno con fori praticati col trapano (circa 2–10 mm); la usano, tra le altre, le api muratrici. Sta meglio in un posto caldo, soleggiato e riparato. A forare ci pensa un adulto.",
+    "pt": "Uma casinha para insetos é feita de caules ocos (cana, bambu) e madeira com furos (cerca de 2–10 mm); é usada, entre outras, pelas abelhas-pedreiras. Fica melhor num sítio quente, com sol e abrigado. Os furos são feitos por um adulto.",
+    "nl": "Een insectenhotel bestaat uit holle stengels (riet, bamboe) en hout met geboorde gaten (ongeveer 2–10 mm); onder meer metselbijen gebruiken het. Het staat het best op een warme, zonnige en beschutte plek. Het boren doet een volwassene.",
+    "sv": "Ett insektshotell består av ihåliga stjälkar (vass, bambu) och trä med borrade hål (ca 2–10 mm); bland annat murarbin använder det. Det står bäst på en varm, solig och skyddad plats. Borrningen gör en vuxen.",
+    "tr": "Böcek evi içi boş saplardan (kamış, bambu) ve delikler açılmış tahtadan (yaklaşık 2–10 mm) oluşur; duvarcı arılar da dahil birçok böcek onu kullanır. En iyisi sıcak, güneşli ve korunaklı bir yerde durmasıdır. Delikleri bir yetişkin açar.",
+    "ja": "虫のホテルは、中が空洞の茎（ヨシ、竹など）や、穴（約2〜10mm）をあけた木でつくり、ツツハナバチなどが利用します。暖かく、日当たりがよく、風雨をしのげる場所に置くのがおすすめです。穴あけは大人がおこないます。",
+    "zh": "昆虫小屋由空心的植物茎（芦苇、竹子）和钻了孔的木头（孔径约2–10毫米）组成，壁蜂等昆虫会使用它。小屋最好放在温暖、向阳、避风的地方。钻孔要由大人来做。",
+    "uk": "Будиночок для комах - це порожні стебла (очерет, бамбук) і деревина з просвердленими отворами (приблизно 2–10 мм); ним користуються, зокрема, осмії. Найкраще він стоїть у теплому, сонячному й захищеному місці. Свердлить дорослий.",
+    "cs": "Domeček pro hmyz tvoří duté stonky (rákos, bambus) a dřevo s vyvrtanými otvory (asi 2–10 mm); využívají ho mimo jiné zednice. Nejlépe stojí na teplém, slunném a chráněném místě. Vrtání dělá dospělý.",
+    "sk": "Domček pre hmyz tvoria prázdne stonky (trstina, bambus) a drevo s navŕtanými otvormi (asi 2–10 mm); využívajú ho okrem iného murárky. Najlepšie stojí na teplom, slnečnom a chránenom mieste. Vŕtanie robí dospelý.",
+    "ro": "Un hotel pentru insecte e făcut din tulpini goale (stuf, bambus) și lemn cu găuri date (cam 2–10 mm); îl folosesc, printre altele, albinele zidar. E cel mai bine așezat într-un loc cald, însorit și ferit. Găurile le dă un adult.",
+    "hu": "A rovarhotel üreges szárakból (nád, bambusz) és fúrt lyukakkal ellátott fából (kb. 2–10 mm) áll; többek között a faliméhek is használják. Legjobb meleg, napos, szélvédett helyen. A fúrást felnőtt végzi."
+   },
+   "source": "https://en.wikipedia.org/wiki/Insect_hotel"
+  },
+  {
+   "claim": "Płytka miseczka z wodą i kamykami wystającymi nad wodę pozwala pszczołom usiąść i napić się bez ryzyka utonięcia.",
+   "claims": {
+    "en": "A shallow dish of water with pebbles sticking out above the water lets bees land and drink without the risk of drowning.",
+    "de": "Ein flaches Schälchen mit Wasser und Steinchen, die aus dem Wasser ragen, lässt Bienen sich hinsetzen und trinken, ohne dass sie ertrinken können.",
+    "es": "Un plato poco hondo con agua y piedrecitas que sobresalgan del agua permite a las abejas posarse y beber sin peligro de ahogarse.",
+    "fr": "Une coupelle peu profonde avec de l'eau et des cailloux qui dépassent de la surface permet aux abeilles de se poser et de boire sans risquer de se noyer.",
+    "it": "Una ciotola bassa con acqua e sassolini che sporgono dall'acqua permette alle api di posarsi e bere senza rischiare di annegare.",
+    "pt": "Uma taça baixa com água e pedrinhas a sair da água permite que as abelhas pousem e bebam sem o risco de se afogarem.",
+    "nl": "Een ondiep schaaltje met water en steentjes die boven het water uitsteken, laat bijen zitten en drinken zonder dat ze kunnen verdrinken.",
+    "sv": "En grund skål med vatten och små stenar som sticker upp ovanför vattenytan låter bina sitta och dricka utan risk att drunkna.",
+    "tr": "İçinde suyun üstüne çıkan çakıl taşları olan sığ bir su kabı, arıların boğulma tehlikesi olmadan konup su içmesini sağlar.",
+    "ja": "水を入れた浅いお皿に、水面から出る小石を置くと、ハチがとまって、おぼれる心配なく水を飲めます。",
+    "zh": "一个浅浅的水碟，放上露出水面的小石子，蜜蜂就能停在上面喝水，不会有淹死的危险。",
+    "uk": "Мілка мисочка з водою і камінцями, що виступають над водою, дає бджолам змогу сісти й напитися без ризику втонути.",
+    "cs": "Mělká miska s vodou a kamínky, které vyčnívají nad hladinu, umožní včelám sednout si a napít se bez nebezpečí, že se utopí.",
+    "sk": "Plytká miska s vodou a kamienkami, ktoré trčia nad hladinu, umožní včelám sadnúť si a napiť sa bez rizika, že sa utopia.",
+    "ro": "Un castronel puțin adânc cu apă și pietricele care ies deasupra apei le permite albinelor să se așeze și să bea fără pericol de înec.",
+    "hu": "Egy lapos tál víz, amelyből kavicsok állnak ki, lehetővé teszi, hogy a méhek leszálljanak és vízbefulladás veszélye nélkül igyanak."
+   },
+   "source": "https://education.rspca.org.uk/library/-/content/bee-drinking-stations"
+  }
+ ]
+}

@@ -1,0 +1,1746 @@
+{
+ "slug": "jak-zyja-pszczoly",
+ "episode": "bob-pszczoly",
+ "status": "published",
+ "langs": [
+  "pl",
+  "en",
+  "de",
+  "es",
+  "fr",
+  "it",
+  "pt",
+  "nl",
+  "sv",
+  "tr",
+  "ja",
+  "zh",
+  "uk",
+  "cs",
+  "sk",
+  "ro",
+  "hu"
+ ],
+ "title": {
+  "pl": "Jak żyją pszczoły?",
+  "en": "How do bees live?",
+  "de": "Wie leben Bienen?",
+  "es": "¿Cómo viven las abejas?",
+  "fr": "Comment vivent les abeilles ?",
+  "it": "Come vivono le api?",
+  "pt": "Como vivem as abelhas?",
+  "nl": "Hoe leven bijen?",
+  "sv": "Hur lever bina?",
+  "tr": "Arılar nasıl yaşar?",
+  "ja": "ミツバチは どうやって くらしているの？",
+  "zh": "蜜蜂是怎样生活的？",
+  "uk": "Як живуть бджоли?",
+  "cs": "Jak žijí včely?",
+  "sk": "Ako žijú včely?",
+  "ro": "Cum trăiesc albinele?",
+  "hu": "Hogyan élnek a méhek?"
+ },
+ "blurb": {
+  "pl": "Kto tak brzęczy w małym domku? Bażant Bob i jeżyk poznają pszczelą rodzinę: królową, robotnice i ich słodką pracę.",
+  "en": "Who's buzzing in the little house? Bob the pheasant and the hedgehog meet a bee family: the queen, the worker bees and their sweet work.",
+  "de": "Wer summt denn da im kleinen Häuschen? Fasan Bob und der kleine Igel lernen eine Bienenfamilie kennen: die Königin, die Arbeiterinnen und ihre süße Arbeit.",
+  "es": "¿Quién zumba en la casita? El faisán Bob y el erizo conocen a una familia de abejas: la reina, las obreras y su dulce trabajo.",
+  "fr": "Qui bourdonne dans la petite maison ? Bob le faisan et le petit hérisson découvrent une famille d'abeilles : la reine, les ouvrières et leur doux travail.",
+  "it": "Chi ronza nella piccola casetta? Il fagiano Bob e il riccetto conoscono una famiglia di api: la regina, le operaie e il loro dolce lavoro.",
+  "pt": "Quem é que zumbe na casinha? O faisão Bob e o ouriço conhecem uma família de abelhas: a rainha, as obreiras e o seu doce trabalho.",
+  "nl": "Wie zoemt er in het kleine huisje? Fazant Bob en het egeltje leren een bijenfamilie kennen: de koningin, de werkbijen en hun zoete werk.",
+  "sv": "Vem är det som surrar i det lilla huset? Fasanen Bob och den lilla igelkotten möter en bifamilj: drottningen, arbetarbina och deras honungssöta arbete.",
+  "tr": "Küçük evde kim böyle vızıldıyor? Sülün Bob ve kirpicik bir arı ailesiyle tanışıyor: kraliçe, işçi arılar ve onların tatlı işi.",
+  "ja": "小さなおうちで ぶんぶん いっているのは、だれかな？ キジのボブとハリネズミくんが、ミツバチの家族に出会います。じょおうバチ、はたらきバチ、そして あまい おしごと。",
+  "zh": "是谁在小房子里嗡嗡响？野鸡鲍勃和小刺猬认识了一个蜜蜂家庭：有蜂王，有工蜂，还有它们甜甜的工作。",
+  "uk": "Хто це дзижчить у маленькому будиночку? Фазан Боб і їжачок знайомляться з бджолиною родиною: королевою, робочими бджілками та їхньою солодкою працею.",
+  "cs": "Kdo to bzučí v malém domečku? Bažant Bob a ježeček poznávají včelí rodinu: královnu, dělnice a jejich sladkou práci.",
+  "sk": "Kto to tak bzučí v malom domčeku? Bažant Bob a ježko spoznávajú včeliu rodinu: kráľovnú, robotnice a ich sladkú prácu.",
+  "ro": "Cine bâzâie în căsuța cea mică? Fazanul Bob și ariciul cunosc o familie de albine: regina, lucrătoarele și munca lor dulce.",
+  "hu": "Ki zümmög a kis házikóban? Bob, a fácán és a sünike megismeri a méhcsaládot: a királynőt, a dolgozó méheket és az édes munkájukat."
+ },
+ "age": "2–6",
+ "minutes": 7,
+ "cover": {
+  "background": "meadow-dusk",
+  "layers": [
+   {
+    "picture": "beehive",
+    "x": 0.66,
+    "y": 0.58,
+    "k": 0.95,
+    "anim": [
+     "breathe"
+    ]
+   },
+   {
+    "picture": "bazant",
+    "x": 0.3,
+    "y": 0.64,
+    "k": 1,
+    "anim": [
+     "breathe",
+     "blink",
+     "look:right"
+    ]
+   },
+   {
+    "picture": "bee",
+    "x": 0.6,
+    "y": 0.34,
+    "k": 0.32,
+    "anim": [
+     "fly:loop"
+    ]
+   }
+  ],
+  "sparkles": "fireflies"
+ },
+ "pages": [
+  {
+   "text": {
+    "pl": "Na łące stoi mały żółty domek. A w domku coś brzęczy: bzz, bzz, bzz.",
+    "en": "In the meadow stands a little yellow house. And inside, something is buzzing: buzz, buzz, buzz.",
+    "de": "Auf der Wiese steht ein kleines gelbes Häuschen. Und im Häuschen summt etwas: bzz, bzz, bzz.",
+    "es": "En el prado hay una casita amarilla. Y dentro de la casita algo zumba: bzz, bzz, bzz.",
+    "fr": "Dans le pré, il y a une petite maison jaune. Et dans la maison, quelque chose bourdonne : bzz, bzz, bzz.",
+    "it": "Nel prato c'è una piccola casetta gialla. E dentro la casetta qualcosa ronza: bzz, bzz, bzz.",
+    "pt": "No prado há uma casinha amarela. E lá dentro alguma coisa zumbe: bzz, bzz, bzz.",
+    "nl": "In de wei staat een klein geel huisje. En in het huisje zoemt er iets: bzz, bzz, bzz.",
+    "sv": "På ängen står ett litet gult hus. Och inne i huset surrar något: bzz, bzz, bzz.",
+    "tr": "Çayırda küçük sarı bir ev duruyor. Evin içinden bir şey vızıldıyor: vız, vız, vız.",
+    "ja": "のはらに、小さな きいろい おうちが あります。おうちの なかで、なにかが ぶんぶん いっています。ぶん、ぶん、ぶん。",
+    "zh": "草地上有一座黄色的小房子。小房子里有什么在响：嗡嗡，嗡嗡，嗡嗡。",
+    "uk": "На луці стоїть маленький жовтий будиночок. А в будиночку щось дзижчить: дз-з-з, дз-з-з, дз-з-з.",
+    "cs": "Na louce stojí malý žlutý domeček. A v domečku něco bzučí: bzz, bzz, bzz.",
+    "sk": "Na lúke stojí malý žltý domček. A v domčeku niečo bzučí: bzz, bzz, bzz.",
+    "ro": "Pe pajiște stă o căsuță mică și galbenă. Iar în căsuță ceva bâzâie: bzz, bzz, bzz.",
+    "hu": "A réten áll egy kis sárga házikó. A házikóban pedig valami zümmög: bzz, bzz, bzz."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.62,
+     "y": 0.58,
+     "k": 0.95,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.66,
+     "y": 0.34,
+     "k": 0.3,
+     "anim": [
+      "fly:loop"
+     ]
+    },
+    {
+     "picture": "stokrotka",
+     "x": 0.22,
+     "y": 0.8,
+     "k": 0.45,
+     "anim": [
+      "sway"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Uwaga, uwaga! - woła bażant Bob. - Kto tak brzęczy w tym domku?",
+    "en": "\"Attention, everyone!\" calls Bob the pheasant. \"Who's buzzing in this little house?\"",
+    "de": "„Achtung, Achtung!“, ruft Fasan Bob. „Wer summt denn da in dem Häuschen?“",
+    "es": "-¡Atención, atención! -llama el faisán Bob-. ¿Quién zumba así en esta casita?",
+    "fr": "« Attention, attention ! » s'écrie Bob le faisan. « Qui bourdonne comme ça dans cette maison ? »",
+    "it": "«Attenzione, attenzione!» chiama il fagiano Bob. «Chi ronza così in questa casetta?»",
+    "pt": "- Atenção, atenção! - chama o faisão Bob. - Quem é que zumbe nesta casinha?",
+    "nl": "‘Opgelet, opgelet!’ roept fazant Bob. ‘Wie zoemt er zo in dit huisje?’",
+    "sv": "– Hör upp, hör upp! ropar fasanen Bob. – Vem är det som surrar i det här lilla huset?",
+    "tr": "- Dikkat, dikkat! - diye seslenir Sülün Bob. - Bu küçük evde kim böyle vızıldıyor?",
+    "ja": "「みんな、きいて、きいて！」と、キジのボブが よびます。「この おうちで ぶんぶん いっているのは、だれですか？」",
+    "zh": "“注意啦，注意啦！”野鸡鲍勃喊道，“是谁在这座小房子里嗡嗡响呀？”",
+    "uk": "- Увага, увага! - гукає фазан Боб. - Хто це дзижчить у цьому будиночку?",
+    "cs": "„Pozor, pozor!“ volá bažant Bob. „Kdo to bzučí v tom domečku?“",
+    "sk": "– Pozor, pozor! – volá bažant Bob. – Kto to tak bzučí v tomto domčeku?",
+    "ro": "– Atenție, atenție! – strigă fazanul Bob. – Cine bâzâie așa în căsuța asta?",
+    "hu": "– Figyelem, figyelem! – kiáltja Bob, a fácán. – Ki zümmög így ebben a házikóban?"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.68,
+     "y": 0.58,
+     "k": 0.9,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Zza stokrotek wychodzi jeżyk. - To ul - mówi. - Mieszkają w nim pszczoły.",
+    "en": "A little hedgehog comes out from behind the daisies. \"It's a beehive,\" he says. \"Bees live in it.\"",
+    "de": "Hinter den Gänseblümchen kommt der kleine Igel hervor. „Das ist ein Bienenstock“, sagt er. „Darin wohnen Bienen.“",
+    "es": "De detrás de las margaritas sale el erizo. -Es una colmena -dice-. En ella viven las abejas.",
+    "fr": "Le petit hérisson sort de derrière les pâquerettes. « C'est une ruche, dit-il. Des abeilles y habitent. »",
+    "it": "Da dietro le margherite spunta il riccetto. «È un alveare» dice. «Ci vivono le api.»",
+    "pt": "De trás das margaridas sai o ouriço. - É uma colmeia - diz ele. - Lá dentro vivem abelhas.",
+    "nl": "Achter de madeliefjes komt een egeltje tevoorschijn. ‘Dat is een bijenkorf,’ zegt hij. ‘Daar wonen bijen in.’",
+    "sv": "Bakom prästkragarna kommer en liten igelkott fram. – Det är en bikupa, säger han. – Där bor det bin.",
+    "tr": "Papatyaların arkasından kirpicik çıkar. - Bu bir kovan - der. - İçinde arılar yaşar.",
+    "ja": "ひなぎくの かげから、ハリネズミくんが でてきました。「これは すばこだよ」と いいます。「なかには、ミツバチが すんでいるんだ」",
+    "zh": "小刺猬从雏菊后面走出来。“这是蜂箱，”小刺猬说，“里面住着蜜蜂。”",
+    "uk": "З-за стокроток виходить їжачок. - Це вулик, - каже він. - У ньому живуть бджоли.",
+    "cs": "Zpoza sedmikrásek vyleze ježeček. „To je úl,“ říká. „Bydlí v něm včely.“",
+    "sk": "Spoza sedmokrások vychádza ježko. – To je úľ – hovorí. – Bývajú v ňom včely.",
+    "ro": "De după margarete iese ariciul. – E un stup – spune el. – În el locuiesc albinele.",
+    "hu": "A százszorszépek mögül előtipeg a sünike. – Ez egy kaptár – mondja. – Méhek laknak benne."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.558,
+     "y": 0.58,
+     "k": 0.85,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.239,
+     "y": 0.66,
+     "k": 0.95,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.822,
+     "y": 0.76,
+     "k": 0.55,
+     "anim": [
+      "walk:from-right",
+      "talk"
+     ],
+     "face": -1
+    },
+    {
+     "picture": "stokrotka",
+     "x": 0.898,
+     "y": 0.82,
+     "k": 0.4,
+     "anim": []
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Pszczółki wylatują z ula przez małe wejście. I wracają. Bzz, na łąkę. Bzz, do domu.",
+    "en": "The bees fly out of the hive through a little doorway. And back in again. Buzz, to the meadow. Buzz, back home.",
+    "de": "Die Bienchen fliegen durch einen kleinen Eingang aus dem Bienenstock. Und wieder hinein. Bzz, auf die Wiese. Bzz, nach Hause.",
+    "es": "Las abejitas salen volando de la colmena por una pequeña entrada. Y vuelven. Bzz, al prado. Bzz, a casa.",
+    "fr": "Les petites abeilles sortent de la ruche par une petite entrée. Et elles reviennent. Bzz, vers le pré. Bzz, à la maison.",
+    "it": "Le apine escono dall'alveare da una piccola porticina. E poi rientrano. Bzz, verso il prato. Bzz, verso casa.",
+    "pt": "As abelhinhas saem da colmeia por uma pequena entrada. E voltam a entrar. Bzz, para o prado. Bzz, para casa.",
+    "nl": "De bijtjes vliegen door een kleine opening de korf uit. En weer naar binnen. Bzz, naar de wei. Bzz, naar huis.",
+    "sv": "Bina flyger ut ur kupan genom en liten öppning. Och in igen. Bzz, ut på ängen. Bzz, hem igen.",
+    "tr": "Arıcıklar kovanın küçük kapısından uçarak çıkar. Sonra geri döner. Vız, çayıra. Vız, eve.",
+    "ja": "ミツバチたちは、小さな いりぐちから すばこの そとへ とんでいきます。そして、また もどってきます。ぶん、のはらへ。ぶん、おうちへ。",
+    "zh": "小蜜蜂从蜂箱的小门飞出去，又飞回来。嗡嗡，飞去草地。嗡嗡，飞回家。",
+    "uk": "Бджілки вилітають із вулика крізь маленький вхід. І повертаються назад. Дз-з-з, на луку. Дз-з-з, додому.",
+    "cs": "Včeličky vylétají z úlu malým vchodem. A zase se vracejí. Bzz, na louku. Bzz, domů.",
+    "sk": "Včielky vylietajú z úľa malým vchodom. A vracajú sa späť. Bzz, na lúku. Bzz, domov.",
+    "ro": "Albinuțele zboară afară din stup printr-o intrare mică. Și se întorc. Bzz, la pajiște. Bzz, acasă.",
+    "hu": "A méhecskék egy kis bejáraton át repülnek ki a kaptárból. Aztán vissza. Bzz, a rétre. Bzz, haza."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.6,
+     "y": 0.58,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.48,
+     "y": 0.42,
+     "k": 0.3,
+     "anim": [
+      "fly:path"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.72,
+     "y": 0.3,
+     "k": 0.28,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Ha! Wiedziałem! - mówi Bob. - W takim małym domku mieszka jedna pszczółka. Tylko ma bardzo głośne bzz!",
+    "en": "\"Ha! I knew it!\" says Bob. \"Only one bee lives in such a small house. She just has a very loud buzz!\"",
+    "de": "„Ha! Wusste ich's doch!“, sagt Bob. „In so einem kleinen Häuschen wohnt nur eine einzige Biene. Sie hat bloß ein sehr lautes Bzz!“",
+    "es": "-¡Ja! ¡Lo sabía! -dice Bob-. En una casita tan pequeña vive una sola abejita. ¡Solo que tiene un bzz muy fuerte!",
+    "fr": "« Ha ! Je le savais ! dit Bob. Dans une si petite maison, il n'y a qu'une seule abeille. Elle fait juste un très gros bzz ! »",
+    "it": "«Ah! Lo sapevo!» dice Bob. «In una casetta così piccola vive una sola apina. Solo che fa un bzz fortissimo!»",
+    "pt": "- Ah! Eu sabia! - diz o Bob. - Numa casinha tão pequena vive uma só abelhinha. Só que tem um bzz muito forte!",
+    "nl": "‘Ha! Wist ik het wel!’ zegt Bob. ‘In zo’n klein huisje woont maar één bijtje. Ze zoemt alleen heel hard!’",
+    "sv": "– Ha! Det visste jag! säger Bob. – I ett så litet hus bor det bara ett enda bi. Det har bara ett väldigt högt bzz!",
+    "tr": "- Ha! Biliyordum! - der Bob. - Böyle küçük bir evde tek bir arıcık yaşar. Sadece vızıltısı çok yüksek!",
+    "ja": "「はっはー！ わかったぞ！」と ボブが いいます。「こんなに 小さな おうちには、ミツバチが いっぴきだけ すんでいるんだ。ただ、ぶんぶんの こえが とっても 大きいんだよ！」",
+    "zh": "“哈！我就知道！”鲍勃说，“这么小的房子里，只住着一只小蜜蜂。只是它的嗡嗡声特别响！”",
+    "uk": "- Ага! Я так і знав! - каже Боб. - У такому маленькому будиночку живе одна бджілка. Просто в неї дуже гучне дз-з-з!",
+    "cs": "„Ha! Já to věděl!“ říká Bob. „V takhle malém domečku bydlí jedna včelička. Jen má moc hlasité bzz!“",
+    "sk": "– Ha! Ja som to vedel! – hovorí Bob. – V takom malom domčeku býva jedna včielka. Len má veľmi hlasné bzz!",
+    "ro": "– Ha! Știam eu! – spune Bob. – Într-o căsuță atât de mică locuiește o singură albinuță. Doar că are un bzz foarte tare!",
+    "hu": "– Ha! Tudtam! – mondja Bob. – Ilyen kis házikóban csak egy méhecske lakik. Csak nagyon hangos a bzz-je!"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.68,
+     "y": 0.58,
+     "k": 0.9,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.32,
+     "y": 0.66,
+     "k": 1.05,
+     "anim": [
+      "joy",
+      "blink",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Nie, Bobie - uśmiecha się jeżyk. - W ulu mieszka cała pszczela rodzina. Jest w niej królowa i robotnice.",
+    "en": "\"No, Bob,\" the hedgehog smiles. \"A whole bee family lives in the hive. There's the queen and the worker bees.\"",
+    "de": "„Nein, Bob“, lächelt der kleine Igel. „Im Bienenstock wohnt eine ganze Bienenfamilie. Dazu gehören die Königin und die Arbeiterinnen.“",
+    "es": "-No, Bob -sonríe el erizo-. En la colmena vive toda una familia de abejas. Están la reina y las obreras.",
+    "fr": "« Non, Bob, sourit le petit hérisson. Dans la ruche vit toute une famille d'abeilles. Il y a la reine et les ouvrières. »",
+    "it": "«No, Bob» sorride il riccetto. «Nell'alveare vive tutta una famiglia di api. Ci sono la regina e le operaie.»",
+    "pt": "- Não, Bob - sorri o ouriço. - Na colmeia vive uma família inteira de abelhas. Tem uma rainha e as obreiras.",
+    "nl": "‘Nee, Bob,’ glimlacht het egeltje. ‘In de bijenkorf woont een hele bijenfamilie. Er is een koningin, en er zijn werkbijen.’",
+    "sv": "– Nej, Bob, ler igelkotten. – I kupan bor en hel bifamilj. Där finns drottningen och arbetarbina.",
+    "tr": "- Hayır Bob - diye gülümser kirpicik. - Kovanda koca bir arı ailesi yaşar. Bu ailede bir kraliçe ve işçi arılar var.",
+    "ja": "「ちがうよ、ボブ」と、ハリネズミくんが にっこりします。「すばこには、ミツバチの 家族が みんなで くらしているんだ。じょおうバチと、はたらきバチが いるんだよ」",
+    "zh": "“不对，鲍勃，”小刺猬笑着说，“蜂箱里住着一整个蜜蜂家庭。有蜂王，还有工蜂。”",
+    "uk": "- Ні, Бобе, - усміхається їжачок. - У вулику живе ціла бджолина родина. У ній є королева і робочі бджілки.",
+    "cs": "„Ne, Bobe,“ usmívá se ježeček. „V úlu bydlí celá včelí rodina. Je v ní královna a dělnice.“",
+    "sk": "– Nie, Bob – usmieva sa ježko. – V úli býva celá včelia rodina. Je v nej kráľovná a robotnice.",
+    "ro": "– Nu, Bob – zâmbește ariciul. – În stup locuiește o familie întreagă de albine. În ea sunt regina și lucrătoarele.",
+    "hu": "– Nem, Bob – mosolyog a sünike. – A kaptárban egy egész méhcsalád lakik. Van benne királynő, és vannak dolgozó méhek."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.7,
+     "y": 0.75,
+     "k": 0.6,
+     "anim": [
+      "talk",
+      "blink"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "W środku ula, na plastrze z wosku, siedzi królowa. Jest większa od innych pszczółek i ma dłuższy brzuszek.",
+    "en": "Inside the hive, on a wax honeycomb, sits the queen. She is bigger than the other bees, and her tummy is longer.",
+    "de": "Mitten im Bienenstock, auf einer Wabe aus Wachs, sitzt die Königin. Sie ist größer als die anderen Bienchen und hat einen längeren Bauch.",
+    "es": "Dentro de la colmena, sobre un panal de cera, está la reina. Es más grande que las otras abejitas y tiene la barriguita más larga.",
+    "fr": "Au milieu de la ruche, sur un rayon de cire, est assise la reine. Elle est plus grande que les autres abeilles, et son ventre est plus long.",
+    "it": "Dentro l'alveare, su un favo di cera, c'è la regina. È più grande delle altre apine e ha il pancino più lungo.",
+    "pt": "No meio da colmeia, num favo de cera, está a rainha. É maior do que as outras abelhinhas e tem a barriguinha mais comprida.",
+    "nl": "Midden in de korf, op een raat van was, zit de koningin. Ze is groter dan de andere bijtjes en heeft een langer buikje.",
+    "sv": "Mitt inne i kupan, på en vaxkaka, sitter drottningen. Hon är större än de andra bina och har en längre mage.",
+    "tr": "Kovanın içinde, balmumundan bir peteğin üstünde kraliçe oturur. Öbür arıcıklardan daha büyüktür, karnı da daha uzundur.",
+    "ja": "すばこの なか、ろうで できた ハチの すの うえに、じょおうバチが います。ほかの ミツバチより 大きくて、おなかが ながいのです。",
+    "zh": "蜂箱里面，蜂王坐在蜂蜡做的蜂巢上。它比别的小蜜蜂大，肚子也更长。",
+    "uk": "Усередині вулика, на восковому стільнику, сидить королева. Вона більша за інших бджілок, і черевце в неї довше.",
+    "cs": "Uprostřed úlu, na plástu z vosku, sedí královna. Je větší než ostatní včeličky a má delší bříško.",
+    "sk": "Vo vnútri úľa, na voskovom plástri, sedí kráľovná. Je väčšia ako ostatné včielky a má dlhšie bruško.",
+    "ro": "În mijlocul stupului, pe un fagure de ceară, stă regina. E mai mare decât celelalte albinuțe și are burtica mai lungă.",
+    "hu": "A kaptár belsejében, egy viaszlépen ül a királynő. Nagyobb a többi méhecskénél, és hosszabb a pocakja."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "krolowa-pszczol",
+     "x": 0.5,
+     "y": 0.52,
+     "k": 0.8,
+     "anim": [
+      "breathe",
+      "blink"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.24,
+     "y": 0.62,
+     "k": 0.42,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.78,
+     "y": 0.6,
+     "k": 0.42,
+     "anim": [
+      "breathe"
+     ],
+     "face": -1
+    }
+   ],
+   "frame": "window"
+  },
+  {
+   "text": {
+    "pl": "Królowa to mama wszystkich pszczółek. Składa malutkie jajeczka, w każdej komórce jedno.",
+    "en": "The queen is the mum of all the bees. She lays tiny eggs, one in each cell.",
+    "de": "Die Königin ist die Mama aller Bienchen. Sie legt winzige Eier, in jede Zelle eins.",
+    "es": "La reina es la mamá de todas las abejitas. Pone huevitos diminutos, uno en cada celda.",
+    "fr": "La reine est la maman de toutes les abeilles. Elle pond de tout petits œufs, un dans chaque alvéole.",
+    "it": "La regina è la mamma di tutte le apine. Depone uova piccine piccine, uno in ogni cella.",
+    "pt": "A rainha é a mãe de todas as abelhinhas. Põe ovinhos pequeninos, um em cada alvéolo.",
+    "nl": "De koningin is de mama van alle bijtjes. Ze legt piepkleine eitjes, één in elk celletje.",
+    "sv": "Drottningen är mamma till alla bina. Hon lägger små, små ägg, ett i varje cell.",
+    "tr": "Kraliçe bütün arıcıkların annesidir. Minicik yumurtalar bırakır, her gözeye bir tane.",
+    "ja": "じょおうバチは、ミツバチ みんなの おかあさんです。小さな 小さな たまごを、ひとつの おへやに ひとつずつ うみます。",
+    "zh": "蜂王是所有小蜜蜂的妈妈。它产下小小的卵，每个小格子里放一个。",
+    "uk": "Королева - мама всіх бджілок. Вона відкладає малесенькі яєчка, у кожну комірку по одному.",
+    "cs": "Královna je maminka všech včeliček. Klade malinká vajíčka, do každé buňky jedno.",
+    "sk": "Kráľovná je mamou všetkých včielok. Kladie maličké vajíčka, do každej bunky jedno.",
+    "ro": "Regina este mama tuturor albinuțelor. Depune ouă mititele, câte unul în fiecare celulă.",
+    "hu": "A királynő az összes méhecske mamája. Pici petéket rak, minden sejtbe egyet."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "komorka-jajeczko",
+     "x": 0.62,
+     "y": 0.56,
+     "k": 1.1,
+     "anim": []
+    },
+    {
+     "picture": "krolowa-pszczol",
+     "x": 0.3,
+     "y": 0.5,
+     "k": 0.6,
+     "anim": [
+      "breathe",
+      "blink"
+     ]
+    }
+   ]
+  },
+  {
+   "text": {
+    "pl": "- Mama wszystkich? - dziwi się Bob. - To ma bardzo, bardzo dużo dzieci!",
+    "en": "\"The mum of all of them?\" Bob wonders. \"Then she has lots and lots of children!\"",
+    "de": "„Die Mama von allen?“, staunt Bob. „Dann hat sie ja ganz, ganz viele Kinder!“",
+    "es": "-¿La mamá de todas? -se sorprende Bob-. ¡Entonces tiene muchísimos hijos!",
+    "fr": "« La maman de toutes ? s'étonne Bob. Alors elle a beaucoup, beaucoup d'enfants ! »",
+    "it": "«La mamma di tutte?» si stupisce Bob. «Allora ha tanti, tantissimi figli!»",
+    "pt": "- A mãe de todas? - admira-se o Bob. - Então tem muitos, muitos filhos!",
+    "nl": "‘De mama van allemaal?’ vraagt Bob verbaasd. ‘Dan heeft ze heel, heel veel kinderen!’",
+    "sv": "– Mamma till alla? undrar Bob. – Då har hon väldigt, väldigt många barn!",
+    "tr": "- Hepsinin annesi mi? - diye şaşırır Bob. - O zaman çok, çok fazla çocuğu var!",
+    "ja": "「みんなの おかあさん？」と、ボブは びっくり。「じゃあ、こどもが とっても、とっても たくさん いるんだね！」",
+    "zh": "“所有小蜜蜂的妈妈？”鲍勃很惊讶，“那它有好多好多孩子呀！”",
+    "uk": "- Мама всіх? - дивується Боб. - То в неї дуже-дуже багато діток!",
+    "cs": "„Maminka všech?“ diví se Bob. „To má moc a moc dětí!“",
+    "sk": "– Mamou všetkých? – čuduje sa Bob. – Tak to má veľmi, veľmi veľa detí!",
+    "ro": "– Mama tuturor? – se miră Bob. – Atunci are foarte, foarte mulți copii!",
+    "hu": "– Mindegyiknek a mamája? – csodálkozik Bob. – Akkor nagyon-nagyon sok gyereke van!"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "blink",
+      "look:up",
+      "talk"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.72,
+     "y": 0.75,
+     "k": 0.6,
+     "anim": [
+      "breathe",
+      "blink"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Bardzo dużo - kiwa głową jeżyk. - Latem królowa potrafi złożyć ponad tysiąc jajeczek w jeden dzień.",
+    "en": "\"Lots,\" the hedgehog nods. \"In summer, the queen can lay more than a thousand eggs in a single day.\"",
+    "de": "„Ganz viele“, nickt der kleine Igel. „Im Sommer kann die Königin mehr als tausend Eier an einem einzigen Tag legen.“",
+    "es": "-Muchísimos -asiente el erizo-. En verano, la reina puede poner más de mil huevitos en un solo día.",
+    "fr": "« Beaucoup, oui, dit le petit hérisson en hochant la tête. En été, la reine peut pondre plus de mille œufs en un seul jour. »",
+    "it": "«Tantissimi» annuisce il riccetto. «D'estate la regina può deporre più di mille uova in un solo giorno.»",
+    "pt": "- Muitíssimos - acena o ouriço. - No verão, a rainha consegue pôr mais de mil ovinhos num só dia.",
+    "nl": "‘Heel veel,’ knikt het egeltje. ‘In de zomer kan de koningin meer dan duizend eitjes op één dag leggen.’",
+    "sv": "– Väldigt många, nickar igelkotten. – På sommaren kan drottningen lägga mer än tusen ägg på en enda dag.",
+    "tr": "- Çok fazla - diye başını sallar kirpicik. - Yazın kraliçe tek bir günde binden fazla yumurta bırakabilir.",
+    "ja": "「すごく たくさんだよ」と、ハリネズミくんが うなずきます。「なつには、じょおうバチは いちにちに 千こよりも おおく たまごを うむことが あるんだ」",
+    "zh": "“好多好多，”小刺猬点点头，“夏天的时候，蜂王一天能产一千多个卵。”",
+    "uk": "- Дуже багато, - киває їжачок. - Улітку королева може відкласти понад тисячу яєчок за один день.",
+    "cs": "„Moc,“ přikývne ježeček. „V létě dokáže královna naklást přes tisíc vajíček za jediný den.“",
+    "sk": "– Veľmi veľa – prikyvuje ježko. – V lete dokáže kráľovná naklásť viac ako tisíc vajíčok za jeden deň.",
+    "ro": "– Foarte mulți – dă din cap ariciul. – Vara, regina poate depune peste o mie de ouă într-o singură zi.",
+    "hu": "– Nagyon sok – bólint a sünike. – Nyáron a királynő egyetlen nap alatt több mint ezer petét is le tud rakni."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.72,
+     "y": 0.75,
+     "k": 0.6,
+     "anim": [
+      "talk",
+      "blink"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "A te wszystkie pszczółki dookoła to robotnice. To córki królowej.",
+    "en": "And all these bees around her are the worker bees. They are the queen's daughters.",
+    "de": "Und all die Bienchen ringsherum sind die Arbeiterinnen. Sie sind die Töchter der Königin.",
+    "es": "Y todas estas abejitas de alrededor son las obreras. Son las hijas de la reina.",
+    "fr": "Et toutes ces abeilles autour d'elle, ce sont les ouvrières. Ce sont les filles de la reine.",
+    "it": "E tutte queste apine intorno sono le operaie. Sono le figlie della regina.",
+    "pt": "E todas estas abelhinhas à volta são as obreiras. São as filhas da rainha.",
+    "nl": "En al die bijtjes om haar heen zijn de werkbijen. Het zijn de dochters van de koningin.",
+    "sv": "Och alla bina runt omkring henne är arbetarbin. De är drottningens döttrar.",
+    "tr": "Etraftaki bütün bu arıcıklar da işçi arılar. Onlar kraliçenin kızları.",
+    "ja": "まわりに いる ミツバチたちは、みんな はたらきバチです。じょおうバチの むすめたちなのです。",
+    "zh": "周围这些小蜜蜂都是工蜂。它们是蜂王的女儿。",
+    "uk": "А всі ці бджілки довкола - робочі бджоли. Це доньки королеви.",
+    "cs": "A všechny ty včeličky kolem jsou dělnice. Jsou to královniny dcery.",
+    "sk": "A všetky tie včielky okolo sú robotnice. Sú to dcéry kráľovnej.",
+    "ro": "Iar toate albinuțele dimprejur sunt lucrătoare. Sunt fiicele reginei.",
+    "hu": "Ez a sok méhecske itt körös-körül pedig mind dolgozó méh. Ők a királynő lányai."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "krolowa-pszczol",
+     "x": 0.5,
+     "y": 0.5,
+     "k": 0.65,
+     "anim": [
+      "breathe",
+      "blink"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.24,
+     "y": 0.58,
+     "k": 0.42,
+     "anim": [
+      "breathe",
+      "blink"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.76,
+     "y": 0.58,
+     "k": 0.42,
+     "anim": [
+      "breathe",
+      "blink"
+     ],
+     "face": -1
+    },
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.8,
+     "k": 0.38,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.2,
+     "y": 0.3,
+     "k": 0.34,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.8,
+     "y": 0.3,
+     "k": 0.34,
+     "anim": [],
+     "face": -1
+    }
+   ],
+   "frame": "window"
+  },
+  {
+   "text": {
+    "pl": "Młodsze robotnice pracują w ulu. Karmią maluszki i budują nowe plastry z wosku.",
+    "en": "The younger worker bees work inside the hive. They feed the babies and build new wax honeycomb.",
+    "de": "Die jüngeren Arbeiterinnen arbeiten im Bienenstock. Sie füttern die Kleinen und bauen neue Waben aus Wachs.",
+    "es": "Las obreras más jóvenes trabajan dentro de la colmena. Alimentan a los bebés y construyen panales nuevos de cera.",
+    "fr": "Les plus jeunes ouvrières travaillent dans la ruche. Elles nourrissent les bébés et construisent de nouveaux rayons de cire.",
+    "it": "Le operaie più giovani lavorano dentro l'alveare. Danno da mangiare ai piccolini e costruiscono nuovi favi di cera.",
+    "pt": "As obreiras mais novas trabalham dentro da colmeia. Dão de comer aos bebés e constroem favos novos de cera.",
+    "nl": "De jongere werkbijen werken in de korf. Ze voeren de kleintjes en bouwen nieuwe raten van was.",
+    "sv": "De yngre arbetarbina arbetar inne i kupan. De matar de små och bygger nya vaxkakor.",
+    "tr": "Genç işçi arılar kovanın içinde çalışır. Yavruları besler, balmumundan yeni petekler örerler.",
+    "ja": "わかい はたらきバチは、すばこの なかで はたらきます。あかちゃんに ごはんを あげたり、ろうで あたらしい ハチの すを つくったりします。",
+    "zh": "年轻一点的工蜂在蜂箱里干活。它们喂蜜蜂宝宝，还用蜂蜡建造新的蜂巢。",
+    "uk": "Молодші робочі бджілки працюють у вулику. Вони годують малят і будують нові стільники з воску.",
+    "cs": "Mladší dělnice pracují v úlu. Krmí mláďátka a stavějí nové plásty z vosku.",
+    "sk": "Mladšie robotnice pracujú v úli. Kŕmia drobčekov a stavajú nové voskové plásty.",
+    "ro": "Lucrătoarele mai tinere muncesc în stup. Hrănesc puii și construiesc faguri noi din ceară.",
+    "hu": "A fiatalabb dolgozók a kaptárban dolgoznak. Etetik a kicsinyeket, és új viaszlépet építenek."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "plaster-miodu-widok",
+     "x": 0.5,
+     "y": 0.6,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.36,
+     "y": 0.46,
+     "k": 0.45,
+     "anim": [
+      "breathe",
+      "blink"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.66,
+     "y": 0.44,
+     "k": 0.45,
+     "anim": [
+      "breathe",
+      "blink"
+     ],
+     "face": -1
+    }
+   ]
+  },
+  {
+   "text": {
+    "pl": "Starsze robotnice wylatują na łąkę. Zbierają z kwiatów nektar i pyłek.",
+    "en": "The older worker bees fly out to the meadow. They collect nectar and pollen from the flowers.",
+    "de": "Die älteren Arbeiterinnen fliegen auf die Wiese. Sie sammeln Nektar und Blütenstaub von den Blumen.",
+    "es": "Las obreras mayores salen volando al prado. Recogen néctar y polen de las flores.",
+    "fr": "Les ouvrières plus âgées s'envolent vers le pré. Elles récoltent le nectar et le pollen des fleurs.",
+    "it": "Le operaie più grandi volano nel prato. Raccolgono dai fiori il nettare e il polline.",
+    "pt": "As obreiras mais velhas voam para o prado. Recolhem das flores o néctar e o pólen.",
+    "nl": "De oudere werkbijen vliegen naar de wei. Ze halen nectar en stuifmeel uit de bloemen.",
+    "sv": "De äldre arbetarbina flyger ut på ängen. De samlar nektar och pollen från blommorna.",
+    "tr": "Daha yaşlı işçi arılar çayıra uçar. Çiçeklerden nektar ve polen toplarlar.",
+    "ja": "としうえの はたらきバチは、のはらへ とんでいきます。おはなから、みつと かふんを あつめます。",
+    "zh": "年长一点的工蜂飞到草地上。它们从花里采集花蜜和花粉。",
+    "uk": "Старші робочі бджілки вилітають на луку. Вони збирають із квітів нектар і пилок.",
+    "cs": "Starší dělnice vylétají na louku. Sbírají z květů nektar a pyl.",
+    "sk": "Staršie robotnice vylietajú na lúku. Zbierajú z kvetov nektár a peľ.",
+    "ro": "Lucrătoarele mai în vârstă zboară pe pajiște. Strâng din flori nectar și polen.",
+    "hu": "Az idősebb dolgozók kirepülnek a rétre. Nektárt és virágport gyűjtenek a virágokból."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "pszczolka-na-kwiatku",
+     "x": 0.42,
+     "y": 0.56,
+     "k": 1,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.74,
+     "y": 0.34,
+     "k": 0.32,
+     "anim": [
+      "fly:loop"
+     ],
+     "pollen": 4
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Ha! Wiedziałem! - woła Bob. - A potem miód rośnie w słoikach!",
+    "en": "\"Ha! I knew it!\" Bob calls out. \"And then honey grows in jars!\"",
+    "de": "„Ha! Wusste ich's doch!“, ruft Bob. „Und dann wächst der Honig in Gläsern!“",
+    "es": "-¡Ja! ¡Lo sabía! -exclama Bob-. ¡Y después la miel crece en los frascos!",
+    "fr": "« Ha ! Je le savais ! s'écrie Bob. Et après, le miel pousse dans les pots ! »",
+    "it": "«Ah! Lo sapevo!» esclama Bob. «E poi il miele cresce nei barattoli!»",
+    "pt": "- Ah! Eu sabia! - exclama o Bob. - E depois o mel cresce nos frascos!",
+    "nl": "‘Ha! Wist ik het wel!’ roept Bob. ‘En dan groeit de honing in potjes!’",
+    "sv": "– Ha! Det visste jag! ropar Bob. – Och sen växer honungen i burkar!",
+    "tr": "- Ha! Biliyordum! - diye seslenir Bob. - Sonra da bal kavanozlarda büyür!",
+    "ja": "「はっはー！ わかったぞ！」と、ボブが はりきって いいます。「それから、はちみつは びんの なかで そだつんだ！」",
+    "zh": "“哈！我就知道！”鲍勃喊道，“然后蜂蜜就在罐子里长出来啦！”",
+    "uk": "- Ага! Я так і знав! - гукає Боб. - А потім мед виростає в баночках!",
+    "cs": "„Ha! Já to věděl!“ volá Bob. „A pak med roste ve sklenicích!“",
+    "sk": "– Ha! Ja som to vedel! – volá Bob. – A potom med rastie v pohároch!",
+    "ro": "– Ha! Știam eu! – strigă Bob. – Și apoi mierea crește în borcane!",
+    "hu": "– Ha! Tudtam! – kiáltja Bob. – Aztán a méz az üvegekben nő!"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.34,
+     "y": 0.66,
+     "k": 1.05,
+     "anim": [
+      "joy",
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "sloj-z-miodem-roslina",
+     "x": 0.7,
+     "y": 0.66,
+     "k": 0.6,
+     "anim": [
+      "sway"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Nie, Bobie - mówi jeżyk. - Pszczoły robią miód z nektaru. W ulu, w plastrach z wosku.",
+    "en": "\"No, Bob,\" says the hedgehog. \"Bees make honey from nectar. In the hive, in wax honeycomb.\"",
+    "de": "„Nein, Bob“, sagt der kleine Igel. „Die Bienen machen Honig aus Nektar. Im Bienenstock, in den Waben aus Wachs.“",
+    "es": "-No, Bob -dice el erizo-. Las abejas hacen la miel con el néctar. En la colmena, en los panales de cera.",
+    "fr": "« Non, Bob, dit le petit hérisson. Les abeilles fabriquent le miel avec le nectar. Dans la ruche, dans les rayons de cire. »",
+    "it": "«No, Bob» dice il riccetto. «Le api fanno il miele con il nettare. Nell'alveare, nei favi di cera.»",
+    "pt": "- Não, Bob - diz o ouriço. - As abelhas fazem o mel a partir do néctar. Na colmeia, nos favos de cera.",
+    "nl": "‘Nee, Bob,’ zegt het egeltje. ‘Bijen maken honing van nectar. In de korf, in raten van was.’",
+    "sv": "– Nej, Bob, säger igelkotten. – Bina gör honung av nektar. Inne i kupan, i vaxkakorna.",
+    "tr": "- Hayır Bob - der kirpicik. - Arılar balı nektardan yapar. Kovanda, balmumundan peteklerde.",
+    "ja": "「ちがうよ、ボブ」と、ハリネズミくん。「ミツバチは、おはなの みつから はちみつを つくるんだ。すばこの なかの、ろうで できた ハチの すでね」",
+    "zh": "“不对，鲍勃，”小刺猬说，“蜜蜂用花蜜酿蜂蜜。就在蜂箱里，在蜂蜡做的蜂巢里。”",
+    "uk": "- Ні, Бобе, - каже їжачок. - Бджоли роблять мед із нектару. У вулику, у воскових стільниках.",
+    "cs": "„Ne, Bobe,“ říká ježeček. „Včely dělají med z nektaru. V úlu, v plástech z vosku.“",
+    "sk": "– Nie, Bob – hovorí ježko. – Včely robia med z nektáru. V úli, vo voskových plástoch.",
+    "ro": "– Nu, Bob – spune ariciul. – Albinele fac miere din nectar. În stup, în faguri de ceară.",
+    "hu": "– Nem, Bob – mondja a sünike. – A méhek nektárból készítik a mézet. A kaptárban, a viaszlépekben."
+   },
+   "background": "hive-inside",
+   "layers": [
+    {
+     "picture": "mala-pszczolka-w-ulu",
+     "x": 0.24,
+     "y": 0.4,
+     "k": 0.42,
+     "anim": [
+      "breathe",
+      "blink"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.34,
+     "k": 0.36,
+     "anim": [
+      "fly:path"
+     ],
+     "face": -1
+    },
+    {
+     "picture": "bee",
+     "x": 0.4,
+     "y": 0.68,
+     "k": 0.4,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.74,
+     "y": 0.62,
+     "k": 0.4,
+     "anim": [
+      "breathe",
+      "blink"
+     ],
+     "face": -1
+    }
+   ],
+   "frame": "window"
+  },
+  {
+   "text": {
+    "pl": "- Właśnie to miałem powiedzieć! - mówi Bob i dumnie stroszy piórka.",
+    "en": "\"That's exactly what I was going to say!\" says Bob, fluffing up his feathers proudly.",
+    "de": "„Genau das wollte ich gerade sagen!“, sagt Bob und plustert stolz seine Federn auf.",
+    "es": "-¡Eso mismo iba a decir yo! -dice Bob, y ahueca las plumas con orgullo.",
+    "fr": "« C'est exactement ce que j'allais dire ! » dit Bob en gonflant fièrement ses plumes.",
+    "it": "«Proprio quello che stavo per dire!» dice Bob, e gonfia fiero le piume.",
+    "pt": "- Era mesmo isso que eu ia dizer! - diz o Bob, e eriça as penas, todo orgulhoso.",
+    "nl": "‘Dat wilde ik nou net zeggen!’ zegt Bob, en hij zet trots zijn veertjes op.",
+    "sv": "– Det var precis det jag tänkte säga! säger Bob och burrar stolt upp fjädrarna.",
+    "tr": "- Ben de tam bunu söyleyecektim! - der Bob ve gururla tüylerini kabartır.",
+    "ja": "「ちょうど それを いおうと してたんだ！」と ボブは いって、とくいげに はねを ふくらませます。",
+    "zh": "“我正想这么说呢！”鲍勃说着，骄傲地蓬起了羽毛。",
+    "uk": "- Саме це я й хотів сказати! - каже Боб і гордо настовбурчує пір'ячко.",
+    "cs": "„Přesně to jsem chtěl říct!“ říká Bob a hrdě si načechrá peříčka.",
+    "sk": "– Presne to som chcel povedať! – hovorí Bob a hrdo si načechrá pierka.",
+    "ro": "– Exact asta voiam să spun! – zice Bob și își înfoaie mândru penele.",
+    "hu": "– Pont ezt akartam mondani! – mondja Bob, és büszkén felborzolja a tollait."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.34,
+     "y": 0.66,
+     "k": 1.05,
+     "anim": [
+      "breathe",
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.74,
+     "y": 0.76,
+     "k": 0.55,
+     "anim": [
+      "breathe",
+      "blink"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Pszczółki noszą pyłek z kwiatka na kwiatek. Bzz, na ten kwiatek. Bzz, na tamten.",
+    "en": "The bees carry pollen from flower to flower. Buzz, to this flower. Buzz, to that one.",
+    "de": "Die Bienchen tragen Blütenstaub von Blüte zu Blüte. Bzz, zu dieser Blüte. Bzz, zu jener.",
+    "es": "Las abejitas llevan el polen de flor en flor. Bzz, a esta flor. Bzz, a aquella.",
+    "fr": "Les petites abeilles portent le pollen de fleur en fleur. Bzz, sur cette fleur-ci. Bzz, sur celle-là.",
+    "it": "Le apine portano il polline da un fiore all'altro. Bzz, su questo fiore. Bzz, su quello.",
+    "pt": "As abelhinhas levam o pólen de flor em flor. Bzz, para esta flor. Bzz, para aquela.",
+    "nl": "De bijtjes brengen stuifmeel van bloem naar bloem. Bzz, naar deze bloem. Bzz, naar die.",
+    "sv": "Bina bär pollen från blomma till blomma. Bzz, till den här blomman. Bzz, till den där.",
+    "tr": "Arıcıklar poleni çiçekten çiçeğe taşır. Vız, bu çiçeğe. Vız, şu çiçeğe.",
+    "ja": "ミツバチたちは、かふんを おはなから おはなへ はこびます。ぶん、この おはなへ。ぶん、あの おはなへ。",
+    "zh": "小蜜蜂把花粉从这朵花带到那朵花。嗡嗡，飞到这朵花上。嗡嗡，飞到那朵花上。",
+    "uk": "Бджілки переносять пилок із квітки на квітку. Дз-з-з, на цю квітку. Дз-з-з, на ту.",
+    "cs": "Včeličky nosí pyl z kvítku na kvítek. Bzz, na tenhle kvítek. Bzz, na tamten.",
+    "sk": "Včielky nosia peľ z kvietka na kvietok. Bzz, na tento kvietok. Bzz, na tamten.",
+    "ro": "Albinuțele duc polenul din floare în floare. Bzz, pe floarea asta. Bzz, pe floarea aceea.",
+    "hu": "A méhecskék virágról virágra viszik a virágport. Bzz, erre a virágra. Bzz, arra."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "tulipan",
+     "x": 0.24,
+     "y": 0.66,
+     "k": 0.7,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "flower",
+     "x": 0.76,
+     "y": 0.66,
+     "k": 0.7,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.36,
+     "k": 0.34,
+     "anim": [
+      "fly:path"
+     ],
+     "pollen": 8
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Dzięki temu rosną owoce. Na jabłoni wiszą jabłka, a nisko przy ziemi czerwienią się truskawki.",
+    "en": "That helps fruit grow. Apples hang on the apple tree, and low down by the ground, strawberries turn red.",
+    "de": "Dadurch wachsen Früchte. Am Apfelbaum hängen Äpfel, und unten am Boden werden die Erdbeeren rot.",
+    "es": "Gracias a eso crecen las frutas. En el manzano cuelgan las manzanas, y abajo, junto al suelo, las fresas se ponen rojas.",
+    "fr": "Grâce à elles, les fruits poussent. Les pommes pendent au pommier, et tout près du sol, les fraises rougissent.",
+    "it": "Così crescono i frutti. Sul melo pendono le mele, e giù vicino a terra le fragole diventano rosse.",
+    "pt": "É assim que crescem os frutos. Na macieira há maçãs penduradas e, lá em baixo, junto ao chão, os morangos ficam vermelhos.",
+    "nl": "Daardoor groeien er vruchten. Aan de appelboom hangen appels, en laag bij de grond worden de aardbeien rood.",
+    "sv": "Tack vare det växer det frukt. Äpplen hänger i äppelträdet, och långt ner vid marken blir jordgubbarna röda.",
+    "tr": "Bu sayede meyveler büyür. Elma ağacında elmalar sallanır, aşağıda, yere yakın yerde de çilekler kızarır.",
+    "ja": "その おかげで、くだものが そだちます。りんごの きには りんごが なり、じめんの ちかくでは いちごが あかく なります。",
+    "zh": "这样，果子就能长出来。苹果树上挂着苹果，低低的地面上，草莓慢慢变红了。",
+    "uk": "Завдяки цьому ростуть плоди. На яблуні висять яблука, а низенько біля землі червоніють полуниці.",
+    "cs": "Díky tomu rostou plody. Na jabloni visí jablíčka a nízko u země se červenají jahody.",
+    "sk": "Vďaka tomu rastie ovocie. Na jabloni visia jablká a nízko pri zemi sa červenajú jahody.",
+    "ro": "Datorită lor cresc fructele. Pe măr atârnă mere, iar jos, lângă pământ, se înroșesc căpșunile.",
+    "hu": "Ettől nőnek a gyümölcsök. Az almafán alma lóg, lent a föld közelében pedig pirosodik az eper."
+   },
+   "background": "orchard",
+   "layers": [
+    {
+     "picture": "jablon-latem",
+     "x": 0.4,
+     "y": 0.5,
+     "k": 1.15,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "apple",
+     "x": 0.58,
+     "y": 0.84,
+     "k": 0.22,
+     "anim": []
+    },
+    {
+     "picture": "strawberry",
+     "x": 0.78,
+     "y": 0.8,
+     "k": 0.3,
+     "anim": []
+    }
+   ]
+  },
+  {
+   "text": {
+    "pl": "- Jabłka? - cieszy się Bob. - Dziękuję, pszczółki!",
+    "en": "\"Apples?\" Bob says happily. \"Thank you, bees!\"",
+    "de": "„Äpfel?“, freut sich Bob. „Danke, ihr Bienchen!“",
+    "es": "-¿Manzanas? -se alegra Bob-. ¡Gracias, abejitas!",
+    "fr": "« Des pommes ? se réjouit Bob. Merci, les petites abeilles ! »",
+    "it": "«Le mele?» si rallegra Bob. «Grazie, apine!»",
+    "pt": "- Maçãs? - alegra-se o Bob. - Obrigado, abelhinhas!",
+    "nl": "‘Appels?’ zegt Bob blij. ‘Dank je wel, bijtjes!’",
+    "sv": "– Äpplen? säger Bob glatt. – Tack, små bin!",
+    "tr": "- Elma mı? - diye sevinir Bob. - Teşekkürler, arıcıklar!",
+    "ja": "「りんご？」と、ボブは うれしそう。「ありがとう、ミツバチさん！」",
+    "zh": "“苹果？”鲍勃高兴地说，“谢谢你们，小蜜蜂！”",
+    "uk": "- Яблука? - радіє Боб. - Дякую, бджілки!",
+    "cs": "„Jablíčka?“ raduje se Bob. „Děkuju, včeličky!“",
+    "sk": "– Jablká? – teší sa Bob. – Ďakujem, včielky!",
+    "ro": "– Mere? – se bucură Bob. – Mulțumesc, albinuțelor!",
+    "hu": "– Alma? – örül Bob. – Köszönöm, méhecskék!"
+   },
+   "background": "orchard",
+   "layers": [
+    {
+     "picture": "jablon-latem",
+     "x": 0.66,
+     "y": 0.5,
+     "k": 1.1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.26,
+     "y": 0.68,
+     "k": 1,
+     "anim": [
+      "joy",
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "apple",
+     "x": 0.5,
+     "y": 0.84,
+     "k": 0.24,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.62,
+     "y": 0.3,
+     "k": 0.28,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ]
+  },
+  {
+   "text": {
+    "pl": "Pszczoły mają też wrogów: szerszenie, niektóre ptaki i misie. A gdy kwiatków jest mało, pszczółkom brakuje jedzenia.",
+    "en": "Bees have enemies too: hornets, some birds and bears. And when there are too few flowers, the bees don't have enough food.",
+    "de": "Bienen haben auch Feinde: Hornissen, manche Vögel und Bären. Und wenn es zu wenige Blumen gibt, haben die Bienchen nicht genug zu essen.",
+    "es": "Las abejas también tienen enemigos: los avispones, algunos pájaros y los osos. Y cuando hay pocas flores, a las abejitas les falta comida.",
+    "fr": "Les abeilles ont aussi des ennemis : les frelons, certains oiseaux et les ours. Et quand il y a trop peu de fleurs, les petites abeilles n'ont pas assez à manger.",
+    "it": "Anche le api hanno dei nemici: i calabroni, alcuni uccelli e gli orsi. E quando ci sono pochi fiori, alle apine manca il cibo.",
+    "pt": "As abelhas também têm inimigos: as vespas-asiáticas e outros vespões, alguns pássaros e os ursos. E quando há poucas flores, falta comida às abelhinhas.",
+    "nl": "Bijen hebben ook vijanden: hoornaars, sommige vogels en beren. En als er te weinig bloemen zijn, hebben de bijtjes niet genoeg te eten.",
+    "sv": "Bina har fiender också: bålgetingar, vissa fåglar och björnar. Och när det finns för få blommor får bina inte tillräckligt med mat.",
+    "tr": "Arıların düşmanları da var: eşek arıları, bazı kuşlar ve ayılar. Çiçekler azalınca da arıcıklara yiyecek yetmez.",
+    "ja": "ミツバチにも てきが います。スズメバチや、いくつかの とり、それに クマです。そして、おはなが すくないと、ミツバチの たべものが たりなく なってしまいます。",
+    "zh": "蜜蜂也有敌人：胡蜂、一些鸟，还有熊。要是花太少，小蜜蜂就没有足够的食物。",
+    "uk": "У бджіл є й вороги: шершні, деякі птахи і ведмеді. А коли квіток мало, бджілкам бракує їжі.",
+    "cs": "Včely mají i nepřátele: sršně, některé ptáky a medvědy. A když je kvítků málo, včeličkám chybí jídlo.",
+    "sk": "Včely majú aj nepriateľov: sršne, niektoré vtáky a medvede. A keď je málo kvietkov, včielkam chýba potrava.",
+    "ro": "Albinele au și dușmani: gărgăunii, unele păsări și urșii. Iar când sunt prea puține flori, albinuțele nu au destulă mâncare.",
+    "hu": "A méheknek ellenségeik is vannak: a lódarazsak, néhány madár és a medvék. És ha kevés a virág, a méhecskéknek nem jut elég élelem."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "osa",
+     "x": 0.22,
+     "y": 0.36,
+     "k": 0.34,
+     "anim": [
+      "fly:loop"
+     ]
+    },
+    {
+     "picture": "bird",
+     "x": 0.5,
+     "y": 0.8,
+     "k": 0.4,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:left"
+     ]
+    },
+    {
+     "picture": "bear",
+     "x": 0.8,
+     "y": 0.6,
+     "k": 0.75,
+     "anim": [
+      "walk:from-right",
+      "breathe",
+      "blink",
+      "look:left"
+     ],
+     "face": -1
+    }
+   ]
+  },
+  {
+   "text": {
+    "pl": "Bzz! Jedna pszczółka podlatuje bliżej. - Pszczółka! Mogę ją przytulić? - pyta Bob.",
+    "en": "Buzz! One little bee flies closer. \"A little bee! May I hug her?\" asks Bob.",
+    "de": "Bzz! Ein Bienchen fliegt näher heran. „Ein Bienchen! Darf ich es knuddeln?“, fragt Bob.",
+    "es": "¡Bzz! Una abejita se acerca volando. -¡Una abejita! ¿Puedo abrazarla? -pregunta Bob.",
+    "fr": "Bzz ! Une petite abeille s'approche. « Une petite abeille ! Je peux lui faire un câlin ? » demande Bob.",
+    "it": "Bzz! Un'apina si avvicina in volo. «Un'apina! Posso abbracciarla?» chiede Bob.",
+    "pt": "Bzz! Uma abelhinha aproxima-se. - Uma abelhinha! Posso dar-lhe um abraço? - pergunta o Bob.",
+    "nl": "Bzz! Eén bijtje vliegt wat dichterbij. ‘Een bijtje! Mag ik haar knuffelen?’ vraagt Bob.",
+    "sv": "Bzz! Ett litet bi flyger närmare. – Ett litet bi! Får jag krama det? frågar Bob.",
+    "tr": "Vız! Bir arıcık yakına uçar. - Arıcık! Ona sarılabilir miyim? - diye sorar Bob.",
+    "ja": "ぶーん！ いっぴきの ミツバチが、ちかくに とんできました。「ミツバチさんだ！ ぎゅって しても いい？」と ボブが ききます。",
+    "zh": "嗡嗡！一只小蜜蜂飞近了。“小蜜蜂！我可以抱抱它吗？”鲍勃问。",
+    "uk": "Дз-з-з! Одна бджілка підлітає ближче. - Бджілка! Можна її обійняти? - питає Боб.",
+    "cs": "Bzz! Jedna včelička přiletí blíž. „Včelička! Můžu ji obejmout?“ ptá se Bob.",
+    "sk": "Bzz! Jedna včielka priletí bližšie. – Včielka! Môžem ju objať? – pýta sa Bob.",
+    "ro": "Bzz! O albinuță zboară mai aproape. – O albinuță! Pot s-o îmbrățișez? – întreabă Bob.",
+    "hu": "Bzz! Egy méhecske közelebb repül. – Egy méhecske! Megölelhetem? – kérdezi Bob."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.28,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "blink",
+      "look:right",
+      "talk"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.62,
+     "y": 0.4,
+     "k": 0.32,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Nie, Bobie - mówi jeżyk. - Pszczoła żądli, gdy się boi albo gdy ktoś rusza jej ul.",
+    "en": "\"No, Bob,\" says the hedgehog. \"A bee stings when she's scared, or when someone disturbs her hive.\"",
+    "de": "„Nein, Bob“, sagt der kleine Igel. „Eine Biene sticht, wenn sie Angst hat oder wenn jemand ihren Bienenstock stört.“",
+    "es": "-No, Bob -dice el erizo-. La abeja pica cuando tiene miedo o cuando alguien toca su colmena.",
+    "fr": "« Non, Bob, dit le petit hérisson. Une abeille pique quand elle a peur, ou quand quelqu'un touche à sa ruche. »",
+    "it": "«No, Bob» dice il riccetto. «L'ape punge quando ha paura, oppure quando qualcuno tocca il suo alveare.»",
+    "pt": "- Não, Bob - diz o ouriço. - A abelha pica quando tem medo ou quando alguém mexe na colmeia dela.",
+    "nl": "‘Nee, Bob,’ zegt het egeltje. ‘Een bij steekt als ze bang is, of als iemand aan haar korf zit.’",
+    "sv": "– Nej, Bob, säger igelkotten. – Ett bi sticks när det känner sig rädd eller när någon stör dess kupa.",
+    "tr": "- Hayır Bob - der kirpicik. - Arı korkunca ya da biri kovanını kurcalayınca sokar.",
+    "ja": "「だめだよ、ボブ」と、ハリネズミくん。「ミツバチは、こわいときや、だれかが すばこを さわったときに、さすんだよ」",
+    "zh": "“不行，鲍勃，”小刺猬说，“蜜蜂害怕的时候，或者有人碰它的蜂箱的时候，就会蜇人。”",
+    "uk": "- Ні, Бобе, - каже їжачок. - Бджола жалить, коли боїться або коли хтось чіпає її вулик.",
+    "cs": "„Ne, Bobe,“ říká ježeček. „Včela bodá, když se bojí nebo když někdo sahá na její úl.“",
+    "sk": "– Nie, Bob – hovorí ježko. – Včela pichne, keď sa bojí alebo keď jej niekto ruší úľ.",
+    "ro": "– Nu, Bob – spune ariciul. – Albina înțeapă când se sperie sau când cineva îi deranjează stupul.",
+    "hu": "– Nem, Bob – mondja a sünike. – A méh csíp, ha fél, vagy ha valaki megbolygatja a kaptárát."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.26,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.76,
+     "y": 0.76,
+     "k": 0.58,
+     "anim": [
+      "talk",
+      "blink"
+     ],
+     "face": -1
+    },
+    {
+     "picture": "bee",
+     "x": 0.52,
+     "y": 0.32,
+     "k": 0.28,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- To co robimy, gdy pszczoła jest blisko? - pyta jeżyk.",
+    "en": "\"So what do we do when a bee is close?\" asks the hedgehog.",
+    "de": "„Und was machen wir, wenn eine Biene in der Nähe ist?“, fragt der kleine Igel.",
+    "es": "-Entonces, ¿qué hacemos cuando una abeja está cerca? -pregunta el erizo.",
+    "fr": "« Alors, que fait-on quand une abeille est tout près ? » demande le petit hérisson.",
+    "it": "«Allora che cosa facciamo quando un'ape è vicina?» chiede il riccetto.",
+    "pt": "- Então, o que fazemos quando uma abelha está perto? - pergunta o ouriço.",
+    "nl": "‘Dus wat doen we als er een bij dichtbij is?’ vraagt het egeltje.",
+    "sv": "– Så vad gör vi när ett bi är nära? frågar igelkotten.",
+    "tr": "- Peki arı yakınımızdayken ne yaparız? - diye sorar kirpicik.",
+    "ja": "「じゃあ、ミツバチが ちかくに いるときは、どうする？」と、ハリネズミくんが ききます。",
+    "zh": "“那蜜蜂靠近的时候，我们该怎么做呢？”小刺猬问。",
+    "uk": "- То що ми робимо, коли бджола поруч? - питає їжачок.",
+    "cs": "„Tak co uděláme, když je včela blízko?“ ptá se ježeček.",
+    "sk": "– Tak čo robíme, keď je včela blízko? – pýta sa ježko.",
+    "ro": "– Deci ce facem când o albină e aproape? – întreabă ariciul.",
+    "hu": "– Akkor mit csinálunk, ha egy méh a közelünkben van? – kérdezi a sünike."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.26,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:up"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.76,
+     "y": 0.76,
+     "k": 0.58,
+     "anim": [
+      "talk",
+      "blink"
+     ],
+     "face": -1
+    },
+    {
+     "picture": "bee",
+     "x": 0.52,
+     "y": 0.32,
+     "k": 0.28,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Nie dotykamy, nie machamy, spokojnie odchodzimy! - mówi Bob. I powolutku robi krok do tyłu.",
+    "en": "\"We don't touch, we don't swat, we calmly walk away!\" says Bob. And very slowly, he takes a step back.",
+    "de": "„Nicht anfassen, nicht herumfuchteln, ruhig weggehen!“, sagt Bob. Und ganz langsam macht er einen Schritt zurück.",
+    "es": "-¡No la tocamos, no la espantamos y nos alejamos con calma! -dice Bob. Y muy despacito da un paso atrás.",
+    "fr": "« On ne touche pas, on ne fait pas de grands gestes, on s'éloigne calmement ! » dit Bob. Et tout doucement, il fait un pas en arrière.",
+    "it": "«Non la tocchiamo, non agitiamo le ali, ci allontaniamo con calma!» dice Bob. E piano piano fa un passo indietro.",
+    "pt": "- Não lhe tocamos, não abanamos os braços e afastamo-nos com calma! - diz o Bob. E, devagarinho, dá um passo atrás.",
+    "nl": "‘Niet aanraken, niet naar haar slaan, rustig weglopen!’ zegt Bob. En heel langzaam zet hij een stapje achteruit.",
+    "sv": "– Vi rör det inte, vi viftar inte, vi går lugnt därifrån! säger Bob. Och väldigt långsamt tar han ett steg bakåt.",
+    "tr": "- Dokunmayız, el sallamayız, sakin sakin uzaklaşırız! - der Bob. Sonra yavaşça bir adım geri atar.",
+    "ja": "「さわらない、てで はらわない、しずかに はなれる！」と ボブ。そして、ゆっくり ゆっくり、いっぽ うしろへ さがります。",
+    "zh": "“不摸它，不挥手，安安静静地走开！”鲍勃说。说完，鲍勃慢慢地、慢慢地往后退了一步。",
+    "uk": "- Не чіпаємо, не махаємо, спокійно відходимо! - каже Боб. І помалесеньку робить крок назад.",
+    "cs": "„Nesaháme na ni, nemáváme, v klidu odejdeme!“ říká Bob. A pomaloučku udělá krok dozadu.",
+    "sk": "– Nedotýkame sa, nemávame, pokojne odídeme! – hovorí Bob. A pomaličky urobí krok dozadu.",
+    "ro": "– Nu o atingem, nu dăm din mâini, ne îndepărtăm liniștiți! – spune Bob. Și face încetișor un pas înapoi.",
+    "hu": "– Nem nyúlunk hozzá, nem hadonászunk, nyugodtan elsétálunk! – mondja Bob. És lassacskán hátralép egyet."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.22,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.6,
+     "y": 0.38,
+     "k": 0.3,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Tak - mówi jeżyk. - A gdy pszczoła użądli, mówimy dorosłemu.",
+    "en": "\"Yes,\" says the hedgehog. \"And if a bee stings, we tell a grown-up.\"",
+    "de": "„Genau“, sagt der kleine Igel. „Und wenn eine Biene sticht, sagen wir es einem Erwachsenen.“",
+    "es": "-Sí -dice el erizo-. Y si una abeja nos pica, se lo decimos a un adulto.",
+    "fr": "« Oui, dit le petit hérisson. Et si une abeille nous pique, on le dit à un adulte. »",
+    "it": "«Sì» dice il riccetto. «E se un'ape ci punge, lo diciamo a un grande.»",
+    "pt": "- Isso mesmo - diz o ouriço. - E se uma abelha nos picar, dizemos a um adulto.",
+    "nl": "‘Ja,’ zegt het egeltje. ‘En als een bij steekt, zeggen we het tegen een grote mens.’",
+    "sv": "– Ja, säger igelkotten. – Och om ett bi sticks, säger vi till en vuxen.",
+    "tr": "- Evet - der kirpicik. - Arı sokarsa da bir büyüğe söyleriz.",
+    "ja": "「そうだね」と、ハリネズミくん。「それから、ミツバチに さされたら、おとなに いおうね」",
+    "zh": "“对，”小刺猬说，“要是被蜜蜂蜇了，就告诉大人。”",
+    "uk": "- Так, - каже їжачок. - А коли бджола вжалить, ми кажемо дорослому.",
+    "cs": "„Ano,“ říká ježeček. „A když včela bodne, řekneme to dospělému.“",
+    "sk": "– Áno – hovorí ježko. – A keď nás včela pichne, povieme to dospelému.",
+    "ro": "– Da – spune ariciul. – Iar dacă o albină ne înțeapă, îi spunem unui adult.",
+    "hu": "– Úgy van – mondja a sünike. – És ha megcsíp egy méh, szólunk egy felnőttnek."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.28,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.72,
+     "y": 0.75,
+     "k": 0.6,
+     "anim": [
+      "talk",
+      "blink"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Słońce schodzi nisko. - Pa, pszczółki! - woła Bob. - Posadzimy dla was kwiatki.",
+    "en": "The sun sinks low. \"Bye, bees!\" calls Bob. \"We'll plant some flowers for you.\"",
+    "de": "Die Sonne sinkt tief. „Tschüss, ihr Bienchen!“, ruft Bob. „Wir pflanzen Blumen für euch.“",
+    "es": "El sol ya está bajito. -¡Adiós, abejitas! -llama Bob-. Vamos a plantar flores para ustedes.",
+    "fr": "Le soleil descend tout bas. « Au revoir, les petites abeilles ! s'écrie Bob. Nous allons planter des fleurs pour vous. »",
+    "it": "Il sole scende basso. «Ciao, apine!» chiama Bob. «Pianteremo dei fiori per voi.»",
+    "pt": "O sol vai descendo. - Adeus, abelhinhas! - chama o Bob. - Vamos plantar flores para vocês.",
+    "nl": "De zon zakt laag. ‘Dag, bijtjes!’ roept Bob. ‘We gaan bloemetjes voor jullie planten.’",
+    "sv": "Solen sjunker lågt. – Hej då, små bin! ropar Bob. – Vi ska plantera blommor åt er.",
+    "tr": "Güneş alçalır. - Hoşça kalın, arıcıklar! - diye seslenir Bob. - Size çiçek dikeceğiz.",
+    "ja": "おひさまが ひくく しずんでいきます。「ばいばい、ミツバチさん！」と ボブ。「きみたちの ために、おはなを うえるね」",
+    "zh": "太阳慢慢落下去了。“再见，小蜜蜂！”鲍勃喊道，“我们会给你们种些花。”",
+    "uk": "Сонечко сідає низько. - Бувайте, бджілки! - гукає Боб. - Ми посадимо для вас квіточки.",
+    "cs": "Sluníčko klesá nízko. „Ahoj, včeličky!“ volá Bob. „Zasadíme vám kytičky.“",
+    "sk": "Slnko klesá nízko. – Ahoj, včielky! – volá Bob. – Zasadíme pre vás kvietky.",
+    "ro": "Soarele coboară tot mai jos. – Pa, albinuțelor! – strigă Bob. – O să plantăm flori pentru voi.",
+    "hu": "Lemegy a nap. – Sziasztok, méhecskék! – kiáltja Bob. – Ültetünk nektek virágokat."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.72,
+     "y": 0.58,
+     "k": 0.85,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "breathe",
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "stokrotka",
+     "x": 0.46,
+     "y": 0.8,
+     "k": 0.4,
+     "anim": []
+    },
+    {
+     "picture": "tulipan",
+     "x": 0.14,
+     "y": 0.76,
+     "k": 0.5,
+     "anim": []
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Jeżyk drepcze do domu. A ostatnie robotnice wracają do ula, do swojej królowej.",
+    "en": "The hedgehog pitter-pats home. And the last worker bees fly back into the hive, to their queen.",
+    "de": "Der kleine Igel tippelt nach Hause. Und die letzten Arbeiterinnen fliegen zurück in den Bienenstock, zu ihrer Königin.",
+    "es": "El erizo vuelve a casa a pasitos cortos. Y las últimas obreras regresan a la colmena, con su reina.",
+    "fr": "Le petit hérisson rentre chez lui à petits pas. Et les dernières ouvrières retournent dans la ruche, auprès de leur reine.",
+    "it": "Il riccetto trotterella verso casa. E le ultime operaie rientrano nell'alveare, dalla loro regina.",
+    "pt": "O ouriço vai para casa, passinho a passinho. E as últimas obreiras voltam para a colmeia, para a sua rainha.",
+    "nl": "Het egeltje trippelt naar huis. En de laatste werkbijen vliegen terug de korf in, naar hun koningin.",
+    "sv": "Igelkotten tassar hem. Och de sista arbetarbina flyger tillbaka in i kupan, till sin drottning.",
+    "tr": "Kirpicik tıpış tıpış evine gider. Son işçi arılar da kovana, kraliçelerinin yanına döner.",
+    "ja": "ハリネズミくんは、とことこ おうちへ かえります。さいごの はたらきバチたちも、すばこの なかへ、じょおうバチの ところへ もどっていきます。",
+    "zh": "小刺猬嗒嗒嗒地走回家。最后几只工蜂也飞回蜂箱，回到蜂王身边。",
+    "uk": "Їжачок тупцяє додому. А останні робочі бджілки повертаються до вулика, до своєї королеви.",
+    "cs": "Ježeček cupitá domů. A poslední dělnice se vracejí do úlu, ke své královně.",
+    "sk": "Ježko cupitá domov. A posledné robotnice sa vracajú do úľa, k svojej kráľovnej.",
+    "ro": "Ariciul pășește mărunt spre casă. Iar ultimele lucrătoare se întorc în stup, la regina lor.",
+    "hu": "A sünike hazatipeg. Az utolsó dolgozó méhek pedig visszarepülnek a kaptárba, a királynőjükhöz."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "beehive",
+     "x": 0.62,
+     "y": 0.58,
+     "k": 0.95,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.42,
+     "y": 0.38,
+     "k": 0.28,
+     "anim": [
+      "fly:path"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.84,
+     "y": 0.78,
+     "k": 0.5,
+     "anim": [
+      "walk:to-right"
+     ],
+     "face": -1
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Bob wraca do swojego gniazdka. Ziewa i szepcze: ul, królowa, robotnice i miód.",
+    "en": "Bob goes back to his nest. He yawns and whispers: hive, queen, worker bees and honey.",
+    "de": "Bob geht zurück in sein Nest. Er gähnt und flüstert: Bienenstock, Königin, Arbeiterinnen und Honig.",
+    "es": "Bob vuelve a su nido. Bosteza y susurra: colmena, reina, obreras y miel.",
+    "fr": "Bob rentre dans son petit nid. Il bâille et chuchote : la ruche, la reine, les ouvrières et le miel.",
+    "it": "Bob torna nel suo nido. Sbadiglia e sussurra: alveare, regina, operaie e miele.",
+    "pt": "O Bob volta para o seu ninho. Boceja e sussurra: colmeia, rainha, obreiras e mel.",
+    "nl": "Bob gaat terug naar zijn nestje. Hij gaapt en fluistert: bijenkorf, koningin, werkbijen en honing.",
+    "sv": "Bob går tillbaka till sitt bo. Han gäspar och viskar: kupa, drottning, arbetarbin och honung.",
+    "tr": "Bob yuvasına döner. Esner ve fısıldar: kovan, kraliçe, işçi arılar ve bal.",
+    "ja": "ボブも、じぶんの すへ かえります。あくびを して、そっと ささやきます。すばこ、じょおうバチ、はたらきバチ、それから はちみつ。",
+    "zh": "鲍勃回到自己的小窝。鲍勃打了个哈欠，小声说：蜂箱，蜂王，工蜂，还有蜂蜜。",
+    "uk": "Боб повертається до свого гніздечка. Він позіхає і шепоче: вулик, королева, робочі бджілки і мед.",
+    "cs": "Bob se vrací do svého hnízdečka. Zívne a šeptá: úl, královna, dělnice a med.",
+    "sk": "Bob sa vracia do svojho hniezdočka. Zíva a šepká: úľ, kráľovná, robotnice a med.",
+    "ro": "Bob se întoarce în cuibul lui. Cască și șoptește: stup, regină, lucrătoare și miere.",
+    "hu": "Bob visszamegy a fészkébe. Ásít, és azt suttogja: kaptár, királynő, dolgozó méhek és méz."
+   },
+   "background": "meadow-night",
+   "layers": [
+    {
+     "picture": "tree",
+     "x": 0.7,
+     "y": 0.48,
+     "k": 1.2,
+     "anim": []
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.42,
+     "y": 0.7300000000000001,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.42,
+     "y": 0.68,
+     "k": 0.85,
+     "anim": [
+      "sleepy",
+      "breathe"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.42,
+     "y": 0.7300000000000001,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Bzz, bzz, coraz ciszej… W ulu śpią pszczółki, a w gnieździe zasypia Bob.",
+    "en": "Buzz, buzz, softer and softer… The bees are sleeping in the hive, and Bob falls asleep in his nest.",
+    "de": "Bzz, bzz, immer leiser … Im Bienenstock schlafen die Bienchen, und im Nest schläft Bob ein.",
+    "es": "Bzz, bzz, cada vez más bajito… Las abejitas duermen en la colmena, y Bob se queda dormido en su nido.",
+    "fr": "Bzz, bzz, de plus en plus doucement… Dans la ruche, les petites abeilles dorment, et dans son nid, Bob s'endort.",
+    "it": "Bzz, bzz, sempre più piano… Nell'alveare dormono le apine, e nel nido si addormenta Bob.",
+    "pt": "Bzz, bzz, cada vez mais baixinho… Na colmeia dormem as abelhinhas, e no ninho adormece o Bob.",
+    "nl": "Bzz, bzz, steeds zachter… In de korf slapen de bijtjes, en in zijn nest valt Bob in slaap.",
+    "sv": "Bzz, bzz, tystare och tystare… Bina sover i kupan, och i boet somnar Bob.",
+    "tr": "Vız, vız, gittikçe daha sessiz… Arıcıklar kovanda uyur, Bob da yuvasında uykuya dalar.",
+    "ja": "ぶん、ぶん、だんだん しずかに…… すばこでは ミツバチたちが ねむり、すでは ボブが ねむりに つきます。",
+    "zh": "嗡嗡，嗡嗡，越来越轻……小蜜蜂在蜂箱里睡着了，鲍勃也在窝里睡着了。",
+    "uk": "Дз-з-з, дз-з-з, дедалі тихіше… У вулику сплять бджілки, а в гніздечку засинає Боб.",
+    "cs": "Bzz, bzz, čím dál tišeji… V úlu spí včeličky a v hnízdě usíná Bob.",
+    "sk": "Bzz, bzz, čoraz tichšie… V úli spia včielky a v hniezde zaspáva Bob.",
+    "ro": "Bzz, bzz, tot mai încet… În stup dorm albinuțele, iar în cuib adoarme Bob.",
+    "hu": "Bzz, bzz, egyre halkabban… A kaptárban alszanak a méhecskék, a fészekben pedig elalszik Bob."
+   },
+   "background": "sky-stars",
+   "layers": [
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.45,
+     "y": 0.81,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.45,
+     "y": 0.76,
+     "k": 0.85,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.45,
+     "y": 0.81,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    }
+   ],
+   "sparkles": "stars"
+  }
+ ],
+ "end": {
+  "pl": "Bzz, bzz, cichutko. Dobranoc, pszczółki. Dobranoc, Bobie.",
+  "en": "Buzz, buzz, softly now. Goodnight, little bees. Goodnight, Bob.",
+  "de": "Bzz, bzz, ganz leise. Gute Nacht, ihr Bienchen. Gute Nacht, Bob.",
+  "es": "Bzz, bzz, despacito. Buenas noches, abejitas. Buenas noches, Bob.",
+  "fr": "Bzz, bzz, tout doucement. Bonne nuit, petites abeilles. Bonne nuit, Bob.",
+  "it": "Bzz, bzz, piano piano. Buonanotte, apine. Buonanotte, Bob.",
+  "pt": "Bzz, bzz, devagarinho. Boa noite, abelhinhas. Boa noite, Bob.",
+  "nl": "Bzz, bzz, heel zachtjes. Welterusten, bijtjes. Welterusten, Bob.",
+  "sv": "Bzz, bzz, tyst och stilla. God natt, små bin. God natt, Bob.",
+  "tr": "Vız, vız, usulca. İyi geceler, arıcıklar. İyi geceler, Bob.",
+  "ja": "ぶん、ぶん、しずかにね。おやすみ、ミツバチさん。おやすみ、ボブ。",
+  "zh": "嗡嗡，嗡嗡，轻轻的。晚安，小蜜蜂。晚安，鲍勃。",
+  "uk": "Дз-з-з, дз-з-з, тихенько. На добраніч, бджілки. На добраніч, Бобе.",
+  "cs": "Bzz, bzz, potichoučku. Dobrou noc, včeličky. Dobrou noc, Bobe.",
+  "sk": "Bzz, bzz, potichučky. Dobrú noc, včielky. Dobrú noc, Bob.",
+  "ro": "Bzz, bzz, încetișor. Noapte bună, albinuțe. Noapte bună, Bob.",
+  "hu": "Bzz, bzz, csak halkan. Jó éjt, méhecskék. Jó éjt, Bob."
+ },
+ "facts_checked": [
+  {
+   "claim": "Królowa (matka pszczela) składa jaja, latem nawet ponad tysiąc dziennie; prawie wszystkie pszczoły w rodzinie to jej potomstwo. Jest większa i dłuższa od robotnic.",
+   "claims": {
+    "en": "The queen lays the eggs, in summer more than a thousand a day; nearly all bees in the colony are her offspring. She is larger and longer than the workers.",
+    "de": "Die Königin legt Eier, im Sommer sogar mehr als tausend am Tag; fast alle Bienen eines Volkes sind ihre Nachkommen. Sie ist größer und länger als die Arbeiterinnen.",
+    "es": "La reina pone los huevos; en verano, incluso más de mil al día. Casi todas las abejas de la colonia son sus crías. Es más grande y más larga que las obreras.",
+    "fr": "La reine pond les œufs, en été parfois plus de mille par jour ; presque toutes les abeilles de la colonie sont ses descendantes. Elle est plus grande et plus longue que les ouvrières.",
+    "it": "La regina (ape regina) depone le uova, d'estate anche più di mille al giorno; quasi tutte le api della famiglia sono sue figlie. È più grande e più lunga delle operaie.",
+    "pt": "A rainha (abelha-mestra) põe os ovos, no verão até mais de mil por dia; quase todas as abelhas da família são suas filhas. É maior e mais comprida do que as obreiras.",
+    "nl": "De koningin (moederbij) legt de eitjes, in de zomer zelfs meer dan duizend per dag; bijna alle bijen in het volk zijn haar nakomelingen. Ze is groter en langer dan de werkbijen.",
+    "sv": "Drottningen (bidrottningen) lägger ägg, på sommaren till och med mer än tusen om dagen; nästan alla bin i samhället är hennes avkomma. Hon är större och längre än arbetarbina.",
+    "tr": "Kraliçe arı (ana arı) yumurta bırakır, yazın günde binden fazla bile; ailedeki arıların neredeyse hepsi onun yavrusudur. İşçi arılardan daha büyük ve daha uzundur.",
+    "ja": "女王バチは卵を産み、夏には1日に1000個以上産むこともあります。群れのほとんどすべてのミツバチは女王バチの子どもです。女王バチは働きバチより大きく、体が長めです。",
+    "zh": "蜂王（母蜂）负责产卵，夏天一天能产一千多个卵；蜂群里几乎所有的蜜蜂都是它的后代。蜂王比工蜂更大，身体也更长。",
+    "uk": "Королева (бджолина матка) відкладає яйця, улітку навіть понад тисячу на день; майже всі бджоли в родині - її потомство. Вона більша й довша за робочих бджіл.",
+    "cs": "Královna (včelí matka) klade vajíčka, v létě i přes tisíc denně; téměř všechny včely v rodině jsou její potomci. Je větší a delší než dělnice.",
+    "sk": "Kráľovná (včelia matka) kladie vajíčka, v lete aj viac ako tisíc denne; takmer všetky včely v rodine sú jej potomstvo. Je väčšia a dlhšia ako robotnice.",
+    "ro": "Regina (matca) depune ouă, vara chiar peste o mie pe zi; aproape toate albinele din familie sunt urmașii ei. Este mai mare și mai lungă decât lucrătoarele.",
+    "hu": "A királynő (anyakirálynő) petéket rak, nyáron akár napi ezernél is többet; a családban szinte minden méh az ő utóda. Nagyobb és hosszabb, mint a dolgozók."
+   },
+   "source": "https://en.wikipedia.org/wiki/Queen_bee"
+  },
+  {
+   "claim": "Robotnice to samice, córki królowej. Młodsze pracują w ulu (karmią larwy, budują plastry z wosku), starsze zbierają z kwiatów nektar i pyłek. Trutni celowo nie omawiamy.",
+   "claims": {
+    "en": "Worker bees are females, the queen's daughters. Younger workers work inside the hive (feeding larvae, building wax comb); older ones forage for nectar and pollen. Drones are left out on purpose.",
+    "de": "Die Arbeiterinnen sind Weibchen, Töchter der Königin. Die jüngeren arbeiten im Bienenstock (sie füttern die Larven und bauen Waben aus Wachs), die älteren sammeln Nektar und Pollen von den Blüten. Die Drohnen lassen wir bewusst weg.",
+    "es": "Las obreras son hembras, hijas de la reina. Las más jóvenes trabajan dentro de la colmena (alimentan a las larvas y construyen panales de cera); las mayores recogen néctar y polen de las flores. A propósito, no hablamos de los zánganos.",
+    "fr": "Les ouvrières sont des femelles, les filles de la reine. Les plus jeunes travaillent dans la ruche (elles nourrissent les larves, construisent les rayons de cire), les plus âgées récoltent le nectar et le pollen des fleurs. Nous ne parlons volontairement pas des faux bourdons.",
+    "it": "Le operaie sono femmine, figlie della regina. Le più giovani lavorano nell'alveare (nutrono le larve, costruiscono i favi di cera), le più anziane raccolgono dai fiori nettare e polline. Volutamente non parliamo dei fuchi.",
+    "pt": "As obreiras são fêmeas, filhas da rainha. As mais novas trabalham dentro da colmeia (alimentam as larvas, constroem favos de cera), as mais velhas recolhem das flores o néctar e o pólen. Os zangãos ficam, de propósito, de fora da história.",
+    "nl": "Werkbijen zijn vrouwtjes, de dochters van de koningin. De jongere werken in de korf (ze voeren de larven en bouwen raten van was), de oudere halen nectar en stuifmeel uit bloemen. De darren laten we bewust buiten beschouwing.",
+    "sv": "Arbetarbina är honor, drottningens döttrar. De yngre arbetar inne i kupan (matar larverna, bygger vaxkakor), de äldre samlar nektar och pollen från blommorna. Drönarna tar vi medvetet inte upp.",
+    "tr": "İşçi arılar dişidir, kraliçenin kızlarıdır. Gençleri kovanın içinde çalışır (larvaları besler, balmumundan petek örer), daha yaşlıları çiçeklerden nektar ve polen toplar. Erkek arılardan bilerek söz etmiyoruz.",
+    "ja": "働きバチはメスで、女王バチの娘です。若い働きバチは巣の中で働き（幼虫に餌を与え、蜜ろうで巣を作る）、年上の働きバチは花から蜜と花粉を集めます。オスバチについては、あえて取り上げていません。",
+    "zh": "工蜂都是雌蜂，是蜂王的女儿。年轻的工蜂在蜂箱里工作（喂养幼虫、用蜂蜡建造巢脾），年长的工蜂从花中采集花蜜和花粉。故事有意没有讲到雄蜂。",
+    "uk": "Робочі бджоли - це самиці, доньки королеви. Молодші працюють у вулику (годують личинок, будують стільники з воску), старші збирають із квітів нектар і пилок. Трутнів ми навмисно не згадуємо.",
+    "cs": "Dělnice jsou samice, dcery královny. Mladší pracují v úlu (krmí larvy, stavějí plásty z vosku), starší sbírají z květů nektar a pyl. Trubce záměrně nerozebíráme.",
+    "sk": "Robotnice sú samičky, dcéry kráľovnej. Mladšie pracujú v úli (kŕmia larvy, stavajú voskové plásty), staršie zbierajú z kvetov nektár a peľ. Trúdov zámerne nespomíname.",
+    "ro": "Lucrătoarele sunt femele, fiicele reginei. Cele mai tinere muncesc în stup (hrănesc larvele, construiesc faguri din ceară), cele mai în vârstă strâng din flori nectar și polen. Trântorii nu sunt prezentați, intenționat.",
+    "hu": "A dolgozók nőstények, a királynő lányai. A fiatalabbak a kaptárban dolgoznak (etetik a lárvákat, viaszlépet építenek), az idősebbek nektárt és virágport gyűjtenek a virágokból. A herékről szándékosan nem beszélünk."
+   },
+   "source": "https://en.wikipedia.org/wiki/Worker_bee"
+  },
+  {
+   "claim": "Miód nie rośnie w słoikach: pszczoły robią go z nektaru kwiatów i przechowują w komórkach plastra z wosku, który same wytwarzają.",
+   "claims": {
+    "en": "Honey doesn't grow in jars: bees make it from flower nectar and store it in cells of wax comb, which they produce themselves.",
+    "de": "Honig wächst nicht in Gläsern: Bienen stellen ihn aus Blütennektar her und lagern ihn in den Zellen der Wachswaben, die sie selbst bauen.",
+    "es": "La miel no crece en los frascos: las abejas la hacen con el néctar de las flores y la guardan en las celdas del panal de cera, que ellas mismas producen.",
+    "fr": "Le miel ne pousse pas dans les pots : les abeilles le fabriquent à partir du nectar des fleurs et le stockent dans les alvéoles des rayons de cire qu'elles produisent elles-mêmes.",
+    "it": "Il miele non cresce nei barattoli: le api lo producono dal nettare dei fiori e lo conservano nelle celle dei favi di cera, che costruiscono da sole.",
+    "pt": "O mel não cresce nos frascos: as abelhas fazem-no a partir do néctar das flores e guardam-no nos alvéolos dos favos de cera, que elas próprias produzem.",
+    "nl": "Honing groeit niet in potjes: bijen maken hem van de nectar van bloemen en bewaren hem in de cellen van raten van was, die ze zelf maken.",
+    "sv": "Honung växer inte i burkar: bina gör den av blommornas nektar och förvarar den i cellerna i vaxkakan, som de själva tillverkar.",
+    "tr": "Bal kavanozlarda büyümez: arılar onu çiçek nektarından yapar ve kendi ürettikleri balmumundan peteklerin gözelerinde saklar.",
+    "ja": "はちみつは瓶の中で育つのではありません。ミツバチが花の蜜から作り、自分たちで作り出す蜜ろうの巣の小部屋にためておきます。",
+    "zh": "蜂蜜不是在罐子里长出来的：蜜蜂用花蜜酿成蜂蜜，储存在巢脾的巢房里，巢脾是用蜜蜂自己分泌的蜂蜡筑成的。",
+    "uk": "Мед не росте в баночках: бджоли роблять його з нектару квітів і зберігають у комірках воскового стільника, який виробляють самі.",
+    "cs": "Med neroste ve sklenicích: včely ho vyrábějí z květního nektaru a ukládají do buněk voskových plástů, které si samy vytvářejí.",
+    "sk": "Med nerastie v pohároch: včely ho robia z nektáru kvetov a ukladajú do buniek voskového plástu, ktorý si samy vytvárajú.",
+    "ro": "Mierea nu crește în borcane: albinele o fac din nectarul florilor și o păstrează în celulele fagurilor din ceară, pe care tot ele o produc.",
+    "hu": "A méz nem üvegekben nő: a méhek a virágok nektárjából készítik, és a maguk termelte viaszlép sejtjeiben tárolják."
+   },
+   "source": "https://en.wikipedia.org/wiki/Honey"
+  },
+  {
+   "claim": "Przenosząc pyłek z kwiatka na kwiatek, pszczoły zapylają kwiaty; z zapylonych kwiatów wielu roślin (np. jabłoni, truskawek) wyrastają owoce. Nie każda roślina potrzebuje pszczół.",
+   "claims": {
+    "en": "By carrying pollen from flower to flower, bees pollinate them; pollinated flowers of many plants (e.g. apple trees, strawberries) grow into fruit. Not every plant needs bees.",
+    "de": "Wenn Bienen Pollen von Blüte zu Blüte tragen, bestäuben sie die Blüten; aus bestäubten Blüten vieler Pflanzen (z. B. Apfelbaum, Erdbeere) wachsen Früchte. Nicht jede Pflanze braucht Bienen.",
+    "es": "Al llevar el polen de flor en flor, las abejas polinizan las flores; de las flores polinizadas de muchas plantas (por ejemplo, el manzano o la fresa) nacen los frutos. No todas las plantas necesitan a las abejas.",
+    "fr": "En portant le pollen de fleur en fleur, les abeilles pollinisent les fleurs ; chez de nombreuses plantes (par exemple le pommier, le fraisier), les fleurs pollinisées donnent des fruits. Toutes les plantes n'ont pas besoin des abeilles.",
+    "it": "Portando il polline da un fiore all'altro, le api impollinano i fiori; dai fiori impollinati di molte piante (per esempio il melo e la fragola) nascono i frutti. Non tutte le piante hanno bisogno delle api.",
+    "pt": "Ao levar o pólen de flor em flor, as abelhas polinizam as flores; das flores polinizadas de muitas plantas (por exemplo, macieiras e morangueiros) nascem os frutos. Nem todas as plantas precisam de abelhas.",
+    "nl": "Doordat bijen stuifmeel van bloem naar bloem brengen, bestuiven ze de bloemen; uit bestoven bloemen van veel planten (zoals appelbomen en aardbeien) groeien vruchten. Niet elke plant heeft bijen nodig.",
+    "sv": "När bina bär pollen från blomma till blomma pollinerar de blommorna; ur pollinerade blommor hos många växter (till exempel äppelträd och jordgubbar) växer frukt. Alla växter behöver inte bin.",
+    "tr": "Arılar poleni çiçekten çiçeğe taşıyarak çiçekleri tozlaştırır; birçok bitkinin (örneğin elma ağacı, çilek) tozlaşmış çiçeklerinden meyve oluşur. Her bitkinin arılara ihtiyacı yoktur.",
+    "ja": "ミツバチは花粉を花から花へ運び、花を受粉させます。受粉した花から、多くの植物（りんご、いちごなど）の実ができます。ただし、すべての植物がミツバチを必要とするわけではありません。",
+    "zh": "蜜蜂把花粉从一朵花带到另一朵花，为花授粉；许多植物（比如苹果树、草莓）的花授粉后会结出果实。并不是所有植物都需要蜜蜂授粉。",
+    "uk": "Переносячи пилок із квітки на квітку, бджоли запилюють квіти; із запилених квітів багатьох рослин (наприклад, яблуні, полуниці) виростають плоди. Не кожна рослина потребує бджіл.",
+    "cs": "Když včely přenášejí pyl z květu na květ, opylují květy; z opylených květů mnoha rostlin (např. jabloní, jahodníků) vyrůstají plody. Ne každá rostlina potřebuje včely.",
+    "sk": "Keď včely prenášajú peľ z kvetu na kvet, opeľujú kvety; z opelených kvetov mnohých rastlín (napr. jabloní, jahôd) vyrastajú plody. Nie každá rastlina potrebuje včely.",
+    "ro": "Purtând polenul din floare în floare, albinele polenizează florile; din florile polenizate ale multor plante (de exemplu mărul, căpșunul) cresc fructe. Nu orice plantă are nevoie de albine.",
+    "hu": "Amikor a méhek virágról virágra viszik a virágport, beporozzák a virágokat; sok növény (például az alma és az eper) beporzott virágaiból gyümölcs lesz. Nem minden növénynek van szüksége méhekre."
+   },
+   "source": "https://canr.msu.edu/apples/horticulture/pollination"
+  },
+  {
+   "claim": "Wrogami pszczół są m.in. szerszenie, niektóre ptaki i niedźwiedzie (rozbijają ule dla miodu i larw); szkodzi im też brak kwiatów. Sadzenie kwiatów pomaga pszczołom.",
+   "claims": {
+    "en": "Bee enemies include hornets, some birds and bears (which break into hives for honey and larvae); a lack of flowers harms them too. Planting flowers helps bees.",
+    "de": "Zu den Feinden der Bienen gehören unter anderem Hornissen, manche Vögel und Bären (sie brechen Bienenstöcke wegen Honig und Larven auf); auch ein Mangel an Blüten schadet ihnen. Blumen zu pflanzen hilft den Bienen.",
+    "es": "Entre los enemigos de las abejas están los avispones, algunos pájaros y los osos (que rompen las colmenas para comer la miel y las larvas); también les perjudica la falta de flores. Plantar flores ayuda a las abejas.",
+    "fr": "Parmi les ennemis des abeilles, il y a les frelons, certains oiseaux et les ours (qui cassent les ruches pour le miel et les larves) ; le manque de fleurs leur nuit aussi. Planter des fleurs aide les abeilles.",
+    "it": "Tra i nemici delle api ci sono i calabroni, alcuni uccelli e gli orsi (che rompono gli alveari per il miele e le larve); le danneggia anche la mancanza di fiori. Piantare fiori aiuta le api.",
+    "pt": "Entre os inimigos das abelhas estão os vespões, alguns pássaros e os ursos (que partem as colmeias por causa do mel e das larvas); a falta de flores também as prejudica. Plantar flores ajuda as abelhas.",
+    "nl": "Vijanden van bijen zijn onder meer hoornaars, sommige vogels en beren (die korven openbreken voor honing en larven); ook een tekort aan bloemen schaadt ze. Bloemen planten helpt bijen.",
+    "sv": "Bland binas fiender finns bålgetingar, vissa fåglar och björnar (som bryter upp kupor för honungens och larvernas skull); brist på blommor skadar dem också. Att plantera blommor hjälper bina.",
+    "tr": "Arıların düşmanları arasında eşek arıları, bazı kuşlar ve ayılar vardır (ayılar bal ve larvalar için kovanları parçalar); çiçeklerin azalması da arılara zarar verir. Çiçek dikmek arılara yardımcı olur.",
+    "ja": "ミツバチの天敵には、スズメバチ、一部の鳥、クマ（はちみつや幼虫を求めて巣を壊す）などがいます。花が少ないこともミツバチの害になります。花を植えることはミツバチの助けになります。",
+    "zh": "蜜蜂的天敌包括胡蜂、一些鸟类和熊（熊会捣毁蜂箱，吃蜂蜜和幼虫）；花太少也会伤害蜜蜂。种花可以帮助蜜蜂。",
+    "uk": "Ворогами бджіл є, зокрема, шершні, деякі птахи та ведмеді (вони розбивають вулики заради меду й личинок); шкодить бджолам і брак квітів. Висаджування квітів допомагає бджолам.",
+    "cs": "Nepřáteli včel jsou mimo jiné sršně, někteří ptáci a medvědi (rozbíjejí úly kvůli medu a larvám); škodí jim i nedostatek květů. Sázení květin včelám pomáhá.",
+    "sk": "Nepriateľmi včiel sú okrem iného sršne, niektoré vtáky a medvede (rozbíjajú úle kvôli medu a larvám); škodí im aj nedostatok kvetov. Sadenie kvetov včelám pomáha.",
+    "ro": "Printre dușmanii albinelor se numără gărgăunii, unele păsări și urșii (care sparg stupii pentru miere și larve); le dăunează și lipsa florilor. Plantarea florilor ajută albinele.",
+    "hu": "A méhek ellenségei többek között a lódarazsak, egyes madarak és a medvék (a mézért és a lárvákért feltörik a kaptárakat); a virágok hiánya is árt nekik. A virágültetés segít a méheknek."
+   },
+   "source": "https://en.wikipedia.org/wiki/Western_honey_bee"
+  },
+  {
+   "claim": "Pszczoła żądli, gdy się broni: gdy jest przestraszona albo ktoś rusza jej ul. Pszczół nie dotykamy, nie odganiamy machaniem, spokojnie odchodzimy; po użądleniu dziecko mówi dorosłemu.",
+   "claims": {
+    "en": "A bee stings to defend itself: when scared or when its hive is disturbed. Don't touch bees or swat at them, walk calmly away; after a sting, a child tells a grown-up.",
+    "de": "Eine Biene sticht, wenn sie sich verteidigt: wenn sie Angst hat oder jemand ihren Bienenstock stört. Bienen fassen wir nicht an, wir verscheuchen sie nicht mit den Händen, wir gehen ruhig weg; nach einem Stich sagt das Kind einem Erwachsenen Bescheid.",
+    "es": "La abeja pica cuando se defiende: cuando tiene miedo o cuando alguien toca su colmena. A las abejas no las tocamos ni las espantamos agitando las manos; nos alejamos con calma. Si una abeja le pica, el niño se lo dice a un adulto.",
+    "fr": "Une abeille pique pour se défendre : quand elle a peur ou quand quelqu'un touche à sa ruche. On ne touche pas les abeilles, on ne les chasse pas avec de grands gestes, on s'éloigne calmement ; après une piqûre, l'enfant le dit à un adulte.",
+    "it": "L'ape punge quando si difende: quando è spaventata o quando qualcuno tocca il suo alveare. Le api non si toccano, non si scacciano agitando le mani, ci si allontana con calma; dopo una puntura il bambino lo dice a un adulto.",
+    "pt": "A abelha pica quando se defende: quando está assustada ou quando alguém mexe na sua colmeia. Não tocamos nas abelhas, não as enxotamos com as mãos e afastamo-nos com calma; depois de uma picada, a criança avisa um adulto.",
+    "nl": "Een bij steekt als ze zich verdedigt: als ze bang is of als iemand aan haar korf zit. Bijen raken we niet aan, we slaan niet naar ze en we lopen rustig weg; na een steek vertelt het kind het aan een volwassene.",
+    "sv": "Ett bi sticks när det försvarar sig: när det är rädd eller när någon stör dess kupa. Bin rör vi inte, vi viftar inte bort dem, vi går lugnt därifrån; blir barnet stucket säger det till en vuxen.",
+    "tr": "Arı kendini savunurken sokar: korktuğunda ya da biri kovanını kurcaladığında. Arılara dokunmayız, onları el sallayarak kovalamayız, sakin sakin uzaklaşırız; arı sokarsa çocuk bir büyüğe söyler.",
+    "ja": "ミツバチが刺すのは身を守るとき、つまり怖がったときや巣を触られたときです。ミツバチには触らず、手で払わず、落ち着いて離れましょう。刺されたら、子どもは大人に伝えます。",
+    "zh": "蜜蜂蜇人是为了保护自己：在它受到惊吓，或者有人碰它的蜂箱时。我们不碰蜜蜂，不挥手驱赶，安静地走开；被蜇以后，孩子要告诉大人。",
+    "uk": "Бджола жалить, коли захищається: коли вона налякана або хтось чіпає її вулик. Бджіл не чіпаємо, не відганяємо змахами, спокійно відходимо; після укусу дитина каже дорослому.",
+    "cs": "Včela bodá, když se brání: když je vyděšená nebo když někdo sahá na její úl. Na včely nesaháme, neodháníme je máváním, v klidu odejdeme; po bodnutí to dítě řekne dospělému.",
+    "sk": "Včela pichne, keď sa bráni: keď je vystrašená alebo keď niekto ruší jej úľ. Včiel sa nedotýkame, neodháňame ich mávaním, pokojne odídeme; po pichnutí to dieťa povie dospelému.",
+    "ro": "Albina înțeapă când se apără: când e speriată sau când cineva îi deranjează stupul. Albinele nu se ating și nu se alungă dând din mâini, ci ne îndepărtăm liniștiți; după o înțepătură, copilul îi spune unui adult.",
+    "hu": "A méh akkor csíp, ha védekezik: ha megijed, vagy ha valaki megbolygatja a kaptárát. A méheket nem érintjük meg, nem hessegetjük el hadonászva, hanem nyugodtan elsétálunk; csípés után a gyerek szól egy felnőttnek."
+   },
+   "source": "https://www.nhs.uk/conditions/insect-bites-and-stings/"
+  }
+ ]
+}

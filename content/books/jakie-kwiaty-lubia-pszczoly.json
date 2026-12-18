@@ -1,0 +1,1965 @@
+{
+ "slug": "jakie-kwiaty-lubia-pszczoly",
+ "episode": "bob-pszczoly-kolory",
+ "status": "published",
+ "langs": [
+  "pl",
+  "en",
+  "de",
+  "es",
+  "fr",
+  "it",
+  "pt",
+  "nl",
+  "sv",
+  "tr",
+  "ja",
+  "zh",
+  "uk",
+  "cs",
+  "sk",
+  "ro",
+  "hu"
+ ],
+ "title": {
+  "pl": "Jakie kwiaty lubią pszczoły?",
+  "en": "What flowers do bees like?",
+  "de": "Welche Blumen mögen Bienen?",
+  "es": "¿Qué flores les gustan a las abejas?",
+  "fr": "Quelles fleurs aiment les abeilles ?",
+  "it": "Quali fiori piacciono alle api?",
+  "pt": "De que flores gostam as abelhas?",
+  "nl": "Van welke bloemen houden bijen?",
+  "sv": "Vilka blommor gillar bin?",
+  "tr": "Arılar hangi çiçekleri sever?",
+  "ja": "ミツバチは、どんなお花が好き？",
+  "zh": "蜜蜂喜欢什么花？",
+  "uk": "Які квіти люблять бджоли?",
+  "cs": "Jaké květiny mají rády včely?",
+  "sk": "Aké kvety majú rady včely?",
+  "ro": "Ce flori le plac albinelor?",
+  "hu": "Milyen virágokat szeretnek a méhek?"
+ },
+ "blurb": {
+  "pl": "Bażant Bob ma prezent dla pszczółek: najczerwieńszy tulipan na łące. Jeżyk pokazuje mu, jakie kolory widzą pszczoły.",
+  "en": "Bob the pheasant has a present for the bees: the reddest tulip in the meadow. The hedgehog shows him which colours bees can see.",
+  "de": "Fasan Bob hat ein Geschenk für die Bienchen: die röteste Tulpe auf der Wiese. Der kleine Igel zeigt ihm, welche Farben Bienen sehen.",
+  "es": "El faisán Bob tiene un regalo para las abejitas: el tulipán más rojo del prado. El erizo le enseña qué colores ven las abejas.",
+  "fr": "Bob le faisan a un cadeau pour les petites abeilles : la tulipe la plus rouge de la prairie. Le petit hérisson lui montre quelles couleurs voient les abeilles.",
+  "it": "Il fagiano Bob ha un regalo per le apine: il tulipano più rosso del prato. Il riccetto gli mostra quali colori vedono le api.",
+  "pt": "O faisão Bob tem um presente para as abelhinhas: a tulipa mais vermelha do prado. O ouriço mostra-lhe que cores as abelhas conseguem ver.",
+  "nl": "Fazant Bob heeft een cadeautje voor de bijtjes: de roodste tulp van de wei. Het egeltje laat hem zien welke kleuren bijen zien.",
+  "sv": "Fasanen Bob har en present till bina: den rödaste tulpanen på ängen. Lilla igelkotten visar honom vilka färger bina kan se.",
+  "tr": "Sülün Bob'un minik arılara bir hediyesi var: çayırdaki en kırmızı lale. Kirpicik ona arıların hangi renkleri gördüğünü gösteriyor.",
+  "ja": "キジのボブは、ミツバチさんにプレゼントをよういしました。のはらでいちばん赤いチューリップです。ハリネズミくんが、ミツバチさんに見える色をおしえてくれます。",
+  "zh": "野鸡鲍勃要送小蜜蜂一份礼物：草地上最红的郁金香。小刺猬告诉他，小蜜蜂能看到哪些颜色。",
+  "uk": "Фазан Боб має подарунок для бджілок: найчервоніший тюльпан на луці. Їжачок показує йому, які кольори бачать бджоли.",
+  "cs": "Bažant Bob má pro včelky dárek: nejčervenější tulipán na louce. Ježeček mu ukáže, jaké barvy včely vidí.",
+  "sk": "Bažant Bob má darček pre včielky: najčervenší tulipán na lúke. Ježko mu ukáže, aké farby vidia včely.",
+  "ro": "Fazanul Bob are un cadou pentru albinuțe: cea mai roșie lalea de pe pajiște. Ariciul îi arată ce culori văd albinele.",
+  "hu": "Bob, a fácán ajándékot hozott a méhecskéknek: a rét legpirosabb tulipánját. Sünike megmutatja neki, milyen színeket látnak a méhek."
+ },
+ "age": "2–6",
+ "minutes": 8,
+ "cover": {
+  "background": "meadow-day",
+  "layers": [
+   {
+    "picture": "bazant",
+    "x": 0.28,
+    "y": 0.66,
+    "k": 0.85,
+    "anim": [
+     "breathe",
+     "blink",
+     "look:right"
+    ]
+   },
+   {
+    "picture": "tulipan",
+    "x": 0.44,
+    "y": 0.68,
+    "k": 0.55,
+    "anim": []
+   },
+   {
+    "picture": "film-facelia",
+    "x": 0.56,
+    "y": 0.69,
+    "k": 0.5,
+    "anim": []
+   },
+   {
+    "picture": "film-lawenda",
+    "x": 0.66,
+    "y": 0.7,
+    "k": 0.5,
+    "anim": []
+   },
+   {
+    "picture": "slonecznik",
+    "x": 0.78,
+    "y": 0.6,
+    "k": 0.65,
+    "anim": [
+     "sway"
+    ]
+   },
+   {
+    "picture": "bee",
+    "x": 0.7,
+    "y": 0.28,
+    "k": 0.24,
+    "anim": [
+     "fly:loop"
+    ]
+   }
+  ],
+  "sparkles": "pollen"
+ },
+ "pages": [
+  {
+   "text": {
+    "pl": "Był ciepły, słoneczny dzień. Na łące, pod starym drzewem, bażant Bob dreptał w kółko z bardzo ważną miną.",
+    "en": "It was a warm, sunny day. In the meadow, under an old tree, Bob the pheasant was pacing about, looking very important.",
+    "de": "Es war ein warmer, sonniger Tag. Auf der Wiese, unter einem alten Baum, stapfte Fasan Bob mit sehr wichtiger Miene im Kreis herum.",
+    "es": "Era un día cálido y soleado. En el prado, bajo un árbol viejo, el faisán Bob daba vueltas y vueltas con cara muy importante.",
+    "fr": "C'était une journée chaude et ensoleillée. Dans la prairie, sous un vieil arbre, Bob le faisan tournait en rond d'un air très important.",
+    "it": "Era una giornata calda e piena di sole. Sul prato, sotto un vecchio albero, il fagiano Bob camminava in tondo con un'aria molto importante.",
+    "pt": "Era um dia quente e cheio de sol. No prado, debaixo de uma árvore velha, o faisão Bob andava às voltas, com um ar muito importante.",
+    "nl": "Het was een warme, zonnige dag. In de wei, onder een oude boom, liep fazant Bob rondjes, met een heel gewichtig gezicht.",
+    "sv": "Det var en varm och solig dag. På ängen, under ett gammalt träd, trippade fasanen Bob runt, runt och såg mycket viktig ut.",
+    "tr": "Sıcak, güneşli bir gündü. Çayırda, yaşlı bir ağacın altında Sülün Bob, çok önemli bir tavırla bir aşağı bir yukarı yürüyordu.",
+    "ja": "あたたかくて、よくはれた日でした。のはらの、ふるい木の下で、キジのボブがとてもだいじそうな顔をして、ぐるぐる歩いていました。",
+    "zh": "这是一个温暖、晴朗的日子。在草地上，老树底下，野鸡鲍勃神气十足地踱来踱去。",
+    "uk": "Був теплий сонячний день. На луці, під старим деревом, фазан Боб тупцяв по колу з дуже поважним виглядом.",
+    "cs": "Byl teplý, slunečný den. Na louce pod starým stromem přešlapoval bažant Bob dokola a tvářil se velmi důležitě.",
+    "sk": "Bol teplý, slnečný deň. Na lúke pod starým stromom sa bažant Bob prechádzal dookola s veľmi dôležitým výrazom.",
+    "ro": "Era o zi caldă și însorită. Pe pajiște, sub un copac bătrân, fazanul Bob se plimba în cerc cu un aer foarte important.",
+    "hu": "Meleg, napsütéses nap volt. A réten, az öreg fa alatt Bob, a fácán nagyon fontos képpel járkált körbe-körbe."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "tree",
+     "x": 0.3,
+     "y": 0.5,
+     "k": 0.75,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.44,
+     "y": 0.66,
+     "k": 0.85,
+     "anim": [
+      "walk",
+      "blink"
+     ]
+    },
+    {
+     "picture": "stokrotka",
+     "x": 0.58,
+     "y": 0.77,
+     "k": 0.28,
+     "anim": []
+    },
+    {
+     "picture": "film-facelia",
+     "x": 0.64,
+     "y": 0.7,
+     "k": 0.4,
+     "anim": []
+    },
+    {
+     "picture": "slonecznik",
+     "x": 0.76,
+     "y": 0.6,
+     "k": 0.6,
+     "anim": [
+      "sway"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Uwaga, uwaga! - zawołał Bob. - Mam prezent dla pszczółek!",
+    "en": "“Attention, everyone!” Bob called. “I have a present for the bees!”",
+    "de": "„Achtung, Achtung!“, rief Bob. „Ich habe ein Geschenk für die Bienchen!“",
+    "es": "-¡Atención, atención! -exclamó Bob-. ¡Tengo un regalo para las abejitas!",
+    "fr": "« Attention, attention ! s'écria Bob. J'ai un cadeau pour les petites abeilles ! »",
+    "it": "«Attenzione, attenzione!» esclamò Bob. «Ho un regalo per le apine!»",
+    "pt": "- Atenção, atenção! - chamou o Bob. - Tenho um presente para as abelhinhas!",
+    "nl": "“Opgelet, opgelet!” riep Bob. “Ik heb een cadeautje voor de bijtjes!”",
+    "sv": "”Hör upp, hör upp!” ropade Bob. ”Jag har en present till de små bina!”",
+    "tr": "– Dikkat, dikkat! – diye seslendi Bob. – Minik arılara bir hediyem var!",
+    "ja": "「みなさん、ちゅうもく！」とボブがよびました。「ミツバチさんたちに、プレゼントがあります！」",
+    "zh": "“大家注意啦！”鲍勃喊道，“我有一份礼物要送给小蜜蜂！”",
+    "uk": "- Увага, увага! - гукнув Боб. - У мене подарунок для бджілок!",
+    "cs": "„Pozor, pozor!“ zavolal Bob. „Mám dárek pro včelky!“",
+    "sk": "„Pozor, pozor!“ zavolal Bob. „Mám darček pre včielky!“",
+    "ro": "- Atenție, atenție! a strigat Bob. Am un cadou pentru albinuțe!",
+    "hu": "– Figyelem, figyelem! – kiáltotta Bob. – Ajándékom van a méhecskéknek!"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "tree",
+     "x": 0.28,
+     "y": 0.5,
+     "k": 0.7,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.38,
+     "y": 0.66,
+     "k": 0.9,
+     "anim": [
+      "breathe",
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "film-facelia",
+     "x": 0.54,
+     "y": 0.72,
+     "k": 0.35,
+     "anim": []
+    },
+    {
+     "picture": "beehive",
+     "x": 0.72,
+     "y": 0.6,
+     "k": 0.5,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.74,
+     "y": 0.36,
+     "k": 0.22,
+     "anim": [
+      "fly:loop"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Spod krzaczka wyszedł jeżyk. Był bardzo ciekawy, co to za prezent.",
+    "en": "A little hedgehog came out from under a bush. He was very curious about the present.",
+    "de": "Unter einem Busch kam ein kleiner Igel hervor. Er war sehr neugierig, was das für ein Geschenk war.",
+    "es": "De debajo de un arbusto salió el erizo. Tenía mucha curiosidad por saber qué regalo era.",
+    "fr": "Un petit hérisson sortit de sous un buisson. Il était très curieux de voir ce cadeau.",
+    "it": "Da sotto un cespuglio uscì un riccetto. Era molto curioso di sapere che regalo fosse.",
+    "pt": "De debaixo de um arbusto saiu um ouriço. Estava muito curioso por saber que presente era.",
+    "nl": "Onder een struikje kwam een egeltje vandaan. Hij was heel nieuwsgierig naar het cadeautje.",
+    "sv": "Fram under en buske kom lilla igelkotten. Han var väldigt nyfiken på presenten.",
+    "tr": "Bir çalının altından kirpicik çıktı. Bu hediyenin ne olduğunu çok merak ediyordu.",
+    "ja": "しげみの下から、ハリネズミくんが出てきました。どんなプレゼントなのか、とても知りたくなったのです。",
+    "zh": "小刺猬从灌木丛下面走了出来。他很好奇，这是什么礼物呢？",
+    "uk": "З-під кущика вийшов їжачок. Йому дуже хотілося дізнатися, що це за подарунок.",
+    "cs": "Zpod keříku vylezl ježeček. Moc ho zajímalo, co je to za dárek.",
+    "sk": "Spod kríčka vyšiel ježko. Bol veľmi zvedavý, aký je to darček.",
+    "ro": "De sub un tufiș a ieșit ariciul. Era tare curios să afle ce cadou e acela.",
+    "hu": "A bokor alól előbújt sünike. Nagyon kíváncsi volt, mi lehet az ajándék."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 0.9,
+     "anim": [
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "stokrotka",
+     "x": 0.48,
+     "y": 0.77,
+     "k": 0.3,
+     "anim": []
+    },
+    {
+     "picture": "kupka-lisci",
+     "x": 0.7,
+     "y": 0.72,
+     "k": 0.5,
+     "anim": []
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.66,
+     "y": 0.7,
+     "k": 0.5,
+     "anim": [
+      "walk:from-right",
+      "blink"
+     ]
+    },
+    {
+     "picture": "dmuchawiec",
+     "x": 0.82,
+     "y": 0.7,
+     "k": 0.35,
+     "anim": []
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Prezent? A jaki, Bobie? - zapytał jeżyk.",
+    "en": "“A present? What kind, Bob?” asked the hedgehog.",
+    "de": "„Ein Geschenk? Was denn für eins, Bob?“, fragte der kleine Igel.",
+    "es": "-¿Un regalo? ¿Y cuál es, Bob? -preguntó el erizo.",
+    "fr": "« Un cadeau ? Lequel, Bob ? » demanda le petit hérisson.",
+    "it": "«Un regalo? E che regalo, Bob?» chiese il riccetto.",
+    "pt": "- Um presente? E que presente é, Bob? - perguntou o ouriço.",
+    "nl": "“Een cadeautje? Wat voor cadeautje, Bob?” vroeg het egeltje.",
+    "sv": "”En present? Vad för slags present, Bob?” frågade lilla igelkotten.",
+    "tr": "– Hediye mi? Nasıl bir hediye, Bob? – diye sordu kirpicik.",
+    "ja": "「プレゼント？どんなものなの、ボブ？」とハリネズミくんがききました。",
+    "zh": "“礼物？是什么礼物呀，鲍勃？”小刺猬问。",
+    "uk": "- Подарунок? А який, Бобе? - спитав їжачок.",
+    "cs": "„Dárek? A jaký, Bobe?“ zeptal se ježeček.",
+    "sk": "„Darček? A aký, Bob?“ spýtal sa ježko.",
+    "ro": "- Un cadou? Și ce fel de cadou, Bob? a întrebat ariciul.",
+    "hu": "– Ajándék? És milyen, Bob? – kérdezte sünike."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.32,
+     "y": 0.66,
+     "k": 1,
+     "anim": [
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "film-facelia",
+     "x": 0.5,
+     "y": 0.72,
+     "k": 0.4,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.66,
+     "y": 0.7,
+     "k": 0.6,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "kupka-lisci",
+     "x": 0.8,
+     "y": 0.75,
+     "k": 0.35,
+     "anim": []
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Bob z dumą stanął przy kępce trawy. Rósł tam tulipan, czerwony jak truskawka.",
+    "en": "Bob proudly stood by a tuft of grass. A tulip grew there, as red as a strawberry.",
+    "de": "Stolz stellte sich Bob neben ein Grasbüschel. Dort wuchs eine Tulpe, rot wie eine Erdbeere.",
+    "es": "Bob se paró con orgullo junto a una matita de hierba. Allí crecía un tulipán, rojo como una fresa.",
+    "fr": "Bob se planta fièrement près d'une touffe d'herbe. Une tulipe y poussait, rouge comme une fraise.",
+    "it": "Bob si mise tutto fiero accanto a un ciuffo d'erba. Lì cresceva un tulipano, rosso come una fragola.",
+    "pt": "O Bob pôs-se, todo orgulhoso, ao pé de um tufo de erva. Ali crescia uma tulipa, vermelha como um morango.",
+    "nl": "Trots ging Bob bij een pol gras staan. Daar groeide een tulp, zo rood als een aardbei.",
+    "sv": "Bob ställde sig stolt bredvid en grästuva. Där växte en tulpan, röd som en jordgubbe.",
+    "tr": "Bob gururla bir tutam otun yanında durdu. Orada çilek gibi kırmızı bir lale açmıştı.",
+    "ja": "ボブは、むねをはって、草むらのそばに立ちました。そこには、いちごのように赤いチューリップがさいていました。",
+    "zh": "鲍勃骄傲地站在一丛青草旁边。那里长着一朵郁金香，红得像草莓一样。",
+    "uk": "Боб гордо став біля кущика трави. Там ріс тюльпан, червоний, як полуниця.",
+    "cs": "Bob se hrdě postavil k trsu trávy. Rostl tam tulipán, červený jako jahoda.",
+    "sk": "Bob sa hrdo postavil k trsu trávy. Rástol tam tulipán, červený ako jahoda.",
+    "ro": "Bob s-a oprit mândru lângă un smoc de iarbă. Acolo creștea o lalea, roșie ca o căpșună.",
+    "hu": "Bob büszkén megállt egy fűcsomó mellett. Ott nőtt egy tulipán, piros, mint az eper."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 0.95,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "tulipan",
+     "x": 0.54,
+     "y": 0.68,
+     "k": 0.75,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "kepka-trawy",
+     "x": 0.64,
+     "y": 0.77,
+     "k": 0.45,
+     "anim": []
+    },
+    {
+     "picture": "stokrotka",
+     "x": 0.76,
+     "y": 0.77,
+     "k": 0.3,
+     "anim": []
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Najczerwieńszy tulipan na łące! - ogłosił Bob. - Pszczółki najbardziej lubią czerwony!",
+    "en": "“The reddest tulip in the meadow!” Bob announced. “Bees like red best!”",
+    "de": "„Die röteste Tulpe auf der Wiese!“, verkündete Bob. „Bienchen mögen Rot am liebsten!“",
+    "es": "-¡El tulipán más rojo del prado! -anunció Bob-. ¡A las abejitas lo que más les gusta es el rojo!",
+    "fr": "« La tulipe la plus rouge de la prairie ! annonça Bob. Les petites abeilles préfèrent le rouge ! »",
+    "it": "«Il tulipano più rosso del prato!» annunciò Bob. «Alle apine piace soprattutto il rosso!»",
+    "pt": "- A tulipa mais vermelha do prado! - anunciou o Bob. - As abelhinhas gostam mais do vermelho!",
+    "nl": "“De roodste tulp van de hele wei!” riep Bob. “Bijtjes houden het meest van rood!”",
+    "sv": "”Den rödaste tulpanen på hela ängen!” sa Bob högtidligt. ”Bina tycker allra mest om rött!”",
+    "tr": "– Çayırdaki en kırmızı lale! – diye duyurdu Bob. – Minik arılar en çok kırmızıyı sever!",
+    "ja": "「のはらでいちばん赤いチューリップです！」とボブはいいました。「ミツバチさんは、赤がいちばん好きなんです！」",
+    "zh": "“草地上最红的郁金香！”鲍勃宣布，“小蜜蜂最喜欢红色啦！”",
+    "uk": "- Найчервоніший тюльпан на луці! - оголосив Боб. - Бджілки найбільше люблять червоний!",
+    "cs": "„Nejčervenější tulipán na louce!“ oznámil Bob. „Včelky mají nejradši červenou!“",
+    "sk": "„Najčervenší tulipán na lúke!“ oznámil Bob. „Včielky majú najradšej červenú!“",
+    "ro": "- Cea mai roșie lalea de pe pajiște! a anunțat Bob. Albinuțelor le place cel mai mult roșul!",
+    "hu": "– A legpirosabb tulipán az egész réten! – jelentette ki Bob. – A méhecskék a pirosat szeretik a legjobban!"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.36,
+     "y": 0.64,
+     "k": 1.1,
+     "anim": [
+      "joy",
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "tulipan",
+     "x": 0.64,
+     "y": 0.66,
+     "k": 0.95,
+     "anim": []
+    }
+   ],
+   "sparkles": "petals"
+  },
+  {
+   "text": {
+    "pl": "Jeżyk uśmiechnął się łagodnie. - Bobie, pszczółki widzą kolory inaczej niż my. Popatrz.",
+    "en": "The hedgehog smiled gently. “Bob, bees see colours differently from us. Look.”",
+    "de": "Der kleine Igel lächelte sanft. „Bob, Bienchen sehen Farben anders als wir. Schau mal.“",
+    "es": "El erizo sonrió con dulzura. -Bob, las abejitas ven los colores de forma distinta a nosotros. Mira.",
+    "fr": "Le petit hérisson sourit doucement. « Bob, les petites abeilles voient les couleurs autrement que nous. Regarde. »",
+    "it": "Il riccetto sorrise dolcemente. «Bob, le apine vedono i colori in modo diverso da noi. Guarda.»",
+    "pt": "O ouriço sorriu com doçura. - Bob, as abelhinhas veem as cores de outra maneira. Olha.",
+    "nl": "Het egeltje glimlachte lief. “Bob, bijtjes zien kleuren anders dan wij. Kijk maar.”",
+    "sv": "Lilla igelkotten log vänligt. ”Bob, bina ser färger på ett annat sätt än vi. Titta.”",
+    "tr": "Kirpicik tatlı tatlı gülümsedi. – Bob, minik arılar renkleri bizden farklı görür. Bak.",
+    "ja": "ハリネズミくんは、やさしくほほえみました。「ボブ、ミツバチさんには、ぼくたちとはちがうふうに色が見えるんだよ。見てごらん。」",
+    "zh": "小刺猬温柔地笑了。“鲍勃，小蜜蜂看到的颜色和我们不一样。你看。”",
+    "uk": "Їжачок лагідно усміхнувся. - Бобе, бджілки бачать кольори не так, як ми. Подивись.",
+    "cs": "Ježeček se jemně usmál. „Bobe, včelky vidí barvy jinak než my. Podívej.“",
+    "sk": "Ježko sa jemne usmial. „Bob, včielky vidia farby inak ako my. Pozri sa.“",
+    "ro": "Ariciul a zâmbit blând. - Bob, albinuțele văd culorile altfel decât noi. Uite.",
+    "hu": "Sünike szelíden elmosolyodott. – Bob, a méhecskék másképp látják a színeket, mint mi. Nézd csak."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.28,
+     "y": 0.66,
+     "k": 0.9,
+     "anim": [
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "tulipan",
+     "x": 0.46,
+     "y": 0.68,
+     "k": 0.65,
+     "anim": []
+    },
+    {
+     "picture": "film-facelia",
+     "x": 0.57,
+     "y": 0.73,
+     "k": 0.35,
+     "anim": []
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.72,
+     "y": 0.7,
+     "k": 0.55,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Oto oczy pszczółki z bliska. Patrzą na kwiatki inaczej niż nasze oczy.",
+    "en": "Here are a bee's eyes, up close. They look at flowers differently from our eyes.",
+    "de": "Hier sind die Augen eines Bienchens, ganz aus der Nähe. Sie sehen die Blumen anders als unsere Augen.",
+    "es": "Estos son los ojos de una abejita, de cerca. Miran las flores de forma distinta a nuestros ojos.",
+    "fr": "Voici les yeux d'une petite abeille, tout près. Ils regardent les fleurs autrement que nos yeux.",
+    "it": "Ecco gli occhi di un'apina, da vicino. Guardano i fiori in modo diverso dai nostri occhi.",
+    "pt": "Aqui estão os olhos de uma abelhinha, vistos de perto. Olham para as flores de maneira diferente dos nossos olhos.",
+    "nl": "Dit zijn de ogen van een bijtje, van heel dichtbij. Ze kijken anders naar bloemetjes dan onze ogen.",
+    "sv": "Här ser du ett bis ögon, alldeles nära. De ser på blommorna på ett annat sätt än våra ögon.",
+    "tr": "İşte yakından bir arının gözleri. Çiçeklere bizim gözlerimizden farklı bakarlar.",
+    "ja": "これは、ミツバチさんの目を、ちかくで見たところです。ミツバチさんの目は、わたしたちの目とはちがうふうに、お花を見ています。",
+    "zh": "这是小蜜蜂的眼睛，离近了看。它们看花的样子，和我们的眼睛不一样。",
+    "uk": "Ось очі бджілки зблизька. Вони дивляться на квіточки не так, як наші очі.",
+    "cs": "Tady jsou oči včelky zblízka. Dívají se na kvítky jinak než naše oči.",
+    "sk": "Toto sú oči včielky zblízka. Pozerajú sa na kvietky inak ako naše oči.",
+    "ro": "Iată ochii unei albinuțe, de aproape. Ei privesc florile altfel decât ochii noștri.",
+    "hu": "Itt van egy méhecske szeme közelről. Másképp nézi a virágokat, mint a mi szemünk."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "film-pszczola",
+     "x": 0.5,
+     "y": 0.5,
+     "k": 2,
+     "anim": []
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Nasze oczy dobrze widzą czerwony. Oczy pszczółki widzą niebieski, zielony i jeszcze jedno światło, którego my nie widzimy.",
+    "en": "Our eyes see red well. A bee's eyes see blue, green and one more kind of light that we can't see.",
+    "de": "Unsere Augen sehen Rot gut. Die Augen eines Bienchens sehen Blau, Grün und noch ein Licht, das wir nicht sehen können.",
+    "es": "Nuestros ojos ven bien el rojo. Los ojos de la abejita ven el azul, el verde y otra luz más, que nosotros no podemos ver.",
+    "fr": "Nos yeux voient bien le rouge. Les yeux de la petite abeille voient le bleu, le vert et encore une lumière que nous ne voyons pas.",
+    "it": "I nostri occhi vedono bene il rosso. Gli occhi dell'apina vedono il blu, il verde e ancora un'altra luce, che noi non vediamo.",
+    "pt": "Os nossos olhos veem bem o vermelho. Os olhos da abelhinha veem o azul, o verde e mais uma luz que nós não conseguimos ver.",
+    "nl": "Onze ogen zien rood goed. De ogen van een bijtje zien blauw, groen en nog één soort licht dat wij niet kunnen zien.",
+    "sv": "Våra ögon ser rött bra. Biets ögon ser blått, grönt och ännu ett slags ljus som vi inte kan se.",
+    "tr": "Bizim gözlerimiz kırmızıyı iyi görür. Arının gözleri maviyi, yeşili ve bizim göremediğimiz bir ışığı daha görür.",
+    "ja": "わたしたちの目は、赤がよく見えます。ミツバチさんの目には、青と緑と、もうひとつ、わたしたちには見えない光が見えます。",
+    "zh": "我们的眼睛能看清红色。小蜜蜂的眼睛能看到蓝色、绿色，还有一种我们看不见的光。",
+    "uk": "Наші очі добре бачать червоний. Очі бджілки бачать синій, зелений і ще одне світло, якого ми не бачимо.",
+    "cs": "Naše oči dobře vidí červenou. Oči včelky vidí modrou, zelenou a ještě jedno světlo, které my nevidíme.",
+    "sk": "Naše oči dobre vidia červenú. Oči včielky vidia modrú, zelenú a ešte jedno svetlo, ktoré my nevidíme.",
+    "ro": "Ochii noștri văd bine roșul. Ochii albinuței văd albastrul, verdele și încă un fel de lumină, pe care noi nu o vedem.",
+    "hu": "A mi szemünk jól látja a pirosat. A méhecske szeme a kéket, a zöldet és még egyfajta fényt lát, amit mi nem látunk."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "film-ekran-laka",
+     "x": 0.3,
+     "y": 0.62,
+     "k": 1.8,
+     "anim": []
+    },
+    {
+     "picture": "film-ekran-laka-pszczoly",
+     "x": 0.7,
+     "y": 0.62,
+     "k": 1.8,
+     "anim": []
+    },
+    {
+     "picture": "film-pszczola",
+     "x": 0.7,
+     "y": 0.16,
+     "k": 0.7,
+     "anim": []
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Wyobraź sobie, że patrzysz na łąkę oczami pszczółki. Kolory zmieniają się powoli, powolutku.",
+    "en": "Imagine you are looking at the meadow through a bee's eyes. The colours change slowly, very slowly.",
+    "de": "Stell dir vor, du schaust mit den Augen eines Bienchens auf die Wiese. Die Farben verändern sich langsam, ganz langsam.",
+    "es": "Imagina que miras el prado con los ojos de una abejita. Los colores cambian despacio, muy despacito.",
+    "fr": "Imagine que tu regardes la prairie avec les yeux d'une petite abeille. Les couleurs changent lentement, tout doucement.",
+    "it": "Immagina di guardare il prato con gli occhi di un'apina. I colori cambiano piano, pian pianino.",
+    "pt": "Imagina que estás a olhar para o prado com os olhos de uma abelhinha. As cores mudam devagar, devagarinho.",
+    "nl": "Stel je voor dat je met de ogen van een bijtje naar de wei kijkt. De kleuren veranderen langzaam, heel langzaam.",
+    "sv": "Tänk dig att du tittar på ängen med ett bis ögon. Färgerna ändras sakta, sakta.",
+    "tr": "Çayıra bir arının gözleriyle baktığını hayal et. Renkler yavaş yavaş, usul usul değişiyor.",
+    "ja": "ミツバチさんの目で、のはらを見ているつもりになってみましょう。色が、ゆっくり、ゆっくりかわっていきます。",
+    "zh": "想象一下，你正用小蜜蜂的眼睛看草地。颜色慢慢地、慢慢地变了。",
+    "uk": "Уяви, що ти дивишся на луку очима бджілки. Кольори змінюються повільно, повільнесенько.",
+    "cs": "Představ si, že se díváš na louku očima včelky. Barvy se mění pomalu, pomaloučku.",
+    "sk": "Predstav si, že sa pozeráš na lúku očami včielky. Farby sa menia pomaly, pomaličky.",
+    "ro": "Închipuie-ți că privești pajiștea cu ochii unei albinuțe. Culorile se schimbă încet, încetișor.",
+    "hu": "Képzeld el, hogy egy méhecske szemével nézed a rétet. A színek lassan, lassacskán változnak."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "film-ekran-laka",
+     "x": 0.5,
+     "y": 0.55,
+     "k": 2.3,
+     "anim": []
+    },
+    {
+     "picture": "film-ekran-laka-pszczoly",
+     "x": 0.5,
+     "y": 0.55,
+     "k": 2.3,
+     "anim": [
+      "swap:in"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Po lewej tulipan, jaki widzimy my: czerwony. Po prawej, jak może go widzieć pszczółka: ciemny, prawie czarny.",
+    "en": "On the left is the tulip as we see it: red. On the right is how a bee might see it: dark, almost black.",
+    "de": "Links ist die Tulpe, wie wir sie sehen: rot. Rechts ist sie, wie ein Bienchen sie sehen kann: dunkel, fast schwarz.",
+    "es": "A la izquierda, el tulipán como lo vemos nosotros: rojo. A la derecha, como puede verlo una abejita: oscuro, casi negro.",
+    "fr": "À gauche, la tulipe comme nous la voyons : rouge. À droite, comme une petite abeille peut la voir : sombre, presque noire.",
+    "it": "A sinistra c'è il tulipano come lo vediamo noi: rosso. A destra, come potrebbe vederlo un'apina: scuro, quasi nero.",
+    "pt": "À esquerda está a tulipa como nós a vemos: vermelha. À direita, como uma abelhinha a pode ver: escura, quase preta.",
+    "nl": "Links zie je de tulp zoals wij hem zien: rood. Rechts zie je hoe een bijtje hem misschien ziet: donker, bijna zwart.",
+    "sv": "Till vänster är tulpanen så som vi ser den: röd. Till höger är den så som ett bi kanske ser den: mörk, nästan svart.",
+    "tr": "Solda, bizim gördüğümüz gibi lale: kırmızı. Sağda, bir arının onu görebileceği gibi: koyu, neredeyse siyah.",
+    "ja": "左は、わたしたちに見えるチューリップ。赤い色です。右は、ミツバチさんに見えるかもしれないチューリップ。くらくて、ほとんど黒です。",
+    "zh": "左边是我们看到的郁金香：红色的。右边是小蜜蜂可能看到的样子：暗暗的，几乎是黑色。",
+    "uk": "Ліворуч тюльпан, яким його бачимо ми: червоний. Праворуч - яким його може бачити бджілка: темний, майже чорний.",
+    "cs": "Vlevo je tulipán, jak ho vidíme my: červený. Vpravo je, jak ho může vidět včelka: tmavý, skoro černý.",
+    "sk": "Vľavo je tulipán, ako ho vidíme my: červený. Vpravo je, ako ho môže vidieť včielka: tmavý, skoro čierny.",
+    "ro": "În stânga e laleaua așa cum o vedem noi: roșie. În dreapta, așa cum o poate vedea o albinuță: întunecată, aproape neagră.",
+    "hu": "Bal oldalon a tulipán, ahogy mi látjuk: piros. Jobb oldalon úgy, ahogy egy méhecske láthatja: sötét, majdnem fekete."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "film-ekran-tulipan",
+     "x": 0.3,
+     "y": 0.62,
+     "k": 1.8,
+     "anim": []
+    },
+    {
+     "picture": "film-ekran-tulipan-pszczoly",
+     "x": 0.7,
+     "y": 0.62,
+     "k": 1.8,
+     "anim": []
+    },
+    {
+     "picture": "film-pszczola",
+     "x": 0.7,
+     "y": 0.16,
+     "k": 0.7,
+     "anim": []
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "- Ciemny? - zdziwił się Bob. - Mój piękny tulipan?",
+    "en": "“Dark?” Bob was surprised. “My beautiful tulip?”",
+    "de": "„Dunkel?“, staunte Bob. „Meine schöne Tulpe?“",
+    "es": "-¿Oscuro? -se sorprendió Bob-. ¿Mi precioso tulipán?",
+    "fr": "« Sombre ? s'étonna Bob. Ma belle tulipe ? »",
+    "it": "«Scuro?» si stupì Bob. «Il mio bel tulipano?»",
+    "pt": "- Escura? - admirou-se o Bob. - A minha linda tulipa?",
+    "nl": "“Donker?” vroeg Bob verbaasd. “Mijn mooie tulp?”",
+    "sv": "”Mörk?” sa Bob förvånat. ”Min vackra tulpan?”",
+    "tr": "– Koyu mu? – diye şaşırdı Bob. – Benim güzel lalem mi?",
+    "ja": "「くらいって？」とボブはびっくりしました。「ぼくの、きれいなチューリップが？」",
+    "zh": "“暗暗的？”鲍勃很惊讶，“我漂亮的郁金香？”",
+    "uk": "- Темний? - здивувався Боб. - Мій гарний тюльпан?",
+    "cs": "„Tmavý?“ divil se Bob. „Můj krásný tulipán?“",
+    "sk": "„Tmavý?“ začudoval sa Bob. „Môj krásny tulipán?“",
+    "ro": "- Întunecată? s-a mirat Bob. Frumoasa mea lalea?",
+    "hu": "– Sötét? – csodálkozott Bob. – Az én gyönyörű tulipánom?"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.32,
+     "y": 0.66,
+     "k": 0.95,
+     "anim": [
+      "blink",
+      "look:right",
+      "talk"
+     ]
+    },
+    {
+     "picture": "tulipan",
+     "x": 0.54,
+     "y": 0.68,
+     "k": 0.75,
+     "anim": []
+    },
+    {
+     "picture": "kepka-trawy",
+     "x": 0.64,
+     "y": 0.77,
+     "k": 0.45,
+     "anim": []
+    },
+    {
+     "picture": "stokrotka",
+     "x": 0.76,
+     "y": 0.77,
+     "k": 0.3,
+     "anim": []
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Pszczółki najlepiej widzą niebieski, fioletowy i żółty - powiedział jeżyk.",
+    "en": "“Bees see blue, purple and yellow best,” said the hedgehog.",
+    "de": "„Bienchen sehen Blau, Lila und Gelb am besten“, sagte der kleine Igel.",
+    "es": "-Las abejitas ven mejor el azul, el morado y el amarillo -dijo el erizo.",
+    "fr": "« Les petites abeilles voient le mieux le bleu, le violet et le jaune », dit le petit hérisson.",
+    "it": "«Le apine vedono meglio il blu, il viola e il giallo» disse il riccetto.",
+    "pt": "- As abelhinhas veem melhor o azul, o roxo e o amarelo - disse o ouriço.",
+    "nl": "“Bijtjes zien blauw, paars en geel het best,” zei het egeltje.",
+    "sv": "”Bina ser blått, lila och gult allra bäst”, sa lilla igelkotten.",
+    "tr": "– Minik arılar en iyi maviyi, moru ve sarıyı görür – dedi kirpicik.",
+    "ja": "「ミツバチさんには、青と、むらさきと、黄色が、いちばんよく見えるんだ」とハリネズミくんがいいました。",
+    "zh": "“小蜜蜂最容易看清蓝色、紫色和黄色。”小刺猬说。",
+    "uk": "- Бджілки найкраще бачать синій, фіолетовий і жовтий, - сказав їжачок.",
+    "cs": "„Včelky nejlépe vidí modrou, fialovou a žlutou,“ řekl ježeček.",
+    "sk": "„Včielky najlepšie vidia modrú, fialovú a žltú,“ povedal ježko.",
+    "ro": "- Albinuțele văd cel mai bine albastrul, violetul și galbenul, a spus ariciul.",
+    "hu": "– A méhecskék a kéket, a lilát és a sárgát látják a legjobban – mondta sünike."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.28,
+     "y": 0.66,
+     "k": 0.9,
+     "anim": [
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "film-facelia",
+     "x": 0.45,
+     "y": 0.68,
+     "k": 0.55,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "film-lawenda",
+     "x": 0.57,
+     "y": 0.69,
+     "k": 0.5,
+     "anim": []
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.72,
+     "y": 0.7,
+     "k": 0.55,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Niebieski jak facelia. Fioletowy jak lawenda. Żółty jak słonecznik.",
+    "en": "Blue like phacelia. Purple like lavender. Yellow like a sunflower.",
+    "de": "Blau wie die Phacelia. Lila wie der Lavendel. Gelb wie die Sonnenblume.",
+    "es": "Azul como la facelia. Morado como la lavanda. Amarillo como el girasol.",
+    "fr": "Bleu comme la phacélie. Violet comme la lavande. Jaune comme le tournesol.",
+    "it": "Blu come la facelia. Viola come la lavanda. Giallo come il girasole.",
+    "pt": "Azul como a facélia. Roxo como a lavanda. Amarelo como o girassol.",
+    "nl": "Blauw zoals phacelia. Paars zoals lavendel. Geel zoals een zonnebloem.",
+    "sv": "Blått som honungsfacelia. Lila som lavendel. Gult som en solros.",
+    "tr": "Facelya gibi mavi. Lavanta gibi mor. Ayçiçeği gibi sarı.",
+    "ja": "青は、ファセリアのような色。むらさきは、ラベンダーのような色。黄色は、ひまわりのような色。",
+    "zh": "蓝色像钟穗花。紫色像薰衣草。黄色像向日葵。",
+    "uk": "Синій, як фацелія. Фіолетовий, як лаванда. Жовтий, як соняшник.",
+    "cs": "Modrou jako svazenka. Fialovou jako levandule. Žlutou jako slunečnice.",
+    "sk": "Modrá ako facélia. Fialová ako levanduľa. Žltá ako slnečnica.",
+    "ro": "Albastru ca facelia. Violet ca levănțica. Galben ca floarea-soarelui.",
+    "hu": "Kék, mint a facélia. Lila, mint a levendula. Sárga, mint a napraforgó."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "film-facelia",
+     "x": 0.28,
+     "y": 0.66,
+     "k": 0.7,
+     "anim": []
+    },
+    {
+     "picture": "film-lawenda",
+     "x": 0.5,
+     "y": 0.66,
+     "k": 0.7,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "slonecznik",
+     "x": 0.72,
+     "y": 0.6,
+     "k": 0.75,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.5,
+     "y": 0.3,
+     "k": 0.24,
+     "anim": [
+      "fly:path"
+     ],
+     "pollen": 6
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Na płatkach pszczółki widzą też ścieżki, których my nie widzimy.",
+    "en": "On the petals, bees also see little paths that we can't see.",
+    "de": "Auf den Blütenblättern sehen Bienchen auch kleine Wege, die wir nicht sehen können.",
+    "es": "En los pétalos, las abejitas también ven caminitos que nosotros no vemos.",
+    "fr": "Sur les pétales, les petites abeilles voient aussi des chemins que nous ne voyons pas.",
+    "it": "Sui petali le apine vedono anche dei sentierini che noi non vediamo.",
+    "pt": "Nas pétalas, as abelhinhas também veem caminhos que nós não vemos.",
+    "nl": "Op de bloemblaadjes zien bijtjes ook paadjes die wij niet kunnen zien.",
+    "sv": "På kronbladen ser bina också små stigar som vi inte kan se.",
+    "tr": "Minik arılar taç yapraklarının üstünde bizim göremediğimiz yolları da görür.",
+    "ja": "花びらの上に、ミツバチさんには、わたしたちに見えない小道も見えます。",
+    "zh": "在花瓣上，小蜜蜂还能看到一条条小路，我们却看不见。",
+    "uk": "На пелюстках бджілки бачать ще й стежки, яких ми не бачимо.",
+    "cs": "Na lístečcích květů vidí včelky i cestičky, které my nevidíme.",
+    "sk": "Na lupeňoch vidia včielky aj chodníčky, ktoré my nevidíme.",
+    "ro": "Pe petale, albinuțele mai văd și niște cărărui pe care noi nu le vedem.",
+    "hu": "A szirmokon a méhecskék kis ösvényeket is látnak, amelyeket mi nem látunk."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "film-ekran-kwiat-pszczoly",
+     "x": 0.5,
+     "y": 0.55,
+     "k": 2.3,
+     "anim": []
+    },
+    {
+     "picture": "film-ekran-sciezki",
+     "x": 0.5,
+     "y": 0.55,
+     "k": 2.3,
+     "anim": [
+      "swap:in"
+     ]
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Po lewej słonecznik, jaki widzimy my. Po prawej, jak może go widzieć pszczółka: z fioletowymi ścieżkami.",
+    "en": "On the left is a sunflower as we see it. On the right is how a bee might see it: with purple paths.",
+    "de": "Links ist eine Sonnenblume, wie wir sie sehen. Rechts ist sie, wie ein Bienchen sie sehen kann: mit lila Wegen.",
+    "es": "A la izquierda, un girasol como lo vemos nosotros. A la derecha, como puede verlo una abejita: con caminitos morados.",
+    "fr": "À gauche, un tournesol comme nous le voyons. À droite, comme une petite abeille peut le voir : avec des chemins violets.",
+    "it": "A sinistra c'è un girasole come lo vediamo noi. A destra, come potrebbe vederlo un'apina: con dei sentierini viola.",
+    "pt": "À esquerda está um girassol como nós o vemos. À direita, como uma abelhinha o pode ver: com caminhos roxos.",
+    "nl": "Links zie je een zonnebloem zoals wij hem zien. Rechts zie je hoe een bijtje hem misschien ziet: met paarse paadjes.",
+    "sv": "Till vänster är en solros så som vi ser den. Till höger är den så som ett bi kanske ser den: med lila stigar.",
+    "tr": "Solda, bizim gördüğümüz gibi bir ayçiçeği. Sağda, bir arının onu görebileceği gibi: mor yollarla.",
+    "ja": "左は、わたしたちに見えるひまわり。右は、ミツバチさんに見えるかもしれないひまわり。むらさきの小道がついています。",
+    "zh": "左边是我们看到的向日葵。右边是小蜜蜂可能看到的样子：上面有紫色的小路。",
+    "uk": "Ліворуч соняшник, яким його бачимо ми. Праворуч - яким його може бачити бджілка: з фіолетовими стежками.",
+    "cs": "Vlevo je slunečnice, jak ji vidíme my. Vpravo je, jak ji může vidět včelka: s fialovými cestičkami.",
+    "sk": "Vľavo je slnečnica, ako ju vidíme my. Vpravo je, ako ju môže vidieť včielka: s fialovými chodníčkami.",
+    "ro": "În stânga e floarea-soarelui așa cum o vedem noi. În dreapta, așa cum o poate vedea o albinuță: cu cărărui violete.",
+    "hu": "Bal oldalon a napraforgó, ahogy mi látjuk. Jobb oldalon úgy, ahogy egy méhecske láthatja: lila ösvényekkel."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "film-ekran-kwiat",
+     "x": 0.3,
+     "y": 0.62,
+     "k": 1.8,
+     "anim": []
+    },
+    {
+     "picture": "film-ekran-kwiat-sciezki",
+     "x": 0.7,
+     "y": 0.62,
+     "k": 1.8,
+     "anim": []
+    },
+    {
+     "picture": "film-pszczola",
+     "x": 0.7,
+     "y": 0.16,
+     "k": 0.7,
+     "anim": []
+    }
+   ],
+   "sparkles": "none"
+  },
+  {
+   "text": {
+    "pl": "Ścieżki prowadzą prosto do środka kwiatka, do słodkiego nektaru. Bzz, bzz, tędy do nektaru!",
+    "en": "The paths lead straight to the middle of the flower, to the sweet nectar. Buzz, buzz, this way to the nectar!",
+    "de": "Die Wege führen direkt in die Mitte der Blüte, zum süßen Nektar. Bzz, bzz, hier entlang zum Nektar!",
+    "es": "Los caminitos llevan directo al centro de la flor, al dulce néctar. ¡Bzz, bzz, por aquí al néctar!",
+    "fr": "Les chemins mènent tout droit au milieu de la fleur, jusqu'au nectar sucré. Bzz, bzz, par ici le nectar !",
+    "it": "I sentierini portano dritti al centro del fiore, al dolce nettare. Bzz, bzz, di qua per il nettare!",
+    "pt": "Os caminhos levam direitinhos ao meio da flor, ao néctar docinho. Bzz, bzz, por aqui é que se vai ao néctar!",
+    "nl": "De paadjes gaan recht naar het midden van de bloem, naar de zoete nectar. Bzz, bzz, deze kant op naar de nectar!",
+    "sv": "Stigarna leder rakt in till mitten av blomman, till den söta nektarn. Bzz, bzz, den här vägen till nektarn!",
+    "tr": "Yollar dosdoğru çiçeğin ortasına, tatlı nektara gider. Vız, vız, nektar bu tarafta!",
+    "ja": "小道は、お花のまんなかの、あまいみつまで、まっすぐつづいています。ぶん、ぶん、みつはこっちだよ！",
+    "zh": "小路一直通到花朵中间，通到甜甜的花蜜那里。嗡嗡，嗡嗡，花蜜在这边！",
+    "uk": "Стежки ведуть просто до серединки квітки, до солодкого нектару. Дзз, дзз, сюди, до нектару!",
+    "cs": "Cestičky vedou přímo doprostřed kvítku, ke sladkému nektaru. Bzz, bzz, tudy k nektaru!",
+    "sk": "Chodníčky vedú rovno do stredu kvietka, k sladkému nektáru. Bzz, bzz, tadiaľto k nektáru!",
+    "ro": "Cărăruile duc drept în mijlocul florii, la nectarul dulce. Bzz, bzz, pe aici spre nectar!",
+    "hu": "Az ösvények egyenesen a virág közepébe vezetnek, az édes nektárhoz. Bzz, bzz, erre van a nektár!"
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "film-ekran-kwiat-sciezki",
+     "x": 0.38,
+     "y": 0.56,
+     "k": 2.1,
+     "anim": []
+    },
+    {
+     "picture": "film-kropla",
+     "x": 0.82,
+     "y": 0.58,
+     "k": 0.45,
+     "anim": [
+      "breathe"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.38,
+     "y": 0.42,
+     "k": 0.3,
+     "anim": [
+      "fly:path",
+      "flap"
+     ],
+     "pollen": 8
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Bob nastroszył piórka. - Ha! Sprawdzałem, czy uważacie!",
+    "en": "Bob fluffed up his feathers. “Ha! I was checking whether you were paying attention!”",
+    "de": "Bob plusterte sein Gefieder auf. „Ha! Ich wollte nur prüfen, ob ihr gut aufpasst!“",
+    "es": "Bob ahuecó las plumas. -¡Ja! ¡Solo estaba comprobando si prestaban atención!",
+    "fr": "Bob ébouriffa ses plumes. « Ha ! Je vérifiais si vous suiviez bien ! »",
+    "it": "Bob arruffò le piume. «Ah! Volevo vedere se stavate attenti!»",
+    "pt": "O Bob eriçou as penas. - Ah! Estava só a ver se estavam com atenção!",
+    "nl": "Bob zette zijn veertjes op. “Ha! Ik wilde even kijken of jullie wel opletten!”",
+    "sv": "Bob burrade upp fjädrarna. ”Ha! Jag ville bara se om ni var med!”",
+    "tr": "Bob tüylerini kabarttı. – Ha! Dikkat ediyor musunuz diye bakıyordum!",
+    "ja": "ボブは、はねをふくらませました。「ハハ！みんながちゃんと聞いているか、たしかめていたんですよ！」",
+    "zh": "鲍勃蓬起了羽毛。“哈！我是在看你们有没有认真听！”",
+    "uk": "Боб настовбурчив пір'ячко. - Ха! Я перевіряв, чи ви уважні!",
+    "cs": "Bob načepýřil peříčka. „Ha! Jen jsem zkoušel, jestli dáváte pozor!“",
+    "sk": "Bob si načechral pierka. „Ha! Skúšal som, či dávate pozor!“",
+    "ro": "Bob și-a înfoiat penele. - Ha! Voiam doar să văd dacă sunteți atenți!",
+    "hu": "Bob felborzolta a tollait. – Ha! Csak azt néztem, figyeltek-e!"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.32,
+     "y": 0.66,
+     "k": 0.95,
+     "anim": [
+      "joy",
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "tulipan",
+     "x": 0.52,
+     "y": 0.68,
+     "k": 0.6,
+     "anim": []
+    },
+    {
+     "picture": "film-facelia",
+     "x": 0.6,
+     "y": 0.73,
+     "k": 0.35,
+     "anim": []
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.74,
+     "y": 0.71,
+     "k": 0.45,
+     "anim": [
+      "blink"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Jeżyk tylko się uśmiechnął. - A ty pamiętasz? Jakie kolory lubią pszczółki?",
+    "en": "The hedgehog just smiled. “And do you remember? Which colours do bees like?”",
+    "de": "Der kleine Igel lächelte nur. „Und weißt du es noch? Welche Farben mögen Bienchen?“",
+    "es": "El erizo solo sonrió. -¿Y tú te acuerdas? ¿Qué colores les gustan a las abejitas?",
+    "fr": "Le petit hérisson se contenta de sourire. « Et toi, tu te souviens ? Quelles couleurs aiment les petites abeilles ? »",
+    "it": "Il riccetto sorrise e basta. «E tu te lo ricordi? Quali colori piacciono alle apine?»",
+    "pt": "O ouriço limitou-se a sorrir. - E tu, lembras-te? De que cores gostam as abelhinhas?",
+    "nl": "Het egeltje glimlachte alleen maar. “En weet jij het nog? Van welke kleuren houden bijtjes?”",
+    "sv": "Lilla igelkotten bara log. ”Och kommer du ihåg? Vilka färger tycker bina om?”",
+    "tr": "Kirpicik sadece gülümsedi. – Peki sen hatırlıyor musun? Minik arılar hangi renkleri sever?",
+    "ja": "ハリネズミくんは、にっこりしただけでした。「じゃあ、ボブはおぼえてる？ミツバチさんは、どんな色が好きかな？」",
+    "zh": "小刺猬只是笑了笑。“那你还记得吗？小蜜蜂喜欢什么颜色？”",
+    "uk": "Їжачок тільки усміхнувся. - А ти пам'ятаєш? Які кольори люблять бджілки?",
+    "cs": "Ježeček se jen usmál. „A pamatuješ si to? Jaké barvy mají včelky rády?“",
+    "sk": "Ježko sa len usmial. „A pamätáš si to? Aké farby majú včielky rady?“",
+    "ro": "Ariciul doar a zâmbit. - Dar tu mai ții minte? Ce culori le plac albinuțelor?",
+    "hu": "Sünike csak mosolygott. – És te emlékszel? Milyen színeket szeretnek a méhecskék?"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "stokrotka",
+     "x": 0.3,
+     "y": 0.77,
+     "k": 0.3,
+     "anim": []
+    },
+    {
+     "picture": "kepka-trawy",
+     "x": 0.38,
+     "y": 0.78,
+     "k": 0.4,
+     "anim": []
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.54,
+     "y": 0.68,
+     "k": 0.85,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "kupka-lisci",
+     "x": 0.72,
+     "y": 0.76,
+     "k": 0.4,
+     "anim": []
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Niebieski, fioletowy i żółty! - zawołał Bob.",
+    "en": "“Blue, purple and yellow!” Bob called out.",
+    "de": "„Blau, Lila und Gelb!“, rief Bob.",
+    "es": "-¡El azul, el morado y el amarillo! -exclamó Bob.",
+    "fr": "« Le bleu, le violet et le jaune ! » s'écria Bob.",
+    "it": "«Il blu, il viola e il giallo!» esclamò Bob.",
+    "pt": "- Do azul, do roxo e do amarelo! - exclamou o Bob.",
+    "nl": "“Blauw, paars en geel!” riep Bob.",
+    "sv": "”Blått, lila och gult!” ropade Bob.",
+    "tr": "– Maviyi, moru ve sarıyı! – diye seslendi Bob.",
+    "ja": "「青と、むらさきと、黄色！」とボブはよびました。",
+    "zh": "“蓝色、紫色和黄色！”鲍勃大声说。",
+    "uk": "- Синій, фіолетовий і жовтий! - гукнув Боб.",
+    "cs": "„Modrou, fialovou a žlutou!“ zvolal Bob.",
+    "sk": "„Modrú, fialovú a žltú!“ zvolal Bob.",
+    "ro": "- Albastru, violet și galben! a strigat Bob.",
+    "hu": "– Kéket, lilát és sárgát! – kiáltotta Bob."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 0.95,
+     "anim": [
+      "joy",
+      "blink",
+      "talk"
+     ]
+    },
+    {
+     "picture": "film-facelia",
+     "x": 0.5,
+     "y": 0.68,
+     "k": 0.5,
+     "anim": []
+    },
+    {
+     "picture": "film-lawenda",
+     "x": 0.61,
+     "y": 0.68,
+     "k": 0.5,
+     "anim": []
+    },
+    {
+     "picture": "slonecznik",
+     "x": 0.74,
+     "y": 0.62,
+     "k": 0.55,
+     "anim": [
+      "sway"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Tak - kiwnął głową jeżyk. - Z dorosłym możesz posadzić kwiatki dla pszczółek, na balkonie albo w ogródku.",
+    "en": "“Yes,” the hedgehog nodded. “With a grown-up you can plant flowers for bees, on a balcony or in a garden.”",
+    "de": "„Genau“, nickte der kleine Igel. „Mit einem Erwachsenen kannst du Blumen für Bienchen pflanzen, auf dem Balkon oder im Garten.“",
+    "es": "-Sí -asintió el erizo-. Con un adulto puedes plantar flores para las abejitas, en el balcón o en el jardín.",
+    "fr": "« Oui, dit le petit hérisson en hochant la tête. Avec un adulte, tu peux planter des fleurs pour les petites abeilles, sur un balcon ou dans un jardin. »",
+    "it": "«Sì» annuì il riccetto. «Con un adulto puoi piantare dei fiori per le apine, sul balcone o in giardino.»",
+    "pt": "- Isso mesmo - disse o ouriço, a acenar com a cabeça. - Com um adulto, podes plantar flores para as abelhinhas, na varanda ou no jardim.",
+    "nl": "“Ja,” knikte het egeltje. “Samen met een grote mens kun je bloemen voor bijtjes planten, op het balkon of in de tuin.”",
+    "sv": "”Ja”, sa lilla igelkotten och nickade. ”Tillsammans med en vuxen kan du plantera blommor åt bina, på balkongen eller i trädgården.”",
+    "tr": "– Evet – diyerek başını salladı kirpicik. – Bir büyüğünle birlikte minik arılar için çiçek dikebilirsin, balkonda ya da bahçede.",
+    "ja": "「そうだよ」とハリネズミくんはうなずきました。「おとなの人といっしょに、ベランダやお庭に、ミツバチさんのためのお花をうえられるよ。」",
+    "zh": "“对。”小刺猬点点头，“你可以和大人一起，在阳台上或者花园里，给小蜜蜂种些花。”",
+    "uk": "- Так, - кивнув їжачок. - Разом із дорослим можна посадити квіточки для бджілок, на балконі або в садку.",
+    "cs": "„Ano,“ kývl ježeček. „S dospělým můžeš zasadit kvítky pro včelky, na balkoně nebo na zahrádce.“",
+    "sk": "„Áno,“ prikývol ježko. „S dospelým môžeš zasadiť kvietky pre včielky, na balkóne alebo v záhradke.“",
+    "ro": "- Da, a încuviințat ariciul din cap. Împreună cu un adult poți planta flori pentru albinuțe, pe balcon sau în grădină.",
+    "hu": "– Úgy van – bólintott sünike. – Egy felnőttel együtt ültethetsz virágokat a méhecskéknek, az erkélyen vagy a kertben."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "slonecznik-w-doniczce",
+     "x": 0.3,
+     "y": 0.64,
+     "k": 0.7,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "film-lawenda",
+     "x": 0.46,
+     "y": 0.69,
+     "k": 0.5,
+     "anim": []
+    },
+    {
+     "picture": "film-facelia",
+     "x": 0.56,
+     "y": 0.7,
+     "k": 0.45,
+     "anim": []
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.72,
+     "y": 0.7,
+     "k": 0.55,
+     "anim": [
+      "blink",
+      "talk"
+     ]
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Na przykład lawendę, facelię i słonecznik.",
+    "en": "“For example lavender, phacelia and sunflowers.”",
+    "de": "„Zum Beispiel Lavendel, Phacelia und Sonnenblumen.“",
+    "es": "-Por ejemplo, lavanda, facelia y girasoles.",
+    "fr": "« Par exemple de la lavande, de la phacélie et des tournesols. »",
+    "it": "«Per esempio la lavanda, la facelia e i girasoli.»",
+    "pt": "- Por exemplo, lavanda, facélia e girassóis.",
+    "nl": "“Bijvoorbeeld lavendel, phacelia en zonnebloemen.”",
+    "sv": "”Till exempel lavendel, honungsfacelia och solrosor.”",
+    "tr": "– Mesela lavanta, facelya ve ayçiçeği.",
+    "ja": "「たとえば、ラベンダーや、ファセリアや、ひまわりだね。」",
+    "zh": "“比如薰衣草、钟穗花和向日葵。”",
+    "uk": "- Наприклад, лаванду, фацелію і соняшник.",
+    "cs": "„Třeba levanduli, svazenku a slunečnici.“",
+    "sk": "„Napríklad levanduľu, facéliu a slnečnicu.“",
+    "ro": "- De exemplu levănțică, facelie și floarea-soarelui.",
+    "hu": "– Például levendulát, facéliát és napraforgót."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "film-lawenda",
+     "x": 0.28,
+     "y": 0.66,
+     "k": 0.7,
+     "anim": []
+    },
+    {
+     "picture": "film-facelia",
+     "x": 0.5,
+     "y": 0.66,
+     "k": 0.7,
+     "anim": []
+    },
+    {
+     "picture": "slonecznik",
+     "x": 0.72,
+     "y": 0.6,
+     "k": 0.75,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.42,
+     "y": 0.3,
+     "k": 0.24,
+     "anim": [
+      "fly:path"
+     ],
+     "pollen": 9
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "A czerwony tulipan? Rośnie dalej tam, gdzie rósł. Bob widzi czerwony bardzo dobrze, jak wszystkie ptaki.",
+    "en": "And the red tulip? It keeps growing right where it was. Bob sees red very well, like all birds do.",
+    "de": "Und die rote Tulpe? Sie wächst weiter an ihrem Platz. Bob sieht Rot sehr gut, wie alle Vögel.",
+    "es": "¿Y el tulipán rojo? Sigue creciendo donde estaba. Bob ve el rojo muy bien, como todas las aves.",
+    "fr": "Et la tulipe rouge ? Elle continue de pousser là où elle était. Bob voit très bien le rouge, comme tous les oiseaux.",
+    "it": "E il tulipano rosso? Continua a crescere proprio lì dov'era. Bob vede benissimo il rosso, come tutti gli uccelli.",
+    "pt": "E a tulipa vermelha? Continua a crescer onde sempre cresceu. O Bob vê muito bem o vermelho, como todas as aves.",
+    "nl": "En de rode tulp? Die groeit gewoon verder, op dezelfde plek. Bob ziet rood heel goed, net als alle vogels.",
+    "sv": "Och den röda tulpanen? Den växer kvar där den växte. Bob ser rött mycket bra, precis som alla fåglar.",
+    "tr": "Peki ya kırmızı lale? Olduğu yerde büyümeye devam ediyor. Bob da bütün kuşlar gibi kırmızıyı çok iyi görür.",
+    "ja": "じゃあ、赤いチューリップは？いままでと同じところで、そのままさいています。ボブには、ほかの鳥たちと同じように、赤がとてもよく見えるのです。",
+    "zh": "那朵红郁金香呢？它还长在原来的地方。鲍勃和所有的鸟儿一样，能把红色看得很清楚。",
+    "uk": "А червоний тюльпан? Росте собі далі там, де й ріс. Боб бачить червоний дуже добре, як усі птахи.",
+    "cs": "A červený tulipán? Roste dál tam, kde rostl. Bob vidí červenou moc dobře, jako všichni ptáci.",
+    "sk": "A červený tulipán? Rastie ďalej tam, kde rástol. Bob vidí červenú veľmi dobre, ako všetky vtáky.",
+    "ro": "Și laleaua roșie? Crește mai departe acolo unde creștea. Bob vede roșul foarte bine, ca toate păsările.",
+    "hu": "És a piros tulipán? Ott nő tovább, ahol eddig. Bob nagyon jól látja a pirosat, mint minden madár."
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 0.95,
+     "anim": [
+      "breathe",
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "tulipan",
+     "x": 0.54,
+     "y": 0.68,
+     "k": 0.75,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "kepka-trawy",
+     "x": 0.64,
+     "y": 0.77,
+     "k": 0.45,
+     "anim": []
+    },
+    {
+     "picture": "film-facelia",
+     "x": 0.76,
+     "y": 0.72,
+     "k": 0.4,
+     "anim": []
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "- Dziękuję, jeżyku! - zawołał Bob. - Pszczółki, zapraszam na kwiatki!",
+    "en": "“Thank you, little hedgehog!” Bob called. “Bees, come and visit the flowers!”",
+    "de": "„Danke, kleiner Igel!“, rief Bob. „Bienchen, kommt zu den Blumen!“",
+    "es": "-¡Gracias, erizo! -exclamó Bob-. ¡Abejitas, las invito a las flores!",
+    "fr": "« Merci, petit hérisson ! s'écria Bob. Petites abeilles, venez donc voir les fleurs ! »",
+    "it": "«Grazie, riccetto!» esclamò Bob. «Apine, venite a trovare i fiori!»",
+    "pt": "- Obrigado, ouriço! - exclamou o Bob. - Abelhinhas, venham visitar as flores!",
+    "nl": "“Dank je wel, egeltje!” riep Bob. “Bijtjes, kom maar naar de bloemen!”",
+    "sv": "”Tack, lilla igelkott!” ropade Bob. ”Kom, små bin, välkomna till blommorna!”",
+    "tr": "– Teşekkür ederim, kirpicik! – diye seslendi Bob. – Minik arılar, buyurun çiçeklere!",
+    "ja": "「ありがとう、ハリネズミくん！」とボブはよびました。「ミツバチさんたち、お花にあそびにきてください！」",
+    "zh": "“谢谢你，小刺猬！”鲍勃喊道，“小蜜蜂们，快来看花吧！”",
+    "uk": "- Дякую, їжачку! - гукнув Боб. - Бджілки, запрошую на квіточки!",
+    "cs": "„Děkuju, ježečku!“ zavolal Bob. „Včelky, pojďte na kvítky!“",
+    "sk": "„Ďakujem, ježko!“ zavolal Bob. „Včielky, pozývam vás na kvietky!“",
+    "ro": "- Mulțumesc, ariciule! a strigat Bob. Albinuțelor, poftiți la flori!",
+    "hu": "– Köszönöm, sünike! – kiáltotta Bob. – Méhecskék, gyertek a virágokhoz!"
+   },
+   "background": "meadow-day",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.28,
+     "y": 0.66,
+     "k": 0.9,
+     "anim": [
+      "blink",
+      "talk",
+      "bow"
+     ]
+    },
+    {
+     "picture": "film-facelia",
+     "x": 0.5,
+     "y": 0.69,
+     "k": 0.45,
+     "anim": []
+    },
+    {
+     "picture": "film-lawenda",
+     "x": 0.6,
+     "y": 0.7,
+     "k": 0.45,
+     "anim": []
+    },
+    {
+     "picture": "slonecznik",
+     "x": 0.74,
+     "y": 0.6,
+     "k": 0.65,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.76,
+     "y": 0.3,
+     "k": 0.24,
+     "anim": [
+      "fly:loop"
+     ],
+     "pollen": 9
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Bzz, bzz. Pszczółki fruwają od kwiatka do kwiatka. Niebieski, fioletowy, żółty.",
+    "en": "Buzz, buzz. The bees fly from flower to flower. Blue, purple, yellow.",
+    "de": "Bzz, bzz. Die Bienchen fliegen von Blume zu Blume. Blau, Lila, Gelb.",
+    "es": "Bzz, bzz. Las abejitas vuelan de flor en flor. Azul, morado, amarillo.",
+    "fr": "Bzz, bzz. Les petites abeilles volent de fleur en fleur. Bleu, violet, jaune.",
+    "it": "Bzz, bzz. Le apine volano di fiore in fiore. Blu, viola, giallo.",
+    "pt": "Bzz, bzz. As abelhinhas voam de flor em flor. Azul, roxo, amarelo.",
+    "nl": "Bzz, bzz. De bijtjes vliegen van bloem naar bloem. Blauw, paars, geel.",
+    "sv": "Bzz, bzz. Bina flyger från blomma till blomma. Blått, lila, gult.",
+    "tr": "Vız, vız. Minik arılar çiçekten çiçeğe uçuyor. Mavi, mor, sarı.",
+    "ja": "ぶん、ぶん。ミツバチさんたちが、お花からお花へとんでいきます。青、むらさき、黄色。",
+    "zh": "嗡嗡，嗡嗡。小蜜蜂从一朵花飞到另一朵花。蓝色，紫色，黄色。",
+    "uk": "Дзз, дзз. Бджілки літають від квіточки до квіточки. Синій, фіолетовий, жовтий.",
+    "cs": "Bzz, bzz. Včelky létají od kvítku ke kvítku. Modrá, fialová, žlutá.",
+    "sk": "Bzz, bzz. Včielky lietajú z kvietka na kvietok. Modrá, fialová, žltá.",
+    "ro": "Bzz, bzz. Albinuțele zboară din floare în floare. Albastru, violet, galben.",
+    "hu": "Bzz, bzz. A méhecskék virágról virágra szállnak. Kék, lila, sárga."
+   },
+   "background": "garden-flowers",
+   "layers": [
+    {
+     "picture": "film-facelia",
+     "x": 0.28,
+     "y": 0.68,
+     "k": 0.65,
+     "anim": []
+    },
+    {
+     "picture": "film-lawenda",
+     "x": 0.5,
+     "y": 0.68,
+     "k": 0.65,
+     "anim": []
+    },
+    {
+     "picture": "slonecznik",
+     "x": 0.72,
+     "y": 0.62,
+     "k": 0.7,
+     "anim": [
+      "sway"
+     ]
+    },
+    {
+     "picture": "bee",
+     "x": 0.38,
+     "y": 0.34,
+     "k": 0.26,
+     "anim": [
+      "fly:path"
+     ],
+     "pollen": 10
+    },
+    {
+     "picture": "bee",
+     "x": 0.64,
+     "y": 0.3,
+     "k": 0.26,
+     "anim": [
+      "fly:loop"
+     ],
+     "pollen": 12
+    }
+   ],
+   "sparkles": "pollen"
+  },
+  {
+   "text": {
+    "pl": "Słońce chowa się za łąką. Niebo robi się różowe i złote. Ostatnie pszczółki wracają do ula.",
+    "en": "The sun slips down behind the meadow. The sky turns pink and gold. The last bees fly home to the hive.",
+    "de": "Die Sonne versinkt hinter der Wiese. Der Himmel wird rosa und golden. Die letzten Bienchen fliegen heim in ihren Bienenstock.",
+    "es": "El sol se esconde detrás del prado. El cielo se pone rosa y dorado. Las últimas abejitas vuelven a la colmena.",
+    "fr": "Le soleil se cache derrière la prairie. Le ciel devient rose et doré. Les dernières petites abeilles rentrent à la ruche.",
+    "it": "Il sole si nasconde dietro il prato. Il cielo diventa rosa e dorato. Le ultime apine tornano all'alveare.",
+    "pt": "O sol esconde-se atrás do prado. O céu fica cor-de-rosa e dourado. As últimas abelhinhas voltam para a colmeia.",
+    "nl": "De zon zakt weg achter de wei. De lucht wordt roze en goud. De laatste bijtjes vliegen terug naar de korf.",
+    "sv": "Solen sjunker ner bakom ängen. Himlen blir rosa och guldig. De sista bina flyger hem till kupan.",
+    "tr": "Güneş çayırın ardına saklanıyor. Gökyüzü pembeye ve altın rengine bürünüyor. Son minik arılar kovana dönüyor.",
+    "ja": "おひさまが、のはらのむこうにしずんでいきます。空がピンク色と金色になります。さいごのミツバチさんたちが、すへかえっていきます。",
+    "zh": "太阳慢慢落到草地后面。天空变成了粉色和金色。最后几只小蜜蜂飞回了蜂巢。",
+    "uk": "Сонечко ховається за луку. Небо стає рожевим і золотим. Останні бджілки повертаються до вулика.",
+    "cs": "Sluníčko se schovává za louku. Nebe je růžové a zlaté. Poslední včelky se vracejí do úlu.",
+    "sk": "Slnko sa skrýva za lúkou. Obloha je ružová a zlatá. Posledné včielky sa vracajú do úľa.",
+    "ro": "Soarele se ascunde după pajiște. Cerul se face roz și auriu. Ultimele albinuțe se întorc la stup.",
+    "hu": "A nap lebújik a rét mögé. Az ég rózsaszín és aranyszínű lesz. Az utolsó méhecskék hazarepülnek a kaptárba."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "tree",
+     "x": 0.3,
+     "y": 0.5,
+     "k": 0.7,
+     "anim": []
+    },
+    {
+     "picture": "film-facelia",
+     "x": 0.44,
+     "y": 0.72,
+     "k": 0.4,
+     "anim": []
+    },
+    {
+     "picture": "beehive",
+     "x": 0.66,
+     "y": 0.6,
+     "k": 0.7,
+     "anim": []
+    },
+    {
+     "picture": "bee",
+     "x": 0.52,
+     "y": 0.36,
+     "k": 0.26,
+     "anim": [
+      "fly:path"
+     ],
+     "pollen": 12
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "- Dobranoc, Bobie - ziewnął jeżyk. Zwinął się w kłębek pod liśćmi i zasnął.",
+    "en": "“Good night, Bob,” yawned the hedgehog. He curled up under the leaves and fell asleep.",
+    "de": "„Gute Nacht, Bob“, gähnte der kleine Igel. Er rollte sich unter den Blättern zusammen und schlief ein.",
+    "es": "-Buenas noches, Bob -bostezó el erizo. Se hizo una bolita bajo las hojas y se durmió.",
+    "fr": "« Bonne nuit, Bob », bâilla le petit hérisson. Il se roula en boule sous les feuilles et s'endormit.",
+    "it": "«Buonanotte, Bob» sbadigliò il riccetto. Si arrotolò a palla sotto le foglie e si addormentò.",
+    "pt": "- Boa noite, Bob - bocejou o ouriço. Enrolou-se numa bolinha debaixo das folhas e adormeceu.",
+    "nl": "“Welterusten, Bob,” geeuwde het egeltje. Hij rolde zich op tot een balletje onder de blaadjes en viel in slaap.",
+    "sv": "”God natt, Bob”, gäspade lilla igelkotten. Han rullade ihop sig under löven och somnade.",
+    "tr": "– İyi geceler, Bob – diye esnedi kirpicik. Yaprakların altında top gibi kıvrıldı ve uyudu.",
+    "ja": "「おやすみ、ボブ」とハリネズミくんはあくびをしました。そして、はっぱの下でまるくなって、ねむりました。",
+    "zh": "“晚安，鲍勃。”小刺猬打了个哈欠。他在树叶下面蜷成一团，睡着了。",
+    "uk": "- Добраніч, Бобе, - позіхнув їжачок. Він згорнувся клубочком під листям і заснув.",
+    "cs": "„Dobrou noc, Bobe,“ zívl ježeček. Stočil se do klubíčka pod listím a usnul.",
+    "sk": "„Dobrú noc, Bob,“ zívol ježko. Stočil sa do klbka pod lístím a zaspal.",
+    "ro": "- Noapte bună, Bob, a căscat ariciul. S-a făcut ghemotoc sub frunze și a adormit.",
+    "hu": "– Jó éjszakát, Bob – ásított sünike. Összegömbölyödött a levelek alatt, és elaludt."
+   },
+   "background": "meadow-dusk",
+   "layers": [
+    {
+     "picture": "bazant",
+     "x": 0.3,
+     "y": 0.66,
+     "k": 0.9,
+     "anim": [
+      "blink",
+      "look:right"
+     ]
+    },
+    {
+     "picture": "tulipan",
+     "x": 0.46,
+     "y": 0.69,
+     "k": 0.5,
+     "anim": []
+    },
+    {
+     "picture": "kupka-lisci",
+     "x": 0.68,
+     "y": 0.7,
+     "k": 0.8,
+     "anim": []
+    },
+    {
+     "picture": "hedgehog",
+     "x": 0.68,
+     "y": 0.68,
+     "k": 0.55,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "kupka-lisci",
+     "x": 0.68,
+     "y": 0.7,
+     "k": 0.8,
+     "anim": [],
+     "front": 58
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Bob wrócił do swojego gniazda pod drzewem. Ziewnął szeroko i nastroszył piórka.",
+    "en": "Bob went back to his nest under the tree. He gave a big yawn and fluffed up his feathers.",
+    "de": "Bob ging zurück in sein Nest unter dem Baum. Er gähnte herzhaft und plusterte sein Gefieder auf.",
+    "es": "Bob volvió a su nido bajo el árbol. Bostezó bien grande y ahuecó las plumas.",
+    "fr": "Bob retourna à son nid sous l'arbre. Il bâilla très grand et ébouriffa ses plumes.",
+    "it": "Bob tornò al suo nido sotto l'albero. Fece un grande sbadiglio e arruffò le piume.",
+    "pt": "O Bob voltou para o seu ninho debaixo da árvore. Deu um grande bocejo e eriçou as penas.",
+    "nl": "Bob ging terug naar zijn nest onder de boom. Hij geeuwde heel breed en zette zijn veertjes op.",
+    "sv": "Bob gick tillbaka till sitt bo under trädet. Han gäspade stort och burrade upp fjädrarna.",
+    "tr": "Bob ağacın altındaki yuvasına döndü. Kocaman esnedi ve tüylerini kabarttı.",
+    "ja": "ボブは、木の下のじぶんの巣にもどりました。大きなあくびをして、はねをふくらませました。",
+    "zh": "鲍勃回到老树下的窝里。他大大地打了个哈欠，蓬起了羽毛。",
+    "uk": "Боб повернувся до свого гнізда під деревом. Широко позіхнув і настовбурчив пір'ячко.",
+    "cs": "Bob se vrátil do svého hnízda pod stromem. Zeširoka zívl a načepýřil peříčka.",
+    "sk": "Bob sa vrátil do svojho hniezda pod stromom. Široko zívol a načechral si pierka.",
+    "ro": "Bob s-a întors la cuibul lui de sub copac. A căscat larg și și-a înfoiat penele.",
+    "hu": "Bob visszament a fészkébe, a fa alá. Nagyot ásított, és felborzolta a tollait."
+   },
+   "background": "meadow-night",
+   "layers": [
+    {
+     "picture": "kepka-trawy",
+     "x": 0.32,
+     "y": 0.78,
+     "k": 0.4,
+     "anim": []
+    },
+    {
+     "picture": "tree",
+     "x": 0.58,
+     "y": 0.48,
+     "k": 0.9,
+     "anim": []
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.54,
+     "y": 0.73,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.54,
+     "y": 0.68,
+     "k": 0.85,
+     "anim": [
+      "sleepy",
+      "breathe"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.54,
+     "y": 0.73,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "W ciemności czerwony tulipan też śpi. A Bob myśli o kwiatkach dla pszczółek.",
+    "en": "In the dark, the red tulip is sleeping too. And Bob thinks about flowers for the bees.",
+    "de": "Im Dunkeln schläft auch die rote Tulpe. Und Bob denkt an Blumen für die Bienchen.",
+    "es": "En la oscuridad, el tulipán rojo también duerme. Y Bob piensa en flores para las abejitas.",
+    "fr": "Dans le noir, la tulipe rouge dort aussi. Et Bob pense aux fleurs pour les petites abeilles.",
+    "it": "Nel buio dorme anche il tulipano rosso. E Bob pensa ai fiori per le apine.",
+    "pt": "No escuro, a tulipa vermelha também dorme. E o Bob pensa em flores para as abelhinhas.",
+    "nl": "In het donker slaapt de rode tulp ook. En Bob denkt aan bloemen voor de bijtjes.",
+    "sv": "I mörkret sover den röda tulpanen också. Och Bob tänker på blommor åt bina.",
+    "tr": "Karanlıkta kırmızı lale de uyuyor. Bob ise minik arılar için çiçekleri düşünüyor.",
+    "ja": "くらやみの中で、赤いチューリップもねむっています。そしてボブは、ミツバチさんのためのお花のことを考えています。",
+    "zh": "黑夜里，红郁金香也睡着了。鲍勃在想着给小蜜蜂种的花。",
+    "uk": "У темряві червоний тюльпан теж спить. А Боб думає про квіточки для бджілок.",
+    "cs": "Ve tmě spí i červený tulipán. A Bob myslí na kvítky pro včelky.",
+    "sk": "V tme spí aj červený tulipán. A Bob myslí na kvietky pre včielky.",
+    "ro": "În întuneric, doarme și laleaua roșie. Iar Bob se gândește la flori pentru albinuțe.",
+    "hu": "A sötétben a piros tulipán is alszik. Bob pedig a méhecskéknek szánt virágokra gondol."
+   },
+   "background": "meadow-night",
+   "layers": [
+    {
+     "picture": "tulipan",
+     "x": 0.28,
+     "y": 0.68,
+     "k": 0.55,
+     "anim": []
+    },
+    {
+     "picture": "film-lawenda",
+     "x": 0.4,
+     "y": 0.72,
+     "k": 0.4,
+     "anim": []
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.6,
+     "y": 0.73,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.6,
+     "y": 0.68,
+     "k": 0.85,
+     "anim": [
+      "sleepy"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.6,
+     "y": 0.73,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    }
+   ],
+   "sparkles": "fireflies"
+  },
+  {
+   "text": {
+    "pl": "Niebieski, fioletowy, żółty. Bob szepcze kolory coraz ciszej… i zasypia.",
+    "en": "Blue, purple, yellow. Bob whispers the colours softer and softer… and falls asleep.",
+    "de": "Blau, Lila, Gelb. Bob flüstert die Farben immer leiser … und schläft ein.",
+    "es": "Azul, morado, amarillo. Bob susurra los colores cada vez más bajito… y se queda dormido.",
+    "fr": "Bleu, violet, jaune. Bob chuchote les couleurs de plus en plus doucement… et s'endort.",
+    "it": "Blu, viola, giallo. Bob sussurra i colori sempre più piano… e si addormenta.",
+    "pt": "Azul, roxo, amarelo. O Bob sussurra as cores cada vez mais baixinho… e adormece.",
+    "nl": "Blauw, paars, geel. Bob fluistert de kleuren steeds zachter… en valt in slaap.",
+    "sv": "Blått, lila, gult. Bob viskar färgerna tystare och tystare… och somnar.",
+    "tr": "Mavi, mor, sarı. Bob renkleri gitgide daha sessizce fısıldıyor… ve uykuya dalıyor.",
+    "ja": "青、むらさき、黄色。ボブは色の名前を、だんだん小さな声でささやいて……ねむってしまいます。",
+    "zh": "蓝色，紫色，黄色。鲍勃轻轻念着这些颜色，声音越来越小……睡着了。",
+    "uk": "Синій, фіолетовий, жовтий. Боб шепоче кольори все тихіше… і засинає.",
+    "cs": "Modrá, fialová, žlutá. Bob šeptá barvy čím dál tišeji… a usíná.",
+    "sk": "Modrá, fialová, žltá. Bob šepká farby stále tichšie… a zaspáva.",
+    "ro": "Albastru, violet, galben. Bob șoptește culorile tot mai încet… și adoarme.",
+    "hu": "Kék, lila, sárga. Bob egyre halkabban suttogja a színeket… és elalszik."
+   },
+   "background": "sky-stars",
+   "layers": [
+    {
+     "picture": "kepka-trawy",
+     "x": 0.3,
+     "y": 0.79,
+     "k": 0.35,
+     "anim": []
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.5,
+     "y": 0.73,
+     "k": 1,
+     "anim": []
+    },
+    {
+     "picture": "bazant",
+     "x": 0.5,
+     "y": 0.68,
+     "k": 0.85,
+     "anim": [
+      "sleep"
+     ]
+    },
+    {
+     "picture": "gniazdo-bazanta",
+     "x": 0.5,
+     "y": 0.73,
+     "k": 1,
+     "anim": [],
+     "front": 60
+    }
+   ],
+   "sparkles": "stars"
+  }
+ ],
+ "end": {
+  "pl": "Niebieski, fioletowy, żółty. Dobranoc, pszczółki. Dobranoc, Bobie.",
+  "en": "Blue, purple, yellow. Goodnight, little bees. Goodnight, Bob.",
+  "de": "Blau, Lila, Gelb. Gute Nacht, ihr Bienchen. Gute Nacht, Bob.",
+  "es": "Azul, morado, amarillo. Buenas noches, abejitas. Buenas noches, Bob.",
+  "fr": "Bleu, violet, jaune. Bonne nuit, petites abeilles. Bonne nuit, Bob.",
+  "it": "Blu, viola, giallo. Buonanotte, apine. Buonanotte, Bob.",
+  "pt": "Azul, roxo, amarelo. Boa noite, abelhinhas. Boa noite, Bob.",
+  "nl": "Blauw, paars, geel. Welterusten, bijtjes. Welterusten, Bob.",
+  "sv": "Blått, lila, gult. God natt, små bin. God natt, Bob.",
+  "tr": "Mavi, mor, sarı. İyi geceler, minik arılar. İyi geceler, Bob.",
+  "ja": "青、むらさき、黄色。おやすみ、ミツバチさん。おやすみ、ボブ。",
+  "zh": "蓝色，紫色，黄色。晚安，小蜜蜂。晚安，鲍勃。",
+  "uk": "Синій, фіолетовий, жовтий. Добраніч, бджілки. Добраніч, Бобе.",
+  "cs": "Modrá, fialová, žlutá. Dobrou noc, včelky. Dobrou noc, Bobe.",
+  "sk": "Modrá, fialová, žltá. Dobrú noc, včielky. Dobrú noc, Bob.",
+  "ro": "Albastru, violet, galben. Noapte bună, albinuțelor. Noapte bună, Bob.",
+  "hu": "Kék, lila, sárga. Jó éjszakát, méhecskék. Jó éjszakát, Bob."
+ },
+ "facts_checked": [
+  {
+   "claim": "Pszczoły miodne mają w oczach trzy rodzaje receptorów barw: na ultrafiolet, niebieski i zielony, a ludzie na niebieski, zielony i czerwony. Dlatego widzą kolory inaczej niż my.",
+   "claims": {
+    "en": "Honey bees have three kinds of colour receptors: for ultraviolet, blue and green, while people have blue, green and red ones. So bees see colours differently from us.",
+    "de": "Honigbienen haben in ihren Augen drei Arten von Farbrezeptoren: für Ultraviolett, Blau und Grün, Menschen dagegen für Blau, Grün und Rot. Deshalb sehen Bienen Farben anders als wir.",
+    "es": "Las abejas melíferas tienen en los ojos tres tipos de receptores de color: para el ultravioleta, el azul y el verde, mientras que las personas los tienen para el azul, el verde y el rojo. Por eso ven los colores de forma distinta a nosotros.",
+    "fr": "Les abeilles mellifères ont dans les yeux trois sortes de récepteurs des couleurs : pour l'ultraviolet, le bleu et le vert, alors que les humains en ont pour le bleu, le vert et le rouge. C'est pourquoi elles voient les couleurs autrement que nous.",
+    "it": "Le api mellifere hanno negli occhi tre tipi di recettori dei colori: per l'ultravioletto, il blu e il verde, mentre gli esseri umani li hanno per il blu, il verde e il rosso. Per questo vedono i colori in modo diverso da noi.",
+    "pt": "As abelhas melíferas têm nos olhos três tipos de recetores de cor: para o ultravioleta, o azul e o verde, enquanto os humanos os têm para o azul, o verde e o vermelho. Por isso, veem as cores de forma diferente de nós.",
+    "nl": "Honingbijen hebben in hun ogen drie soorten kleurreceptoren: voor ultraviolet, blauw en groen, terwijl mensen ze hebben voor blauw, groen en rood. Daarom zien bijen kleuren anders dan wij.",
+    "sv": "Honungsbin har tre sorters färgreceptorer i ögonen: för ultraviolett, blått och grönt, medan människor har för blått, grönt och rött. Därför ser bina färger på ett annat sätt än vi.",
+    "tr": "Bal arılarının gözlerinde üç tür renk alıcısı vardır: morötesi, mavi ve yeşil için; insanlarda ise mavi, yeşil ve kırmızı için. Bu yüzden renkleri bizden farklı görürler.",
+    "ja": "セイヨウミツバチの目には、紫外線・青・緑に反応する3種類の色の受容体があり、人は青・緑・赤の3種類です。そのため、ミツバチには色が人とはちがって見えます。",
+    "zh": "蜜蜂的眼睛里有三种感受颜色的细胞，分别对紫外线、蓝色和绿色敏感；人的眼睛则对蓝色、绿色和红色敏感。所以蜜蜂看到的颜色和我们不一样。",
+    "uk": "Медоносні бджоли мають в очах три види рецепторів кольору: на ультрафіолет, синій і зелений, а люди - на синій, зелений і червоний. Тому бджоли бачать кольори інакше, ніж ми.",
+    "cs": "Včely medonosné mají v očích tři druhy receptorů pro barvy: pro ultrafialové, modré a zelené světlo, kdežto lidé pro modrou, zelenou a červenou. Proto vidí barvy jinak než my.",
+    "sk": "Včely medonosné majú v očiach tri druhy receptorov farieb: pre ultrafialové, modré a zelené svetlo, kým ľudia ich majú pre modrú, zelenú a červenú. Preto vidia farby inak ako my.",
+    "ro": "Albinele melifere au în ochi trei tipuri de receptori pentru culori: pentru ultraviolet, albastru și verde, iar oamenii pentru albastru, verde și roșu. De aceea văd culorile altfel decât noi.",
+    "hu": "A háziméh szemében háromféle színérzékelő receptor van: az ultraibolyára, a kékre és a zöldre érzékeny, az emberében pedig a kékre, a zöldre és a pirosra. Ezért a méhek másképp látják a színeket, mint mi."
+   },
+   "source": "https://en.wikipedia.org/wiki/Bee_learning_and_communication"
+  },
+  {
+   "claim": "Wzrok pszczół jest prawie niewrażliwy na czerwień, więc czysty czerwony wydaje się im ciemny (uproszczenie: niektóre czerwone kwiaty, np. maki, odbijają ultrafiolet).",
+   "claims": {
+    "en": "Bee vision is almost insensitive to red, so pure red looks dark to them (simplified: some red flowers, such as poppies, reflect ultraviolet).",
+    "de": "Das Sehvermögen der Bienen ist für Rot fast unempfindlich, deshalb wirkt reines Rot für sie dunkel (vereinfacht: manche roten Blüten, etwa Mohn, reflektieren Ultraviolett).",
+    "es": "La vista de las abejas es casi insensible al rojo, por lo que el rojo puro les parece oscuro (simplificación: algunas flores rojas, como las amapolas, reflejan la luz ultravioleta).",
+    "fr": "La vue des abeilles est presque insensible au rouge, donc un rouge pur leur paraît sombre (simplification : certaines fleurs rouges, comme les coquelicots, reflètent l'ultraviolet).",
+    "it": "La vista delle api è quasi insensibile al rosso, quindi il rosso puro appare loro scuro (semplificazione: alcuni fiori rossi, per esempio i papaveri, riflettono l'ultravioletto).",
+    "pt": "A visão das abelhas é quase insensível ao vermelho, por isso um vermelho puro parece-lhes escuro (simplificação: algumas flores vermelhas, como as papoilas, refletem ultravioleta).",
+    "nl": "Het zicht van bijen is bijna ongevoelig voor rood, waardoor zuiver rood voor hen donker lijkt (een vereenvoudiging: sommige rode bloemen, zoals klaprozen, weerkaatsen ultraviolet).",
+    "sv": "Binas syn är nästan okänslig för rött, så rent rött ser mörkt ut för dem (en förenkling: vissa röda blommor, till exempel vallmo, reflekterar ultraviolett ljus).",
+    "tr": "Arıların görmesi kırmızıya neredeyse duyarsızdır, bu yüzden saf kırmızı onlara koyu görünür (basitleştirme: gelincik gibi bazı kırmızı çiçekler morötesi ışığı yansıtır).",
+    "ja": "ミツバチの目は赤にほとんど反応しないため、純粋な赤は暗く見えます（単純化した説明です。ケシなど一部の赤い花は紫外線を反射します）。",
+    "zh": "蜜蜂的视觉对红色几乎不敏感，所以纯红色在蜜蜂看来是暗的（这是简化的说法：有些红色的花，比如虞美人，会反射紫外线）。",
+    "uk": "Зір бджіл майже нечутливий до червоного, тож чисто червоний колір здається їм темним (це спрощення: деякі червоні квіти, наприклад маки, відбивають ультрафіолет).",
+    "cs": "Zrak včel je na červenou téměř necitlivý, takže čistá červená jim připadá tmavá (zjednodušení: některé červené květy, např. vlčí máky, odrážejí ultrafialové světlo).",
+    "sk": "Zrak včiel je na červenú takmer necitlivý, takže čistá červená sa im zdá tmavá (zjednodušenie: niektoré červené kvety, napríklad maky, odrážajú ultrafialové svetlo).",
+    "ro": "Vederea albinelor este aproape insensibilă la roșu, așa că roșul pur li se pare întunecat (simplificare: unele flori roșii, de exemplu macii, reflectă ultraviolet).",
+    "hu": "A méhek látása a pirosra szinte érzéketlen, ezért a tiszta piros sötétnek tűnik nekik (egyszerűsítés: néhány piros virág, például a pipacs, ultraibolya fényt ver vissza)."
+   },
+   "source": "https://en.wikipedia.org/wiki/Color_vision"
+  },
+  {
+   "claim": "Pszczoły mają wrodzoną skłonność do kwiatów fioletowych i niebieskich; najchętniej odwiedzają kwiaty niebieskie, fioletowe i żółte (lubią też białe, tu pominięte).",
+   "claims": {
+    "en": "Bees have an inborn preference for violet and blue flowers; they most often visit blue, purple and yellow flowers (they like white ones too, left out here).",
+    "de": "Bienen haben eine angeborene Vorliebe für violette und blaue Blüten; am liebsten besuchen sie blaue, violette und gelbe Blüten (auch weiße mögen sie, die hier weggelassen sind).",
+    "es": "Las abejas tienen una preferencia innata por las flores moradas y azules; visitan con más gusto las flores azules, moradas y amarillas (también les gustan las blancas, que aquí no se mencionan).",
+    "fr": "Les abeilles ont une préférence innée pour les fleurs violettes et bleues ; elles visitent le plus volontiers les fleurs bleues, violettes et jaunes (elles aiment aussi les fleurs blanches, non mentionnées ici).",
+    "it": "Le api hanno una preferenza innata per i fiori viola e blu; visitano più volentieri i fiori blu, viola e gialli (amano anche quelli bianchi, qui non citati).",
+    "pt": "As abelhas têm uma preferência inata por flores roxas e azuis; visitam sobretudo flores azuis, roxas e amarelas (também gostam de flores brancas, aqui omitidas).",
+    "nl": "Bijen hebben een aangeboren voorkeur voor paarse en blauwe bloemen; ze bezoeken het liefst blauwe, paarse en gele bloemen (ze houden ook van witte, die hier zijn weggelaten).",
+    "sv": "Bin har en medfödd dragning till lila och blå blommor; helst besöker de blå, lila och gula blommor (de gillar även vita, som inte tas upp här).",
+    "tr": "Arıların mor ve mavi çiçeklere doğuştan bir eğilimi vardır; en çok mavi, mor ve sarı çiçekleri ziyaret ederler (beyaz çiçekleri de severler, burada bunlara değinilmedi).",
+    "ja": "ミツバチには紫や青の花を好む生まれつきの傾向があり、青・紫・黄色の花をよく訪れます（白い花も好みますが、このお話では省いています）。",
+    "zh": "蜜蜂天生偏爱紫色和蓝色的花；它们最常拜访蓝色、紫色和黄色的花（蜜蜂也喜欢白色的花，故事里没有提到）。",
+    "uk": "Бджоли мають вроджену схильність до фіолетових і синіх квітів; найохочіше вони відвідують сині, фіолетові та жовті квіти (люблять і білі, але тут про них не йдеться).",
+    "cs": "Včely mají vrozený sklon ke květům fialovým a modrým; nejraději navštěvují modré, fialové a žluté květy (mají rády i bílé, ty tu vynecháváme).",
+    "sk": "Včely majú vrodený sklon ku kvetom fialovej a modrej farby; najradšej navštevujú modré, fialové a žlté kvety (majú rady aj biele, tie tu vynechávame).",
+    "ro": "Albinele au o înclinație înnăscută spre florile violete și albastre; cel mai des vizitează florile albastre, violete și galbene (le plac și cele albe, omise aici).",
+    "hu": "A méhek veleszületetten vonzódnak a lila és kék virágokhoz; legszívesebben a kék, lila és sárga virágokat látogatják (a fehéret is kedvelik, ezt itt kihagytuk)."
+   },
+   "source": "https://doi.org/10.1007/BF00192693"
+  },
+  {
+   "claim": "Na płatkach wielu kwiatów są wzory widoczne w ultrafiolecie (drogowskazy nektarowe), których człowiek nie widzi; pokazują owadom drogę do nektaru w środku kwiatu.",
+   "claims": {
+    "en": "Many flowers have petal patterns visible in ultraviolet (nectar guides) that people cannot see; they show insects the way to the nectar in the middle of the flower.",
+    "de": "Auf den Blütenblättern vieler Blumen gibt es im Ultraviolett sichtbare Muster (Saftmale), die der Mensch nicht sieht; sie zeigen Insekten den Weg zum Nektar in der Mitte der Blüte.",
+    "es": "En los pétalos de muchas flores hay dibujos visibles con luz ultravioleta (guías de néctar) que las personas no vemos; indican a los insectos el camino hacia el néctar en el centro de la flor.",
+    "fr": "Les pétales de nombreuses fleurs portent des motifs visibles dans l'ultraviolet (guides à nectar), que l'être humain ne voit pas ; ils montrent aux insectes le chemin vers le nectar au centre de la fleur.",
+    "it": "Sui petali di molti fiori ci sono disegni visibili nell'ultravioletto (guide del nettare) che l'occhio umano non vede; indicano agli insetti la strada verso il nettare al centro del fiore.",
+    "pt": "Nas pétalas de muitas flores há padrões visíveis no ultravioleta (guias de néctar) que o ser humano não vê; mostram aos insetos o caminho até ao néctar no centro da flor.",
+    "nl": "Op de bloemblaadjes van veel bloemen staan patronen die alleen in ultraviolet zichtbaar zijn (nectarwijzers) en die mensen niet zien; ze wijzen insecten de weg naar de nectar in het midden van de bloem.",
+    "sv": "På kronbladen hos många blommor finns mönster som syns i ultraviolett ljus (nektarmärken) och som människor inte kan se; de visar insekterna vägen till nektarn i blommans mitt.",
+    "tr": "Pek çok çiçeğin taç yapraklarında insanın göremediği, morötesi ışıkta görünen desenler (nektar yol işaretleri) vardır; bunlar böceklere çiçeğin ortasındaki nektara giden yolu gösterir.",
+    "ja": "多くの花の花びらには、紫外線で見える模様（蜜標、ネクターガイド）があり、人には見えません。この模様が、花の中心にある蜜への道を虫に示します。",
+    "zh": "很多花的花瓣上有只在紫外线下才能看到的花纹（蜜源指引），人看不见；这些花纹给昆虫指路，通向花朵中间的花蜜。",
+    "uk": "На пелюстках багатьох квітів є візерунки, видимі в ультрафіолеті (нектарні дороговкази), яких людина не бачить; вони показують комахам шлях до нектару в серединці квітки.",
+    "cs": "Na okvětních lístcích mnoha květů jsou vzory viditelné v ultrafialovém světle (nektarové značky), které člověk nevidí; ukazují hmyzu cestu k nektaru uprostřed květu.",
+    "sk": "Na lupeňoch mnohých kvetov sú vzory viditeľné v ultrafialovom svetle (nektárové značky), ktoré človek nevidí; ukazujú hmyzu cestu k nektáru v strede kvetu.",
+    "ro": "Pe petalele multor flori există modele vizibile în ultraviolet (ghidaje spre nectar), pe care omul nu le vede; ele le arată insectelor drumul spre nectarul din mijlocul florii.",
+    "hu": "Sok virág szirmán ultraibolya fényben látható minták vannak (nektárjelzők), amelyeket az ember nem lát; ezek mutatják a rovaroknak az utat a virág közepén lévő nektárhoz."
+   },
+   "source": "https://en.wikipedia.org/wiki/Nectar_guide"
+  },
+  {
+   "claim": "Facelia błękitna ma niebieskofioletowe kwiaty bogate w nektar i jest znaną rośliną dla pszczół; obok lawendy i słonecznika łatwo ją posadzić z dorosłym w ogródku lub w donicy.",
+   "claims": {
+    "en": "Phacelia has blue-violet, nectar-rich flowers and is a well-known bee plant; like lavender and sunflowers, it is easy to plant with a grown-up in a garden or a pot.",
+    "de": "Die Rainfarn-Phazelie (Phacelia, auch Bienenfreund genannt) hat blauviolette, nektarreiche Blüten und ist eine bekannte Bienenpflanze; wie Lavendel und Sonnenblume lässt sie sich mit einem Erwachsenen leicht im Garten oder im Blumenkasten pflanzen.",
+    "es": "La facelia tiene flores de color azul violáceo ricas en néctar y es una planta muy conocida para las abejas; junto con la lavanda y el girasol, es fácil plantarla con un adulto en el jardín o en una maceta.",
+    "fr": "La phacélie à feuilles de tanaisie a des fleurs bleu-violet riches en nectar et c'est une plante bien connue pour les abeilles ; comme la lavande et le tournesol, elle se plante facilement avec un adulte, au jardin ou en pot.",
+    "it": "La facelia ha fiori blu-violetti ricchi di nettare ed è una pianta molto nota per le api; insieme alla lavanda e al girasole si può piantare facilmente con un adulto in giardino o in vaso.",
+    "pt": "A facélia tem flores azul-arroxeadas ricas em néctar e é uma planta conhecida por atrair abelhas; tal como a lavanda e o girassol, é fácil de plantar com um adulto no jardim ou num vaso.",
+    "nl": "Phacelia (bijenvoer) heeft blauwpaarse bloemen vol nectar en is een bekende bijenplant; net als lavendel en zonnebloemen kun je hem samen met een volwassene makkelijk in de tuin of in een pot planten.",
+    "sv": "Honungsfacelia har blåvioletta, nektarrika blommor och är en välkänd biväxt; liksom lavendel och solros är den lätt att plantera tillsammans med en vuxen i trädgården eller i en kruka.",
+    "tr": "Mavi facelyanın nektarı bol, mavi-mor çiçekleri vardır ve arılar için bilinen bir bitkidir; lavanta ve ayçiçeğiyle birlikte bir büyükle bahçeye ya da saksıya kolayca dikilebilir.",
+    "ja": "ファセリア（ハゼリソウ）は蜜の多い青紫の花を咲かせる、ミツバチによく知られた植物です。ラベンダーやひまわりと同じように、大人といっしょに庭やプランターで育てやすい植物です。",
+    "zh": "艾菊叶钟穗花开蓝紫色的花，花蜜丰富，是有名的蜜源植物；它和薰衣草、向日葵一样，很容易和大人一起种在花园里或花盆里。",
+    "uk": "Фацелія пижмолиста має синьо-фіолетові квіти, багаті на нектар, і є відомою медоносною рослиною; її, як і лаванду та соняшник, легко посадити разом із дорослим у садку або в горщику.",
+    "cs": "Svazenka vratičolistá má modrofialové květy bohaté na nektar a je známou rostlinou pro včely; spolu s levandulí a slunečnicí ji lze snadno zasadit s dospělým na zahrádce nebo v truhlíku.",
+    "sk": "Facélia vratičolistá má modrofialové kvety bohaté na nektár a je známou rastlinou pre včely; spolu s levanduľou a slnečnicou ju možno s dospelým ľahko zasadiť v záhrade alebo v kvetináči.",
+    "ro": "Facelia are flori albastru-violete bogate în nectar și este o plantă cunoscută pentru albine; alături de levănțică și floarea-soarelui, poate fi plantată ușor împreună cu un adult, în grădină sau în ghiveci.",
+    "hu": "A mézontófű (facélia) kékeslila virágai nektárban gazdagok, és ismert méhlegelő növény; a levendula és a napraforgó mellett könnyen elültethető egy felnőttel a kertben vagy cserépben."
+   },
+   "source": "https://en.wikipedia.org/wiki/Phacelia_tanacetifolia"
+  },
+  {
+   "claim": "Ptaki widzą barwy bardzo dobrze, także czerwień (mają cztery rodzaje czopków), więc Bob widzi swój czerwony tulipan wyraźnie.",
+   "claims": {
+    "en": "Birds see colours very well, red included (they have four kinds of cone cells), so Bob sees his red tulip clearly.",
+    "de": "Vögel sehen Farben sehr gut, auch Rot (sie haben vier Arten von Zapfen), deshalb sieht Bob seine rote Tulpe deutlich.",
+    "es": "Las aves ven muy bien los colores, también el rojo (tienen cuatro tipos de conos), así que Bob ve con claridad su tulipán rojo.",
+    "fr": "Les oiseaux voient très bien les couleurs, y compris le rouge (ils ont quatre sortes de cônes), donc Bob voit nettement sa tulipe rouge.",
+    "it": "Gli uccelli vedono molto bene i colori, anche il rosso (hanno quattro tipi di coni), quindi Bob vede chiaramente il suo tulipano rosso.",
+    "pt": "As aves veem muito bem as cores, incluindo o vermelho (têm quatro tipos de cones), por isso o Bob vê nitidamente a sua tulipa vermelha.",
+    "nl": "Vogels zien kleuren heel goed, ook rood (ze hebben vier soorten kegeltjes), dus Bob ziet zijn rode tulp duidelijk.",
+    "sv": "Fåglar ser färger mycket bra, även rött (de har fyra sorters tappar), så Bob ser sin röda tulpan tydligt.",
+    "tr": "Kuşlar renkleri, kırmızı da dahil, çok iyi görür (dört tür koni hücreleri vardır); bu yüzden Bob kırmızı lalesini net bir şekilde görür.",
+    "ja": "鳥は色をとてもよく見分け、赤もよく見えます（4種類の錐体細胞をもっています）。そのため、ボブには自分の赤いチューリップがはっきり見えます。",
+    "zh": "鸟类能很好地分辨颜色，也包括红色（它们有四种视锥细胞），所以鲍勃能清楚地看到他的红郁金香。",
+    "uk": "Птахи дуже добре розрізняють кольори, зокрема червоний (у них чотири види колбочок), тож Боб чітко бачить свій червоний тюльпан.",
+    "cs": "Ptáci vidí barvy velmi dobře, i červenou (mají čtyři druhy čípků), takže Bob svůj červený tulipán vidí zřetelně.",
+    "sk": "Vtáky vidia farby veľmi dobre, aj červenú (majú štyri druhy čapíkov), takže Bob vidí svoj červený tulipán zreteľne.",
+    "ro": "Păsările văd culorile foarte bine, inclusiv roșul (au patru tipuri de conuri), așa că Bob își vede clar laleaua roșie.",
+    "hu": "A madarak nagyon jól látják a színeket, a pirosat is (négyféle csapjuk van), ezért Bob tisztán látja a piros tulipánját."
+   },
+   "source": "https://en.wikipedia.org/wiki/Bird_vision"
+  }
+ ]
+}
