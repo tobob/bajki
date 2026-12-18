@@ -6,6 +6,9 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+### Fixed
+- Gentler page turns: the picture and the text fade softly instead of sliding. Turn pages by swiping anywhere on the page or with a double tap. The menu button no longer covers the picture. Story text is justified, and with a large system text size it scrolls slowly by itself.
+
 ## [1.0.1] - 2026-12-17
 
 ### Added
