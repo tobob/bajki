@@ -1,7 +1,9 @@
 /**
  * The reader's controls, as on the site's mobile reader (ReaderPage.tsx): a slim top bar (back to all stories,
- * the title, night mode, music, hide the bar), a round button that brings the bar back, and the bottom bar with the
- * arrows and the page count. Every control is at least 48 pt (grown-ups' fingers; the child only looks).
+ * the title, night mode, music, hide the bar), a round button that brings the bar back (at the far right of a slim
+ * empty strip where the bar was, never over the picture), and the bottom bar with the
+ * arrows and the page count. The round glyphs keep their size with a big system font (their buttons do not grow);
+ * the labels grow up to 1.4 times. Every control is at least 48 pt (grown-ups' fingers; the child only looks).
  */
 import { StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
 
@@ -11,12 +13,14 @@ import { RADIUS, type ReaderLook } from '@/constants/ui';
 import { useTarget } from '@/intro/tour';
 import type { Target } from '@/intro/script';
 
-export function IconButton({ glyph, label, onPress, look, active, target, style, testID, size = 48 }: {
+export function IconButton({ glyph, label, onPress, look, active, filled, target, style, testID, size = 48 }: {
   glyph: string;
   label: string;
   onPress: () => void;
   look: ReaderLook;
   active?: boolean;
+  /** a soft round chip behind the glyph (the button that brings the bar back) */
+  filled?: boolean;
   target?: Target;
   style?: StyleProp<ViewStyle>;
   testID?: string;
@@ -32,9 +36,9 @@ export function IconButton({ glyph, label, onPress, look, active, target, style,
         testID={testID}
         hitSlop={6}
         scale={0.88}
-        style={[styles.icon, { width: size, height: size, borderRadius: size / 2, backgroundColor: active ? look.chip : 'transparent' }]}
+        style={[styles.icon, { width: size, height: size, borderRadius: size / 2, backgroundColor: active || filled ? look.chip : 'transparent' }]}
       >
-        <AppText style={[styles.glyph, { color: look.text, opacity: active === false ? 0.45 : 1 }]}>{glyph}</AppText>
+        <AppText style={[styles.glyph, { color: look.text, opacity: active === false ? 0.45 : 1 }]} maxFontSizeMultiplier={1}>{glyph}</AppText>
       </Tap>
     </View>
   );
@@ -56,10 +60,10 @@ export function TopBar({ title, look, night, music, onBack, onNight, onMusic, on
     <View style={styles.top}>
       <View {...home}>
         <Tap onPress={onBack} accessibilityLabel={labels.back} testID="reader-back" hitSlop={6} style={[styles.back, { backgroundColor: look.chip }]}>
-          <AppText style={[styles.backText, { color: look.text }]} numberOfLines={1}>‹ {labels.back}</AppText>
+          <AppText style={[styles.backText, { color: look.text }]} numberOfLines={1} maxFontSizeMultiplier={1.4}>‹ {labels.back}</AppText>
         </Tap>
       </View>
-      <AppText style={[styles.title, { color: look.soft }]} numberOfLines={1}>{title}</AppText>
+      <AppText style={[styles.title, { color: look.soft }]} numberOfLines={1} maxFontSizeMultiplier={1.4}>{title}</AppText>
       <IconButton glyph="☾" label={night ? labels.day : labels.night} active={night} onPress={onNight} look={look} target="night" testID="reader-night" />
       <IconButton glyph="♪" label={music ? labels.musicOn : labels.musicOff} active={music} onPress={onMusic} look={look} target="music" testID="reader-music" />
       <IconButton glyph="↑" label={labels.hide} onPress={onHide} look={look} target="hide" testID="reader-hide" />
@@ -81,7 +85,7 @@ export function NavBar({ look, n, total, onPrev, onNext, labels, canPrev, canNex
     <View style={styles.nav}>
       <IconButton glyph="‹" label={labels.prev} onPress={onPrev} look={look} target="prev" testID="reader-prev" size={56}
         style={!canPrev && styles.hidden} />
-      <AppText style={[styles.count, { color: look.soft }]} accessibilityLabel={labels.page}>{n > 0 && n <= total ? `${n} / ${total}` : ''}</AppText>
+      <AppText style={[styles.count, { color: look.soft }]} accessibilityLabel={labels.page} maxFontSizeMultiplier={1.4}>{n > 0 && n <= total ? `${n} / ${total}` : ''}</AppText>
       <IconButton glyph="›" label={labels.next} onPress={onNext} look={look} target="next" testID="reader-next" size={56}
         style={!canNext && styles.hidden} />
     </View>

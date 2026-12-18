@@ -23,6 +23,7 @@ export type Target =
   | 'night' // the night-mode switch
   | 'music' // the music switch
   | 'hide' // the hide-the-menu arrow
+  | 'show' // the round show-the-menu button (in the empty strip while the bar is hidden; e2e checks its place)
   | 'goodnight' // the "Goodnight" card at the end
   | 'facts' // the true-facts button at the end
   | 'home' // the back-to-all-stories button

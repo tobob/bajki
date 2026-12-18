@@ -7,7 +7,10 @@
  *  - landscape (phones, iPad, the iPhone Duo's outer display): the picture on the left (up to 64 % of the width,
  *    16:10), the text column on the right;
  *  - night mode on by default (Bob 2026-12-10), the bar hidden on phones until the round button brings it back
- *    (remembered), swipe or tap the picture's edge to turn, crossfading pictures, a calm text fade;
+ *    (remembered; the button sits at the far right of a slim empty strip, never over the picture);
+ *  - turning like a calm e-book (src/reader/motion.ts): a swipe anywhere on the page, a double tap anywhere on the
+ *    page (one page on), a tap on the picture's outer quarters, the arrows; the picture crossfades (0.7 s ease-out)
+ *    and the text fades in (0.6 s ease-out after 0.1 s) as on the site, nothing slides; Reduce Motion: at once;
  *  - music (story, lullaby on the last pages) starts with the first tap, off with the switch; the screen stays awake.
  */
 import { useKeepAwake } from 'expo-keep-awake';
@@ -22,7 +25,7 @@ import Animated, {
   useFrameCallback,
   useReducedMotion,
   useSharedValue,
-  withSpring,
+  withSequence,
   withTiming,
   type SharedValue,
 } from 'react-native-reanimated';
@@ -38,17 +41,16 @@ import { remeasure, tourStep, useTarget, useTourStep } from '@/intro/tour';
 import { endScene } from '@/reader/end';
 import { Button, IconButton, NavBar, TopBar } from '@/reader/controls';
 import { FactsSheet } from '@/reader/FactsSheet';
-import { fitText, LINE_HEIGHT } from '@/reader/fit';
+import { fitText } from '@/reader/fit';
+import { DOUBLE_DELAY, EASE_OUT, edgeTap, follow, followDim, SETTLE_MS, swipeDir, TEXT_DELAY, TEXT_FADE } from '@/reader/motion';
+import { PageText } from '@/reader/PageText';
 import { StoryPicture } from '@/reader/StoryPicture';
 import { E2E, log, usePressable, useReport } from '@/e2e/probe';
 import { turn as turnFeel } from '@/feel';
 import { setSettings, useSettings } from '@/state/settings';
 
-/** a swipe turns the page past a quarter of the picture's width, or when flicked */
-const SWIPE_SHARE = 0.25;
-const FLICK = 650;
-/** the page settling back or arriving: soft, no bounce to speak of */
-const SETTLE = { damping: 22, stiffness: 180, mass: 0.9 };
+/** the slim strip that holds the round button while the bar is hidden (44 pt button + 4 pt above and below) */
+const STRIP = 52;
 
 export default function Read() {
   const { slug, at } = useLocalSearchParams<{ slug: string; at?: string }>();
@@ -110,8 +112,8 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
     return () => clearTimeout(id);
   }, [screen, width, height, barHidden, step]);
 
-  // ── the page follows the finger (UI thread): it slides with the swipe, the picture a little ahead of the text
-  // (parallax), fades as it leaves, and the next one springs in from the other side. Arrows and taps do the same.
+  // ── turning (src/reader/motion.ts): the picture crossfades (StoryPicture, UI thread) and the text fades in, as on
+  // the site; nothing slides. A swipe lets the page follow the finger a little (at most 24 pt) and drift back calmly.
   const drag = useSharedValue(0);
   const locked = useSharedValue(false);
   const canPrevSv = useSharedValue(false);
@@ -138,56 +140,48 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
       else prev();
     };
   });
-  const arrive = useCallback(
-    (dir: number) => {
+  /** turn one page (every way of turning ends here): a light haptic tick (if on), the calm crossfade */
+  const turn = useCallback(
+    (dir: number, how: string) => {
+      if ((dir > 0 && screen > N) || (dir < 0 && screen <= 0)) return;
       turnBy.current(dir);
       turnFeel();
-      log({ turn: dir });
+      log({ turn: dir, how });
       if (E2E)
         setTimeout(() => {
           const [n, ms, slow, max] = perf.get();
           if (n) log({ fps: Math.round((n! * 1000) / ms!), frames: n, slow, maxMs: Math.round(max!) });
           perf.set([0, 0, 0, 0]);
         }, 900);
-      if (reduced) return drag.set(0);
-      drag.set(dir * width * 0.22);
-      drag.set(withSpring(0, SETTLE));
     },
-    [drag, perf, reduced, width],
+    [perf, screen, N],
   );
-  const flip = useCallback(
-    (dir: number) => {
-      if ((dir > 0 && screen > N) || (dir < 0 && screen <= 0)) return;
-      if (reduced) return arrive(dir);
-      drag.set(
-        withTiming(-dir * width * 0.32, { duration: 170 }, (done) => {
-          if (done) scheduleOnRN(arrive, dir);
-        }),
-      );
-    },
-    [arrive, drag, reduced, screen, N, width],
-  );
+  const flip = useCallback((dir: number) => turn(dir, 'arrow'), [turn]);
+  /** a swipe that turned (the pan's worklet calls it): the page drifts back from where the finger left it */
+  const swiped = useCallback((dir: number) => turn(dir, 'swipe'), [turn]);
+  // e2e: the same handlers a swipe, a double tap and an edge tap call
+  usePressable('reader-swipe-next', () => {
+    swiped(1);
+    if (!reduced) drag.set(withSequence(withTiming(-60, { duration: 0 }), withTiming(0, { duration: SETTLE_MS, easing: EASE_OUT })));
+  });
+  usePressable('reader-swipe-prev', () => {
+    swiped(-1);
+    if (!reduced) drag.set(withSequence(withTiming(60, { duration: 0 }), withTiming(0, { duration: SETTLE_MS, easing: EASE_OUT })));
+  });
   // night and day cross-fade (0.7 s) instead of flipping
   const nightP = useSharedValue(night ? 1 : 0);
   useEffect(() => {
     nightP.set(reduced ? (night ? 1 : 0) : withTiming(night ? 1 : 0, { duration: 700 }));
   }, [night, reduced, nightP]);
   const rootStyle = useAnimatedStyle(() => ({ backgroundColor: interpolateColor(nightP.value, [0, 1], [READER.day.bg, READER.night.bg]) }));
-  const leave = (k: number) => {
-    'worklet';
-    const w = Math.max(1, widthSv.value);
-    return 1 - Math.min(1, Math.abs(drag.value) / (w * 0.45)) * 0.85 * k;
-  };
-  const picStyle = useAnimatedStyle(() => ({ transform: [{ translateX: drag.value }], opacity: leave(0.6) }));
-  const bodyStyle = useAnimatedStyle(() => ({ transform: [{ translateX: drag.value * 0.7 }], opacity: leave(1) }));
-  // e2e: the same turns a swipe makes
-  usePressable('reader-swipe-next', () => flip(1));
-  usePressable('reader-swipe-prev', () => flip(-1));
+  // the page follows the finger a little (the picture and its text together), dimming a touch
+  const followStyle = useAnimatedStyle(() => ({ transform: [{ translateX: follow(drag.value) }], opacity: followDim(drag.value) }));
 
   const scene = useMemo(() => (screen === 0 ? book.cover : screen > N ? endScene(book) : book.pages[screen - 1]!), [screen, book, N]);
 
   // ── layout ──────────────────────────────────────────────────────────────────────────────────────────────────
-  const barH = barHidden ? 0 : 56;
+  // the bar, or (hidden) a slim empty strip with the round button at its far right: never over the picture
+  const barH = barHidden ? STRIP : 56;
   const navH = screen > 0 && screen <= N ? 60 : 0;
   let pic: { w: number; h: number };
   let col: { w: number; h: number };
@@ -206,17 +200,27 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
     col = { w: width - insets.left - insets.right, h: height - insets.top - h - barH - navH - insets.bottom };
   }
 
-  // ── turning: swipe the picture, or tap its edges ────────────────────────────────────────────────────────────
-  const pan = usePagePan({ drag, locked, canPrevSv, canNextSv, widthSv, arrive });
-  const tap = useTapGesture({
-    runOnJS: true,
-    onActivate: (e) => {
-      if (tourStep()) return;
-      if (e.x > pic.w * 0.7) flip(1);
-      else if (e.x < pic.w * 0.3) flip(-1);
-    },
-  });
-  const gesture = useExclusiveGestures(pan, tap);
+  // ── gestures (the whole page: the picture and the text card; not the bars) ──────────────────────────────────
+  //  - a horizontal swipe anywhere on the page: left = next, right = back (vertical drags stay the text's scroll);
+  //  - a double tap anywhere on the page = next;
+  //  - a single tap on the picture's outer quarters: right = next, left = back (Bob's intro says so). It waits
+  //    DOUBLE_DELAY ms for a second tap, so a double tap is one turn, never two single taps.
+  //  - on the cover and the end card the text card has buttons: there only the swipe works on it.
+  const isPage = screen > 0 && screen <= N;
+  const edge = (x: number) => {
+    if (tourStep()) return;
+    const dir = edgeTap(x, pic.w);
+    if (dir) turn(dir, 'edge');
+  };
+  const double = () => {
+    if (!tourStep()) turn(1, 'double');
+  };
+  const picGesture = usePageGestures({ drag, locked, canPrevSv, canNextSv, widthSv, swiped, onDouble: double, onEdge: edge, doubleOn: true });
+  const bodyGesture = usePageGestures({ drag, locked, canPrevSv, canNextSv, widthSv, swiped, onDouble: double, doubleOn: isPage });
+  usePressable('reader-double-tap', double);
+  usePressable('reader-edge-next', () => edge(pic.w * 0.9));
+  usePressable('reader-edge-prev', () => edge(pic.w * 0.1));
+  usePressable('reader-edge-middle', () => edge(pic.w * 0.5));
   const picTarget = useTarget('picture');
 
   const labels = {
@@ -256,20 +260,30 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   const top = !barHidden ? (
     <TopBar title={title} look={look} night={night} music={settings.music} onBack={() => router.back()} onNight={toggleNight}
       onMusic={toggleMusic} onHide={() => setBar(true)} labels={labels} />
-  ) : null;
+  ) : (
+    <View style={styles.strip}>
+      <IconButton glyph="↓" label={ui.showBar} onPress={() => setBar(false)} look={look} filled target="show" testID="reader-show" size={44} />
+    </View>
+  );
   const nav = navH ? (
     <NavBar look={look} n={screen} total={N} canPrev={screen > 0} canNext={screen <= N} onPrev={() => flip(-1)} onNext={() => flip(1)}
       labels={{ prev: ui.prev, next: ui.next, page: fill(ui.page, { n: screen, total: N }) }} />
   ) : null;
-  const showBar = barHidden ? (
-    <IconButton glyph="↓" label={ui.showBar} onPress={() => setBar(false)} look={READER.night} testID="reader-show"
-      style={[styles.show, { top: insets.top + 8, right: insets.right + 10 }]} />
-  ) : null;
+  // the text (and the cover / end card) fades in like the site's `.bk-text-in`: 0.6 s ease-out after 0.1 s
+  const bodyIn = reduced ? undefined : FadeIn.duration(TEXT_FADE).delay(TEXT_DELAY).easing(EASE_OUT);
+  const bodyKey = screen === 0 ? 'cover' : screen > N ? 'end' : 'page';
+  const bodyView = (
+    <GestureDetector gesture={bodyGesture}>
+      <Animated.View style={[styles.flex, followStyle]} collapsable={false}>
+        <Animated.View key={bodyKey} entering={bodyIn} style={styles.flex}>{body}</Animated.View>
+      </Animated.View>
+    </GestureDetector>
+  );
 
   const picture = (
-    <GestureDetector gesture={gesture}>
+    <GestureDetector gesture={picGesture}>
       <View {...picTarget} style={{ width: pic.w, height: pic.h, overflow: 'hidden' }}>
-        <Animated.View style={picStyle}>
+        <Animated.View style={followStyle}>
           <StoryPicture book={book.slug} scene={scene} seed={screen + 1} width={pic.w} height={pic.h} still={reduced} paused={facts} />
         </Animated.View>
       </View>
@@ -295,7 +309,7 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
           {picture}
           <View style={[styles.col, { width: col.w + insets.right, paddingTop: insets.top, paddingBottom: insets.bottom, paddingRight: insets.right }]}>
             {top}
-            <Animated.View style={[styles.flex, bodyStyle]}>{body}</Animated.View>
+            {bodyView}
             {nav}
           </View>
         </View>
@@ -304,47 +318,12 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
           <View style={{ height: insets.top + barH, paddingTop: insets.top, paddingLeft: insets.left, paddingRight: insets.right, backgroundColor: look.bg }}>{top}</View>
           {picture}
           <View style={[styles.flex, { paddingLeft: insets.left, paddingRight: insets.right }]}>
-            <Animated.View style={[styles.flex, bodyStyle]}>{body}</Animated.View>
+            {bodyView}
             {nav}
           </View>
         </View>
       )}
-      {showBar}
       <FactsSheet open={facts} onClose={() => setFacts(false)} book={book} lang={lang} title={ui.facts} />
-    </Animated.View>
-  );
-}
-
-function PageText({ text, size, look, reduced, nightP, screen, onFit }: {
-  text: string;
-  screen: number;
-  size: number;
-  look: ReaderLook;
-  reduced: boolean;
-  nightP: SharedValue<number>;
-  /** how many points the text is taller than its card (0 = it fits without scrolling) */
-  onFit: (f: { page: number; over: number }) => void;
-}) {
-  const t = useTarget('text');
-  const box = useRef({ h: 0, c: 0 });
-  const fit = () => {
-    if (box.current.h && box.current.c) onFit({ page: screen, over: Math.max(0, Math.round(box.current.c - box.current.h)) });
-  };
-  const card = useAnimatedStyle(() => ({ backgroundColor: interpolateColor(nightP.value, [0, 1], [READER.day.card, READER.night.card]) }));
-  const ink = useAnimatedStyle(() => ({ color: interpolateColor(nightP.value, [0, 1], [READER.day.text, READER.night.text]) }));
-  return (
-    <Animated.View {...t} style={[styles.card, { borderColor: look.ring }, card]}>
-      <ScrollView contentContainerStyle={styles.cardBody} showsVerticalScrollIndicator={false}
-        onLayout={(e) => { box.current.h = e.nativeEvent.layout.height; fit(); }}
-        onContentSizeChange={(_, h) => { box.current.c = h; fit(); }}>
-        <Animated.Text
-          entering={reduced ? undefined : FadeIn.duration(700)}
-          style={[styles.text, { fontSize: size, lineHeight: size * LINE_HEIGHT }, ink]}
-          testID="reader-text"
-        >
-          {text}
-        </Animated.Text>
-      </ScrollView>
     </Animated.View>
   );
 }
@@ -408,49 +387,67 @@ const styles = StyleSheet.create({
   lead: { fontSize: 17, lineHeight: 25 },
   meta: { fontSize: 14, fontWeight: '600' },
   center: { textAlign: 'center' },
-  show: { position: 'absolute', backgroundColor: 'rgba(29, 25, 52, 0.55)', borderRadius: 28 },
+  strip: { height: STRIP, flexDirection: 'row', justifyContent: 'flex-end', alignItems: 'center', paddingHorizontal: 10 },
 });
 
 /**
- * The page's pan (UI-thread worklets). Outside the React Compiler ('use no memo'): compiled, the shared values the
- * worklets read were touched while the reader rendered (Reanimated's "Reading from value during render" warning).
+ * The page's gestures (UI-thread worklets for the pan): a horizontal swipe, a double tap and (on the picture) single
+ * taps on its edges. Exclusive, in this order: the swipe wins once the finger moves sideways; a single tap fires only
+ * after the double tap failed (DOUBLE_DELAY ms), so a double tap is exactly one turn. Outside the React Compiler
+ * ('use no memo'): compiled, the shared values the worklets read were touched while the reader rendered
+ * (Reanimated's "Reading from value during render" warning).
  */
-function usePagePan(o: {
+function usePageGestures(o: {
   drag: SharedValue<number>;
   locked: SharedValue<boolean>;
   canPrevSv: SharedValue<boolean>;
   canNextSv: SharedValue<boolean>;
   widthSv: SharedValue<number>;
-  arrive: (dir: number) => void;
+  swiped: (dir: number) => void;
+  onDouble: () => void;
+  onEdge?: (x: number) => void;
+  doubleOn: boolean;
 }) {
   'use no memo';
-  const { drag, locked, canPrevSv, canNextSv, widthSv, arrive } = o;
-  return usePanGesture({
-    activeOffsetX: [-14, 14],
-    failOffsetY: [-24, 24],
+  const { drag, locked, canPrevSv, canNextSv, widthSv, swiped, onDouble, onEdge, doubleOn } = o;
+  const pan = usePanGesture({
+    // sideways only: a vertical drag fails it at once (the text card's own scroll), one finger only (a palm, two
+    // little hands: nothing turns)
+    activeOffsetX: [-16, 16],
+    failOffsetY: [-14, 14],
+    maxPointers: 1,
     onUpdate: (e) => {
       'worklet';
       if (locked.value) return;
       const x = e.translationX;
-      // no page that way: it only gives a little (rubber band)
+      // no page that way: it barely gives
       const blocked = (x < 0 && !canNextSv.value) || (x > 0 && !canPrevSv.value);
-      drag.set(blocked ? x * 0.18 : x);
+      drag.set(blocked ? x * 0.3 : x);
     },
     onDeactivate: (e) => {
       'worklet';
       if (locked.value) return;
-      const w = Math.max(1, widthSv.value);
-      const dir = e.translationX < -w * SWIPE_SHARE || e.velocityX < -FLICK ? 1 : e.translationX > w * SWIPE_SHARE || e.velocityX > FLICK ? -1 : 0;
+      const dir = swipeDir(e.translationX, e.velocityX, widthSv.value);
       const ok = dir > 0 ? canNextSv.value : dir < 0 ? canPrevSv.value : false;
-      if (!ok) {
-        drag.set(withSpring(0, SETTLE));
-        return;
-      }
-      drag.set(
-        withTiming(-dir * w * 0.45, { duration: 160 }, (done) => {
-          if (done) scheduleOnRN(arrive, dir);
-        }),
-      );
+      if (ok) scheduleOnRN(swiped, dir);
+      // the page drifts back from where the finger left it (the new one crossfades in meanwhile): no spring
+      drag.set(withTiming(0, { duration: SETTLE_MS, easing: EASE_OUT }));
     },
   });
+  const twice = useTapGesture({
+    numberOfTaps: 2,
+    maxDelay: DOUBLE_DELAY,
+    maxDistance: 40,
+    enabled: doubleOn,
+    runOnJS: true,
+    onActivate: () => onDouble(),
+  });
+  const once = useTapGesture({
+    maxDuration: 400,
+    maxDistance: 14,
+    enabled: !!onEdge,
+    runOnJS: true,
+    onActivate: (e) => onEdge?.(e.x),
+  });
+  return useExclusiveGestures(pan, twice, once);
 }
