@@ -41,6 +41,11 @@ export default {
     "site.leaveIos": "我们将在应用外的浏览器（Safari）中打开 {url}。",
     "site.leaveAndroid": "我们将在应用外的浏览器中打开 {url}。",
     "site.open": "打开",
+    "site.update": "检查更新",
+    "site.version": "版本 {version}",
+    "site.storeTitle": "正在打开商店页面",
+    "site.storeIos": "我们将在应用外的 App Store 中打开 {url}。",
+    "site.storeAndroid": "我们将在应用外的 Google Play 中打开 {url}。",
   },
   numbers: ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"],
 } satisfies Locale;

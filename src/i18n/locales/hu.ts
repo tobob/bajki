@@ -41,6 +41,11 @@ export default {
     "site.leaveIos": "A(z) {url} oldalt a böngészőben (Safari) nyitjuk meg, az alkalmazáson kívül.",
     "site.leaveAndroid": "A(z) {url} oldalt a böngészőben nyitjuk meg, az alkalmazáson kívül.",
     "site.open": "Megnyitás",
+    "site.update": "Frissítések keresése",
+    "site.version": "Verzió: {version}",
+    "site.storeTitle": "Megnyitjuk az áruház oldalát",
+    "site.storeIos": "A(z) {url} oldalt az App Store-ban nyitjuk meg, az alkalmazáson kívül.",
+    "site.storeAndroid": "A(z) {url} oldalt a Google Playen nyitjuk meg, az alkalmazáson kívül.",
   },
   numbers: ["nulla", "egy", "kettő", "három", "négy", "öt", "hat", "hét", "nyolc", "kilenc"],
 } satisfies Locale;

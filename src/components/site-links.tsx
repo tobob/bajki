@@ -4,13 +4,18 @@
  * page opens in the browser, outside the app (Cancel / Open); only Open hands the address to the system browser
  * (Linking). The app itself still never connects to anything, and nothing is counted.
  *
+ * "Check for updates" (Bob 2026-12-18, instead of an update popup): the same notice, then this app's own store page
+ * (App Store / Google Play) with Linking. No version check over the network, no update SDK; the row only shows the
+ * installed version.
+ *
  * Site languages: the app pages exist in Polish and English (others 301 to English), the home page in all 17.
  *
  * DEV (iOS): `-bajkiSite <home|support|privacy|terms>` opens with that notice up (screenshots).
  *
- * testIDs: site-home, site-support, site-privacy, site-terms, site-notice, site-open, site-cancel.
+ * testIDs: site-home, site-support, site-privacy, site-terms, site-update, site-notice, site-open, site-cancel.
  */
 import { useState } from 'react';
+import Constants from 'expo-constants';
 import { Linking, Modal, Platform, Settings as IOSSettings, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/app-text';
@@ -26,6 +31,9 @@ export function siteUrls(lang: string) {
   const app = `${SITE}/${APP_PAGE_LANGS.includes(lang) ? lang : 'en'}/apps/bajki`;
   return { home: `${SITE}/${lang}/`, support: `${app}/support`, privacy: `${app}/privacy`, terms: `${app}/terms` };
 }
+
+/** this app's own store page (no tracking parameters) */
+const STORE_URL = Platform.OS === 'ios' ? 'https://apps.apple.com/app/id6848754363' : 'https://play.google.com/store/apps/details?id=com.tobob.bajki';
 
 const LINKS: { id: keyof ReturnType<typeof siteUrls>; key: Key }[] = [
   { id: 'home', key: 'site.home' },
@@ -43,6 +51,7 @@ export function SiteLinks() {
     return id && id in urls ? urls[id as keyof typeof urls] : null;
   });
   useReport('site', { notice: pending });
+  const store = pending === STORE_URL;
   const open = () => {
     const url = pending;
     setPending(null);
@@ -61,12 +70,19 @@ export function SiteLinks() {
           <AppText style={styles.linkArrow}>↗</AppText>
         </Tap>
       ))}
+      <Tap onPress={() => setPending(STORE_URL)} accessibilityRole="link" testID="site-update" scale={0.98} style={styles.link}>
+        <View style={styles.linkBody}>
+          <AppText style={styles.linkText}>{t('site.update')}</AppText>
+          <AppText style={styles.version}>{t('site.version', { version: Constants.expoConfig?.version ?? '' })}</AppText>
+        </View>
+        <AppText style={styles.linkArrow}>↗</AppText>
+      </Tap>
       <Modal visible={!!pending} transparent animationType="fade" onRequestClose={() => setPending(null)} supportedOrientations={['portrait', 'landscape']}>
         <View style={styles.backdrop}>
           <View style={styles.notice} testID="site-notice" accessibilityViewIsModal>
-            <AppText style={styles.h2} accessibilityRole="header">{t('site.leaveTitle')}</AppText>
+            <AppText style={styles.h2} accessibilityRole="header">{t(store ? 'site.storeTitle' : 'site.leaveTitle')}</AppText>
             <AppText style={styles.p}>
-              {t(Platform.OS === 'ios' ? 'site.leaveIos' : 'site.leaveAndroid', { url: (pending ?? '').replace(/^https:\/\//, '') })}
+              {t(store ? (Platform.OS === 'ios' ? 'site.storeIos' : 'site.storeAndroid') : Platform.OS === 'ios' ? 'site.leaveIos' : 'site.leaveAndroid', { url: (pending ?? '').replace(/^https:\/\//, '') })}
             </AppText>
             <View style={styles.row}>
               <Tap onPress={() => setPending(null)} testID="site-cancel" scale={0.97} style={[styles.button, styles.cancel]}>
@@ -89,6 +105,8 @@ const styles = StyleSheet.create({
   p: { color: NIGHT.soft, fontSize: 16, lineHeight: 23 },
   link: { minHeight: 48, flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 14, borderRadius: RADIUS.tile, backgroundColor: NIGHT.raised },
   linkText: { flex: 1, color: NIGHT.text, fontSize: 16, fontWeight: '700' },
+  linkBody: { flex: 1, paddingVertical: 6 },
+  version: { color: NIGHT.faint, fontSize: 14 },
   linkArrow: { color: NIGHT.faint, fontSize: 16, fontWeight: '700' },
   backdrop: { flex: 1, backgroundColor: 'rgba(20, 17, 39, 0.6)', justifyContent: 'center', padding: 24 },
   notice: { width: '100%', maxWidth: 460, alignSelf: 'center', backgroundColor: NIGHT.bg, borderRadius: RADIUS.card, padding: 22, gap: 12, borderWidth: 1, borderColor: NIGHT.line },

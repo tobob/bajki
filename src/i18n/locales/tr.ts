@@ -41,6 +41,11 @@ export default {
     "site.leaveIos": "{url} adresini uygulamanın dışında, tarayıcıda (Safari) açıyoruz.",
     "site.leaveAndroid": "{url} adresini uygulamanın dışında, tarayıcıda açıyoruz.",
     "site.open": "Aç",
+    "site.update": "Güncellemeleri denetle",
+    "site.version": "Sürüm {version}",
+    "site.storeTitle": "Mağaza sayfası açılıyor",
+    "site.storeIos": "{url} adresini uygulamanın dışında, App Store’da açıyoruz.",
+    "site.storeAndroid": "{url} adresini uygulamanın dışında, Google Play’de açıyoruz.",
   },
   numbers: ["sıfır", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"],
 } satisfies Locale;

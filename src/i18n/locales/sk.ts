@@ -41,6 +41,11 @@ export default {
     "site.leaveIos": "Otvárame {url} v prehliadači (Safari), mimo aplikácie.",
     "site.leaveAndroid": "Otvárame {url} v prehliadači, mimo aplikácie.",
     "site.open": "Otvoriť",
+    "site.update": "Skontrolovať aktualizácie",
+    "site.version": "Verzia {version}",
+    "site.storeTitle": "Otvárame stránku v obchode",
+    "site.storeIos": "Otvárame {url} v App Store, mimo aplikácie.",
+    "site.storeAndroid": "Otvárame {url} v Google Play, mimo aplikácie.",
   },
   numbers: ["nula", "jeden", "dva", "tri", "štyri", "päť", "šesť", "sedem", "osem", "deväť"],
 } satisfies Locale;

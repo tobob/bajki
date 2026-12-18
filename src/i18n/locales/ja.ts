@@ -41,6 +41,11 @@ export default {
     "site.leaveIos": "{url} をアプリの外のブラウザ（Safari）で開きます。",
     "site.leaveAndroid": "{url} をアプリの外のブラウザで開きます。",
     "site.open": "開く",
+    "site.update": "アップデートを確認",
+    "site.version": "バージョン {version}",
+    "site.storeTitle": "ストアのページを開きます",
+    "site.storeIos": "{url} をアプリの外の App Store で開きます。",
+    "site.storeAndroid": "{url} をアプリの外の Google Play で開きます。",
   },
   numbers: ["ゼロ", "いち", "に", "さん", "よん", "ご", "ろく", "なな", "はち", "きゅう"],
 } satisfies Locale;

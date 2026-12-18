@@ -41,6 +41,11 @@ export default {
     "site.leaveIos": "Deschidem {url} în browser (Safari), în afara aplicației.",
     "site.leaveAndroid": "Deschidem {url} în browser, în afara aplicației.",
     "site.open": "Deschide",
+    "site.update": "Caută actualizări",
+    "site.version": "Versiunea {version}",
+    "site.storeTitle": "Deschidem pagina din magazin",
+    "site.storeIos": "Deschidem {url} în App Store, în afara aplicației.",
+    "site.storeAndroid": "Deschidem {url} în Google Play, în afara aplicației.",
   },
   numbers: ["zero", "unu", "doi", "trei", "patru", "cinci", "șase", "șapte", "opt", "nouă"],
 } satisfies Locale;

@@ -41,6 +41,11 @@ export default {
     "site.leaveIos": "Otwieramy {url} w przeglądarce (Safari), poza aplikacją.",
     "site.leaveAndroid": "Otwieramy {url} w przeglądarce, poza aplikacją.",
     "site.open": "Otwórz",
+    "site.update": "Sprawdź aktualizacje",
+    "site.version": "Wersja {version}",
+    "site.storeTitle": "Otwieramy stronę w sklepie",
+    "site.storeIos": "Otwieramy {url} w App Store, poza aplikacją.",
+    "site.storeAndroid": "Otwieramy {url} w Google Play, poza aplikacją.",
   },
   numbers: ["zero", "jeden", "dwa", "trzy", "cztery", "pięć", "sześć", "siedem", "osiem", "dziewięć"],
 } satisfies Locale;
