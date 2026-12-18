@@ -110,7 +110,30 @@ AppState.addEventListener('change', (s) => {
 });
 
 // ── Bob's voice ────────────────────────────────────────────────────────────────────────────────────────────────
+// ONE player for every line, made once and never released, with keepAudioSessionActive. expo-audio switches the
+// audio session off 100 ms after a pause (of a player without that flag) when nothing is playing; a new player is
+// still loading then, so a fresh player per line went silent from some step on (Bob 2026-12-18: quiet after step 12).
 let voicePlayer: AudioPlayer | null = null;
+let voiceEnd: (() => void) | undefined;
+let speaking = false;
+
+function voice(): AudioPlayer {
+  if (!voicePlayer) {
+    const p = createAudioPlayer(null, { keepAudioSessionActive: true });
+    p.addListener('playbackStatusUpdate', (s) => {
+      if (s.didJustFinish && speaking) {
+        speaking = false;
+        duck = 1;
+        run();
+        const end = voiceEnd;
+        voiceEnd = undefined;
+        end?.();
+      }
+    });
+    voicePlayer = p;
+  }
+  return voicePlayer;
+}
 
 /** Speak one recorded line (fire and forget); stops the previous one; ducks the music meanwhile. */
 export function say(source: AudioSource | undefined, onEnd?: () => void): void {
@@ -118,34 +141,32 @@ export function say(source: AudioSource | undefined, onEnd?: () => void): void {
   if (!source) return;
   mode();
   try {
-    const p = createAudioPlayer(source);
-    voicePlayer = p;
+    const p = voice();
+    p.replace(source);
     p.volume = out(1);
+    voiceEnd = onEnd;
+    speaking = true;
     duck = UNDER_VOICE / VOLUME;
     run();
-    const sub = p.addListener('playbackStatusUpdate', (s) => {
-      if (s.didJustFinish) {
-        sub.remove();
-        if (voicePlayer === p) stopVoice();
-        onEnd?.();
-      }
-    });
     p.play();
   } catch {
+    speaking = false;
     duck = 1;
   }
 }
 
 export function stopVoice(): void {
-  const p = voicePlayer;
-  voicePlayer = null;
+  voiceEnd = undefined;
   duck = 1;
   run();
-  if (!p) return;
+  if (!speaking) return;
+  speaking = false;
   try {
-    p.pause();
-    p.release();
+    voicePlayer?.pause();
   } catch {
     // already gone
   }
 }
+
+/** for the e2e probe: the line Bob is saying right now is actually playing */
+export const voicePlaying = (): boolean => speaking && !!voicePlayer?.playing;

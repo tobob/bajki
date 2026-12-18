@@ -3,7 +3,9 @@
  * and reads the history). Each suite presses the real controls by testID (src/e2e/probe.ts) and checks what the
  * screens report. A suite ends with `done=ok`, or `fail=<why>` at the first broken expectation.
  */
+import { voicePlaying } from '@/audio';
 import { BOOK_LIST } from '@/content';
+import { VOICE } from '@/intro/voice';
 import { endTour, rectOf, tourStep } from '@/intro/tour';
 import { STEPS } from '@/intro/script';
 import { getSettings, setSettings } from '@/state/settings';
@@ -95,6 +97,11 @@ export const SUITES: Record<string, () => Promise<void>> = {
       }, 10000).catch(() => {
         throw new Fail(`${s.id}: Bob not on screen (${JSON.stringify(seen('bob') ?? null)})`);
       });
+      // and he speaks: the recorded line plays (Bob 2026-12-18: from step 12 on he went quiet)
+      if (VOICE[getSettings().lang ?? 'pl']?.[s.id] || VOICE.pl[s.id]) {
+        await until(`${s.id}: Bob's voice plays`, () => voicePlaying(), 5000);
+        log({ voice: s.id });
+      }
       // and alive: his frames change and the UI-thread clock runs (iPad 2026-12-17: he stood frozen)
       type Bob = { step: string; share: number; area: number; sig: number; clock: number; canvas: string };
       const b0 = seen('bob') as Bob;
