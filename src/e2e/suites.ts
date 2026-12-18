@@ -61,8 +61,8 @@ async function readThrough(slug: string, swipe: boolean) {
     const over = reader()!.over;
     log({ page: `${slug}:${i}`, over });
     expect(over <= 2, `${slug} page ${i}: the text is ${over} pt taller than its card`);
-    // alternate the turns: the arrow, a swipe
-    await tap(swipe && i % 2 ? 'reader-swipe-next' : 'reader-next');
+    // vary the turns: the arrow, a swipe, a double tap, a tap on the picture's right edge
+    await tap(swipe ? (['reader-next', 'reader-swipe-next', 'reader-double-tap', 'reader-edge-next'] as const)[i % 4]! : 'reader-next');
   }
   await until('the end card', () => reader()?.screen === N + 1);
   await until('the end buttons', () => canPress('reader-again') && canPress('reader-more'));
@@ -141,6 +141,85 @@ export const SUITES: Record<string, () => Promise<void>> = {
       await tap('reader-back');
       await atLibrary();
     }
+  },
+
+  /** the page's gestures (their handlers) and the round button's place: never over the picture */
+  async gestures() {
+    const slug = BOOK_LIST[0]!.slug;
+    await openBook(slug);
+    await tap('reader-start');
+    await until('page 1', () => reader()?.screen === 1);
+    // the bar hidden (phones' default): the round button sits in its own strip, above the picture, at the right
+    if (reader()!.bar) await tap('reader-hide');
+    await until('the bar hidden', () => !reader()!.bar);
+    await until('the round button measured', () => rectOf('show') && rectOf('picture'));
+    await wait(600);
+    const sh = rectOf('show')!;
+    const pic = rectOf('picture')!;
+    log({ show: sh, picture: pic });
+    if (!reader()!.landscape) expect(sh.y + sh.height <= pic.y + 0.5, `the round button (${sh.y}+${sh.height}) overlaps the picture (top ${pic.y})`);
+    else expect(sh.x >= pic.x + pic.width - 0.5, `the round button (x ${sh.x}) overlaps the picture (right ${pic.x + pic.width})`);
+    expect(sh.x + sh.width > pic.x + pic.width * 0.75 || reader()!.landscape, 'the round button is not at the far right');
+    // a double tap = exactly one page on
+    await tap('reader-double-tap');
+    await until('page 2 (double tap)', () => reader()?.screen === 2);
+    await wait(700);
+    expect(reader()!.screen === 2, `a double tap turned ${reader()!.screen - 1} pages`);
+    // the picture's middle does nothing, its edges turn
+    await tap('reader-edge-middle');
+    await wait(500);
+    expect(reader()!.screen === 2, 'a tap in the middle of the picture turned the page');
+    await tap('reader-edge-next');
+    await until('page 3 (right edge)', () => reader()?.screen === 3);
+    await tap('reader-edge-prev');
+    await until('page 2 (left edge)', () => reader()?.screen === 2);
+    await tap('reader-swipe-next');
+    await until('page 3 (swipe)', () => reader()?.screen === 3);
+    await tap('reader-swipe-prev');
+    await until('page 2 (swipe back)', () => reader()?.screen === 2);
+    // the text fits at the default font: no autoscroll
+    await wait(4200);
+    const t = seen('text') as { over: number; auto: string; y: number } | undefined;
+    expect(t && t.over <= 2 && t.auto === 'off' && t.y === 0, `the text scrolled though it fits (${JSON.stringify(t ?? null)})`);
+    log({ gestures: 'ok' });
+  },
+
+  /** a big system font (the runner sets the simulator's text size): the text overflows, autoscrolls after ~3.5 s, a touch stops it */
+  async overflow() {
+    const slug = BOOK_LIST[0]!.slug;
+    await openBook(slug);
+    await tap('reader-start');
+    const text = () => seen('text') as { screen: number; over: number; auto: string; y: number } | undefined;
+    // the longest of the first pages overflows for sure
+    let found = false;
+    for (let i = 1; i <= 6 && !found; i++) {
+      await until(`page ${i}`, () => reader()?.screen === i && text()?.screen === i);
+      await wait(400);
+      if ((text()?.over ?? 0) > 2) found = true;
+      else await tap('reader-next');
+    }
+    expect(found, `no page overflows with the big font (${JSON.stringify(text() ?? null)})`);
+    const t0 = text()!;
+    log({ overflow: t0.over, screen: t0.screen });
+    // nothing moves before ~3.5 s
+    await wait(2000);
+    expect(text()!.y === 0, `the autoscroll started too early (y ${text()!.y})`);
+    // then it moves down, slowly
+    await until('the autoscroll moves', () => text()!.y > 4, 5000);
+    const y1 = text()!.y;
+    await wait(1000);
+    const y2 = text()!.y;
+    log({ y1, y2, pace: y2 - y1 });
+    expect(y2 - y1 > 0 && y2 - y1 <= 25, `the autoscroll pace is ${y2 - y1} pt/s`);
+    // a touch stops it for this page
+    await tap('reader-text-touch');
+    const y3 = text()!.y;
+    await wait(1500);
+    expect(text()!.auto === 'stopped' && Math.abs(text()!.y - y3) <= 2, `the autoscroll went on after a touch (${y3} -> ${text()!.y})`);
+    // the next page starts from the top again
+    await tap('reader-next');
+    await until('next page from the top', () => text()?.screen === t0.screen + 1 && text()!.y === 0);
+    log({ autoscroll: 'ok' });
   },
 
   /** the reader's controls: the bar, night mode, music, hiding the bar, the facts and their gate */

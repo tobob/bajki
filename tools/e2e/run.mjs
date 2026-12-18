@@ -34,6 +34,8 @@ const SUITES = [
   { id: 'intro-skip', title: "Bob's intro skipped from the reader", launches: [{ args: { bajkiE2E: 'intro-skip', bajkiIntro: '' }, must: ['skipped=true'] }] },
   { id: 'books', title: 'every story: cover, every page (text fits), end card, back', timeout: 600, launches: [{ args: { bajkiE2E: 'books' }, must: ['end='] }] },
   { id: 'books-en', title: 'every story in English', timeout: 600, launches: [{ args: { bajkiE2E: 'books', bajkiLang: 'en' }, must: ['end='] }] },
+  { id: 'gestures', title: 'reader: double tap = one page, picture edges, swipes; the round button in its strip, off the picture', timeout: 120, launches: [{ args: { bajkiE2E: 'gestures', bajkiBar: '0' }, must: ['gestures=ok'] }] },
+  { id: 'overflow', title: 'a big system font: the text overflows, autoscrolls after ~3.5 s, a touch stops it', timeout: 150, size: 'accessibility-extra-extra-extra-large', launches: [{ args: { bajkiE2E: 'overflow' }, must: ['autoscroll=ok'] }] },
   { id: 'controls', title: 'reader: bar, night, music, hide, facts and their gate', timeout: 180, launches: [{ args: { bajkiE2E: 'controls' }, must: ['gateAnswer=wrong', 'openUrl='] }] },
   { id: 'gate', title: "grown-ups' gate: cancel, wrong, right; site link notice; language pl/en", timeout: 180, launches: [{ args: { bajkiE2E: 'gate' }, must: ['gateAnswer=wrong', 'gateAnswer=right', 'openUrl='] }] },
   { id: 'lang-en', title: 'language from the launch: English', launches: [{ args: { bajkiE2E: 'lang', bajkiLang: 'en' }, must: ['lang=en'] }] },
@@ -137,14 +139,21 @@ async function main() {
     const t0 = Date.now();
     let r = { ok: true };
     const logs = [];
-    for (let k = 0; k < s.launches.length && r.ok; k++) {
-      r = await runLaunch(s, s.launches[k], k);
-      logs.push(`${JSON.stringify(r.args)}\n${r.log ?? ''}`);
-    }
+    // a suite may need another system text size (Dynamic Type); it is set back afterwards
+    const size = s.size ? sh('xcrun', ['simctl', 'ui', udid, 'content_size']).trim() : null;
+    if (s.size) sh('xcrun', ['simctl', 'ui', udid, 'content_size', s.size]);
     try {
-      sh('xcrun', ['simctl', 'io', udid, 'screenshot', join(out, `${s.id}.png`)]);
-    } catch {
-      // no screenshot
+      for (let k = 0; k < s.launches.length && r.ok; k++) {
+        r = await runLaunch(s, s.launches[k], k);
+        logs.push(`${JSON.stringify(r.args)}\n${r.log ?? ''}`);
+      }
+      try {
+        sh('xcrun', ['simctl', 'io', udid, 'screenshot', join(out, `${s.id}.png`)]);
+      } catch {
+        // no screenshot
+      }
+    } finally {
+      if (size) sh('xcrun', ['simctl', 'ui', udid, 'content_size', size]);
     }
     writeFileSync(join(out, `${s.id}.log`), logs.join('\n'));
     const secs = Math.round((Date.now() - t0) / 1000);
