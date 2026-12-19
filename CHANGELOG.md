@@ -5,6 +5,11 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 `store/whats-new.json`.
 
 ## [Unreleased]
+### Added
+- Nine new stories from pastelki.club: 14 stories in the app now.
+- Grown-ups area: "Check for updates" opens the app's store page (after a notice).
+- Bob's intro voice no longer goes quiet in the middle of the tour.
+
 
 ### Fixed
 - Gentler page turns: the picture and the text fade softly instead of sliding. Turn pages by swiping anywhere on the page or with a double tap. The menu button no longer covers the picture. Story text is justified, and with a large system text size it scrolls slowly by itself.
