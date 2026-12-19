@@ -44,10 +44,13 @@ import { FactsSheet } from '@/reader/FactsSheet';
 import { fitText } from '@/reader/fit';
 import { DOUBLE_DELAY, EASE_OUT, edgeTap, follow, followDim, SETTLE_MS, swipeDir, TEXT_DELAY, TEXT_FADE } from '@/reader/motion';
 import { PageText } from '@/reader/PageText';
-import { StoryPicture } from '@/reader/StoryPicture';
-import { E2E, log, usePressable, useReport } from '@/e2e/probe';
+import { markTurn, StoryPicture } from '@/reader/StoryPicture';
+import { E2E, log, probeMode, usePressable, useReport } from '@/e2e/probe';
 import { turn as turnFeel } from '@/feel';
-import { setSettings, useSettings } from '@/state/settings';
+import { rememberQuietly, setSettings, useSettings } from '@/state/settings';
+
+/** the text card's fit only matters to the e2e report: no re-render for it in a real reader (mid-fade) */
+const noFit = () => {};
 
 /** the slim strip that holds the round button while the bar is hidden (44 pt button + 4 pt above and below) */
 const STRIP = 52;
@@ -92,7 +95,8 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
     (to: number) => {
       const s = Math.max(0, Math.min(N + 1, to));
       setScreen(s);
-      setSettings((x) => ({ ...x, place: { ...x.place, [book.slug]: s <= N ? s : 0 } }));
+      // the place: remembered quietly (no screen re-renders for it, nothing written mid-fade)
+      rememberQuietly((x) => ({ ...x, place: { ...x.place, [book.slug]: s <= N ? s : 0 } }));
       started.current = true;
       if (s > 0) music(s >= N ? 'lullaby' : 'story');
     },
@@ -144,6 +148,7 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   const turn = useCallback(
     (dir: number, how: string) => {
       if ((dir > 0 && screen > N) || (dir < 0 && screen <= 0)) return;
+      if (E2E) markTurn();
       turnBy.current(dir);
       turnFeel();
       log({ turn: dir, how });
@@ -218,6 +223,24 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   const picGesture = usePageGestures({ drag, locked, canPrevSv, canNextSv, widthSv, swiped, onDouble: double, onEdge: edge, doubleOn: true });
   const bodyGesture = usePageGestures({ drag, locked, canPrevSv, canNextSv, widthSv, swiped, onDouble: double, doubleOn: isPage });
   usePressable('reader-double-tap', double);
+  // e2e: a finger's pan on the same shared value and the same release rule as the pan's worklet (partial,
+  // cancelled, flicked), since the suites cannot touch
+  const simPan = (path: number[], vx: number) => {
+    let t = 0;
+    for (const x of path) {
+      setTimeout(() => drag.set(withTiming(x, { duration: 60 })), t);
+      t += 70;
+    }
+    setTimeout(() => {
+      const dx = path[path.length - 1] ?? 0;
+      const dir = swipeDir(dx, vx, width);
+      if ((dir > 0 && screen <= N) || (dir < 0 && screen > 0)) swiped(dir);
+      drag.set(withTiming(0, { duration: SETTLE_MS, easing: EASE_OUT }));
+    }, t);
+  };
+  usePressable('reader-pan-partial', () => simPan([-20, -40, -50], 0));
+  usePressable('reader-pan-cancelled', () => simPan([-60, -140, -90, -20], 100));
+  usePressable('reader-pan-flick', () => simPan([-30, -60], -1400));
   usePressable('reader-edge-next', () => edge(pic.w * 0.9));
   usePressable('reader-edge-prev', () => edge(pic.w * 0.1));
   usePressable('reader-edge-middle', () => edge(pic.w * 0.5));
@@ -254,7 +277,7 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
       );
     const text = textOf(book.pages[screen - 1]!.text, lang);
     const size = fitText(text, cardW - textPad * 2, cardH - textPad * 2, 14.5, maxSize);
-    return <PageText key={screen} text={text} size={size} look={look} reduced={reduced} nightP={nightP} screen={screen} onFit={setOverflow} />;
+    return <PageText key={screen} text={text} size={size} look={look} reduced={reduced} nightP={nightP} screen={screen} onFit={E2E && !probeMode.quiet ? setOverflow : noFit} />;
   })();
 
   const top = !barHidden ? (
@@ -284,7 +307,7 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
     <GestureDetector gesture={picGesture}>
       <View {...picTarget} style={{ width: pic.w, height: pic.h, overflow: 'hidden' }}>
         <Animated.View style={followStyle}>
-          <StoryPicture book={book.slug} scene={scene} seed={screen + 1} width={pic.w} height={pic.h} still={reduced} paused={facts} />
+          <StoryPicture book={book.slug} scene={scene} seed={screen + 1} width={pic.w} height={pic.h} still={reduced} paused={facts} probe />
         </Animated.View>
       </View>
     </GestureDetector>
