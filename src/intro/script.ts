@@ -8,6 +8,7 @@
  * {read} {start} {goodnight}: the reader's own button labels in that language (content/ui.json), so Bob always
  * names the button the way it is written on screen.
  * STATUS: draft, waiting for Bob's (the human's) approval, per Pastelki rules. No em dash anywhere.
+ * Approved by Bob: hello/swipe/bye (2026-12-17); the new double-tap `swipe` line and its pl/en recordings (2026-12-19).
  */
 
 /** where the step happens and what it points at */
