@@ -64,7 +64,7 @@
         "supportUrl": "https://pastelki.club/pl/apps/bajki/support",
         "privacyPolicyUrl": "https://pastelki.club/pl/apps/bajki/privacy",
         "marketingUrl": "https://pastelki.club/pl/apps/bajki?utm_source=bajki&utm_medium=appstore",
-        "releaseNotes": "Dziewięć nowych bajek: teraz jest ich 14. Spokojniejsze przewracanie stron: przesuń palcem albo stuknij dwa razy. Tekst ładnie wyrównany, a przy dużej czcionce sam powoli się przewija."
+        "releaseNotes": "Płynniejsze przewracanie stron, a ruchomy obrazek nie zatrzymuje się po przesunięciu palcem ani szybkim przewracaniu."
       },
       "en-US": {
         "title": "Pastelki Bedtime Stories",
@@ -86,7 +86,7 @@
         "supportUrl": "https://pastelki.club/en/apps/bajki/support",
         "privacyPolicyUrl": "https://pastelki.club/en/apps/bajki/privacy",
         "marketingUrl": "https://pastelki.club/en/apps/bajki?utm_source=bajki&utm_medium=appstore",
-        "releaseNotes": "Nine new stories: 14 in all. Calmer page turns: swipe or double tap. Neatly justified text that scrolls slowly by itself with a large font size."
+        "releaseNotes": "Smoother page turns, and the moving picture keeps going after a swipe or a quick turn."
       },
       "en-GB": {
         "title": "Pastelki Bedtime Stories",
@@ -108,7 +108,7 @@
         "supportUrl": "https://pastelki.club/en/apps/bajki/support",
         "privacyPolicyUrl": "https://pastelki.club/en/apps/bajki/privacy",
         "marketingUrl": "https://pastelki.club/en/apps/bajki?utm_source=bajki&utm_medium=appstore",
-        "releaseNotes": "Nine new stories: 14 in all. Calmer page turns: swipe or double tap. Neatly justified text that scrolls slowly by itself with a large font size."
+        "releaseNotes": "Smoother page turns, and the moving picture keeps going after a swipe or a quick turn."
       }
     }
   }

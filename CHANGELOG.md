@@ -6,6 +6,8 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+## [1.0.3] - 2026-12-19
+
 ### Fixed
 - The moving picture no longer stops after swiping or turning pages quickly, and page turns are smoother.
 

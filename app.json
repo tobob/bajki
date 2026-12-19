@@ -2,7 +2,7 @@
   "expo": {
     "name": "Bajki do czytania",
     "slug": "bajki",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "orientation": "default",
     "icon": "./assets/images/icon.png",
     "scheme": "bajki",
