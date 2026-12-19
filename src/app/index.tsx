@@ -5,12 +5,13 @@
  * Follows night mode like the reader (night by default).
  */
 import { router, useFocusEffect, type Href } from 'expo-router';
-import { useCallback, useEffect, useRef } from 'react';
-import { ScrollView, StyleSheet, View, useWindowDimensions, type ScrollViewInstance } from 'react-native';
-import Animated, { Easing, FadeInDown, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withRepeat, withTiming } from 'react-native-reanimated';
+import { useCallback, useContext, useEffect, useRef, useState } from 'react';
+import { ScrollView, StyleSheet, View, useWindowDimensions, type ScrollViewInstance, type ViewStyle } from 'react-native';
+import Animated, { Easing, FadeInDown, useAnimatedStyle, useFrameCallback, useReducedMotion, useSharedValue } from 'react-native-reanimated';
 
 import { AppText } from '@/components/app-text';
 import { Tap } from '@/components/tap';
+import { BreathClock, CoverViewport, CoverViewportContext, useWatchCover, type CoverNode } from '@/components/cover-viewport';
 import { useAppInsets } from '@/components/insets';
 import { READER, RADIUS, type ReaderLook } from '@/constants/ui';
 import { sections, textOf, type AppBook } from '@/content';
@@ -34,16 +35,30 @@ export default function Library() {
   const { step } = useTourStep();
   const focused = useRef(true);
   const scroll = useRef<ScrollViewInstance>(null);
+  const [viewport] = useState(() => new CoverViewport());
+  // one shared breathing clock for every cover (see Card), ticking at 20 Hz while a cover is in view
+  const clock = useSharedValue(0);
+  const lastTick = useSharedValue(-1000);
+  const tick = useFrameCallback((f) => {
+    if (f.timeSinceFirstFrame - lastTick.get() < TICK_MS) return;
+    lastTick.set(f.timeSinceFirstFrame);
+    clock.set(f.timeSinceFirstFrame);
+  }, false);
+  useEffect(() => {
+    viewport.listen((busy) => tick.setActive(busy));
+  }, [viewport, tick]);
 
   useFocusEffect(
     useCallback(() => {
       focused.current = true;
+      viewport.setActive(true);
       const id = setTimeout(remeasure, 400);
       return () => {
         focused.current = false;
+        viewport.setActive(false);
         clearTimeout(id);
       };
-    }, []),
+    }, [viewport]),
   );
   // the first launch: Bob introduces himself
   useEffect(() => {
@@ -81,7 +96,9 @@ export default function Library() {
 
   return (
     <View style={[styles.root, { backgroundColor: look.bg }]} testID="library">
-      <ScrollView ref={scroll} contentContainerStyle={{ paddingTop: insets.top + 8, paddingBottom: insets.bottom + 28, paddingLeft: insets.left + pad, paddingRight: insets.right + pad, gap: 18 }}
+      <CoverViewportContext.Provider value={viewport}>
+      <BreathClock.Provider value={clock}>
+      <ScrollView ref={scroll} scrollEventThrottle={100} onScroll={() => viewport.update()} contentContainerStyle={{ paddingTop: insets.top + 8, paddingBottom: insets.bottom + 28, paddingLeft: insets.left + pad, paddingRight: insets.right + pad, gap: 18 }}
         onMomentumScrollEnd={remeasure} onScrollEndDrag={remeasure}>
         <View style={styles.head}>
           <View style={styles.flex}>
@@ -112,6 +129,8 @@ export default function Library() {
           <AppText style={[styles.small, { color: look.soft }]}>{t('about.promise')}</AppText>
         </View>
       </ScrollView>
+      </BreathClock.Provider>
+      </CoverViewportContext.Provider>
     </View>
   );
 }
@@ -126,6 +145,8 @@ function Section({ title, look, shelf, children }: { title: string | null; look:
   );
 }
 
+const TICK_MS = 50;
+
 function Card({ book, width, look, lang, ui, target, order }: {
   book: AppBook;
   width: number;
@@ -136,13 +157,24 @@ function Card({ book, width, look, lang, ui, target, order }: {
   order: number;
 }) {
   const reduced = useReducedMotion();
-  // the cover breathes very gently (a 1 % swell over 7 s, each card in its own phase), on the UI thread
-  const breath = useSharedValue(0);
-  useEffect(() => {
-    if (reduced) return;
-    breath.set(withDelay(order * 900, withRepeat(withTiming(1, { duration: 3500, easing: Easing.inOut(Easing.sin) }), -1, true)));
-  }, [reduced, order, breath]);
-  const swell = useAnimatedStyle(() => ({ transform: [{ scale: 1.012 + 0.012 * breath.value }, { translateY: -2 * breath.value }] }));
+  // The cover breathes very gently (a 1 % swell over 7 s, each card in its own phase). One animation per cover meant a
+  // ShadowTree commit per cover per frame, also for covers far off screen: now one shared clock (ticking at 20 Hz,
+  // far finer than a 1 % swell shows) drives every cover, and only a cover in view moves (cover-viewport.ts).
+  const clock = useContext(BreathClock);
+  const on = useSharedValue(false);
+  const lastStyle = useSharedValue<ViewStyle | null>(null);
+  const cover = useRef<CoverNode>(null);
+  useWatchCover({ ref: cover, set: (v) => on.set(v) });
+  const swell = useAnimatedStyle(() => {
+    const keep = lastStyle.get();
+    if (reduced || !clock || (!on.get() && keep)) return keep ?? { transform: [{ scale: 1.012 }, { translateY: 0 }] };
+    // the former withRepeat(withTiming(1, 3500 ms, Easing.inOut(Easing.sin)), -1, reverse), after a delay of order × 0.9 s
+    const u = Math.max(0, (clock.get() - order * 900) / 3500) % 2;
+    const b = 0.5 - 0.5 * Math.cos(Math.PI * (u < 1 ? u : 2 - u));
+    const style: ViewStyle = { transform: [{ scale: 1.012 + 0.012 * b }, { translateY: -2 * b }] };
+    lastStyle.set(style);
+    return style;
+  });
   const h = Math.round(width / 1.6);
   const open = () => router.push(`/read/${book.slug}`);
   const meta = [book.minutes ? fill(ui.minutes, { n: book.minutes }) : null, fill(ui.pages, { n: book.pages.length })].filter(Boolean).join(' · ');
@@ -153,7 +185,7 @@ function Card({ book, width, look, lang, ui, target, order }: {
       testID={`card-${book.slug}`}
     >
       <Tap onPress={open} accessibilityRole="imagebutton" accessibilityLabel={textOf(book.title, lang)} scale={0.98} testID={`cover-${book.slug}`}>
-        <View style={{ width, height: h, overflow: 'hidden' }}>
+        <View ref={cover} style={{ width, height: h, overflow: 'hidden' }}>
           <Animated.View style={swell}>
             <StoryPicture book={book.slug} scene={book.cover} seed={1} width={width} height={h} still />
           </Animated.View>
