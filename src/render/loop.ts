@@ -3,7 +3,8 @@
  * recorded into an SkPicture that a `<Canvas><Picture picture={sv} /></Canvas>` shows. The loop runs on the JS
  * thread with requestAnimationFrame; it stops while the app is in the background or `paused`, and with `still`
  * (reduced motion) or `paused` it draws one frame only, with t = -1 (the draw picks its still moment). `version`
- * restarts the loop (a new page).
+ * restarts the loop (a new page). A frame that throws is skipped (never the loop), and a watchdog restarts the frame
+ * chain if no frame came for a second while the app is in front.
  */
 import { useEffect, useInsertionEffect, useRef } from 'react';
 import { AppState } from 'react-native';
@@ -11,6 +12,8 @@ import { useSharedValue, type SharedValue } from 'react-native-reanimated';
 import { Skia, type SkCanvas, type SkPicture } from 'react-native-skia';
 
 const FRAME_MS = 1000 / 30;
+/** how long a replaced frame is kept before it is freed (far beyond any UI-thread lag) */
+const RETAIN_MS = 3000;
 
 export type Draw = (c: SkCanvas, t: number) => void;
 
@@ -30,16 +33,28 @@ export function useSkiaLoop(draw: Draw, w: number, h: number, opts: { still?: bo
 
   useEffect(() => {
     if (w < 1 || h < 1) return;
-    const old: SkPicture[] = [];
+    const old: [SkPicture, number][] = [];
     const bounds = Skia.XYWHRect(0, 0, w, h);
+    let drawnAt = performance.now();
     const frame = (t: number) => {
+      drawnAt = performance.now();
       const rec = Skia.PictureRecorder();
-      drawRef.current(rec.beginRecording(bounds), t);
+      try {
+        drawRef.current(rec.beginRecording(bounds), t);
+      } catch (e) {
+        // a frame that failed to draw must never stop the picture: show what was drawn, try again next frame
+        if (__DEV__) console.warn('picture frame failed', e);
+      }
       const p = rec.finishRecordingAsPicture();
       picture.value = p;
-      // the UI thread may still show the last two; older ones go
-      old.push(p);
-      while (old.length > 3) old.shift()?.dispose?.();
+      // Old frames are freed late, never while the UI thread may still read them. The Canvas reads this shared value
+      // on the UI thread, which can lag the JS loop (a busy UI frame, a page's fade, a gesture): a frame disposed
+      // three frames later was sometimes still the one it read ("Attempted to access a disposed object"), the
+      // Canvas kept the property unset and the picture stood still (Bob, 1.0.2). Now a frame goes RETAIN_MS after
+      // it was replaced, and a stopped loop leaves its frames to the garbage collector.
+      old.push([p, performance.now()]);
+      const cut = performance.now() - RETAIN_MS;
+      while (old.length > 1 && old[1]![1] < cut) old.shift()![0].dispose?.();
     };
     if (still || paused) {
       frame(-1);
@@ -61,6 +76,13 @@ export function useSkiaLoop(draw: Draw, w: number, h: number, opts: { still?: bo
     };
     frame(0);
     raf = requestAnimationFrame(tick);
+    // watchdog: the frame chain must never die quietly (a lost animation frame, a stall); restart it if it did
+    const watch = setInterval(() => {
+      if (!active || performance.now() - drawnAt < 1000) return;
+      cancelAnimationFrame(raf);
+      last = 0;
+      raf = requestAnimationFrame(tick);
+    }, 1000);
     const sub = AppState.addEventListener('change', (s) => {
       const on = s !== 'background';
       if (on === active) return;
@@ -71,6 +93,7 @@ export function useSkiaLoop(draw: Draw, w: number, h: number, opts: { still?: bo
     });
     return () => {
       cancelAnimationFrame(raf);
+      clearInterval(watch);
       sub.remove();
     };
   }, [w, h, still, paused, picture, version]);
