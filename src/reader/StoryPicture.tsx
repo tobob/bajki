@@ -10,9 +10,13 @@
  *  - the JS side never reads the overlay's shared values back (that is a blocking call to the UI thread): it keeps
  *    its own copy and computes the fade's opacity from its start time. A freeze that fails means no fade, never a
  *    stuck picture (Bob 1.0.2: after a swipe the picture stood still).
+ *  - the new page's first frame is drawn in the same commit (the loop's `kick`), not at the loop's next tick, so the
+ *    fade starts right away;
+ *  - the neighbouring pages (`ahead`: the reader passes the page before and after) are built while the reader rests
+ *    (after the fade), so a turn finds its page ready (no SVG parsing, scenery or project set-up at turn time).
  * Reduced motion: the still frame at STILL_T, no crossfade.
  */
-import { useEffect, useInsertionEffect, useMemo, useRef } from 'react';
+import { useCallback, useEffect, useInsertionEffect, useLayoutEffect, useMemo, useRef } from 'react';
 import { StyleSheet, View } from 'react-native';
 import { Easing, useFrameCallback, withTiming, useSharedValue } from 'react-native-reanimated';
 import { Canvas, Group, Picture, Skia, type SkPicture } from 'react-native-skia';
@@ -33,6 +37,16 @@ const layerPaint = Skia.Paint();
 
 interface Shown { page: PageRenderer; born: number }
 
+/**
+ * Pages built ahead (the neighbours of the page on screen), by book and seed. A page is taken out when it is shown
+ * (never shared: a renderer keeps its particles' state), and only the current neighbours are kept.
+ */
+const ahead = new Map<string, PageRenderer>();
+const aheadKey = (book: string, seed: number) => `${book}#${seed}`;
+/** after a turn the neighbours are built once the fade is over (the reader rests), one at a time */
+const AHEAD_AFTER = PICTURE_FADE + 150;
+const AHEAD_GAP = 120;
+
 /** CSS ease-out on the JS side (the overlay's opacity at a given moment, without asking the UI thread) */
 const easeOut = Easing.bezierFn(0, 0, 0.58, 1);
 
@@ -42,7 +56,7 @@ export const markTurn = () => {
   turnAt = performance.now();
 };
 
-export function StoryPicture({ book, scene, seed, width, height, still, paused, probe }: {
+export function StoryPicture({ book, scene, seed, width, height, still, paused, probe, near }: {
   book: string;
   scene: BookScene;
   /** the screen's number: the scenery's seed, like the site's page index */
@@ -53,9 +67,41 @@ export function StoryPicture({ book, scene, seed, width, height, still, paused, 
   paused?: boolean;
   /** e2e: report this picture's state (the reader's, not the library's covers) */
   probe?: boolean;
+  /** the pages a turn can bring next (the same scene objects the reader will pass), built ahead while it rests */
+  near?: { scene: BookScene; seed: number }[];
 }) {
   const art = useMemo(() => bookArt(book), [book]);
-  const page = useMemo(() => new PageRenderer(scene, art, seed), [scene, art, seed]);
+  const page = useMemo(() => {
+    const k = aheadKey(book, seed);
+    const ready = ahead.get(k);
+    if (ready && ready.scene === scene) {
+      ahead.delete(k);
+      return ready;
+    }
+    return new PageRenderer(scene, art, seed);
+  }, [book, scene, art, seed]);
+  // build the neighbours ahead, after this page's fade (a burst of turns cancels them: nothing piles up)
+  useEffect(() => {
+    const list = near ?? [];
+    const want = new Set(list.map((n) => aheadKey(book, n.seed)));
+    for (const k of [...ahead.keys()]) if (!want.has(k)) ahead.delete(k);
+    const ids: ReturnType<typeof setTimeout>[] = [];
+    let i = 0;
+    for (const n of list) {
+      const k = aheadKey(book, n.seed);
+      if (ahead.get(k)?.scene === n.scene) continue;
+      ids.push(
+        setTimeout(() => {
+          try {
+            ahead.set(k, new PageRenderer(n.scene, art, n.seed));
+          } catch {
+            // built at turn time instead
+          }
+        }, AHEAD_AFTER + AHEAD_GAP * i++),
+      );
+    }
+    return () => ids.forEach(clearTimeout);
+  }, [book, art, page, near]);
   // a page is born at the loop time it arrived; the previous one is frozen over it and fades out
   const shown = useRef<{ cur: Shown | null; t: number }>({ cur: null, t: 0 });
   // e2e: UI-thread frames while the overlay fades ([frames, ms, frames over 20 ms, longest ms]), JS loop gaps
@@ -158,13 +204,22 @@ export function StoryPicture({ book, scene, seed, width, height, still, paused, 
       }, PICTURE_FADE + 150);
     }
   };
-  // the leaving page is frozen as the new page commits (not a loop tick later) (not a loop tick later): the leaving page is frozen right here
+  // the leaving page is frozen as the new page commits (not a loop tick later)
   useInsertionEffect(() => {
     const s = shown.current;
     if (s.cur?.page === page) return;
     const prev = s.cur;
     shown.current = { ...s, cur: { page, born: -1 } };
     if (prev && !still && !paused && prev.born >= 0) freeze(prev);
+  }, [page]);
+
+  // the new page draws its first frame now (in this commit), so the frozen one starts fading at once
+  const kick = useRef<(() => void) | null>(null);
+  const setKick = useCallback((now: (() => void) | null) => {
+    kick.current = now;
+  }, []);
+  useLayoutEffect(() => {
+    if (fade.current.waiting) kick.current?.();
   }, [page]);
 
   const picture = useSkiaLoop(
@@ -190,7 +245,7 @@ export function StoryPicture({ book, scene, seed, width, height, still, paused, 
     },
     width,
     height,
-    { still, paused, version: still || paused ? page : undefined },
+    { still, paused, version: still || paused ? page : undefined, kick: setKick },
   );
 
   // ── e2e (DEV): is the picture alive, and how smooth was the last fade ──────────────────────────────────────────

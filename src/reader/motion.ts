@@ -45,16 +45,8 @@ export function swipeDir(dx: number, vx: number, width: number): -1 | 0 | 1 {
   return 0;
 }
 
-/** a single tap on the picture: its outer quarters turn (left = back, right = on), the middle does nothing */
-export const EDGE_SHARE = 0.25;
-export function edgeTap(x: number, width: number): -1 | 0 | 1 {
-  if (width <= 0) return 0;
-  if (x > width * (1 - EDGE_SHARE)) return 1;
-  if (x < width * EDGE_SHARE) return -1;
-  return 0;
-}
-
-/** taps: a double tap is two taps within DOUBLE_DELAY ms, a single tap waits that long for a second one */
+/** a double tap (one page on) is two taps within DOUBLE_DELAY ms; a single tap never turns (Bob 2026-12-19: little
+ * hands tap the picture all the time), so nothing waits for a second tap */
 export const DOUBLE_DELAY = 280;
 
 /**

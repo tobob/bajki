@@ -2,7 +2,7 @@ import { describe, expect, it, jest } from '@jest/globals';
 
 jest.mock('react-native-reanimated', () => ({ Easing: { bezier: () => (t: number) => t } }));
 
-import { autoscrollMs, edgeTap, follow, FOLLOW_MAX, followDim, SCROLL_MAX, swipeDir } from '@/reader/motion';
+import { autoscrollMs, follow, FOLLOW_MAX, followDim, SCROLL_MAX, swipeDir } from '@/reader/motion';
 
 describe('page motion', () => {
   it('lets the page follow the finger only a little, ever softer', () => {
@@ -18,12 +18,6 @@ describe('page motion', () => {
     expect(swipeDir(-30, -2000, 400)).toBe(0); // a fast twitch of 30 pt
     expect(swipeDir(-50, -900, 400)).toBe(1);
     expect(swipeDir(-50, 0, 400)).toBe(0);
-  });
-  it('turns on the picture edges only (quarters), not in the middle', () => {
-    expect(edgeTap(390, 400)).toBe(1);
-    expect(edgeTap(10, 400)).toBe(-1);
-    expect(edgeTap(200, 400)).toBe(0);
-    expect(edgeTap(110, 400)).toBe(0);
   });
   it('autoscrolls only an overflowing text, never faster than reading aloud allows', () => {
     expect(autoscrollMs(0, 500, 200)).toBe(0);

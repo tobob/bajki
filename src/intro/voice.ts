@@ -39,4 +39,4 @@ export const VOICE: Record<string, Record<string, AudioSource>> = {
   },
 };
 
-export const VOICE_MS: Record<string, Record<string, number>> = {"pl": {"hello": 6410, "shelf": 4070, "pick": 4260, "cover": 4010, "read": 3180, "arrows": 5430, "trip": 4510, "swipe": 6160, "night": 6480, "music": 2830, "hide": 3810, "end": 4700, "facts": 3500, "home": 3690, "bye": 5650}, "en": {"hello": 5370, "shelf": 4300, "pick": 3940, "cover": 3170, "read": 3550, "arrows": 5870, "trip": 4240, "swipe": 4830, "night": 5490, "music": 2720, "hide": 3680, "end": 4610, "facts": 3420, "home": 3940, "bye": 4560}};
+export const VOICE_MS: Record<string, Record<string, number>> = {"pl": {"hello": 6410, "shelf": 4070, "pick": 4260, "cover": 4010, "read": 3180, "arrows": 5430, "trip": 4510, "swipe": 5860, "night": 6480, "music": 2830, "hide": 3810, "end": 4700, "facts": 3500, "home": 3690, "bye": 5650}, "en": {"hello": 5370, "shelf": 4300, "pick": 3940, "cover": 3170, "read": 3550, "arrows": 5870, "trip": 4240, "swipe": 4560, "night": 5490, "music": 2720, "hide": 3680, "end": 4610, "facts": 3420, "home": 3940, "bye": 4560}};

@@ -4,7 +4,9 @@
  * thread with requestAnimationFrame; it stops while the app is in the background or `paused`, and with `still`
  * (reduced motion) or `paused` it draws one frame only, with t = -1 (the draw picks its still moment). `version`
  * restarts the loop (a new page). A frame that throws is skipped (never the loop), and a watchdog restarts the frame
- * chain if no frame came for a second while the app is in front.
+ * chain if no frame came for a second while the app is in front. `kick` (optional, stable) is handed a function that draws a frame
+ * right now, without waiting for the next tick: a new page shows its first frame in the same commit that brought it
+ * (a page turn used to wait up to a whole tick, 33 ms, plus the next requestAnimationFrame, for it).
  */
 import { useEffect, useInsertionEffect, useRef } from 'react';
 import { AppState } from 'react-native';
@@ -23,13 +25,18 @@ const EMPTY = (() => {
   return rec.finishRecordingAsPicture();
 })();
 
-export function useSkiaLoop(draw: Draw, w: number, h: number, opts: { still?: boolean; paused?: boolean; version?: unknown } = {}): SharedValue<SkPicture> {
+export function useSkiaLoop(
+  draw: Draw,
+  w: number,
+  h: number,
+  opts: { still?: boolean; paused?: boolean; version?: unknown; kick?: (now: (() => void) | null) => void } = {},
+): SharedValue<SkPicture> {
   const picture = useSharedValue<SkPicture>(EMPTY);
   const drawRef = useRef(draw);
   useInsertionEffect(() => {
     drawRef.current = draw;
   });
-  const { still = false, paused = false, version } = opts;
+  const { still = false, paused = false, version, kick } = opts;
 
   useEffect(() => {
     if (w < 1 || h < 1) return;
@@ -76,6 +83,13 @@ export function useSkiaLoop(draw: Draw, w: number, h: number, opts: { still?: bo
     };
     frame(0);
     raf = requestAnimationFrame(tick);
+    // a frame now (a new page): the next tick then keeps the 30 fps pace from here
+    kick?.(() => {
+      if (!active) return;
+      const now = performance.now();
+      last = now;
+      frame(Math.max(0, (now - t0) / 1000));
+    });
     // watchdog: the frame chain must never die quietly (a lost animation frame, a stall); restart it if it did
     const watch = setInterval(() => {
       if (!active || performance.now() - drawnAt < 1000) return;
@@ -92,11 +106,12 @@ export function useSkiaLoop(draw: Draw, w: number, h: number, opts: { still?: bo
       active = on;
     });
     return () => {
+      kick?.(null);
       cancelAnimationFrame(raf);
       clearInterval(watch);
       sub.remove();
     };
-  }, [w, h, still, paused, picture, version]);
+  }, [w, h, still, paused, picture, version, kick]);
 
   return picture;
 }

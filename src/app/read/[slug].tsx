@@ -9,7 +9,8 @@
  *  - night mode on by default (Bob 2026-12-10), the bar hidden on phones until the round button brings it back
  *    (remembered; the button sits at the far right of a slim empty strip, never over the picture);
  *  - turning like a calm e-book (src/reader/motion.ts): a swipe anywhere on the page, a double tap anywhere on the
- *    page (one page on), a tap on the picture's outer quarters, the arrows; the picture crossfades (0.7 s ease-out)
+ *    page (one page on), the arrows; a single tap never turns (little hands tap the picture all the time, Bob
+ *    2026-12-19), so nothing waits to tell a single tap from a double one; the picture crossfades (0.7 s ease-out)
  *    and the text fades in (0.6 s ease-out after 0.1 s) as on the site, nothing slides; Reduce Motion: at once;
  *  - music (story, lullaby on the last pages) starts with the first tap, off with the switch; the screen stays awake.
  */
@@ -42,7 +43,7 @@ import { endScene } from '@/reader/end';
 import { Button, IconButton, NavBar, TopBar } from '@/reader/controls';
 import { FactsSheet } from '@/reader/FactsSheet';
 import { fitText } from '@/reader/fit';
-import { DOUBLE_DELAY, EASE_OUT, edgeTap, follow, followDim, SETTLE_MS, swipeDir, TEXT_DELAY, TEXT_FADE } from '@/reader/motion';
+import { DOUBLE_DELAY, EASE_OUT, follow, followDim, SETTLE_MS, swipeDir, TEXT_DELAY, TEXT_FADE } from '@/reader/motion';
 import { PageText } from '@/reader/PageText';
 import { markTurn, StoryPicture } from '@/reader/StoryPicture';
 import { E2E, log, probeMode, usePressable, useReport } from '@/e2e/probe';
@@ -164,7 +165,7 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   const flip = useCallback((dir: number) => turn(dir, 'arrow'), [turn]);
   /** a swipe that turned (the pan's worklet calls it): the page drifts back from where the finger left it */
   const swiped = useCallback((dir: number) => turn(dir, 'swipe'), [turn]);
-  // e2e: the same handlers a swipe, a double tap and an edge tap call
+  // e2e: the same handlers a swipe and a double tap call
   usePressable('reader-swipe-next', () => {
     swiped(1);
     if (!reduced) drag.set(withSequence(withTiming(-60, { duration: 0 }), withTiming(0, { duration: SETTLE_MS, easing: EASE_OUT })));
@@ -182,7 +183,11 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   // the page follows the finger a little (the picture and its text together), dimming a touch
   const followStyle = useAnimatedStyle(() => ({ transform: [{ translateX: follow(drag.value) }], opacity: followDim(drag.value) }));
 
-  const scene = useMemo(() => (screen === 0 ? book.cover : screen > N ? endScene(book) : book.pages[screen - 1]!), [screen, book, N]);
+  // the scene of a screen (the same objects every time, so the pages StoryPicture built ahead are found again)
+  const endOf = useMemo(() => endScene(book), [book]);
+  const sceneOf = useCallback((s: number) => (s === 0 ? book.cover : s > N ? endOf : book.pages[s - 1]!), [book, N, endOf]);
+  const scene = sceneOf(screen);
+  const near = useMemo(() => [screen + 1, screen - 1].filter((s) => s >= 0 && s <= N + 1).map((s) => ({ scene: sceneOf(s), seed: s + 1 })), [screen, N, sceneOf]);
 
   // ── layout ──────────────────────────────────────────────────────────────────────────────────────────────────
   // the bar, or (hidden) a slim empty strip with the round button at its far right: never over the picture
@@ -207,20 +212,13 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
 
   // ── gestures (the whole page: the picture and the text card; not the bars) ──────────────────────────────────
   //  - a horizontal swipe anywhere on the page: left = next, right = back (vertical drags stay the text's scroll);
-  //  - a double tap anywhere on the page = next;
-  //  - a single tap on the picture's outer quarters: right = next, left = back (Bob's intro says so). It waits
-  //    DOUBLE_DELAY ms for a second tap, so a double tap is one turn, never two single taps.
+  //  - a double tap anywhere on the page = next, at the second tap (a single tap does nothing: Bob 2026-12-19);
   //  - on the cover and the end card the text card has buttons: there only the swipe works on it.
   const isPage = screen > 0 && screen <= N;
-  const edge = (x: number) => {
-    if (tourStep()) return;
-    const dir = edgeTap(x, pic.w);
-    if (dir) turn(dir, 'edge');
-  };
-  const double = () => {
+  const double = useCallback(() => {
     if (!tourStep()) turn(1, 'double');
-  };
-  const picGesture = usePageGestures({ drag, locked, canPrevSv, canNextSv, widthSv, swiped, onDouble: double, onEdge: edge, doubleOn: true });
+  }, [turn]);
+  const picGesture = usePageGestures({ drag, locked, canPrevSv, canNextSv, widthSv, swiped, onDouble: double, doubleOn: true });
   const bodyGesture = usePageGestures({ drag, locked, canPrevSv, canNextSv, widthSv, swiped, onDouble: double, doubleOn: isPage });
   usePressable('reader-double-tap', double);
   // e2e: a finger's pan on the same shared value and the same release rule as the pan's worklet (partial,
@@ -241,9 +239,6 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   usePressable('reader-pan-partial', () => simPan([-20, -40, -50], 0));
   usePressable('reader-pan-cancelled', () => simPan([-60, -140, -90, -20], 100));
   usePressable('reader-pan-flick', () => simPan([-30, -60], -1400));
-  usePressable('reader-edge-next', () => edge(pic.w * 0.9));
-  usePressable('reader-edge-prev', () => edge(pic.w * 0.1));
-  usePressable('reader-edge-middle', () => edge(pic.w * 0.5));
   const picTarget = useTarget('picture');
 
   const labels = {
@@ -307,7 +302,7 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
     <GestureDetector gesture={picGesture}>
       <View {...picTarget} style={{ width: pic.w, height: pic.h, overflow: 'hidden' }}>
         <Animated.View style={followStyle}>
-          <StoryPicture book={book.slug} scene={scene} seed={screen + 1} width={pic.w} height={pic.h} still={reduced} paused={facts} probe />
+          <StoryPicture book={book.slug} scene={scene} seed={screen + 1} width={pic.w} height={pic.h} still={reduced} paused={facts} probe near={near} />
         </Animated.View>
       </View>
     </GestureDetector>
@@ -414,9 +409,9 @@ const styles = StyleSheet.create({
 });
 
 /**
- * The page's gestures (UI-thread worklets for the pan): a horizontal swipe, a double tap and (on the picture) single
- * taps on its edges. Exclusive, in this order: the swipe wins once the finger moves sideways; a single tap fires only
- * after the double tap failed (DOUBLE_DELAY ms), so a double tap is exactly one turn. Outside the React Compiler
+ * The page's gestures (UI-thread worklets): a horizontal swipe and a double tap. Exclusive, in this order: the swipe
+ * wins once the finger moves sideways. No single-tap gesture competes, so the double tap turns the moment the second
+ * tap lifts (its worklet hands the turn to JS at once), nothing waits for a recogniser to fail. Outside the React Compiler
  * ('use no memo'): compiled, the shared values the worklets read were touched while the reader rendered
  * (Reanimated's "Reading from value during render" warning).
  */
@@ -428,11 +423,10 @@ function usePageGestures(o: {
   widthSv: SharedValue<number>;
   swiped: (dir: number) => void;
   onDouble: () => void;
-  onEdge?: (x: number) => void;
   doubleOn: boolean;
 }) {
   'use no memo';
-  const { drag, locked, canPrevSv, canNextSv, widthSv, swiped, onDouble, onEdge, doubleOn } = o;
+  const { drag, locked, canPrevSv, canNextSv, widthSv, swiped, onDouble, doubleOn } = o;
   const pan = usePanGesture({
     // sideways only: a vertical drag fails it at once (the text card's own scroll), one finger only (a palm, two
     // little hands: nothing turns)
@@ -462,15 +456,10 @@ function usePageGestures(o: {
     maxDelay: DOUBLE_DELAY,
     maxDistance: 40,
     enabled: doubleOn,
-    runOnJS: true,
-    onActivate: () => onDouble(),
+    onActivate: () => {
+      'worklet';
+      if (!locked.value) scheduleOnRN(onDouble);
+    },
   });
-  const once = useTapGesture({
-    maxDuration: 400,
-    maxDistance: 14,
-    enabled: !!onEdge,
-    runOnJS: true,
-    onActivate: (e) => onEdge?.(e.x),
-  });
-  return useExclusiveGestures(pan, twice, once);
+  return useExclusiveGestures(pan, twice);
 }

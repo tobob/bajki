@@ -61,8 +61,8 @@ async function readThrough(slug: string, swipe: boolean) {
     const over = reader()!.over;
     log({ page: `${slug}:${i}`, over });
     expect(over <= 2, `${slug} page ${i}: the text is ${over} pt taller than its card`);
-    // vary the turns: the arrow, a swipe, a double tap, a tap on the picture's right edge
-    await tap(swipe ? (['reader-next', 'reader-swipe-next', 'reader-double-tap', 'reader-edge-next'] as const)[i % 4]! : 'reader-next');
+    // vary the turns: the arrow, a swipe, a double tap
+    await tap(swipe ? (['reader-next', 'reader-swipe-next', 'reader-double-tap'] as const)[i % 3]! : 'reader-next');
   }
   await until('the end card', () => reader()?.screen === N + 1);
   await until('the end buttons', () => canPress('reader-again') && canPress('reader-more'));
@@ -165,14 +165,6 @@ export const SUITES: Record<string, () => Promise<void>> = {
     await until('page 2 (double tap)', () => reader()?.screen === 2);
     await wait(700);
     expect(reader()!.screen === 2, `a double tap turned ${reader()!.screen - 1} pages`);
-    // the picture's middle does nothing, its edges turn
-    await tap('reader-edge-middle');
-    await wait(500);
-    expect(reader()!.screen === 2, 'a tap in the middle of the picture turned the page');
-    await tap('reader-edge-next');
-    await until('page 3 (right edge)', () => reader()?.screen === 3);
-    await tap('reader-edge-prev');
-    await until('page 2 (left edge)', () => reader()?.screen === 2);
     await tap('reader-swipe-next');
     await until('page 3 (swipe)', () => reader()?.screen === 3);
     await tap('reader-swipe-prev');

@@ -23,8 +23,8 @@ when it is not up). Output: `tools/e2e/.out/<device>/<suite>.log|png`, `results.
 | `launch` | the library lists every bundled story, no console errors |
 | `intro-play` | Bob's intro from a fresh install, every step with Next until the bow: each step's control lit; Bob really drawn on screen (his frame rasterised: share of the screen in his colours, canvas = window size) and alive (the frame changes and the UI-thread clock runs over 1.6 s) |
 | `intro-skip` | the intro is skipped from the first step and stays skipped |
-| `books`, `books-en` | every story: cover, every page forward (arrow, swipe, double tap, edge tap in turn), text fits its card (`over` <= 2 pt), end card with "again", "more" and facts, back to the library; Polish and English |
-| `gestures` | the page's gesture handlers: a double tap turns exactly one page, the picture's middle does nothing, its right / left edges turn, swipes both ways; the round "show the bar" button measured in its strip (not over the picture, at the far right); a fitting text never autoscrolls |
+| `books`, `books-en` | every story: cover, every page forward (arrow, swipe, double tap in turn), text fits its card (`over` <= 2 pt), end card with "again", "more" and facts, back to the library; Polish and English |
+| `gestures` | the page's gesture handlers: a double tap turns exactly one page, swipes both ways (a single tap has no handler: it never turns); the round "show the bar" button measured in its strip (not over the picture, at the far right); a fitting text never autoscrolls |
 | `overflow` | the runner sets the simulator's text size to the largest accessibility size (and back): a page's text overflows its card, stays still ~3.5 s, then autoscrolls slowly (<= 25 pt/s), a touch stops it, the next page starts from the top |
 | `picture-alive` | the story picture keeps moving after every way of turning: arrow, a partial swipe, a cancelled swipe, a flick, a swipe, a swipe during a fade, a double tap during a fade, a burst of five turns; each time the old frame's overlay is gone (opacity 0), the picture's clock runs, its loop draws and the rasterised picture changes |
 | `turn-perf` | eight timed turns with the probes quiet: per fade `freezeAtMs` / `fadeStartMs` (after the turn), `jsMaxGapMs` (the picture loop's longest gap during the fade), `uiFps` / `uiSlow` / `uiMaxMs` (UI-thread frames during the fade) |
@@ -50,6 +50,6 @@ when it is not up). Output: `tools/e2e/.out/<device>/<suite>.log|png`, `results.
 - Real touches. Maestro 1.30 on this Mac cannot tap (its idb client is broken); real-touch flows need Maestro 2.x,
   which is not installed (needs Bob's approval). The suites call the same handlers a tap calls, so a broken handler
   fails, but hit areas and gesture thresholds are checked by hand (`docs/screenshots`, recordings). The gestures'
-  decisions (swipe distance / flick, edge quarters, follow distance, autoscroll pace) are unit-tested
-  (`tests/unit/motion.test.ts`); the double tap vs. single tap exclusivity is RNGH's (`useExclusiveGestures`).
+  decisions (swipe distance / flick, follow distance, autoscroll pace) are unit-tested
+  (`tests/unit/motion.test.ts`); the swipe vs. double tap exclusivity is RNGH's (`useExclusiveGestures`).
 - Sound, haptics and real frame rate: on a device.
