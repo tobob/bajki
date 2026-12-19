@@ -64,7 +64,7 @@
         "supportUrl": "https://pastelki.club/pl/apps/bajki/support",
         "privacyPolicyUrl": "https://pastelki.club/pl/apps/bajki/privacy",
         "marketingUrl": "https://pastelki.club/pl/apps/bajki?utm_source=bajki&utm_medium=appstore",
-        "releaseNotes": "Płynniejsze przewracanie stron, a ruchomy obrazek nie zatrzymuje się po przesunięciu palcem ani szybkim przewracaniu."
+        "releaseNotes": "Płynniejsze animacje biblioteki."
       },
       "en-US": {
         "title": "Pastelki Bedtime Stories",
@@ -86,7 +86,7 @@
         "supportUrl": "https://pastelki.club/en/apps/bajki/support",
         "privacyPolicyUrl": "https://pastelki.club/en/apps/bajki/privacy",
         "marketingUrl": "https://pastelki.club/en/apps/bajki?utm_source=bajki&utm_medium=appstore",
-        "releaseNotes": "Smoother page turns, and the moving picture keeps going after a swipe or a quick turn."
+        "releaseNotes": "Smoother library animations."
       },
       "en-GB": {
         "title": "Pastelki Bedtime Stories",
@@ -108,7 +108,7 @@
         "supportUrl": "https://pastelki.club/en/apps/bajki/support",
         "privacyPolicyUrl": "https://pastelki.club/en/apps/bajki/privacy",
         "marketingUrl": "https://pastelki.club/en/apps/bajki?utm_source=bajki&utm_medium=appstore",
-        "releaseNotes": "Smoother page turns, and the moving picture keeps going after a swipe or a quick turn."
+        "releaseNotes": "Smoother library animations."
       }
     }
   }

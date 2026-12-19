@@ -6,6 +6,8 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+## [1.0.4] - 2026-12-19
+
 ### Changed
 - The library runs smoother: the gentle breathing of the covers now uses one shared clock and only covers in view move (none while another screen is open).
 
