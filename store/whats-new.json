@@ -1,6 +1,10 @@
 {
   "_doc": "Store \"What's New\" per store locale (keys = apple.info locales in store.config.json). Edit 'unreleased'; studio build/release moves it to versions[x.y.z] and into store.config.json releaseNotes. Short, friendly, for parents; max 500 characters (Google Play), 4000 (Apple).",
-  "unreleased": {},
+  "unreleased": {
+    "pl": "Płynniejsze przewracanie stron, a ruchomy obrazek nie zatrzymuje się po przesunięciu palcem ani szybkim przewracaniu.",
+    "en-US": "Smoother page turns, and the moving picture keeps going after a swipe or a quick turn.",
+    "en-GB": "Smoother page turns, and the moving picture keeps going after a swipe or a quick turn."
+  },
   "versions": {
     "1.0.1": {
       "pl": "Odświeżone obrazki i drobne ulepszenia.",
