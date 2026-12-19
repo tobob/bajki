@@ -10,7 +10,7 @@ import { endTour, rectOf, tourStep } from '@/intro/tour';
 import { STEPS } from '@/intro/script';
 import { getSettings, setSettings } from '@/state/settings';
 
-import { canPress, errorCount, log, openedUrl, press, seen } from './probe';
+import { canPress, errorCount, log, openedUrl, press, probeMode, seen } from './probe';
 
 class Fail extends Error {}
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -220,6 +220,81 @@ export const SUITES: Record<string, () => Promise<void>> = {
     await tap('reader-next');
     await until('next page from the top', () => text()?.screen === t0.screen + 1 && text()!.y === 0);
     log({ autoscroll: 'ok' });
+  },
+
+  /** the story picture stays alive after every way of turning (Bob 1.0.2: after a swipe it stood still) */
+  async 'picture-alive'() {
+    type Pic = { sig: number; clock: number; over: number; frames: number };
+    const pic = () => seen('picture') as Pic | undefined;
+    const slug = BOOK_LIST[0]!.slug;
+    const alive = async (what: string) => {
+      await wait(1100); // the fade is over
+      await until(`${what}: picture probe`, () => pic());
+      const a = pic()!;
+      await wait(1200);
+      const b = pic()!;
+      log({ alive: what, sig: b.sig !== a.sig, clock: Math.round((b.clock - a.clock) * 100) / 100, over: b.over, frames: b.frames - a.frames });
+      expect(b.over === 0, `${what}: the old page's frame still covers the picture (opacity ${b.over})`);
+      expect(b.clock - a.clock > 0.6, `${what}: the picture's clock stands (${a.clock} -> ${b.clock})`);
+      expect(b.frames - a.frames > 15, `${what}: the picture's loop drew ${b.frames - a.frames} frames in 1.2 s`);
+      expect(b.sig !== a.sig, `${what}: the picture did not change in 1.2 s`);
+    };
+    await openBook(slug);
+    await alive('cover');
+    await tap('reader-start');
+    await until('page 1', () => reader()?.screen === 1);
+    await alive('page 1');
+    await tap('reader-next');
+    await alive('arrow');
+    await tap('reader-pan-partial');
+    await wait(600);
+    expect(reader()!.screen === 2, 'a partial swipe turned the page');
+    await alive('partial swipe');
+    await tap('reader-pan-cancelled');
+    await wait(700);
+    expect(reader()!.screen === 2, 'a cancelled swipe turned the page');
+    await alive('cancelled swipe');
+    await tap('reader-pan-flick');
+    await until('page 3 (flick)', () => reader()?.screen === 3);
+    await alive('flick');
+    await tap('reader-swipe-next');
+    await until('page 4 (swipe)', () => reader()?.screen === 4);
+    await alive('swipe');
+    // a swipe in the middle of a crossfade
+    press('reader-next');
+    await wait(250);
+    await tap('reader-pan-flick');
+    await until('page 6', () => reader()?.screen === 6);
+    await alive('swipe during a fade');
+    // a double tap in the middle of a fade
+    press('reader-next');
+    await wait(200);
+    press('reader-double-tap');
+    await until('page 8', () => reader()?.screen === 8);
+    await alive('double tap during a fade');
+    // a burst of turns, back and forth
+    for (const id of ['reader-next', 'reader-swipe-next', 'reader-prev', 'reader-double-tap', 'reader-swipe-prev']) {
+      press(id);
+      await wait(90);
+    }
+    await alive('a burst of turns');
+    log({ pictureAlive: 'ok' });
+  },
+
+  /** page turns timed (the probes quiet): each fade logs when it started after the turn and its frames */
+  async 'turn-perf'() {
+    const slug = BOOK_LIST[0]!.slug;
+    await openBook(slug);
+    await tap('reader-start');
+    await until('page 1', () => reader()?.screen === 1);
+    await wait(1500);
+    probeMode.quiet = true;
+    for (const id of ['reader-next', 'reader-next', 'reader-swipe-next', 'reader-next', 'reader-double-tap', 'reader-swipe-next', 'reader-next', 'reader-prev']) {
+      press(id);
+      await wait(1500);
+    }
+    probeMode.quiet = false;
+    log({ turnPerf: 'ok' });
   },
 
   /** the reader's controls: the bar, night mode, music, hiding the bar, the facts and their gate */

@@ -119,3 +119,6 @@ if (E2E) {
     orig(...a);
   };
 }
+
+/** e2e: a performance run keeps the probes quiet (no picture checksums in the background while frames are timed) */
+export const probeMode = { quiet: false };
