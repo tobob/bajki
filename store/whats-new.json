@@ -1,15 +1,16 @@
 {
   "_doc": "Store \"What's New\" per store locale (keys = apple.info locales in store.config.json). Edit 'unreleased'; studio build/release moves it to versions[x.y.z] and into store.config.json releaseNotes. Short, friendly, for parents; max 500 characters (Google Play), 4000 (Apple).",
-  "unreleased": {
-    "pl": "Dziewięć nowych bajek: teraz jest ich 14. Spokojniejsze przewracanie stron: przesuń palcem albo stuknij dwa razy. Tekst ładnie wyrównany, a przy dużej czcionce sam powoli się przewija.",
-    "en-US": "Nine new stories: 14 in all. Calmer page turns: swipe or double tap. Neatly justified text that scrolls slowly by itself with a large font size.",
-    "en-GB": "Nine new stories: 14 in all. Calmer page turns: swipe or double tap. Neatly justified text that scrolls slowly by itself with a large font size."
-  },
+  "unreleased": {},
   "versions": {
     "1.0.1": {
       "pl": "Odświeżone obrazki i drobne ulepszenia.",
       "en-US": "Refreshed pictures and small improvements.",
       "en-GB": "Refreshed pictures and small improvements."
+    },
+    "1.0.2": {
+      "pl": "Dziewięć nowych bajek: teraz jest ich 14. Spokojniejsze przewracanie stron: przesuń palcem albo stuknij dwa razy. Tekst ładnie wyrównany, a przy dużej czcionce sam powoli się przewija.",
+      "en-US": "Nine new stories: 14 in all. Calmer page turns: swipe or double tap. Neatly justified text that scrolls slowly by itself with a large font size.",
+      "en-GB": "Nine new stories: 14 in all. Calmer page turns: swipe or double tap. Neatly justified text that scrolls slowly by itself with a large font size."
     }
   }
 }

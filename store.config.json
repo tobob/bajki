@@ -63,7 +63,8 @@
         "promoText": "14 bajek z bażantem Bobem, pszczółkami i owcą Edytą, z prawdziwymi faktami o przyrodzie. Za darmo, bez reklam i bez internetu.",
         "supportUrl": "https://pastelki.club/pl/apps/bajki/support",
         "privacyPolicyUrl": "https://pastelki.club/pl/apps/bajki/privacy",
-        "marketingUrl": "https://pastelki.club/pl/apps/bajki?utm_source=bajki&utm_medium=appstore"
+        "marketingUrl": "https://pastelki.club/pl/apps/bajki?utm_source=bajki&utm_medium=appstore",
+        "releaseNotes": "Dziewięć nowych bajek: teraz jest ich 14. Spokojniejsze przewracanie stron: przesuń palcem albo stuknij dwa razy. Tekst ładnie wyrównany, a przy dużej czcionce sam powoli się przewija."
       },
       "en-US": {
         "title": "Pastelki Bedtime Stories",
@@ -84,7 +85,8 @@
         "promoText": "14 stories with Bob the pheasant, the bees and Edyta the sheep, with true facts about nature. Free, no ads, works offline.",
         "supportUrl": "https://pastelki.club/en/apps/bajki/support",
         "privacyPolicyUrl": "https://pastelki.club/en/apps/bajki/privacy",
-        "marketingUrl": "https://pastelki.club/en/apps/bajki?utm_source=bajki&utm_medium=appstore"
+        "marketingUrl": "https://pastelki.club/en/apps/bajki?utm_source=bajki&utm_medium=appstore",
+        "releaseNotes": "Nine new stories: 14 in all. Calmer page turns: swipe or double tap. Neatly justified text that scrolls slowly by itself with a large font size."
       },
       "en-GB": {
         "title": "Pastelki Bedtime Stories",
@@ -105,7 +107,8 @@
         "promoText": "14 stories with Bob the pheasant, the bees and Edyta the sheep, with true facts about nature. Free, no ads, works offline.",
         "supportUrl": "https://pastelki.club/en/apps/bajki/support",
         "privacyPolicyUrl": "https://pastelki.club/en/apps/bajki/privacy",
-        "marketingUrl": "https://pastelki.club/en/apps/bajki?utm_source=bajki&utm_medium=appstore"
+        "marketingUrl": "https://pastelki.club/en/apps/bajki?utm_source=bajki&utm_medium=appstore",
+        "releaseNotes": "Nine new stories: 14 in all. Calmer page turns: swipe or double tap. Neatly justified text that scrolls slowly by itself with a large font size."
       }
     }
   }

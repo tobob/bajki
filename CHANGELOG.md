@@ -5,6 +5,9 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 `store/whats-new.json`.
 
 ## [Unreleased]
+
+## [1.0.2] - 2026-12-19
+
 ### Added
 - Nine new stories from pastelki.club: 14 stories in the app now.
 - Grown-ups area: "Check for updates" opens the app's store page (after a notice).
