@@ -131,7 +131,12 @@ async function main() {
   if (!dev) throw new Error('no simulator: boot "Bajki iPhone" or pass --udid');
   if (dev.name === 'Dobranoc E2E') throw new Error('not on "Dobranoc E2E": another app uses it');
   udid = dev.udid;
-  if (dev.state !== 'Booted') sh('xcrun', ['simctl', 'boot', udid]);
+  // a simulator this run booted is shut down when it ends (Bob 2026-12-20: left-over booted test sims made
+  // `expo run:ios` install into a hidden one); E2E_KEEP_SIM=1 keeps it up for debugging
+  if (dev.state !== 'Booted') {
+    sh('xcrun', ['simctl', 'boot', udid]);
+    if (!process.env.E2E_KEEP_SIM) process.on('exit', () => { try { sh('xcrun', ['simctl', 'shutdown', udid]); } catch {} });
+  }
   const out = join(ROOT, 'tools/e2e/.out', dev.name.replace(/\W+/g, '-'));
   mkdirSync(out, { recursive: true });
   await ensureMetro(out);
