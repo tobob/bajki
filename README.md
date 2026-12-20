@@ -59,7 +59,7 @@ npm install
 npx expo run:ios        # or: npx expo run:android
 ```
 
-Development builds take launch arguments for screenshots: `-bajkiLang en`, `-bajkiScreen grown-ups` (skips the gate), `-bajkiSound 1` (the simulator is silent otherwise).
+Development builds take launch arguments for screenshots: `-bajkiLang en`, `-bajkiScreen grown-ups` (skips the gate), `EXPO_PUBLIC_SIM_SOUND=1` (simulators and emulators are silent otherwise).
 
 ## Apple TV and Mac
 
