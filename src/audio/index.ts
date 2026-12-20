@@ -5,15 +5,16 @@
  * follows the mute switch (ambient session, no background audio, no microphone) and stops with the reader.
  * Bob the pheasant's intro voice (pl, en) plays over it; the music ducks under him.
  *
- * DEV builds on the simulator are silent (`-bajkiSound 1` turns sound on), like Dobranoc: the Mac's speakers.
+ * Simulators and emulators are silent (`!Device.isDevice`, studio rule); `EXPO_PUBLIC_SIM_SOUND=1` turns sound on.
  */
+import * as Device from 'expo-device';
 import { createAudioPlayer, setAudioModeAsync, type AudioPlayer, type AudioSource } from 'expo-audio';
-import { AppState, Platform, Settings } from 'react-native';
+import { AppState } from 'react-native';
 
 import { getSettings } from '@/state/settings';
 
-const DEV_SILENT = __DEV__ && Platform.OS === 'ios' && String(Settings.get('bajkiSound') ?? '') !== '1';
-const out = (v: number) => (DEV_SILENT ? 0 : v);
+const SILENT = !Device.isDevice && process.env.EXPO_PUBLIC_SIM_SOUND !== '1';
+const out = (v: number) => (SILENT ? 0 : v);
 
 /** the site's level (music.ts VOLUME 0.6 of a quiet master); under Bob's voice: 0.15 */
 const VOLUME = 0.6;
