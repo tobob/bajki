@@ -10,6 +10,7 @@ export LANG=en_US.UTF-8
 export MAC_CATALYST=1
 npx patch-package
 npx expo prebuild -p ios --clean
+tools/mac/fix-frameworks.sh
 echo "export NODE_BINARY=$(command -v node)" > ios/.xcode.env.local
 cd ios
 xcodebuild -workspace Bajkidoczytania.xcworkspace -scheme Bajkidoczytania -configuration "$CONFIG" \
