@@ -183,7 +183,8 @@
         }
       ],
       "expo-asset",
-      "expo-image"
+      "expo-image",
+      "./plugins/with-mac-catalyst.js"
     ],
     "experiments": {
       "typedRoutes": true,

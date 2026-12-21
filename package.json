@@ -39,6 +39,7 @@
     "eslint-config-expo": "^58.0.4",
     "jest": "^30.5.2",
     "jest-expo": "^58.0.17",
+    "patch-package": "^8.0.1",
     "tsx": "^4.23.16",
     "typescript": "~6.0.3"
   },
@@ -54,7 +55,8 @@
     "sync-art": "node tools/sync-stories.mjs",
     "sync:check": "node tools/sync-stories.mjs --check",
     "e2e": "node tools/e2e/run.mjs",
-    "e2e:list": "node tools/e2e/run.mjs --list"
+    "e2e:list": "node tools/e2e/run.mjs --list",
+    "postinstall": "patch-package"
   },
   "private": true,
   "jest": {
