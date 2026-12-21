@@ -6,6 +6,11 @@
 </p>
 
 <p align="center">
+  <a href="https://apps.apple.com/app/apple-store/id6848754363?pt=124114369&amp;ct=github-readme&amp;mt=8"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" height="48" alt="Download on the App Store" /></a><br/>
+  <a href="https://pastelki.club/en/apps/bajki?utm_source=github&utm_medium=readme&utm_campaign=bajki">pastelki.club/en/apps/bajki</a>
+</p>
+
+<p align="center">
   <img src="docs/screenshots/iphone-library.png" width="200" alt="The library: stories in groups" />
   <img src="docs/screenshots/iphone-page-night.png" width="200" alt="A page at night: the moving picture and the text" />
   <img src="docs/screenshots/iphone-page-day.png" width="200" alt="The same page in day mode" />
