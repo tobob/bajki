@@ -7,6 +7,8 @@ set -euo pipefail
 cd "$(dirname "$0")/../.."
 CONFIG="${1:-Release}"
 export LANG=en_US.UTF-8
+# the asdf `pod` shim has no version set and shadows Homebrew's CocoaPods
+export PATH="/opt/homebrew/opt/cocoapods/bin:$PATH"
 export MAC_CATALYST=1
 npx patch-package
 npx expo prebuild -p ios --clean

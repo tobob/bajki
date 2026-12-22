@@ -112,3 +112,28 @@ export function splash(px: number, opts: { nest?: number; sky?: number } = {}): 
   surface.flush();
   return surface.makeImageSnapshot().encodeToBytes();
 }
+
+/**
+ * Apple TV art (tools/brand/tv-art.mjs): the icon's night sky and Bob asleep in his nest on a landscape canvas.
+ * `back` = sky only (opaque), `front` = Bob and the nest on transparency (the icon's parallax layer), `all` = both.
+ * `fit` = the nest's width as a share of the canvas height.
+ */
+export function tvArt(w: number, h: number, part: 'back' | 'front' | 'all', fit = 1): Promise<Uint8Array> | Uint8Array {
+  const nest = { picture: NEST, x: 0.5, y: 0.59, k: 1 };
+  const scene = (layers: unknown[]) => new PageRenderer({ background: 'meadow-night', sparkles: 'none', layers } as never, bookArt('bob-i-jajeczko'), 3);
+  const surface = Skia.Surface.MakeOffscreen(w, h)!;
+  const c = surface.getCanvas();
+  c.clear(Skia.Color(part === 'front' ? 'transparent' : '#141127'));
+  if (part !== 'front') scene([]).draw(c, 2, w, h, true);
+  if (part !== 'back') {
+    const k = (h * fit) / 380; // the nest is about 380 stage units wide
+    c.save();
+    c.translate(w / 2, h * 0.52);
+    c.scale(k, k);
+    c.translate(-800, -545);
+    scene([nest, { picture: 'bazant', x: 0.5, y: 0.54, k: 0.85, anim: ['sleep'] }, { ...nest, front: 60 }]).layers(c, 2);
+    c.restore();
+  }
+  surface.flush();
+  return surface.makeImageSnapshot().encodeToBytes();
+}
