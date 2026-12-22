@@ -17,7 +17,7 @@
 import { useKeepAwake } from 'expo-keep-awake';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ScrollView, StyleSheet, View, useWindowDimensions } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, View, useTVEventHandler, useWindowDimensions } from 'react-native';
 import { GestureDetector, useExclusiveGestures, usePanGesture, useTapGesture } from 'react-native-gesture-handler';
 import Animated, {
   FadeIn,
@@ -49,6 +49,7 @@ import { markTurn, StoryPicture } from '@/reader/StoryPicture';
 import { E2E, log, probeMode, usePressable, useReport } from '@/e2e/probe';
 import { turn as turnFeel } from '@/feel';
 import { rememberQuietly, setSettings, useSettings } from '@/state/settings';
+import { TV } from '@/tv';
 
 /** the text card's fit only matters to the e2e report: no re-render for it in a real reader (mid-fade) */
 const noFit = () => {};
@@ -90,7 +91,9 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   const night = settings.night;
   const look = night ? READER.night : READER.day;
   // the bar: hidden on phones by default, shown on bigger screens; always shown while Bob explains it
-  const barHidden = !step && (settings.barHidden ?? !tablet);
+  // TV: the pages have no bar (nothing to focus there, so left and right turn); the cover and the end card do
+  const isPage = screen > 0 && screen <= N;
+  const barHidden = TV ? isPage : !step && (settings.barHidden ?? !tablet);
 
   const go = useCallback(
     (to: number) => {
@@ -191,7 +194,7 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
 
   // ── layout ──────────────────────────────────────────────────────────────────────────────────────────────────
   // the bar, or (hidden) a slim empty strip with the round button at its far right: never over the picture
-  const barH = barHidden ? STRIP : 56;
+  const barH = barHidden ? (TV ? 0 : STRIP) : TV ? 96 : 56;
   const navH = screen > 0 && screen <= N ? 60 : 0;
   let pic: { w: number; h: number };
   let col: { w: number; h: number };
@@ -214,7 +217,6 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   //  - a horizontal swipe anywhere on the page: left = next, right = back (vertical drags stay the text's scroll);
   //  - a double tap anywhere on the page = next, at the second tap (a single tap does nothing: Bob 2026-12-19);
   //  - on the cover and the end card the text card has buttons: there only the swipe works on it.
-  const isPage = screen > 0 && screen <= N;
   const double = useCallback(() => {
     if (!tourStep()) turn(1, 'double');
   }, [turn]);
@@ -241,6 +243,18 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   usePressable('reader-pan-flick', () => simPan([-30, -60], -1400));
   const picTarget = useTarget('picture');
 
+  // ── Apple TV remote: right / left (click or swipe) turn the page, play/pause switches the music, Menu goes back ──
+  const lastRemote = useRef(0);
+  useTVEventHandler((e) => {
+    if (!TV || facts) return;
+    if (e.eventType === 'playPause') return toggleMusic();
+    const dir = e.eventType === 'right' || e.eventType === 'swipeRight' ? 1 : e.eventType === 'left' || e.eventType === 'swipeLeft' ? -1 : 0;
+    // one press can arrive as a click and a swipe
+    if (!dir || !isPage || Date.now() - lastRemote.current < 350) return;
+    lastRemote.current = Date.now();
+    turn(dir, 'remote');
+  });
+
   const labels = {
     back: ui.back,
     night: ui.night,
@@ -262,7 +276,7 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   const textPad = 22;
   const cardW = col.w - (landscape ? 24 : 24);
   const cardH = col.h - 24;
-  const maxSize = tablet ? 30 : 22;
+  const maxSize = TV ? 52 : tablet ? 30 : 22;
 
   const body = (() => {
     if (screen === 0) return <Cover book={book} look={look} ui={ui} lang={lang} onStart={() => go(1)} />;
@@ -271,11 +285,11 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
         <End book={book} look={look} ui={ui} lang={lang} onAgain={() => go(1)} onMore={() => router.back()} onFacts={() => setFacts(true)} />
       );
     const text = textOf(book.pages[screen - 1]!.text, lang);
-    const size = fitText(text, cardW - textPad * 2, cardH - textPad * 2, 14.5, maxSize);
+    const size = fitText(text, cardW - textPad * 2, cardH - textPad * 2, TV ? 30 : 14.5, maxSize);
     return <PageText key={screen} text={text} size={size} look={look} reduced={reduced} nightP={nightP} screen={screen} onFit={E2E && !probeMode.quiet ? setOverflow : noFit} />;
   })();
 
-  const top = !barHidden ? (
+  const top = TV && barHidden ? null : !barHidden ? (
     <TopBar title={title} look={look} night={night} music={settings.music} onBack={() => router.back()} onNight={toggleNight}
       onMusic={toggleMusic} onHide={() => setBar(true)} labels={labels} />
   ) : (
@@ -283,7 +297,9 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
       <IconButton glyph="↓" label={ui.showBar} onPress={() => setBar(false)} look={look} filled target="show" testID="reader-show" size={44} />
     </View>
   );
-  const nav = navH ? (
+  const nav = navH && TV ? (
+    <AppText style={[styles.tvCount, { color: look.soft }]} accessibilityLabel={fill(ui.page, { n: screen, total: N })}>‹  {screen} / {N}  ›</AppText>
+  ) : navH ? (
     <NavBar look={look} n={screen} total={N} canPrev={screen > 0} canNext={screen <= N} onPrev={() => flip(-1)} onNext={() => flip(1)}
       labels={{ prev: ui.prev, next: ui.next, page: fill(ui.page, { n: screen, total: N }) }} />
   ) : null;
@@ -341,6 +357,10 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
           </View>
         </View>
       )}
+      {TV && isPage ? (
+        // the only focusable thing on a page: the select button turns it, left and right arrive as remote events
+        <Pressable key="tv-page" hasTVPreferredFocus onPress={() => turn(1, 'remote')} accessibilityLabel={ui.next} style={StyleSheet.absoluteFill} />
+      ) : null}
       <FactsSheet open={facts} onClose={() => setFacts(false)} book={book} lang={lang} title={ui.facts} />
     </Animated.View>
   );
@@ -358,7 +378,7 @@ function Cover({ book, look, ui, lang, onStart }: { book: AppBook; look: ReaderL
         <AppText style={[styles.h1, { color: look.text }]} accessibilityRole="header">{textOf(book.title, lang)}</AppText>
         <AppText style={[styles.lead, { color: look.soft }]}>{textOf(book.blurb, lang)}</AppText>
         <AppText style={[styles.meta, { color: look.soft }]}>{meta}</AppText>
-        <Button label={ui.start} onPress={onStart} look={look} primary target="start" testID="reader-start" />
+        <Button label={ui.start} onPress={onStart} look={look} primary preferred target="start" testID="reader-start" />
       </ScrollView>
     </View>
   );
@@ -381,7 +401,7 @@ function End({ book, look, ui, lang, onAgain, onMore, onFacts }: {
           <AppText style={[styles.h1, styles.center, { color: look.text }]} accessibilityRole="header">{ui.goodnight}</AppText>
           <AppText style={[styles.lead, styles.center, { color: look.soft }]}>{textOf(book.end, lang)}</AppText>
         </View>
-        <Button label={ui.again} onPress={onAgain} look={look} primary testID="reader-again" />
+        <Button label={ui.again} onPress={onAgain} look={look} primary preferred testID="reader-again" />
         <Button label={ui.more} onPress={onMore} look={look} testID="reader-more" />
         {book.facts_checked?.length ? <Button label={ui.facts} onPress={onFacts} look={look} target="facts" testID="reader-facts" /> : null}
       </ScrollView>
@@ -405,6 +425,7 @@ const styles = StyleSheet.create({
   lead: { fontSize: 17, lineHeight: 25 },
   meta: { fontSize: 14, fontWeight: '600' },
   center: { textAlign: 'center' },
+  tvCount: { fontSize: 18, fontWeight: '700', textAlign: 'center', paddingBottom: 12, fontVariant: ['tabular-nums'] },
   strip: { height: STRIP, flexDirection: 'row', justifyContent: 'flex-end', alignItems: 'center', paddingHorizontal: 10 },
 });
 

@@ -23,6 +23,7 @@ import { Button } from '@/reader/controls';
 import { StoryPicture } from '@/reader/StoryPicture';
 import { useReport } from '@/e2e/probe';
 import { useSettings } from '@/state/settings';
+import { TV } from '@/tv';
 
 export default function Library() {
   const lang = useLang();
@@ -68,7 +69,8 @@ export default function Library() {
       return () => clearTimeout(id);
     }
     const at = devTourStep();
-    if ((!settings.introSeen || at != null) && !step) {
+    // (no intro on TV: it teaches touch gestures)
+    if (!TV && (!settings.introSeen || at != null) && !step) {
       const id = setTimeout(() => startTour(undefined, at ?? 0), 900);
       return () => clearTimeout(id);
     }
@@ -120,14 +122,14 @@ export default function Library() {
             </Section>
           );
         })}
-        <View style={[styles.how, { backgroundColor: look.card, borderColor: look.ring }]}>
+        {TV ? null : <View style={[styles.how, { backgroundColor: look.card, borderColor: look.ring }]}>
           <AppText style={[styles.h2, { color: look.text }]} accessibilityRole="header">{ui.howT}</AppText>
           {how.map((h, i) => (
             <AppText key={i} style={[styles.lead, { color: look.soft }]}>{h}</AppText>
           ))}
           <Button label={tourUi(lang).replay} onPress={() => startTour()} look={look} target="replay" testID="library-intro" />
           <AppText style={[styles.small, { color: look.soft }]}>{t('about.promise')}</AppText>
-        </View>
+        </View>}
       </ScrollView>
       </BreathClock.Provider>
       </CoverViewportContext.Provider>
@@ -184,7 +186,7 @@ function Card({ book, width, look, lang, ui, target, order }: {
       style={[styles.card, { width, backgroundColor: look.card, borderColor: look.ring }]}
       testID={`card-${book.slug}`}
     >
-      <Tap onPress={open} accessibilityRole="imagebutton" accessibilityLabel={textOf(book.title, lang)} scale={0.98} testID={`cover-${book.slug}`}>
+      <Tap onPress={open} focusable={!TV} accessibilityRole="imagebutton" accessibilityLabel={textOf(book.title, lang)} scale={0.98} testID={`cover-${book.slug}`}>
         <View ref={cover} style={{ width, height: h, overflow: 'hidden' }}>
           <Animated.View style={swell}>
             <StoryPicture book={book.slug} scene={book.cover} seed={1} width={width} height={h} still />

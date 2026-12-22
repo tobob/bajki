@@ -184,7 +184,31 @@
       ],
       "expo-asset",
       "expo-image",
-      "./plugins/with-mac-catalyst.js"
+      "./plugins/with-mac-catalyst.js",
+      [
+        "@react-native-tvos/config-tv",
+        {
+          "tvosDeploymentTarget": "16.4",
+          "appleTVImages": {
+            "iconLayers": {
+              "front": "./assets/tv/icon-front.png",
+              "back": "./assets/tv/icon-back.png"
+            },
+            "iconSmallLayers": {
+              "front": "./assets/tv/icon-small-front.png",
+              "back": "./assets/tv/icon-small-back.png"
+            },
+            "iconSmall2xLayers": {
+              "front": "./assets/tv/icon-small@2x-front.png",
+              "back": "./assets/tv/icon-small@2x-back.png"
+            },
+            "topShelf": "./assets/tv/top-shelf.png",
+            "topShelf2x": "./assets/tv/top-shelf@2x.png",
+            "topShelfWide": "./assets/tv/top-shelf-wide.png",
+            "topShelfWide2x": "./assets/tv/top-shelf-wide@2x.png"
+          }
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true,

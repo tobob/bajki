@@ -11,6 +11,7 @@ import { AppText } from '@/components/app-text';
 import { Tap } from '@/components/tap';
 import { RADIUS, type ReaderLook } from '@/constants/ui';
 import { useTarget } from '@/intro/tour';
+import { TV } from '@/tv';
 import type { Target } from '@/intro/script';
 
 export function IconButton({ glyph, label, onPress, look, active, filled, target, style, testID, size = 48 }: {
@@ -66,7 +67,7 @@ export function TopBar({ title, look, night, music, onBack, onNight, onMusic, on
       <AppText style={[styles.title, { color: look.soft }]} numberOfLines={1} maxFontSizeMultiplier={1.4}>{title}</AppText>
       <IconButton glyph="☾" label={night ? labels.day : labels.night} active={night} onPress={onNight} look={look} target="night" testID="reader-night" />
       <IconButton glyph="♪" label={music ? labels.musicOn : labels.musicOff} active={music} onPress={onMusic} look={look} target="music" testID="reader-music" />
-      <IconButton glyph="↑" label={labels.hide} onPress={onHide} look={look} target="hide" testID="reader-hide" />
+      {TV ? null : <IconButton glyph="↑" label={labels.hide} onPress={onHide} look={look} target="hide" testID="reader-hide" />}
     </View>
   );
 }
@@ -92,18 +93,19 @@ export function NavBar({ look, n, total, onPrev, onNext, labels, canPrev, canNex
   );
 }
 
-export function Button({ label, onPress, look, primary, target, testID }: {
+export function Button({ label, onPress, look, primary, target, testID, preferred }: {
   label: string;
   onPress: () => void;
   look: ReaderLook;
   primary?: boolean;
   target?: Target;
   testID?: string;
+  preferred?: boolean;
 }) {
   const t = useTarget(target);
   return (
     <View {...t} style={styles.buttonWrap}>
-      <Tap onPress={onPress} testID={testID} scale={0.97} style={[styles.button, { backgroundColor: primary ? look.button : look.chip }]}>
+      <Tap onPress={onPress} testID={testID} preferred={preferred} scale={0.97} style={[styles.button, { backgroundColor: primary ? look.button : look.chip }]}>
         <AppText style={[styles.buttonText, { color: primary ? look.buttonText : look.text }]}>{label}</AppText>
       </Tap>
     </View>

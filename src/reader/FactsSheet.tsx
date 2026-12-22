@@ -14,6 +14,7 @@ import { ParentalGate } from '@/components/parental-gate';
 import { NIGHT, RADIUS } from '@/constants/ui';
 import { claimOf, type AppBook } from '@/content';
 import { useT } from '@/i18n';
+import { Focusable, TV } from '@/tv';
 
 const host = (url: string) => {
   const m = /^https?:\/\/([^/]+)/.exec(url);
@@ -61,14 +62,14 @@ export function FactsSheet({ open, onClose, book, lang, title }: {
               </View>
               <ScrollView contentContainerStyle={styles.list}>
                 {(book.facts_checked ?? []).map((f, i) => (
-                  <View key={i} style={styles.fact}>
+                  <Focusable key={i} style={styles.fact}>
                     <AppText style={styles.claim}>{claimOf(f, lang)}</AppText>
-                    <Tap onPress={() => setGateFor(f.source)} accessibilityRole="link" hitSlop={4} scale={0.98} testID={`fact-source-${i}`}>
+                    {TV ? <AppText style={styles.source}>{t('facts.source', { host: host(f.source) })}</AppText> : <Tap onPress={() => setGateFor(f.source)} accessibilityRole="link" hitSlop={4} scale={0.98} testID={`fact-source-${i}`}>
                       <AppText style={styles.source} accessibilityHint={t('facts.note')}>{t('facts.source', { host: host(f.source) })} ↗</AppText>
-                    </Tap>
-                  </View>
+                    </Tap>}
+                  </Focusable>
                 ))}
-                <AppText style={styles.note}>{t('facts.note')}</AppText>
+                {TV ? null : <AppText style={styles.note}>{t('facts.note')}</AppText>}
               </ScrollView>
             </>
           )}
@@ -80,7 +81,7 @@ export function FactsSheet({ open, onClose, book, lang, title }: {
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: 'rgba(20, 17, 39, 0.6)', justifyContent: 'center' },
-  sheet: { flex: 1, maxWidth: 680, width: '100%', alignSelf: 'center', borderRadius: RADIUS.card, overflow: 'hidden' },
+  sheet: { flex: 1, maxWidth: TV ? 1300 : 680, width: '100%', alignSelf: 'center', borderRadius: RADIUS.card, overflow: 'hidden' },
   head: { flexDirection: 'row', alignItems: 'center', padding: 18, gap: 12, borderBottomWidth: 1, borderBottomColor: NIGHT.line },
   title: { flex: 1, color: NIGHT.text, fontSize: 20, fontWeight: '800' },
   close: { width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center', backgroundColor: NIGHT.card },

@@ -14,6 +14,7 @@ import Animated, { cancelAnimation, Easing, ReduceMotion, useAnimatedStyle, useS
 import { AppText } from '@/components/app-text';
 import { Tap } from '@/components/tap';
 import { log, usePressable } from '@/e2e/probe';
+import { TV } from '@/tv';
 import { unlock } from '@/feel';
 import { ACCENTS, NIGHT, RADIUS } from '@/constants/ui';
 import { numberWord, useLang, useT } from '@/i18n';
@@ -39,7 +40,7 @@ export function makeQuestion(): Question {
 export function ParentalGate({ onPass, onFail }: { onPass: () => void; onFail: () => void }) {
   const t = useT();
   const lang = useLang();
-  const [stage, setStage] = useState<'hold' | 'question'>('hold');
+  const [stage, setStage] = useState<'hold' | 'question'>(TV ? 'question' : 'hold') // TV: no links, no purchases; the question alone;
   const [question] = useState<Question>(makeQuestion);
   const hold = useSharedValue(0);
 
@@ -98,8 +99,8 @@ export function ParentalGate({ onPass, onFail }: { onPass: () => void; onFail: (
       <AppText style={styles.title}>{t('gate.title')}</AppText>
       <AppText style={styles.body} testID="gate-question">{t('gate.question', { a: numberWord(lang, question.a), b: numberWord(lang, question.b) })}</AppText>
       <View style={styles.options}>
-        {question.options.map((n) => (
-          <Tap key={n} testID={`gate-answer-${n}`} onPress={() => answer(n)} accessibilityLabel={String(n)} haptic={false} scale={0.92} style={styles.option}>
+        {question.options.map((n, i) => (
+          <Tap key={n} preferred={i === 0} testID={`gate-answer-${n}`} onPress={() => answer(n)} accessibilityLabel={String(n)} haptic={false} scale={0.92} style={styles.option}>
             <AppText style={styles.optionText}>{n}</AppText>
           </Tap>
         ))}

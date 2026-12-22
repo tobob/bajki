@@ -2,7 +2,7 @@ import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import { useCallback } from 'react';
-import { StyleSheet } from 'react-native';
+import { Platform, StyleSheet } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { NIGHT, READER } from '@/constants/ui';
@@ -42,7 +42,7 @@ export default function RootLayout() {
       <Stack screenOptions={{ headerShown: false, animation: 'fade', animationDuration: 400, contentStyle: { backgroundColor: bg }, statusBarStyle: bar }}>
         <Stack.Screen name="index" />
         {/* turning pages is a horizontal swipe: no edge-swipe back in the reader (the back button is there) */}
-        <Stack.Screen name="read/[slug]" options={{ gestureEnabled: false }} />
+        <Stack.Screen name="read/[slug]" options={{ gestureEnabled: Platform.isTV /* TV: the Menu button goes back */ }} />
         <Stack.Screen name="grown-ups" options={{ contentStyle: { backgroundColor: NIGHT.bg }, statusBarStyle: 'light' }} />
       </Stack>
       <Intro />

@@ -22,6 +22,7 @@ import { LANG_NAMES, LANGS, useLang, useT, useUi } from '@/i18n';
 import { tourUi } from '@/intro/script';
 import { startTour } from '@/intro/tour';
 import { setSettings, useSettings } from '@/state/settings';
+import { Focusable, MAC, TV } from '@/tv';
 
 export default function GrownUps() {
   const t = useT();
@@ -67,13 +68,13 @@ export default function GrownUps() {
                 testID="grownups-music"
               />
               <AppText style={styles.p}>{ui.musicCredit}</AppText>
-              <Chip
+              {TV || MAC ? null : <Chip
                 label={settings.haptics ? t('grownups.hapticsOn') : t('grownups.hapticsOff')}
                 on={settings.haptics}
                 onPress={() => setSettings((s) => ({ ...s, haptics: !s.haptics }))}
                 testID="grownups-haptics"
-              />
-              <Tap
+              />}
+              {TV ? null : <Tap
                 onPress={() => {
                   router.back();
                   setTimeout(() => startTour(), 500);
@@ -83,24 +84,24 @@ export default function GrownUps() {
                 style={styles.button}
               >
                 <AppText style={styles.buttonText}>{tourUi(lang).replay}</AppText>
-              </Tap>
+              </Tap>}
             </View>
-            <View style={styles.card}>
+            <Focusable style={styles.card}>
               <AppText style={styles.h2}>{t('about.title')}</AppText>
               <AppText style={styles.p}>{t('about.body')}</AppText>
               <AppText style={styles.p}>{t('about.stories', { site: 'pastelki.club' })}</AppText>
               <AppText style={styles.p}>{t('about.credit', { pastelki: 'pastelki.club' })}</AppText>
               <AppText style={styles.p}>{t('about.source', { repo: 'github.com/tobob/bajki' })}</AppText>
               <AppText style={styles.small}>{t('about.version', { v: version })}</AppText>
-            </View>
-            <View style={styles.card}>
+            </Focusable>
+            <Focusable style={styles.card}>
               <AppText style={styles.h2}>{t('privacy.title')}</AppText>
               <AppText style={styles.p}>{t('privacy.p1')}</AppText>
               <AppText style={styles.p}>{t('privacy.p2')}</AppText>
               <AppText style={styles.p}>{t('privacy.p3')}</AppText>
               <AppText style={styles.p}>{t('about.promise')}</AppText>
-            </View>
-            <SiteLinks />
+            </Focusable>
+            {TV ? null : <SiteLinks />}
           </View>
         ) : (
           <ParentalGate onPass={() => setOpen(true)} onFail={() => router.back()} />
@@ -123,7 +124,7 @@ const styles = StyleSheet.create({
   back: { minHeight: 48, paddingHorizontal: 18, justifyContent: 'center', alignSelf: 'flex-start' },
   backText: { color: NIGHT.text, fontSize: 18, fontWeight: '700' },
   body: { flexGrow: 1, justifyContent: 'center', padding: 16, paddingBottom: 40 },
-  col: { width: '100%', maxWidth: 640, alignSelf: 'center', gap: 16 },
+  col: { width: '100%', maxWidth: TV ? 1100 : 640, alignSelf: 'center', gap: 16 },
   card: { backgroundColor: NIGHT.card, borderRadius: RADIUS.card, padding: 18, gap: 12, borderWidth: 1, borderColor: NIGHT.line },
   h2: { color: NIGHT.text, fontSize: 20, fontWeight: '800' },
   p: { color: NIGHT.soft, fontSize: 16, lineHeight: 23 },

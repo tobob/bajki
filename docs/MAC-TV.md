@@ -23,4 +23,10 @@ A Release build for `platform=macOS,variant=Mac Catalyst` **succeeds and the app
 - UPLOADED 1.0.4 (build 1) to App Store Connect, processing. ASC macOS version record is named "1.0": rename it to 1.0.4 (or the build will not attach).
 - 2026-12-22: macOS 1.0.4 (build 1) SUBMITTED, Waiting for Review (automatic release). Page filled in pl/en-US/en-GB, screenshots 1280x800 in docs/screenshots/mac (no screen-recording permission, so no retina capture), review contact copied from the iOS version (Bob's OK).
 - Tested on the Mac: drag and double click turn pages, parental gate with click-and-hold, intro on a clean start, App Sandbox (ad-hoc signed copy; Gatekeeper warns about such a copy only). build.sh now puts Homebrew's CocoaPods first in PATH (asdf shim shadows it).
-- tvOS: not started (Bob, 2026-12-21: tomorrow). ASC already has a tvOS "1.0 Prepare for Submission" record. Simulators "Bajki TV" and "Apple TV 4K (4th generation)" exist. Restore the iOS project after Mac work: `npx expo prebuild -p ios --clean`.
+
+## Apple TV (tvOS): branch `tvos` (2026-12-22)
+- Branch `tvos` swaps `react-native` for `npm:react-native-tvos@0.88.2-0` and adds `@react-native-tvos/config-tv` (TV icon layers + Top Shelf from `node tools/brand/tv-art.mjs`). `.npmrc` legacy-peer-deps (the fork's version is a prerelease). `master` (iPhone, Android, Mac) is untouched: merge after tvOS passes review and smoke-test the other platforms.
+- TV behaviour: focus ring on every button, pages turn with remote right/left/select, Play/Pause = music, Menu = back; no intro, no haptics, no links out; gate = the multiplication question only; UI text x1.5 (src/tv.tsx).
+- Build: `tools/tv/build.sh` (simulator "Bajki TV"), upload: `tools/tv/archive.sh`. The archive is unsigned (no registered Apple TV), the export signs for the store with Xcode's account.
+- Back to iPhone work: `git checkout master && npm ci && npx expo prebuild -p ios --clean`.
+- ASC: marketing URL on tvOS refused the long campaign URL ("too long"), used https://pastelki.club/<lang>/apps/bajki.
