@@ -243,17 +243,6 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
   usePressable('reader-pan-flick', () => simPan([-30, -60], -1400));
   const picTarget = useTarget('picture');
 
-  // ── Apple TV remote: right / left (click or swipe) turn the page, play/pause switches the music, Menu goes back ──
-  const lastRemote = useRef(0);
-  useTVEventHandler((e) => {
-    if (!TV || facts) return;
-    if (e.eventType === 'playPause') return toggleMusic();
-    const dir = e.eventType === 'right' || e.eventType === 'swipeRight' ? 1 : e.eventType === 'left' || e.eventType === 'swipeLeft' ? -1 : 0;
-    // one press can arrive as a click and a swipe
-    if (!dir || !isPage || Date.now() - lastRemote.current < 350) return;
-    lastRemote.current = Date.now();
-    turn(dir, 'remote');
-  });
 
   const labels = {
     back: ui.back,
@@ -271,6 +260,18 @@ function Reader({ book, at }: { book: AppBook; at?: number }) {
     else refreshMusic();
   };
   const setBar = (hidden: boolean) => setSettings((s) => ({ ...s, barHidden: hidden }));
+
+  // ── Apple TV remote: right / left (click or swipe) turn the page, play/pause switches the music, Menu goes back ──
+  const lastRemote = useRef(0);
+  useTVEventHandler((e) => {
+    if (!TV || facts) return;
+    if (e.eventType === 'playPause') return toggleMusic();
+    const dir = e.eventType === 'right' || e.eventType === 'swipeRight' ? 1 : e.eventType === 'left' || e.eventType === 'swipeLeft' ? -1 : 0;
+    // one press can arrive as a click and a swipe
+    if (!dir || !isPage || Date.now() - lastRemote.current < 350) return;
+    lastRemote.current = Date.now();
+    turn(dir, 'remote');
+  });
 
   const title = textOf(book.title, lang);
   const textPad = 22;
