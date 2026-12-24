@@ -44,6 +44,30 @@ koniec „Dobranoc” i sprawdzone fakty (źródła za bramką). Przy pierwszym 
 - **iOS:** nie wydana
 - **Android:** nie wydana
 
+## Następna wersja: 18 nowych języków sklepu (przygotowane 2026-12-24, NIC nie wysłane do ASC)
+
+- Teksty: `store/locales-next.json` (es-MX, es-ES, de-DE, fr-FR, fr-CA, it, pt-BR, pt-PT, nl-NL, cs, sk, hu, ro, sv, tr,
+  uk, ja, zh-Hans). **Celowo poza `store.config.json`**, żeby `studio metadata` nie wypchnął ich przedwcześnie (tvOS 1.0.4
+  w recenzji). Źródło: `tools/store/` (`source.py`, `translations/`, `listings_meta.py`); po poprawce
+  `python3 tools/store/build.py` (sprawdza limity).
+- What's New: `store/whats-new.json` → `unreleased` (pl, en-US, en-GB + 18).
+- Zrzuty: surowe klatki `store/screenshots/<język>/{iphone,ipad}/`, gotowe `store/marketing/<locale>/` (gitignore;
+  `node studio/tools/store-shots/compose.mjs bajki --store ios`). en-GB ma gotowy zestaw, w ASC jeszcze go nie ma.
+- Jakość: szkic `gemma4:12b` na Jacku, przegląd i poprawki Claude; węgierski przepisany od zera. **Wymagają native:**
+  hu, cs, sk, ro, tr, uk, ja, zh (także sv, nl, pt-PT nie były czytane przez native).
+- Uczciwie w opisach: bajki i interfejs w 17 językach, głos Boba tylko pl i en. Teksty `pt` w aplikacji są w odmianie
+  europejskiej (pt-PT); opis pt-BR to mówi wprost.
+- Surowe klatki iPada w 15 nowych językach mają zamalowany polski napis „Bajki do czytania” z paska stanu (pl/en go mają).
+  Skrypt robienia klatek nie jest w repo: argumenty DEV `-bajkiLang <język> -bajkiOpen/-bajkiAt/-bajkiTour` (`src/state/dev.ts`),
+  miód s. 5 (dzień), jabłka s. 28 (noc), kroki intro 4 i 12, pszczółki zimą s. 13; build DEV i Metro na :8093
+  (`-RCT_jsLocation localhost:8093`).
+
+Kroki przy wydaniu (gdy powstanie nowa wersja w ASC, po recenzji TV/Mac):
+1. Założyć 18 języków w ASC (App Information + wersja iOS; `eas metadata:push` ich nie zakłada).
+2. `python3 tools/store/build.py --merge`, potem `studio build/release` i `studio metadata bajki`.
+3. Wgrać zrzuty 21 locales przez ASC (Chrome/iris). Primary language na en-US: osobna decyzja z audytu.
+4. Nazwa i podtytuł są wspólne dla iOS/macOS/tvOS; wersje macOS i tvOS potrzebują własnych opisów i zrzutów w nowych językach, jeśli ASC je doda.
+
 ## Historia
 - 2026-12-17 - aplikacja założona (agent): sync 5 opublikowanych bajek × 17 języków, 34 obrazki; natywny czytnik (Skia), biblioteka, strefa dorosłych, wprowadzenie z bażantem Bobem; teksty sklepu pl/en. Repo publiczne github.com/tobob/bajki; EAS niepołączone, aplikacji nie ma jeszcze w ASC/Play.
 - 2026-12-17 - (agent) nowe wprowadzenie Boba (zbliżenia, potknięcie, ziewanie, ukłon, stałe drobne ruchy), nowy splash (Bob śpi w gnieździe), żywy czytnik (strona za palcem, sprężyny, haptyka, przejście dzień/noc), fakty tylko ze źródłem www, testy e2e (`npm run e2e`).
@@ -70,3 +94,4 @@ koniec „Dobranoc” i sprawdzone fakty (źródła za bramką). Przy pierwszym 
 - 2026-12-21 - (agent) Wersja 1.0.4 przeszła review i jest w App Store: https://apps.apple.com/us/app/pastelki-bedtime-stories/id6848754363 (ASC 6848754363, tytuł „Pastelki Bedtime Stories” / „Pastelkowe bajki do czytania”). Strona aplikacji i post w „Co nowego” na pastelki.club (link z kampanią ct=main_page / ct=news). Android nadal niewydany.
 - 2026-12-22 - (agent) macOS 1.0.4 (Mac Catalyst, build 1) zgłoszone do review (Waiting for Review, wydanie automatyczne). Apple TV (tvOS) w toku.
 - 2026-12-22 - (agent) tvOS 1.0.4 (build 1) zgłoszone do review (Waiting for Review). Kod TV na gałęzi `tvos` (react-native-tvos), `master` bez zmian; po akceptacji scalić i przetestować iPhone/Android/Mac (docs/MAC-TV.md).
+- 2026-12-24 - (agent) Przygotowane 18 dodatkowych języków sklepu i zrzuty do następnej wersji (sekcja wyżej); poprawiony łamany w środku słowa nagłówek biblioteki po niemiecku (`src/app/index.tsx`). Nic nie wysłane do sklepów.

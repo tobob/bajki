@@ -6,6 +6,9 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+### Fixed
+- Library: a long header word (German) no longer breaks in the middle; the header gets a little smaller instead.
+
 ### Changed
 - Smoother page turning: the next picture starts fading in at once (its first frame is drawn right away and the neighbouring pages are prepared ahead), and a double tap turns the page the moment the second tap lifts.
 - A single tap on the picture no longer turns the page (little hands tap it all the time): turn with a double tap, a swipe or the arrows. Bob's intro says so in all 17 languages, with a new spoken line in Polish and English.

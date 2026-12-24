@@ -93,6 +93,9 @@ export default function Library() {
   const how = [ui.how[1], ui.how[3]].filter(Boolean) as string[];
   useReport('library', { lang, night: settings.night, books: groups.flatMap((g) => g.books.map((b) => b.slug)), h: ui.h });
   let order = 0;
+  // a long word (German "Vorlesegeschichten") must not break in the middle of the header: shrink until it fits
+  const [shrink, setShrink] = useState({ text: '', by: 0 });
+  const small = shrink.text === ui.h ? shrink.by : 0;
 
   return (
     <View style={[styles.root, { backgroundColor: look.bg }]} testID="library">
@@ -103,7 +106,16 @@ export default function Library() {
         <View style={styles.head}>
           <View style={styles.flex}>
             <AppText style={[styles.kicker, { color: look.soft }]}>{ui.kicker}</AppText>
-            <AppText style={[styles.h1, { color: look.text }]} accessibilityRole="header">{ui.h}</AppText>
+            <AppText
+              style={[styles.h1, { color: look.text }, small > 0 && { fontSize: 28 - small, lineHeight: 34 - small }]}
+              accessibilityRole="header"
+              onTextLayout={(e) => {
+                if (lang === 'ja' || lang === 'zh') return;
+                const cut = e.nativeEvent.lines.slice(0, -1).some((l) => !/[\s-]$/.test(l.text));
+                if (cut && small < 10) setShrink({ text: ui.h, by: small + 2 });
+              }}>
+              {ui.h}
+            </AppText>
           </View>
           <Tap onPress={() => router.push('/grown-ups')} testID="library-grownups" hitSlop={6} style={[styles.grown, { backgroundColor: look.chip }]}>
             <AppText style={[styles.grownText, { color: look.text }]}>{t('grownups.title')}</AppText>

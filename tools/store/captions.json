@@ -1,0 +1,308 @@
+{
+  "es-MX": {
+    "lang": "es",
+    "captions": [
+      "Cuentos para leer|en voz alta",
+      "La imagen se mueve,|tú lees",
+      "Modo noche,|suave a la vista",
+      "Bob el faisán|te enseña",
+      "Datos reales|de la naturaleza",
+      "Sin anuncios,|sin internet"
+    ],
+    "bubbles": {
+      "hero": "¿Hora del cuento?",
+      "buzz": "¡Bzzz, bzzz!",
+      "yawn": "Aaaah...",
+      "fact": "¿Sabías que?"
+    }
+  },
+  "es-ES": {
+    "lang": "es",
+    "captions": [
+      "Cuentos para leer|en voz alta",
+      "La imagen se mueve,|tú lees",
+      "Modo noche,|suave a la vista",
+      "Bob el faisán|te enseña",
+      "Datos reales|de la naturaleza",
+      "Sin anuncios,|sin internet"
+    ],
+    "bubbles": {
+      "hero": "¿Hora del cuento?",
+      "buzz": "¡Bzzz, bzzz!",
+      "yawn": "Aaaah...",
+      "fact": "¿Sabías que?"
+    }
+  },
+  "de-DE": {
+    "lang": "de",
+    "captions": [
+      "Bilderbücher|zum Vorlesen",
+      "Das Bild lebt,|du liest vor",
+      "Nachtmodus,|schont die Augen",
+      "Bob zeigt|wie es geht",
+      "Echte Fakten|über Natur",
+      "Keine Werbung,|offline nutzbar"
+    ],
+    "bubbles": {
+      "hero": "Zeit für Geschichten?",
+      "buzz": "Summ, summ!",
+      "yawn": "Uaaah...",
+      "fact": "Wusstest du das?"
+    }
+  },
+  "fr-FR": {
+    "lang": "fr",
+    "captions": [
+      "Histoires à lire|à voix haute",
+      "L'image bouge,|vous lisez",
+      "Mode nuit,|reposant",
+      "Bob le faisan|vous montre",
+      "Faits réels|sur la nature",
+      "Sans pub,|hors ligne"
+    ],
+    "bubbles": {
+      "hero": "L'heure de l'histoire ?",
+      "buzz": "Bzz, bzz !",
+      "yawn": "Ouaaah...",
+      "fact": "Le saviez-vous ?"
+    }
+  },
+  "fr-CA": {
+    "lang": "fr",
+    "captions": [
+      "Histoires à lire|à voix haute",
+      "L'image bouge,|vous lisez",
+      "Mode nuit,|reposant",
+      "Bob le faisan|vous montre",
+      "Faits réels|sur la nature",
+      "Sans pub,|hors ligne"
+    ],
+    "bubbles": {
+      "hero": "L'heure de l'histoire ?",
+      "buzz": "Bzz, bzz !",
+      "yawn": "Ouaaah...",
+      "fact": "Le saviez-vous ?"
+    }
+  },
+  "it": {
+    "lang": "it",
+    "captions": [
+      "Storie della nanna|da leggere",
+      "L'immagine si muove,|tu leggi",
+      "Modalità notte,|riposante",
+      "Bob il fagiano|ti mostra come",
+      "Fatti veri|sulla natura",
+      "No pubblicità,|funziona offline"
+    ],
+    "bubbles": {
+      "hero": "È ora della storia?",
+      "buzz": "Buzz, buzz!",
+      "yawn": "Uaaah...",
+      "fact": "Lo sapevi?"
+    }
+  },
+  "pt-BR": {
+    "lang": "pt",
+    "captions": [
+      "Histórias para dormir|em voz alta",
+      "A imagem se move,|você lê",
+      "Modo noite,|confortável",
+      "O faisão Bob|mostra como",
+      "Fatos reais|sobre a natureza",
+      "Sem anúncios,|offline"
+    ],
+    "bubbles": {
+      "hero": "Hora da história?",
+      "buzz": "Bzzz, bzzz!",
+      "yawn": "Uaaah...",
+      "fact": "Você sabia?"
+    }
+  },
+  "pt-PT": {
+    "lang": "pt",
+    "captions": [
+      "Histórias de dormir|para ler",
+      "A imagem move-se,|e lê em voz alta",
+      "Modo noturno,|suave para os olhos",
+      "O faisão Bob|mostra como",
+      "Factos reais|sobre a natureza",
+      "Sem anúncios,|funciona offline"
+    ],
+    "bubbles": {
+      "hero": "Hora da história?",
+      "buzz": "Bzz, bzz!",
+      "yawn": "Aaah...",
+      "fact": "Sabia que?"
+    }
+  },
+  "nl-NL": {
+    "lang": "nl",
+    "captions": [
+      "Bedtijdverhalen|om voor te lezen",
+      "Het beeld beweegt,|jij leest voor",
+      "Nachtmodus,|rustig voor de ogen",
+      "Bob de fazant|doet het voor",
+      "Echte feiten|over natuur",
+      "Geen reclame,|werkt offline"
+    ],
+    "bubbles": {
+      "hero": "Tijd voor een verhaal?",
+      "buzz": "Bzz, bzz!",
+      "yawn": "Gaaap...",
+      "fact": "Wist je dat?"
+    }
+  },
+  "cs": {
+    "lang": "cs",
+    "captions": [
+      "Pohádky na dobrou noc|k předčítání",
+      "Obrázek se hýbe,|vy čtete nahlas",
+      "Noční režim,|šetrný k očím",
+      "Bažant Bob|vám ukáže, jak na to",
+      "Pravdivé fakty|o přírodě",
+      "Bez reklam,|funguje offline"
+    ],
+    "bubbles": {
+      "hero": "Čas na příběh?",
+      "buzz": "Bzz, bzz!",
+      "yawn": "Uááá...",
+      "fact": "Věděli jste?"
+    }
+  },
+  "sk": {
+    "lang": "sk",
+    "captions": [
+      "Rozprávky na noc|na predčítanie",
+      "Obrázok sa hýbe,|vy čítate",
+      "Nočný režim,|šetrný k očiam",
+      "Bažant Bob|vám ukáže, ako na to",
+      "Pravdivé fakty|o prírode",
+      "Bez reklám,|funguje offline"
+    ],
+    "bubbles": {
+      "hero": "Čas na príbeh?",
+      "buzz": "Bzz, bzz!",
+      "yawn": "Uááá...",
+      "fact": "Vedeli ste?"
+    }
+  },
+  "hu": {
+    "lang": "hu",
+    "captions": [
+      "Esti mesék|felolvasáshoz",
+      "Mozog a kép,|te felolvasod",
+      "Éjszakai mód,|szemkímélő",
+      "Bob, a fácán|megmutatja",
+      "Valódi tények|a természetről",
+      "Reklám nélkül,|internet nélkül"
+    ],
+    "bubbles": {
+      "hero": "Meséljünk?",
+      "buzz": "Zümm, zümm!",
+      "yawn": "Ááá...",
+      "fact": "Tudtad?"
+    }
+  },
+  "ro": {
+    "lang": "ro",
+    "captions": [
+      "Povești de seară|de citit tare",
+      "Imaginea se mișcă,|tu citești",
+      "Mod noapte,|ușor pentru ochi",
+      "Bob fazanul|ți arată cum",
+      "Fapte reale|despre natură",
+      "Fără reclame,|funcționează offline"
+    ],
+    "bubbles": {
+      "hero": "E timpul poveștii?",
+      "buzz": "Bzz, bzz!",
+      "yawn": "Uaaah...",
+      "fact": "Știai asta?"
+    }
+  },
+  "sv": {
+    "lang": "sv",
+    "captions": [
+      "Godnattsagor|att läsa högt",
+      "Bilden rör sig,|du läser högt",
+      "Nattläge,|skonsamt för ögonen",
+      "Fasanen Bob|visar hur",
+      "Sanna fakta|om naturen",
+      "Ingen reklam,|fungerar offline"
+    ],
+    "bubbles": {
+      "hero": "Dags för saga?",
+      "buzz": "Bzz, bzz!",
+      "yawn": "Gäsp...",
+      "fact": "Visste du?"
+    }
+  },
+  "tr": {
+    "lang": "tr",
+    "captions": [
+      "Uyku masalları|sesli okuma için",
+      "Resim kıpırdar,|siz okursunuz",
+      "Gece modu,|gözü yormaz",
+      "Sülün Bob|size gösterir",
+      "Doğa hakkında|gerçek bilgiler",
+      "Reklamsız,|çevrimdışı"
+    ],
+    "bubbles": {
+      "hero": "Hikaye zamanı?",
+      "buzz": "Vız vız!",
+      "yawn": "Uaaah...",
+      "fact": "Biliyor muydun?"
+    }
+  },
+  "uk": {
+    "lang": "uk",
+    "captions": [
+      "Казки на ніч|для читання",
+      "Картинка рухається,|ви читаєте",
+      "Нічний режим,|комфорт для очей",
+      "Фазан Боб|показує, як",
+      "Правдиві факти|про природу",
+      "Без реклами,|працює офлайн"
+    ],
+    "bubbles": {
+      "hero": "Час казки?",
+      "buzz": "Бззз, бззз!",
+      "yawn": "А-а-а...",
+      "fact": "Чи знали ви?"
+    }
+  },
+  "ja": {
+    "lang": "ja",
+    "captions": [
+      "読み聞かせ|おやすみ前",
+      "絵が動く|声に出して読む",
+      "ナイトモード|目に優しい",
+      "キジのボブが|読み方を案内",
+      "自然の|ほんとうの話",
+      "広告なし|オフライン対応"
+    ],
+    "bubbles": {
+      "hero": "お話の時間？",
+      "buzz": "ブンブン！",
+      "yawn": "あくび...",
+      "fact": "知ってた？"
+    }
+  },
+  "zh-Hans": {
+    "lang": "zh",
+    "captions": [
+      "睡前故事|大声朗读",
+      "图片在动,|您来朗读",
+      "夜间模式,|护眼设计",
+      "野鸡鲍勃|教您怎么读",
+      "真实知识|关于自然",
+      "无广告,|支持离线"
+    ],
+    "bubbles": {
+      "hero": "讲故事时间？",
+      "buzz": "嗡嗡！",
+      "yawn": "哈欠...",
+      "fact": "你知道吗？"
+    }
+  }
+}

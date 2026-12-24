@@ -1,9 +1,27 @@
 {
   "_doc": "Store \"What's New\" per store locale (keys = apple.info locales in store.config.json). Edit 'unreleased'; studio build/release moves it to versions[x.y.z] and into store.config.json releaseNotes. Short, friendly, for parents; max 500 characters (Google Play), 4000 (Apple).",
   "unreleased": {
-    "pl": "Płynniejsze przewracanie stron.",
-    "en-US": "Smoother page turning.",
-    "en-GB": "Smoother page turning."
+    "pl": "Płynniejsze przewracanie stron. Pojedyncze stuknięcie w obrazek nie przewraca już strony: stuknij dwa razy, przesuń palcem albo użyj strzałek.",
+    "en-US": "Smoother page turning. A single tap on the picture no longer turns the page: use a double tap, a swipe or the arrows.",
+    "en-GB": "Smoother page turning. A single tap on the picture no longer turns the page: use a double tap, a swipe or the arrows.",
+    "es-MX": "Paso de página más fluido. Un solo toque en la imagen ya no pasa la página: usa un doble toque, desliza el dedo o toca las flechas.",
+    "es-ES": "Paso de página más fluido. Un solo toque en la imagen ya no pasa la página: usa un doble toque, desliza el dedo o toca las flechas.",
+    "de-DE": "Flüssigeres Umblättern. Einmaliges Antippen des Bildes blättert nicht mehr um: Nutze Doppeltippen, Wischen oder die Pfeile.",
+    "fr-FR": "Changement de page plus fluide. Un simple appui sur l'image ne tourne plus la page : utilisez un double appui, un balayage ou les flèches.",
+    "fr-CA": "Changement de page plus fluide. Un simple appui sur l'image ne tourne plus la page : utilisez un double appui, un balayage ou les flèches.",
+    "it": "Passaggio di pagina più fluido. Un singolo tocco sull'immagine non gira più la pagina: usa un doppio tocco, uno scorrimento o le frecce.",
+    "pt-BR": "Virada de página mais suave. Um toque simples na imagem não vira mais a página: use um toque duplo, um deslize ou as setas.",
+    "pt-PT": "Passagem de páginas mais fluida. Um toque na imagem já não muda a página: use um toque duplo, um deslize ou as setas.",
+    "nl-NL": "Soepeler bladeren. Een enkele tik op de afbeelding bladert niet meer om: gebruik een dubbele tik, een veeg of de pijlen.",
+    "cs": "Plynulejší listování. Jediné klepnutí na obrázek už stránku neotočí: použijte dvojité klepnutí, přejetí prstem nebo šipky.",
+    "sk": "Plynulejšie listovanie. Jedno ťuknutie na obrázok už neotočí stránku: použite dvojité ťuknutie, potiahnutie prstom alebo šípky.",
+    "hu": "Simább lapozás. A képre adott egyetlen koppintás már nem lapoz: koppints duplán, húzd el az ujjad, vagy használd a nyilakat.",
+    "ro": "Întoarcerea paginilor este mai fluidă. O singură atingere pe imagine nu mai întoarce pagina: atinge de două ori, glisează sau folosește săgețile.",
+    "sv": "Mjukare bläddring. En enkel tryckning på bilden vänder inte längre blad: dubbeltryck, svep eller använd pilarna.",
+    "tr": "Daha akıcı sayfa çevirme. Resme tek dokunuş artık sayfayı çevirmez: çift dokunuş, kaydırma veya okları kullanın.",
+    "uk": "Плавніший перегляд сторінок. Одне натискання на картинку більше не перемикає сторінку: використовуйте подвійне натискання, свайп або стрілки.",
+    "ja": "ページめくりがなめらかになりました。絵を1回タップしてもページはめくれません。ダブルタップ、スワイプ、矢印でめくります。",
+    "zh-Hans": "翻页更流畅。单击图片不再翻页：请使用双击、滑动或箭头。"
   },
   "versions": {
     "1.0.1": {
