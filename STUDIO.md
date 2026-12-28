@@ -95,3 +95,4 @@ Kroki przy wydaniu (gdy powstanie nowa wersja w ASC, po recenzji TV/Mac):
 - 2026-12-22 - (agent) macOS 1.0.4 (Mac Catalyst, build 1) zgłoszone do review (Waiting for Review, wydanie automatyczne). Apple TV (tvOS) w toku.
 - 2026-12-22 - (agent) tvOS 1.0.4 (build 1) zgłoszone do review (Waiting for Review). Kod TV na gałęzi `tvos` (react-native-tvos), `master` bez zmian; po akceptacji scalić i przetestować iPhone/Android/Mac (docs/MAC-TV.md).
 - 2026-12-24 - (agent) Przygotowane 18 dodatkowych języków sklepu i zrzuty do następnej wersji (sekcja wyżej); poprawiony łamany w środku słowa nagłówek biblioteki po niemiecku (`src/app/index.tsx`). Nic nie wysłane do sklepów.
+- 2026-12-28 17:17 — ASO 2026-12-28: nowe słowa kluczowe/podtytuły na następną wersję w repo, czekają na OK Boba; studio metadata nie uruchamiane (studio/docs/ASO-2026-12-28.md)
